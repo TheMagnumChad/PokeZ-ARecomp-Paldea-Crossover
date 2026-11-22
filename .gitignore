@@ -39,3 +39,5 @@ CLAUDE.local.md
 
 # players' bug recordings (runtime/bugrec.c): their saves
 bug-reports/
+
+/crossover.local.json

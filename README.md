@@ -26,6 +26,10 @@ It is built on **[LAS Recomp](https://github.com/peiikai/LASRecomp)** by Peiikai
 > [!IMPORTANT]
 > **You need your own copy of the game.** ZA Recomp does not include any game files, code, assets or fonts.
 
+## Paldea Crossover
+
+The Windows crossover launcher adds one offline **Recompile both games** action for Z-A and Violet, plus separate Play routes. See the [local setup guide](docs/crossover.md).
+
 ## Contents
 
 - [Screenshots](#screenshots)

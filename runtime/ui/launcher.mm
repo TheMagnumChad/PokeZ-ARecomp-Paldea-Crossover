@@ -2250,7 +2250,7 @@ static bool launcher_pad_event(const SDL_Event &e) {
     }
 }
 
-// Open a folder in Finder / Explorer (relative paths are in the data root, the working directory)
+// Open a local file or folder (relative paths are in the data root, the working directory)
 static void reveal_folder(const std::string &dir) {
     std::string path = dir;
     bool abs = !path.empty() && (path[0] == '/' || path[0] == '\\' || (path.size() > 1 && path[1] == ':'));
@@ -2753,15 +2753,28 @@ static float party_panel(ImDrawList *dl, float x, float y, float w) {
 }
 
 extern "C" void launcher_run(const char *root) {
+    const char *crossover_config = getenv("PALDEA_CROSSOVER_CONFIG");
+    const char *crossover_python = getenv("PALDEA_CROSSOVER_PYTHON");
+    const bool crossover = crossover_config && *crossover_config && crossover_python && *crossover_python;
+    PlatProc crossover_job = {};
+    std::string crossover_status;
+    bool crossover_building = false;
+    char crossover_script[1100], crossover_guide[1100];
+    const bool crossover_has_guide = crossover &&
+        rt_resource("crossover.md", "docs/crossover.md", crossover_guide, sizeof crossover_guide);
+    const bool crossover_ready = crossover &&
+        rt_resource("crossover.py", "tools/crossover.py", crossover_script, sizeof crossover_script);
     g_root = root;
     g_start_screen = 1;
     g_bug_looked = false;  // (each visit: a recording packed on the way back to the title is said here)
     settings_load();
     lang_update();
-    launcher_maxlod_kick();  // (F1 > Full-detail models on and none made for this game yet: made now, in the background)
-    launcher_drawdist_kick();  // (F1 > Draw distance: the same)
-    launcher_content_kick();   // (F1 > Content: the same)
-    launcher_verify_kick();    // (the game files checked once for each copy: damaged_prompt)
+    if (!crossover) {
+        launcher_maxlod_kick();  // (F1 > Full-detail models on and none made for this game yet: made now, in the background)
+        launcher_drawdist_kick();  // (F1 > Draw distance: the same)
+        launcher_content_kick();   // (F1 > Content: the same)
+        launcher_verify_kick();    // (the game files checked once for each copy: damaged_prompt)
+    }
     g_damaged_looked = false;
     static bool update_checked;  // (once per launch, not again after a "Title screen" reboot)
     if (!update_checked && !getenv("LARECOMP_NO_UPDATE_CHECK")) {
@@ -2908,6 +2921,27 @@ extern "C" void launcher_run(const char *root) {
     }
     static bool typed_before;
     while (!play) {
+        if (crossover_job) {
+            int result = plat_proc_wait(crossover_job, false);
+            if (result >= 0) {
+                crossover_job = {};
+                crossover_status = result == 0 ? (crossover_building ? "Both games compiled." : "Game closed.")
+                                                       : "Action failed. See crossover.log.";
+                if (result != 0) {
+                    FILE *log = fopen("crossover.log", "rb");
+                    char line[256];
+                    if (log) {
+                        while (fgets(line, sizeof line, log)) {
+                            if (strncmp(line, "Crossover: ", 11) != 0) continue;
+                            line[strcspn(line, "\r\n")] = 0;
+                            crossover_status = line + 11;
+                            break;
+                        }
+                        fclose(log);
+                    }
+                }
+            }
+        }
         menu_apply_window_requests(win);  // (the Video tab's Fullscreen)
         if (g_files_deleted) {  // (Settings > Prelaunch deleted them)
             g_files_deleted = false;
@@ -2950,7 +2984,7 @@ extern "C" void launcher_run(const char *root) {
                 continue;
             }
             if (!launcher_pad_event(e)) ImGui_ImplSDL3_ProcessEvent(&e);
-            if (e.type == SDL_EVENT_QUIT) exit(0);
+            if (e.type == SDL_EVENT_QUIT && !crossover_job) exit(0);
         }
         // setup finished: check again
         static bool was_busy;
@@ -3046,7 +3080,7 @@ extern "C" void launcher_run(const char *root) {
                 bool cur = g_tab == i;
                 ImGui::SetCursorScreenPos(P(tx, 12));
                 ImGui::PushID(i);
-                bool en = !busy || i != TAB_SETTINGS;  // (settings stay put while the game is being set up)
+                bool en = !crossover_job && (!busy || i != TAB_SETTINGS);  // (settings stay put while the game is being set up)
                 ImGui::BeginDisabled(!en);
                 if (ui_invisible_button("##tab", S(tw, 40), ImGuiButtonFlags_EnableNav)) g_tab = i;
                 ImGui::EndDisabled();
@@ -3065,7 +3099,7 @@ extern "C" void launcher_run(const char *root) {
                // window: the same quit event. Not while the game is being set up (busy), as the window's own close.
                 float cs = 30, cx = W_ - 24 - 92 - 12 - cs, cy = 17;
                 ImGui::SetCursorScreenPos(P(cx, cy));
-                ImGui::BeginDisabled(busy);
+                ImGui::BeginDisabled(busy || crossover_job);
                 if (ui_invisible_button("##close", S(cs, cs), ImGuiButtonFlags_EnableNav)) {
                     settings_save();
                     SDL_Event q = {};
@@ -3108,7 +3142,7 @@ extern "C" void launcher_run(const char *root) {
             // L / R (Q / E) change pages (not while typing, in a question, or setting a binding)
             int cap_dev;
             bind_capture_active(&cap_dev, NULL, NULL);
-            if (!typing && !popup && cap_dev < 0 && !(busy && g_tab == TAB_PLAY)) {
+            if (!crossover_job && !typing && !popup && cap_dev < 0 && !(busy && g_tab == TAB_PLAY)) {
                 int step = ImGui::IsKeyPressed(ImGuiKey_GamepadR1, false) || (g_tab != TAB_SETTINGS && ImGui::IsKeyPressed(ImGuiKey_E, false)) ? 1
                          : ImGui::IsKeyPressed(ImGuiKey_GamepadL1, false) || (g_tab != TAB_SETTINGS && ImGui::IsKeyPressed(ImGuiKey_Q, false)) ? -1 : 0;
                 if (g_tab == TAB_SETTINGS) step = 0;  // (L / R are the settings tabs' own there)
@@ -3137,7 +3171,45 @@ extern "C" void launcher_run(const char *root) {
             // ================= Play
             if (g_tab == TAB_PLAY) {
                 float x = 72, w = fminf(640, W_ - 144);
-                if (busy) {
+                if (crossover) {
+                    page_title(dl, x, 104, "OFFLINE", "Paldea Crossover");
+                    bool available = crossover_ready && !crossover_job && !busy;
+                    const char *action = NULL, *game = NULL;
+                    if (button("##crossover_build_all", "Recompile both games", x, 196, 368, 48, BTN_PRIMARY, available))
+                        action = "build", game = "all";
+                    text(dl, F_BODY, 15, x, 258, C_SOFT,
+                         "Checks both setups, then compiles Z-A and Violet in order.", w);
+                    const char *titles[] = {"Pokémon Legends: Z-A", "Pokémon Violet"};
+                    const char *games[] = {"za", "violet"};
+                    for (int i = 0; i < 2; i++) {
+                        ImGui::PushID(i);
+                        float y = 304 + i * 84;
+                        text(dl, F_H2, 23, x, y + 10, C_TEXT, titles[i]);
+                        if (button("##crossover_play", "Play", x + 384, y, 176, 48, BTN_PRIMARY, available && !action))
+                            action = "play", game = games[i];
+                        ImGui::PopID();
+                    }
+                    if (action) {
+                        const char *argv[] = {crossover_python, crossover_script, "--config",
+                                             crossover_config, action, game, NULL};
+                        crossover_job = plat_spawn(argv, "crossover.log", false);
+                        crossover_building = strcmp(action, "build") == 0;
+                        crossover_status = crossover_job ? (crossover_building ? "Checking setups and compiling both games..."
+                                                                              : "Close the game before closing this launcher.")
+                                                         : "Could not start the local action.";
+                    }
+                    text(dl, F_BODY, 15, x, 460, C_SOFT,
+                         "Add your local game files before compiling. Violet Play also requires a compatible integration.", w);
+                    if (button("##crossover_guide", "Setup guide", x, 516, 176, 40, BTN_SECONDARY, crossover_has_guide))
+                        reveal_folder(crossover_guide);
+                    if (button("##crossover_config", "Open config", x + 192, 516, 176, 40, BTN_SECONDARY, !crossover_job))
+                        reveal_folder(crossover_config);
+                    if (button("##crossover_log", "Open log", x + 384, 516, 176, 40, BTN_SECONDARY, file_exists("crossover.log")))
+                        reveal_folder("crossover.log");
+                    text(dl, F_BODY, 15, x, 576, C_MUTED, crossover_ready ? crossover_status.c_str() :
+                         "The crossover tools are missing from this checkout.", w);
+                    bar = {C_TEAL, "Crossover builds use local tools and game files"};
+                } else if (busy) {
                     // ---- setting up: the steps, the bar, PLAY greyed out until it's done
                     float f = test_busy ? 0.62f : extract_progress();
                     bool building = g_build_frac >= 0, icons = job.find("button icons") != std::string::npos;

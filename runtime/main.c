@@ -325,6 +325,22 @@ int main(int argc, char **argv) {
         else if (argv[i][0] != '-' && !realpath(argv[i], arg_root)) root = argv[i];  // (relative to where we started)
         else if (argv[i][0] != '-') root = arg_root;
     }
+    if (argc > 1 && !strcmp(argv[1], "--build-game")) {
+        if (argc != 3 || !realpath(argv[2], arg_root)) {
+            fprintf(stderr, "Usage: lasrecomp --build-game <extracted game folder>\n");
+            return 2;
+        }
+        rt_paths_init();
+        launcher_log_open();
+        char why[512] = "";
+        const GameBuildOpts options = {.jobs = 4};
+        if (!gamebuild_run(arg_root, &options, why, sizeof why)) {
+            fprintf(stderr, "Z-A build failed: %s\n", why);
+            return 1;
+        }
+        fprintf(stderr, "Z-A game build complete.\n");
+        return 0;
+    }
     rt_paths_init();  // the data root becomes the working directory (runtime/paths.h)
     launcher_log_open();
     bugrec_pack_pending();  // (a bug recording whose session crashed: before the log rotation below moves its log)
