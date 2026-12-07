@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-hotel-elevator-floor-trace-01",
+  "purpose": "Compare exact whole archive owners in the held Hotel elevator menu and the two reviewed native floor choices",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 31,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_elevator_floor_trace.py"
+  ]
+}

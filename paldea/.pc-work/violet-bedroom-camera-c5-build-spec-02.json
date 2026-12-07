@@ -1,0 +1,10 @@
+{
+  "label": "paldea-violet-bedroom-camera-c5-build-02",
+  "purpose": "Relink the exact bedroom camera probe with the historical live depth and fourth color selector",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_bedroom_camera_c5_retry.py", "--build"
+  ]
+}

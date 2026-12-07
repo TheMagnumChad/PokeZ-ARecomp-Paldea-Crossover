@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-driver-decline-pre-call-effect-01",
+  "purpose": "Classify only the first unresolved Taxi SELF receiver instruction before the sealed fixed call",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 60,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_driver_decline_operand.py",
+    "--diagnose-pre-call-effect"
+  ]
+}

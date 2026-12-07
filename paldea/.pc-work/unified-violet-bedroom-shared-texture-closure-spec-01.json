@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-bedroom-shared-texture-closure-01",
+  "purpose": "Verify the seven exact relative shared bedroom textures against the pinned bedroom render closure",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 34,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_shared_textures.py"
+  ]
+}

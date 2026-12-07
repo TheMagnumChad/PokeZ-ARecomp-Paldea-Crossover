@@ -1,0 +1,44 @@
+{
+  "label": "w4-rgx-a01",
+  "stop_frame": 11800,
+  "capture_frames": [
+    2780,
+    4220,
+    4900,
+    5100,
+    5400,
+    6000,
+    6800,
+    7600,
+    8400,
+    9500,
+    10400,
+    10780,
+    11120,
+    11560
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9000:STICK_UP:900,10500:X:10,10870:R:10,11230:A:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "w4_area_ingredient": {
+    "area": "p1_rg03",
+    "areas": [
+      "p1_rg03",
+      "p1_rg02"
+    ],
+    "travel_position": [
+      3250.0,
+      150.325,
+      -1750.0
+    ]
+  },
+  "w4_cross": {
+    "from": "p1_rg03",
+    "to": "p1_rg02",
+    "point": null,
+    "fade": "Black",
+    "frame": 5000,
+    "env": "LARECOMP_QA_W4_CROSS=p1_rg02@5000",
+    "module": "W4_region_cross.c"
+  }
+}

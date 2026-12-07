@@ -1,0 +1,20 @@
+{
+  "label": "paldea-unified-za-dn-dlc-st01",
+  "purpose": "Heavy, resumable DN composition after both W4D2 regional stack specs. Read the two sealed W4D2 worlds, hash and hard-link their assets into a fresh private DLC release, compose the resident dome in p1_db2v and bind the separate regional SV lights in p1_db2v and p1_dk1v. Reruns resume the same release. No game or compiler.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DN_terarium.py",
+    "--stage"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4_PLACE_COL": "za",
+    "W4_ANIM_COMPANIONS": "1",
+    "W4_ANIM_CLIPS": "1",
+    "W4_SRT_VERSION": "2",
+    "W4_PLACE_MODE": "full"
+  }
+}

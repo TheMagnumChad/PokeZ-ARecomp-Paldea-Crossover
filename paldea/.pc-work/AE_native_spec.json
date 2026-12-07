@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-w10-ae-spring-fit-01",
+  "purpose": "Inspect the fitted Violet Uva Spring Uniform on the Z-A player during the All-in-One wardrobe preview and resumed field movement, using the known stock outfit slot on a private save copy",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 335,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\AE_player_fit_qa.py"
+  ]
+}

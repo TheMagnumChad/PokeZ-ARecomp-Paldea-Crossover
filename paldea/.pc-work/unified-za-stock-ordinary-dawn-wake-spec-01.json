@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-ordinary-dawn-wake-01",
+  "purpose": "Follow the verified dawn scene read to its two exact upstream thread wakes",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 140,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-stock-ordinary-dawn-wake-01.json"
+  ]
+}

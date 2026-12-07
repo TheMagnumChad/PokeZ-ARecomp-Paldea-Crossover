@@ -1,0 +1,58 @@
+{
+  "label": "dm8-c1",
+  "stop_frame": 7800,
+  "capture_frames": [
+    3040,
+    3300,
+    3480,
+    3880,
+    4300,
+    4600,
+    4900,
+    5000,
+    5150,
+    5400,
+    5620,
+    5750,
+    5900,
+    6250,
+    6500,
+    6950,
+    7150,
+    7790
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,3900:STICK_UP:700,4700:STICK_DOWN:700,5500:RSTICK_LEFT:80,5720:ZL:240,5800:ZR:24,6200:RSTICK_RIGHT:120,6400:ZL:240,6480:ZR:24,6900:STICK_UP:60,7050:ZL:240,7110:ZR:24",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "w5r_0501_ingredient": "p1_0501",
+  "function_profile": {
+    "frames": [
+      3030,
+      4430
+    ],
+    "entries": [
+      "70008ab490",
+      "70008a197c",
+      "700036b3d8",
+      "70006ad118",
+      "70002de390",
+      "7000dc621c",
+      "70029ce1e8",
+      "7000731f38"
+    ]
+  },
+  "w5sv_host": {
+    "module": "w5sv",
+    "env": {
+      "LARECOMP_W5SV": "place",
+      "LARECOMP_W5SV_TABLE": "D:/Games/Paldea/pc-agent-20261114/private/w5/dm-reg03-01/paldea-0501-compass-rules.bin"
+    },
+    "log_prefix": "[w5sv]"
+  },
+  "w5r_host": {
+    "module": "w5r-lottery",
+    "env": {
+      "LARECOMP_W5R_ZONE_LOTTERY": "1"
+    }
+  }
+}

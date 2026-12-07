@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w18-mega-flygon-03",
+  "purpose": "TR-W18-2 retry 03 (JB). Waits out the stock Lumiose dawn cutscene (f4030-5100), walks straight into the Quasartico door, talks to the Mega Shard exchange receptionist, holds Down to the last exchange row (Flygonite, order 42, 360 shards), buys it, opens Bag > Mega Stones, holds Down to the last row (Flygonite, highest item id), Give > Flygon (slot 2), saves, exits the menu with three B presses (02 left the menu open and reached Link Play), walks out, travels to Wild Zone 1 and tries Mega Evolution under one ZL lock. Run `AS_run_w18_mega.py --repin` once after w18-flygon-stats-01 before this spec. Calibrate with --through per AS_w18_mega.md.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1100,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AS_run_w18_mega.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AS_w18_mega_03.json"
+  ]
+}

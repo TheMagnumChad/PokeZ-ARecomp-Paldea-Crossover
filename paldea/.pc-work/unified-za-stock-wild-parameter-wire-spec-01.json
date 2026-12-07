@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-wild-parameter-wire-01",
+  "purpose": "Check only the separated wire ranges and four child slot shapes in the independently sealed stock wild parameter pair",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_wild_parameter_shape_pair.py",
+    "--wire-shape"
+  ]
+}

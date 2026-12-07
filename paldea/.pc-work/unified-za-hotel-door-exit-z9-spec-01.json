@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-hotel-door-exit-z9-01",
+  "purpose": "Replay the stock Hotel doorway with only the target ExitPoint local Z changed and capture arrival before movement",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 335,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\run_unified_za_qa.py",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\unified-za-hotel-door-exit-z9-01.json"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "label": "stock-royale-trainer-move-01",
+  "stop_frame": 6620,
+  "capture_frames": [
+    5320,
+    5450,
+    5730,
+    5820,
+    5880,
+    5945,
+    6010,
+    6100,
+    6200,
+    6370,
+    6540
+  ],
+  "input": "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2450:X:10,2740:B:10,3000:PLUS:10,3340:STICK_140:27,3450:A:10,3850:A:10,4380:STICK_UP:100,4570:A:10,4780:STICK_65:360,5800:ZL:700,5900:Y:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "render_at_1x": true
+}

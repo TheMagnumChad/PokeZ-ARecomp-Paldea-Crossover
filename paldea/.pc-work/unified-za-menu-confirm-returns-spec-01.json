@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-menu-confirm-returns-01",
+  "purpose": "Read the immediate return paths of the two exact Academy decline callers",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_menu_confirm_callers.py",
+    "--return-path"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-departure-trace-02",
+  "purpose": "Attribute packs first requested after the station departure sequence began",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 15,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_trace_packs.py",
+    "--arrival", "D:\\Games\\Paldea\\pc-agent-20261114\\private\\unified-za-qa\\station-departure-01\\romfs-reads.log",
+    "--control", "D:\\Games\\Paldea\\pc-agent-20261114\\private\\unified-za-qa\\station-exit-03\\romfs-reads.log"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "label": "vt7-bj-allver-01",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "purpose": "BJ fixed encounters/gifts with the all-versions patch (wrapper VT7_bj_allver.py applies it to a private copy; BJ not edited). Compass layer, retained Violet fixture. New label w13/fixed-gifts-02-allver. Expect area22_07a/10a (Pupitar) and su2 17A (Vulpix) to become spawner rows. Static, no game. Next: HX wrlv merge -> XT (spawn helper).",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT7_bj_allver.py",
+  "--fixture",
+  "--compass-layer",
+  "--output",
+  "D:/Games/Paldea/pc-agent-20261114/private/w13/fixed-gifts-02-allver"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "PALDEA_ALL_VERSIONS": "1"
+ }
+}

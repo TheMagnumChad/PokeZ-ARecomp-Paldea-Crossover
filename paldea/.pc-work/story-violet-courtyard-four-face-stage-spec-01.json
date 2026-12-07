@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-courtyard-four-face-stage-01",
+  "purpose": "Atomically stage the exact original-coordinate courtyard blocks 2 and 4 in the verified small native layout",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_courtyard_four_face_stage.py"
+  ]
+}

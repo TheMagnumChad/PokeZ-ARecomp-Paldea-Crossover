@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-reference-poco-plaza-decode-build-01",
+  "purpose": "Relink only the Violet runtime decoder observer for the authenticated Lighthouse collider",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 225,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_plaza_decode_fly.py",
+    "--build"
+  ]
+}

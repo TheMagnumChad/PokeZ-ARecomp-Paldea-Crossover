@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-poco-grid-pair-inline-build-01",
+  "purpose": "Build the sealed original function with return-zero count-only markers at the two field CBNZs and selected BLR",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_pair_inline.py",
+    "--build"
+  ]
+}

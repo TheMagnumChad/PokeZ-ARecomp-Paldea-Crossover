@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-stock-wild-focus-holder-source-01",
+  "purpose": "Inspect only the already verified source call that supplies the local wild preview holder",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_focus_holder_source.py"
+  ]
+}

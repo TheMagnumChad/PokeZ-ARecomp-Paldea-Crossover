@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-wild-dominant-return-01",
+  "purpose": "Capture return addresses only for the verified dominant stock scheduler caller",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 100,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-stock-wild-dominant-return-01.json"
+  ]
+}

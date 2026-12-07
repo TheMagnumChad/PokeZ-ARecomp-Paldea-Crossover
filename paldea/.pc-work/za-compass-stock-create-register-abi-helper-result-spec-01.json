@@ -1,0 +1,14 @@
+{
+  "label": "paldea-za-compass-stock-create-register-abi-helper-result-01",
+  "purpose": "Project only the exact stock x8 indirect-result helper extent after a combined budget refusal",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_create_register_abi_helpers.py",
+    "--helper",
+    "result"
+  ]
+}

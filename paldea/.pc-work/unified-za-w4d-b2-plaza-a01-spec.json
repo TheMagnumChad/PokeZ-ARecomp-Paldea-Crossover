@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4d-b2-plaza-a01",
+  "purpose": "Blueberry's Terarium streamed p1_dlc2: Central Plaza in view from just outside it; default pitch, 8 x 45 deg yaw after dawn, then a walk. Pass: the place renders (buildings/trees with materials, animated parts), no loading screen, no pop-in seam",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w4d-b2-plaza-a01.json"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-za-uniform-shorts-color-01",
+  "purpose": "Replay the exact existing uniform poses to test the independent shorts albedo while retaining stock belt and cuffs",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 335,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-avatar-za-uniform-shorts-color-01.json"
+  ]
+}

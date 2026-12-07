@@ -1,0 +1,17 @@
+{
+ "label": "paldea-unified-za-nb-mp-cont-a01",
+ "purpose": "Fresh Continue from nb-mp-save-a01 with the qa switch but NO qa meal: the saved meal must come back. Pass: [mp] load ... bound=<g> with remaining ms near the saved value, no qa-activate line, HUD at f3400 shows about the saved time (not 30:00 or 15:00 reset) and keeps counting down f3700-f5500. If a qa-activate line appears the qa mode ignores the missing meal: report it.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_run.py",
+  "mp",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_nb-mp-cont-a01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "NB_HOST": "mh-21"
+ }
+}

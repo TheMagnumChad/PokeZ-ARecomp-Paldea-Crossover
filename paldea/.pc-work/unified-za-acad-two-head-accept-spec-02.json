@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-acad-two-head-accept-02",
+  "purpose": "Verify the requested Academy acceptance with the original cab farewell preserved through Gare arrival",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 375,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_launcher_qa.py",
+    "--academy-reception-two",
+    "head-accept"
+  ]
+}

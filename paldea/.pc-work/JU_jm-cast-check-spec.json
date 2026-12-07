@@ -1,0 +1,16 @@
+{
+  "label": "paldea-w24-jm-cast-check-01",
+  "purpose": "JU static check of JM's new -sv cast jm-ch-compass-qa-tf6-w6-01 (79 NPCs, W6 redirects on v3 packs): stage files match its manifest and the base tables are unchanged. No game or compiler. Not a native acceptance of the cast.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24_sv_overlay.py",
+    "check",
+    "jm-ch-compass-qa-tf6-w6-01"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

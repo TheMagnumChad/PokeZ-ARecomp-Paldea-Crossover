@@ -1,0 +1,22 @@
+{
+  "label": "fk-town-st",
+  "purpose": "Compose W4Town with the w4t-2 ground revision.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4V_layers.py",
+    "--stage-apply",
+    "p1_wrld",
+    "lod,water,clod,detail,wmat,w4t,w4c,town"
+  ],
+  "env": {
+    "W4V_DETAIL_COL": "none",
+    "W4_SRT_VERSION": "2",
+    "W4TOWN_COL": "sv",
+    "W4C_COL_BANDS": "m,l,xl,xxl",
+    "PYTHONIOENCODING": "utf-8",
+    "W4T_IDX": "keep"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "label": "exterior-asset-vanilla-01",
+  "stop_frame": 5785,
+  "capture_frames": [3190, 4280, 4620, 5380, 5740],
+  "input": "900:A:10,1500:A:10,2100:A:10,2400:A:10,2700:STICK_UP:235,2950:STICK_RIGHT:74,3035:STICK_UP:26,3075:STICK_RIGHT:475,4490:A:10,4780:A:10,5070:A:10,5360:A:10,5650:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "opening-05"
+}

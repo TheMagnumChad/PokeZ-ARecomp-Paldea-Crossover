@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-compass-stock-monsname-summary-coverage-01",
+  "purpose": "Join one exact Violet English species-name pack footer interval to the sealed paired summary traces",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_stock_monsname_summary.py", "--summary-coverage"]
+}

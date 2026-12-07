@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-stock-capture-target-bl-preflight-01",
+  "purpose": "Match the original capture-target direct call, return register and fallthrough against the one no-redirect marker",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_capture_target_bl_preflight.py"
+  ]
+}

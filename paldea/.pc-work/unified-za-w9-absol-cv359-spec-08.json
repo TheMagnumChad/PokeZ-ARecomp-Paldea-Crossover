@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w9-absol-cv359-08",
+  "purpose": "Arena bisect B: the full T1 conversion (moves, stats, drops, spawner tags) with ONLY the species put back to Absol 359/0 (as T1z) + QA aid. White = a converted field blocks the arena",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 640,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w9-absol-cv359-08.json"
+  ]
+}

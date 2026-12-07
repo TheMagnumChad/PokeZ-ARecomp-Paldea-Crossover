@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MP_den_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MP_gi2-raid-mp-w-02.json"
+  ],
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "FT_BC": "on",
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "label": "paldea-unified-za-gi2-raid-mp-w-02",
+  "purpose": "After MH_mh-33-build-spec.json and the mh-33 smokes (play/continue 34). TR-ML-2 part 1 on the mh-33 host (DEPENDS ON za-mh-33 BUILT + layer ML/raid-den-trace-01: placement rows for boss cv0014, the stock Noibat site, with its crystal/beam/model removed from the unconditional leaf). As gi2-raid-mp-s-02, then a manual in-game Save (X, R, A as in jt-a02b's tail; the menu position is unverified, check the capture at 6600/6900 shows the save confirmation). Pass: after the run <qa>/save/save_0/main.rdx still exists (24 bytes) and the game wrote a new 'main' beside it (the game's Save does not wipe the extra file). Fail: main.rdx missing or reset = the save writer replaces the whole save_0 directory; the module must then write beside save_0 or after the writer.",
+  "timeout_seconds": 3600
+}

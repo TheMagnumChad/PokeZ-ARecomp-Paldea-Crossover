@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-stock-royale-boundary-main-body-02",
+  "purpose": "Retry the identical nine stock main words with only the unchanged pinned operand projector",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_royale_boundary_main_body_retry.py", "--probe"]
+}

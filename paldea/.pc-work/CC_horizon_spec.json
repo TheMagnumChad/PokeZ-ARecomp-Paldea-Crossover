@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-cc-horizon-a01",
+  "purpose": "Hidden muted Paldea checks over five independent private save copies. Inspect steps and coverage at the west coast, crater, east cliff, inland ridge and high horizon. Compare terrain and silhouette detail during scripted walking and panning.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4L_horizon.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CC_horizon_plan.json"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  }
+}

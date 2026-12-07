@@ -1,0 +1,18 @@
+{
+  "label": "wj-gift-01",
+  "purpose": "WJ r15 proof of wj-give-pokemon on the host label that carries it (placeholder za-mh-82: set host_job/build_run in the plan). Gift: Sprigatito Lv5 (common_0065_kusa, the first gift of SV). Seed wj-dex-seen-01; LARECOMP_WJ_GIVE_POKEMON_QA=common_0065_kusa stands in for the port row setting WJ_GIFT_COMMON_0065_KUSA_REQ. Field from ~1850 (PlayerSystem ticks run the step). Pass (WJ_run log check): mh-gate 2 switches, \"[wj-give-pokemon] installed 1 ... qa=common_0065_kusa\", and with row_pinned 0 \"[wj-give-pokemon] common_0065_kusa species 906 param-unpinned\" (set wj_give.expect=award once WJ_GP_ROW_PINNED=1: \"give common_0065_kusa species 906 form 0 level 5 param <p> add 1\", then a party/box capture). Not queued.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 700,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_wj-gift-01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "SR_FAST_STAGE": "1",
+    "LARECOMP_QA_WALL_S": "500",
+    "VP_TEST_HOST": "za-mh-69"
+  }
+}

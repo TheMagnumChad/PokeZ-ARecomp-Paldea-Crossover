@@ -1,0 +1,24 @@
+{
+  "label": "paldea-unified-za-oo-s07",
+  "purpose": "OO: Tulip (gym_esper_leader_01) with the W24 REV 04 SV model and the tf22 SV trainer name on the W25 qa-open field stage -tf22 (stage w25-qaopen-field-tf22-oosvg). Route = W25 Tulip c01 / Katy route: four facing taps at the actor, battle 3400, re-talk (no rematch), save; win flag + badge must be set. Seeded from oo-s06's save (badge/win gate). Check: SV model + name \"Tulip\" in the intro, no stock Z-A trainer.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25_run.py",
+    "--stock",
+    "--tf22",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25_oo-s07.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1",
+    "W6_TALK": "tf22"
+  }
+}

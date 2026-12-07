@@ -1,0 +1,17 @@
+{
+  "label": "paldea-w12-cs-wild-zone-01",
+  "purpose": "Run three sequential hidden, muted Wild Zone 1 copies. Check Paldean Tauros (Combat Breed), Alolan Vulpix and Summer Form Deerling on -03 using the stock resident catch and 20-second repop pattern. Review post-repop captures and loose model reads for each leg.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2700,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CS_check.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/cs-wz-0128-1.json",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/cs-wz-0037-1.json",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/cs-wz-0585-1.json"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  }
+}

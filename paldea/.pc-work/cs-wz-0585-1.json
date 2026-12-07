@@ -1,0 +1,25 @@
+{
+  "label": "cs-wz-0585-1",
+  "stop_frame": 8050,
+  "capture_frames": [
+    3470,
+    3650,
+    4400,
+    5300,
+    5800,
+    6050,
+    6250,
+    6500,
+    6750,
+    6950,
+    7150,
+    7400,
+    7700,
+    7950
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:650,3478:ZR:24,5600:STICK_UP:120,5800:RSTICK_LEFT:60,6000:ZL:300,6100:ZL:200,6400:STICK_UP:240,6700:RSTICK_RIGHT:90,6900:ZL:400,7000:STICK_UP:300",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "cs_w12_form_ingredient": "585-1"
+}

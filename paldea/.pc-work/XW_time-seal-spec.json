@@ -1,0 +1,15 @@
+{
+ "label": "xw-time-seal",
+ "purpose": "XW timing (Cortondo/Set 4 guesses): read-only SHA-256 pass over the W12 -02 overlay manifest (the bulk of both -03 and -03b seals; PW's -03-pw seal took 834 s by file times). Writes nothing but the timing file. Estimate < 20 min. No game launch. Report D:/Games/Paldea/temp/xw/timing/seal.json. Not queued.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1800,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XW_timing3.py",
+  "seal"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

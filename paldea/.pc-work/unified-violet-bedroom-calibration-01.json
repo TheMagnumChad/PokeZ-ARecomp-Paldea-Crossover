@@ -1,0 +1,20 @@
+{
+  "label": "hotel-bedroom-entry-cal-01",
+  "stop_frame": 3540,
+  "capture_frames": [
+    1730,
+    1880,
+    2100,
+    2220,
+    2370,
+    2520,
+    2810,
+    3090,
+    3460
+  ],
+  "input": "900:A:10,1960:A:10,2510:RSTICK_RIGHT:59,2890:STICK_UP:33",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-hotel-door-save-01",
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "violet-bedroom-cal-floor-01"
+}

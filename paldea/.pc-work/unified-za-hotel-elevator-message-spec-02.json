@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-hotel-elevator-message-02",
+  "purpose": "Check the same observed Hotel English message owner with the authoritative local path fingerprints",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 29,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_elevator_message.py"
+  ]
+}

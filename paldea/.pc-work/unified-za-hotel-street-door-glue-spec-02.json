@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-hotel-street-door-glue-02",
+  "purpose": "Resolve only the paired native GluePlugin identity fields beside the proven street doorway arrival point",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 22,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_hotel_street_door_glue.py"
+  ]
+}

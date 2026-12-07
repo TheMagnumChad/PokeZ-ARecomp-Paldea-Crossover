@@ -1,0 +1,9 @@
+{
+  "label": "paldea-unified-za-acad-2f-sv-hold-01",
+  "purpose": "Record a native Save from the settled Academy arrival with the camera held after a shared turn",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 260,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-acad-2f-sv-hold-01.json"]
+}

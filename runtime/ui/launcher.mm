@@ -1262,6 +1262,16 @@ static void SDLCALL picked(void *, const char *const *files, int) {
     pthread_mutex_unlock(&g_lock);
 }
 
+static std::string g_crossover_folder_pick;
+static bool g_crossover_pick_finished;
+
+static void SDLCALL picked_crossover_folder(void *, const char *const *files, int) {
+    pthread_mutex_lock(&g_lock);
+    g_crossover_folder_pick = files && files[0] ? files[0] : "";
+    g_crossover_pick_finished = true;
+    pthread_mutex_unlock(&g_lock);
+}
+
 // ------------------------------------------------------------------ a save from the player's Switch (or another copy)
 // The game's save is its own files, as JKSV backs them up on a modded Switch (SD card: JKSV/<game>/<user - date>/,
 // holding "main") and as save/save_0/ holds them here (runtime/services/fs.c): copied over as they are. The picked
@@ -2758,12 +2768,27 @@ extern "C" void launcher_run(const char *root) {
     const bool crossover = crossover_config && *crossover_config && crossover_python && *crossover_python;
     PlatProc crossover_job = {};
     std::string crossover_status;
-    bool crossover_building = false;
+    const char *crossover_games[] = {"za", "sv"};
+    const char *crossover_titles[] = {"Pokémon Legends: Z-A", "Pokémon Scarlet or Violet"};
+    const char *crossover_initial_folders[] = {getenv("PALDEA_CROSSOVER_ZA_GAME_FOLDER"),
+                                               getenv("PALDEA_CROSSOVER_SV_GAME_FOLDER")};
+    std::string crossover_folders[2];
+    for (int i = 0; i < 2; i++)
+        if (crossover_initial_folders[i]) crossover_folders[i] = crossover_initial_folders[i];
+    enum { CROSSOVER_PLAY, CROSSOVER_BUILD, CROSSOVER_SET_FOLDER, CROSSOVER_INSTALL, CROSSOVER_VERIFY } crossover_action = CROSSOVER_PLAY;
+    int crossover_picker = -1, crossover_setting_slot = -1;
+    bool crossover_settings_focus = false;
+    std::string crossover_pending_folder;
     char crossover_script[1100], crossover_guide[1100];
     const bool crossover_has_guide = crossover &&
         rt_resource("crossover.md", "docs/crossover.md", crossover_guide, sizeof crossover_guide);
     const bool crossover_ready = crossover &&
         rt_resource("crossover.py", "tools/crossover.py", crossover_script, sizeof crossover_script);
+    const char *station_profile = getenv("PALDEA_STATION_RETURN_GUI");
+    const bool station_return_gui = station_profile && strcmp(station_profile, "1") == 0;
+    bool production_ready = false;
+    bool verify_pending = crossover_ready;
+    Uint64 progress_tick = 0;
     g_root = root;
     g_start_screen = 1;
     g_bug_looked = false;  // (each visit: a recording packed on the way back to the title is said here)
@@ -2921,15 +2946,45 @@ extern "C" void launcher_run(const char *root) {
     }
     static bool typed_before;
     while (!play) {
+        if (verify_pending && !crossover_job) {
+            const char *argv[] = {crossover_python, crossover_script, "--config", crossover_config, "verify-production", NULL};
+            verify_pending = false;
+            crossover_action = CROSSOVER_VERIFY;
+            crossover_job = plat_spawn(argv, "crossover.log", false);
+        }
+        if (crossover_job && crossover_action == CROSSOVER_INSTALL && SDL_GetTicks() >= progress_tick) {
+            progress_tick = SDL_GetTicks() + 500;
+            if (FILE *log = fopen("crossover.log", "rb")) {
+                if (fseek(log, -4096, SEEK_END)) rewind(log);
+                char line[1024];
+                while (fgets(line, sizeof line, log)) {
+                    line[strcspn(line, "\r\n")] = 0;
+                    if (*line) crossover_status = line;
+                }
+                fclose(log);
+            }
+        }
         if (crossover_job) {
             int result = plat_proc_wait(crossover_job, false);
             if (result >= 0) {
                 crossover_job = {};
-                crossover_status = result == 0 ? (crossover_building ? "Both games compiled." : "Game closed.")
-                                                       : "Action failed. See crossover.log.";
+                if (crossover_action == CROSSOVER_VERIFY) {
+                    production_ready = result == 0;
+                    crossover_status = production_ready ? "Production install verified." : "Install verification required for Play.";
+                } else if (crossover_action == CROSSOVER_INSTALL) {
+                    verify_pending = result == 0;
+                    crossover_status = verify_pending ? "Verifying installation..." : "Install failed. See crossover.log.";
+                } else if (result == 0 && crossover_action == CROSSOVER_SET_FOLDER) {
+                    production_ready = false;
+                    verify_pending = true;
+                    crossover_folders[crossover_setting_slot] = crossover_pending_folder;
+                    crossover_status = "Game folder saved.";
+                } else if (result == 0) {
+                    crossover_status = crossover_action == CROSSOVER_BUILD ? "Both games compiled." : "Game closed.";
+                } else crossover_status = "Action failed. See crossover.log.";
                 if (result != 0) {
                     FILE *log = fopen("crossover.log", "rb");
-                    char line[256];
+                    char line[4096];
                     if (log) {
                         while (fgets(line, sizeof line, log)) {
                             if (strncmp(line, "Crossover: ", 11) != 0) continue;
@@ -2939,6 +2994,28 @@ extern "C" void launcher_run(const char *root) {
                         }
                         fclose(log);
                     }
+                }
+            }
+        }
+        if (crossover_picker >= 0) {
+            pthread_mutex_lock(&g_lock);
+            bool finished = g_crossover_pick_finished;
+            if (finished) {
+                crossover_pending_folder.swap(g_crossover_folder_pick);
+                g_crossover_folder_pick.clear();
+                g_crossover_pick_finished = false;
+            }
+            pthread_mutex_unlock(&g_lock);
+            if (finished) {
+                crossover_setting_slot = crossover_picker;
+                crossover_picker = -1;
+                if (!crossover_pending_folder.empty()) {
+                    const char *argv[] = {crossover_python, crossover_script, "--config", crossover_config,
+                                         "set-folder", crossover_games[crossover_setting_slot],
+                                         crossover_pending_folder.c_str(), NULL};
+                    crossover_job = plat_spawn(argv, "crossover.log", false);
+                    crossover_action = CROSSOVER_SET_FOLDER;
+                    crossover_status = crossover_job ? "Checking the selected folder..." : "Could not check the selected folder.";
                 }
             }
         }
@@ -2976,7 +3053,7 @@ extern "C" void launcher_run(const char *root) {
                 std::string path = e.drop.data;
                 if (g_tab == TAB_MODS) mod_install(path);
                 else if (g_tab == TAB_SAVES) { pthread_mutex_lock(&g_lock); g_save_pick = path; pthread_mutex_unlock(&g_lock); }
-                else if (g_tab == TAB_PLAY && !busy && (!status.empty() || g_changing_folder)) {
+                else if (g_tab == TAB_PLAY && !crossover && !busy && (!status.empty() || g_changing_folder)) {
                     pthread_mutex_lock(&g_lock);
                     g_src = is_dir(path) ? path : path.substr(0, path.find_last_of("/\\"));
                     pthread_mutex_unlock(&g_lock);
@@ -3080,7 +3157,7 @@ extern "C" void launcher_run(const char *root) {
                 bool cur = g_tab == i;
                 ImGui::SetCursorScreenPos(P(tx, 12));
                 ImGui::PushID(i);
-                bool en = !crossover_job && (!busy || i != TAB_SETTINGS);  // (settings stay put while the game is being set up)
+                bool en = !crossover_job && crossover_picker < 0 && (!busy || i != TAB_SETTINGS);
                 ImGui::BeginDisabled(!en);
                 if (ui_invisible_button("##tab", S(tw, 40), ImGuiButtonFlags_EnableNav)) g_tab = i;
                 ImGui::EndDisabled();
@@ -3142,16 +3219,22 @@ extern "C" void launcher_run(const char *root) {
             // L / R (Q / E) change pages (not while typing, in a question, or setting a binding)
             int cap_dev;
             bind_capture_active(&cap_dev, NULL, NULL);
-            if (!crossover_job && !typing && !popup && cap_dev < 0 && !(busy && g_tab == TAB_PLAY)) {
+            if (!crossover_job && crossover_picker < 0 && !typing && !popup && cap_dev < 0 && !(busy && g_tab == TAB_PLAY)) {
                 int step = ImGui::IsKeyPressed(ImGuiKey_GamepadR1, false) || (g_tab != TAB_SETTINGS && ImGui::IsKeyPressed(ImGuiKey_E, false)) ? 1
                          : ImGui::IsKeyPressed(ImGuiKey_GamepadL1, false) || (g_tab != TAB_SETTINGS && ImGui::IsKeyPressed(ImGuiKey_Q, false)) ? -1 : 0;
                 if (g_tab == TAB_SETTINGS) step = 0;  // (L / R are the settings tabs' own there)
                 if (step) g_tab = (g_tab + step + N_TABS) % N_TABS;
+                if (crossover && ImGui::IsKeyPressed(ImGuiKey_F1, false)) g_tab = TAB_SETTINGS;
             }
             if (g_tab != prev_tab) {
                 bind_capture_cancel();
                 settings_save();
-                if (g_tab == TAB_SETTINGS) { static bool opened; menu_tabs_focus(!opened); opened = true; }
+                if (g_tab == TAB_SETTINGS) {
+                    static bool opened;
+                    if (crossover) crossover_settings_focus = true;
+                    else menu_tabs_focus(!opened);
+                    opened = true;
+                }
                 if (g_tab == TAB_SAVES) g_save_scanned = false;
                 if (g_tab == TAB_MODS) g_mods_changed = true;
                 if (g_tab == TAB_PLAY) g_focus_play = true;
@@ -3173,33 +3256,34 @@ extern "C" void launcher_run(const char *root) {
                 float x = 72, w = fminf(640, W_ - 144);
                 if (crossover) {
                     page_title(dl, x, 104, "OFFLINE", "Paldea Crossover");
-                    bool available = crossover_ready && !crossover_job && !busy;
+                    bool available = crossover_ready && !crossover_job && crossover_picker < 0 && !busy;
                     const char *action = NULL, *game = NULL;
                     if (button("##crossover_build_all", "Recompile both games", x, 196, 368, 48, BTN_PRIMARY, available))
                         action = "build", game = "all";
+                    if (button("##crossover_install", "Install", x + 384, 196, 176, 48, BTN_PRIMARY, available))
+                        action = "install";
                     text(dl, F_BODY, 15, x, 258, C_SOFT,
-                         "Checks both setups, then compiles Z-A and Violet in order.", w);
-                    const char *titles[] = {"Pokémon Legends: Z-A", "Pokémon Violet"};
-                    const char *games[] = {"za", "violet"};
+                         "Checks both folders, then compiles Z-A and the selected Paldea game.", w);
                     for (int i = 0; i < 2; i++) {
                         ImGui::PushID(i);
                         float y = 304 + i * 84;
-                        text(dl, F_H2, 23, x, y + 10, C_TEXT, titles[i]);
-                        if (button("##crossover_play", "Play", x + 384, y, 176, 48, BTN_PRIMARY, available && !action))
-                            action = "play", game = games[i];
+                        text(dl, F_H2, 23, x, y + 10, C_TEXT, crossover_titles[i]);
+                        if (button("##crossover_play", "Play", x + 384, y, 176, 48, BTN_PRIMARY, available && (production_ready || (i == 0 && station_return_gui)) && !action))
+                            action = (i == 0 && station_return_gui) ? "play" : "production-play", game = crossover_games[i];
                         ImGui::PopID();
                     }
                     if (action) {
                         const char *argv[] = {crossover_python, crossover_script, "--config",
                                              crossover_config, action, game, NULL};
                         crossover_job = plat_spawn(argv, "crossover.log", false);
-                        crossover_building = strcmp(action, "build") == 0;
-                        crossover_status = crossover_job ? (crossover_building ? "Checking setups and compiling both games..."
+                        if (!game) production_ready = false;
+                        crossover_action = !game ? CROSSOVER_INSTALL : strcmp(action, "build") == 0 ? CROSSOVER_BUILD : CROSSOVER_PLAY;
+                        crossover_status = crossover_job ? (crossover_action == CROSSOVER_INSTALL ? "Installing..." : crossover_action == CROSSOVER_BUILD ? "Checking setups and compiling both games..."
                                                                               : "Close the game before closing this launcher.")
                                                          : "Could not start the local action.";
                     }
                     text(dl, F_BODY, 15, x, 460, C_SOFT,
-                         "Add your local game files before compiling. Violet Play also requires a compatible integration.", w);
+                         "Choose both game folders in Settings (F1).", w);
                     if (button("##crossover_guide", "Setup guide", x, 516, 176, 40, BTN_SECONDARY, crossover_has_guide))
                         reveal_folder(crossover_guide);
                     if (button("##crossover_config", "Open config", x + 192, 516, 176, 40, BTN_SECONDARY, !crossover_job))
@@ -3691,11 +3775,34 @@ extern "C" void launcher_run(const char *root) {
             // ================= Settings: the in-game menu's tabs (runtime/ui/menu.mm), in a panel
             if (g_tab == TAB_SETTINGS) {
                 float sc = ds.y / 1080.0f;
-                ImGui::SetCursorScreenPos(P(40, 80));
+                float settings_y = 80;
+                if (crossover) {
+                    bool can_pick = crossover_ready && !crossover_job && crossover_picker < 0;
+                    for (int i = 0; i < 2; i++) {
+                        ImGui::PushID(i);
+                        float y = 82 + 56 * i;
+                        text(dl, F_LABEL, 16, 48, y, C_TEXT, crossover_titles[i]);
+                        text(dl, F_SMALL, 14, 48, y + 22, C_MUTED,
+                             crossover_folders[i].empty() ? "Choose a prepared game folder" : crossover_folders[i].c_str(),
+                             W_ - 246);
+                        if (button("##crossover_folder", "Browse", W_ - 174, y, 126, 38, BTN_SECONDARY, can_pick)) {
+                            crossover_picker = i;
+                            SDL_ShowOpenFolderDialog(picked_crossover_folder, NULL, win, NULL, false);
+                        }
+                        if (i == 0 && crossover_settings_focus) {
+                            if (can_pick) ImGui::SetKeyboardFocusHere(-1);
+                            crossover_settings_focus = false;
+                        }
+                        ImGui::PopID();
+                    }
+                    text(dl, F_SMALL, 14, 48, 195, C_MUTED, crossover_status.c_str(), W_ - 96);
+                    settings_y = 244;
+                }
+                ImGui::SetCursorScreenPos(P(40, settings_y));
                 ImGui::PushStyleColor(ImGuiCol_ChildBg, ImVec4(0.03f, 0.07f, 0.12f, 0.94f));
                 ImGui::PushStyleVar(ImGuiStyleVar_ChildRounding, 18 * g_s);
                 ImGui::PushStyleVar(ImGuiStyleVar_WindowPadding, ImVec2(28 * sc, 22 * sc));
-                ImGui::BeginChild("##settings", S(W_ - 80, H_ - 80 - 64), ImGuiChildFlags_AlwaysUseWindowPadding,
+                ImGui::BeginChild("##settings", S(W_ - 80, H_ - settings_y - 64), ImGuiChildFlags_AlwaysUseWindowPadding,
                                   ImGuiWindowFlags_NavFlattened);
                 ImGui::PopStyleVar(2);
                 ImGui::PopStyleColor();
@@ -3704,7 +3811,8 @@ extern "C" void launcher_run(const char *root) {
                 ImGui::PopFont();
                 ImGui::EndChild();
                 bar = {C_TEAL, TR("Settings are saved as you change them · in game: F1", "As configurações são salvas na hora · no jogo: F1")};
-                if (back_key && !controls_ui_took_back() && ImGui::IsWindowFocused(ImGuiFocusedFlags_RootAndChildWindows)) {
+                if (back_key && !crossover_job && crossover_picker < 0 && !controls_ui_took_back()
+                        && ImGui::IsWindowFocused(ImGuiFocusedFlags_RootAndChildWindows)) {
                     bind_capture_cancel();
                     settings_save();
                     g_tab = TAB_PLAY, g_focus_play = true;

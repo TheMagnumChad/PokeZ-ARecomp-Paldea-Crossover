@@ -1,0 +1,21 @@
+{
+ "label": "xs-navi-r01t",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "XS navi base proof on za-mh-75, VX shared build + candidate_layers [\"un-titans-06\", \"un-titans-06-w12\", \"w9-bosses-cr02\", \"xd-event-compose-01\"] + XD overlay (arrival [3117.10009765625, 138.1280059814453, -3201.8701171875], stage private/xs-bases-02/navi-01 composed into the test overlay). Hidden, muted, private save copy. xs-navi-r01t: timing twin of xs-navi-r01 (battle only, A every 90 f from f10100 to f17100). f9200 Atticus 1 m away; talk f9300, VS, SINGLES vs Compass dan_doku_boss_01_opt1. PASS: CROSSOVER_W6T_UT_NAVI_LEADER_WON on in the saved copy (leader won) and the last captures out of battle. FAIL: battle still running at f17100 (count the remaining Pok\u00e9mon: frames per KO for the reading), no leader, battle on arrival. Starmobile not in this twin (r01 has it). Assumed 900-1400 frames per KO (XS_bases_rel_t.py).",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XS_bases_rel_t.py",
+  "run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XS_xs-navi-r01t.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "VP_TEST_HOST": "za-mh-75",
+  "LARECOMP_APP_MEMORY_MB": "6336"
+ }
+}

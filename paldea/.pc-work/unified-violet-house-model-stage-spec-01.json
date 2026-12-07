@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-violet-house-model-stage-01",
+  "purpose": "Stage the exact Violet house model and its bounded texture closure under private D drive QA storage",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_house_model_stage.py",
+    "--ingredient",
+    "violet-house-a02-model-01"
+  ]
+}

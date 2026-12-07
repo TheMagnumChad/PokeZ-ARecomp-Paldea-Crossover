@@ -1,0 +1,33 @@
+{
+ "label": "vhn-300fm",
+ "stop_frame": 14100,
+ "capture_frames": [
+  9500,
+  12840,
+  14000
+ ],
+ "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9600:STICK_LEFT:600,10260:STICK_UP:600,10920:STICK_RIGHT:600,11580:STICK_DOWN:600,12240:STICK_LEFT:600",
+ "trace_reads": true,
+ "supplied_save_seed": "xt-noon-1030-01",
+ "w6c_ingredient": {
+  "travel_position": [
+   2521.1,
+   27.505,
+   -729.3
+  ],
+  "w6c": "ek5",
+  "trainers": "stand-in",
+  "opening_qa": "uj-02",
+  "vh": {
+   "revision": "vh-01",
+   "choice": "kusa",
+   "camera": false,
+   "hour": null,
+   "w12p": null,
+   "teaser": "vq12",
+   "pack": "chars3g-rel-03"
+  }
+ },
+ "shared_build": true,
+ "purpose": "XW names-first proof (blocking reads): arrival tile 05_01 (travel_position (2521.1, -729.3)): its tile files are read at the arrival load; held 3 s each when the MAIN guest thread reads them. Pass = the game keeps running (frames advance to stop_frame, no abort/hang line), [qa-slow] lines name the thread, and the held files still load (romfs-reads.log + capture)."
+}

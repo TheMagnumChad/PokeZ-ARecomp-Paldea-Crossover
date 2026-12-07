@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-blua-pack-preflight-01",
+  "purpose": "Verify one same-decoded-size packed event change and its owner expansion in memory",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 65,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_station_blua_pack_preflight.py",
+    "--audit"
+  ]
+}

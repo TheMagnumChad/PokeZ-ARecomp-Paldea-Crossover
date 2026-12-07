@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-acad-choice-getter-major-01",
+  "purpose": "Read the original getter return after the verified Major Location choice",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 210,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_choice_observer.py",
+    "--getter",
+    "major"
+  ]
+}

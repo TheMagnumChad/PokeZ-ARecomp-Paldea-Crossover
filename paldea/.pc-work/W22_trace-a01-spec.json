@@ -1,0 +1,12 @@
+{
+  "label": "w22-trace-a01",
+  "purpose": "W22 trace on mh-08: Palafin in slot 1, Great Tusk holding Booster Energy in slot 2. Decisions only, nothing written: \"[w22] installed 1 mode=trace hooks=6\", bind lines for 934 and 978 with live stats, stat lines at LR 85a318/8592fc, \"booster ... would-consume\" and \"boost ... would-apply\" for Great Tusk after the R/ZR swap, speed lines with their LRs (the Speed consumers are unknown statically), leave lines when a fighter is released and the provisional switch timing. Stock damage. No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W22_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W22_trace-a01.json"
+  ]
+}

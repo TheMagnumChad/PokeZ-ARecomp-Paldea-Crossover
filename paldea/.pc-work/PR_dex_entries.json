@@ -1,0 +1,32 @@
+{
+  "trace_reads": true,
+  "w17_pokedex_ingredient": "lumiose",
+  "render_at_1x": true,
+  "go_dex": {
+    "view": "dex",
+    "unlock": false,
+    "pn": true
+  },
+  "label": "pr-dex-entries-02",
+  "stop_frame": 11400,
+  "capture_frames": [
+    3700,
+    4500,
+    4900,
+    5250,
+    5900,
+    6500,
+    6850,
+    7400,
+    8000,
+    8350,
+    9000,
+    9600,
+    9950,
+    10550
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,3000:X:10,3200:DOWN:8,3320:DOWN:8,3450:A:10,3800:A:10,4250:A:10,4650:A:10,5000:PLUS:10,5400:B:10,5800:B:10,6050:RIGHT:8,6300:A:10,6600:PLUS:10,7000:B:10,7250:B:10,7560:RIGHT:8,7800:A:10,8100:PLUS:10,8500:B:10,8750:B:10,9100:RIGHT:8,9350:A:10,9700:PLUS:10,10100:B:10,10400:B:10,10900:B:10",
+  "supplied_save_seed": "pn-dex-seen-01",
+  "hidden": true,
+  "muted": true
+}

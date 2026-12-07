@@ -1,0 +1,21 @@
+{
+ "label": "trc-boot",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "mh-81 = mh-80 + wild-cap / wwise-trace / xg-travel (all off): no [wcap]/[wwise]/[xg-travel-list] line. Base: mh-80 = mh-79 + XW HFR presentation + UI tick gate (LARECOMP_HFR_PRESENT/PACE/MIN/FALLBACK/TICK_GATE, all off): no [hfr] line. Base: mh-79 = mh-77 + XP PC memory stage 1 (default on, a no-op while the import fits one storage buffer; stock memory here) + pc8g marker: no app-memory-cap line. Base: mh-77 = mh-76 + XT BC7 (live only with LARECOMP_QA_BC_WRLD=1; Nemona dawn/dusk + LARECOMP_QA_BC_ROYALE=1): no [qa-bc] line. Base: mh-76 = mh-78 + WJ wj-dex-fix (LARECOMP_WJ_DEX_FIX, default off): no [wj-dex-fix] line. Base: mh-78 = mh-75 + XW HFR stage 0 (LARECOMP_HFR / LARECOMP_INPUT_KEY / LARECOMP_CLOCK_GET_LOG, all default off): no [hfr] or [clockget] summary line. Base: VP shared-build boot check of td2-ek5-yng-face on za-mh-81 (switches off): mh-75 gate line, no [zerocbuf]/[shortcbuf]/[cas]/[cas2]/[xfbsess]/[xfbread] line, mirror lines +256 MB.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_mh81_checks.py",
+  "--boot",
+  "td2-ek5-yng-face",
+  "trc-boot",
+  "--build-run",
+  "trc-build"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "VP_TEST_HOST": "za-mh-81"
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-alt-dispatch-02",
+  "purpose": "Relink and replay the authenticated Poco checkpoint to identify original dispatch targets on both sides of the submitted field frame",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_alternate_dispatch.py",
+    "--run-targets"
+  ]
+}

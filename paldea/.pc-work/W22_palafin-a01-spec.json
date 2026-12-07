@@ -1,0 +1,12 @@
+{
+  "label": "w22-palafin-a01",
+  "purpose": "Zero to Hero on mh-08 (W22 on): Palafin attacks, is swapped out for Great Tusk (R, ZR) and sent back (L, ZR). Read \"[w22] leave ... species=934 hp>0\", \"form ... species=934 to=1 why=zero-to-hero\", then \"bind ... species=934 logical=1\" and Hero Attack on stat lines (wrote; the converted value unless the bind says rebuilt). W12 -02 has no Hero model (model=held-no-model): the Zero model stays until the W22_forms.json port lands. Captures show the swap timing. No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W22_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W22_palafin-a01.json"
+  ]
+}

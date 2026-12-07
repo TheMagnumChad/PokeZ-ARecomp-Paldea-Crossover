@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-supplied-save-01",
+  "purpose": "Verify the supplied full-access save loads in the private native run and check movement, party and map",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 335,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\run_unified_za_qa.py",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\unified-za-supplied-save-01.json"
+  ]
+}

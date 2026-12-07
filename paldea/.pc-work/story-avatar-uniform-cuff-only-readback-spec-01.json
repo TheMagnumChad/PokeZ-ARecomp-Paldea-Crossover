@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-cuff-only-readback-01",
+  "purpose": "Verify the exact revised lower pair, four inherited files and matched native cuff comparison pose receipts",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_cuff_only.py",
+    "verify"
+  ]
+}

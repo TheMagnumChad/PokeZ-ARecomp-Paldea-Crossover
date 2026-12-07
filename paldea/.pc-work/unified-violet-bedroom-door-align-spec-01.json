@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-bedroom-door-align-01",
+  "purpose": "Stage the horizontally inverted private entry point indicated by the native raised-floor observation",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_bedroom_door_stage.py",
+    "--align"
+  ]
+}

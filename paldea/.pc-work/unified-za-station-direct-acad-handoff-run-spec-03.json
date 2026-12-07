@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-native-acad-11",
+  "purpose": "Check scene delivery and inspect the playable field after the original Station dialogue",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 245,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_direct_academy.py",
+    "run-handoff"
+  ]
+}

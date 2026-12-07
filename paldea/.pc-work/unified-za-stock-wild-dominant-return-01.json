@@ -1,0 +1,13 @@
+{
+  "label": "stock-wild-dominant-return-01",
+  "stop_frame": 1300,
+  "capture_frames": [1270],
+  "input": "900:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "function_profile": {
+    "frames": [1000, 1260],
+    "entries": ["70006ad118"]
+  }
+}

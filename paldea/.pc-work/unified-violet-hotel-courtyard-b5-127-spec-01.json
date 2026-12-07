@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-courtyard-b5-127-01",
+  "purpose": "Replay the native private delivery control with the exact 127-record courtyard candidate",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 335,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-violet-hotel-courtyard-b5-127-01.json"
+  ]
+}

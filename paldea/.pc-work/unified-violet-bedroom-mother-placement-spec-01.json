@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-bedroom-mother-placement-01",
+  "purpose": "Read the admitted bedroom Mother scene member for three direct typed placement witnesses",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_mother_placement.py"
+  ]
+}

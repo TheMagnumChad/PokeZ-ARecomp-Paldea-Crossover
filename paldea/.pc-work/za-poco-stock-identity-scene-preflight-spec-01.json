@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-stock-identity-scene-preflight-01",
+  "purpose": "Verify one in-memory stock t1 identity rewrite of the exact previously delivered linked Poco scene",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 160,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_stock_identity_scene.py"
+  ]
+}

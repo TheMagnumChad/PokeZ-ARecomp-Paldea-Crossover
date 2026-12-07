@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-w5d-k1-mossui-01-fa",
+  "purpose": "W5D Kitakami: SV Kitakami wild spawns converted from the player copy (edition-correct, stage w5d-spawn-01) in W4D p1_dk1b, arriving at the Mossui Town view (1052.58, 114.905, -426.87). Mounts W4D p1_dk1b (hard-linked assets), W12-02, W16 v3 and the 18-carrier arrival layer w5dk1a, plus the p1_dk1b_zone root link on the QA copy; lottery host-03 with LARECOMP_W5R_ZONE_LOTTERY=1. Variant: Pokemon Compass 2.1.1.1 (player archive) su1/su2 point and roster tables and generation range (default spawn set). Run ONLY after W5R zone-05 passes (slot 53 on an imported-area carrier and a wild Fletchling in frames) and after the W4D fixed stage of this region is staged. Read W5D_summary.json: lottery_drawn, area_zone_polls small, records_built, zone_names_built, leaf_read, spawner_setup_seen, spawn_attempt_seen, wild_create_seen; pass = SV DLC species visible near the arrival in the frames (any time, before and after the dawn reload). No compiler or other competing work may run during it.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FA_w16_run.py",
+    "W5D_unified-za-w5d-k1-mossui-01",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FA_w5d-k1-mossui-01-fa.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

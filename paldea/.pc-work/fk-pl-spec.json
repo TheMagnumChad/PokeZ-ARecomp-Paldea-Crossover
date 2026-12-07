@@ -1,0 +1,17 @@
+{
+  "label": "fk-pl",
+  "purpose": "Replay the Cortondo plaza interactions with dt-fk.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DT_town_npcs.py",
+    "--run",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\fk-pl.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4T_IDX": "keep"
+  }
+}

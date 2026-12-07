@@ -1,0 +1,12 @@
+{
+  "label": "qd-terapagos-a01",
+  "purpose": "Run the existing Terapagos route on built and smoked mh-35 with W12 -02. Require the passive and Stellar-lock checks, W22 model queues for forms 1 then 2, and W9T done or already completions for both in order. Timeout or stuck fails the check. Review the hidden captures for the Terastal and Stellar models.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QA_w22_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QD_terapagos-a01.json"
+  ]
+}

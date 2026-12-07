@@ -1,0 +1,17 @@
+{
+  "label": "bd-poco-v05-f3",
+  "purpose": "Hold until W12 -03b is sealed and its Wild Zone replay passes. Mount W12 -03b and W16 v6. Replay the stock AO Poco layer after the W5R lottery proof passes. Check the imported carrier and observed encounters.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DC_bd_poco_run.py",
+    "--run",
+    "--forms-control",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DI_bd-poco-v05-f3.json"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  }
+}

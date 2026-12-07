@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a22a",
+  "purpose": "W6C Fix 20 variant a22a (a21b review). a21b (Distan row, Spinarak L16 with legal moves) stalls; a20c/a19b (Binacle) battle; reads after cmn_pokeball_dummy_00 differ only in the lead wild_single and move effects. This run: STOCK SPINARAK TRAINER: our NPC/talk/menu/court, the a17b-shaped btl row starting the stock TrainerData row Ev_m03_1300 unchanged (Spinarak L16, Sableye L16, Scraggy L17) with its own lose label TRID_EV_M03_1300_LOSE. Same boot, taps and captures as a21. Readout (W6C_trainer_battles.md Fix 20): a22a stalls: stock Spinarak trainer cannot battle in our setup; a22b stalls: any non-Binacle lead stalls; a22c stalls: the four-move set, not the species.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_t1_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a22a.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

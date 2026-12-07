@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-provider-range-publisher-01",
+  "purpose": "Bound exact helper callers and check same-receiver range publication in stock-profiled original owners",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_provider_range_publisher.py"
+  ]
+}

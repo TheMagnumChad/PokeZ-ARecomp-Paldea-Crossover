@@ -1,0 +1,12 @@
+{
+  "label": "academy-driver-decline-close-01",
+  "stop_frame": 5510,
+  "capture_frames": [4850, 5050, 5280, 5450],
+  "input": "900:A:10,2530:RSTICK_RIGHT:78,2730:STICK_LEFT:20,2960:STICK_UP:26,3250:A:10,3660:A:10,4280:DOWN:10,4370:DOWN:10,4460:DOWN:10,4550:DOWN:10,4640:DOWN:10,4880:A:10,5220:A:10,5370:STICK_DOWN:10",
+  "trace_reads": true,
+  "fs_read_ordinal": 821,
+  "qa_save_seed": "academy-registry-entry-01",
+  "render_at_1x": true,
+  "academy_area_registry_ingredient": "academy-registry-own-scene",
+  "function_profile": {"frames": [4860, 4940], "entries": []}
+}

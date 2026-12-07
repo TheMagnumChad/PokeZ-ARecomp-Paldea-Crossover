@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-za-w4-wstream-st02-r2",
+  "purpose": "W4 static staging (no game, HEAVY D: writes ~1-1.5 GiB, about 1-2 h): Paldea as ONE streamed area p1_wrld - 100 full-detail tile parts (colliders, full-res ground, plants) behind per-tile ConditionalStreamingAreas (half extent 600), 100 always-on LOD tiles as Z-A CombineLOD (HLOD), root + registry, transitions.json, then run specs w4-ws-edge/long/hzn-a01. One watched child per part (4 GB cap), resumable (finished parts are skipped on rerun). Moves the old monolithic p1_wrld staging to p1_wrld-monolith-01. No towns yet (--col none-places) until the tb08 bisect names the stall; then rerun with --col swap|za to add the 12 town parts. (resume pass 2; runner caps a job at 3600 s)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4_streamed_world.py",
+    "--stage",
+    "--lod",
+    "combine"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w24-nemona-v3-no-springs",
+  "purpose": "W24d loading-screen bisect (no-springs) through frame 9500.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24_bisect3.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24_w24-nemona-v3-no-springs.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-courtyard-block1-leaf-preflight-01",
+  "purpose": "Check exact 36-triangle courtyard block 1 for one real primitive per verified stock tree leaf and fixed native allocation",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_courtyard_block1_leaf_preflight.py"
+  ]
+}

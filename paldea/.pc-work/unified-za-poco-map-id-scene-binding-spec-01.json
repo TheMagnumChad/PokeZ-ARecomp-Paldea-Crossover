@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-poco-map-id-scene-binding-01",
+  "purpose": "Inspect only the two exact Sewer B UI scenes and one dungeon-pane member for typed layout references and exact donor-ID fields.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_map_id_scene_binding.py"
+  ]
+}

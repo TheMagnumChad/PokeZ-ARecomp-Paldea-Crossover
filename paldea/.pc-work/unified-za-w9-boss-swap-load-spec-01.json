@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-w9-boss-swap-load-01",
+  "purpose": "W9 mount check: does the loose mod layer serve paldea-boss-swap tables (stock Lumiose boot, no fight)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B", "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_lead_qa.py",
+              "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w9-boss-swap-load-01.json"]
+}

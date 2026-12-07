@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4-rgx-a01",
+  "purpose": "W4 crossing X1: arrive in p1_rg03, one native kind-7 room request into p1_rg02 at f5000 (W4_region_cross.c on a private host), walk 60 s in p1_rg02, Save",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w4-rgx-a01.json"
+  ]
+}

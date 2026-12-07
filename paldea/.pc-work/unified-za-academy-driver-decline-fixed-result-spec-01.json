@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-driver-decline-fixed-result-01",
+  "purpose": "Follow the exact Taxi refusal past a fixed return to a different caller slot",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_driver_decline_operand.py",
+    "--follow-fixed-result"
+  ]
+}

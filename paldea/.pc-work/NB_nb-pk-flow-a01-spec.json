@@ -1,0 +1,25 @@
+{
+ "label": "paldea-unified-za-nb-pk-flow-a01",
+ "purpose": "Recipe picker + Meal Power flow (TR-IF-4 without plates, TR-HT-1b timing). Seed ne-pk-bag-pm-01: Peanut Butter and Marmalade sets. f10520 list; pick Peanut Butter (DOWN x2, A, A); wait 600-frame steps; D-pad Right; reopen, press the now-short Peanut Butter row, then pick Marmalade. Pass: [if] confirm recipe=15 meal=35, [if] consume item=1848 x1 and item=2300 x1, [if] pick recipe=15 meal=35 result=ok and [mp] activate meal=35 ok=1; f11100 HUD shows 30:00 under the minimap, f11700 about 29:50 and f12300 about 29:40 (30 min active play); the table has no sandwich/plate/food model and no minigame window at f11100 and f13400; f12450 D-pad Right opens nothing and the HUD is unchanged; f12960 Peanut Butter is still listed but greyed and confirming is refused ([if] confirm refused recipe=15, no consume: learned stays); f13400 picking Marmalade replaces the powers ([if] pick recipe=23 meal=43 result=ok, [mp] activate meal=43) and the HUD is back at 30:00, f14000 about 29:50; no overlap. UI: IFP_UI_PINNED 0 (DonutSelect not pinned, TR-NE-1), so the list is judged from the [if] lines; frames only show that no minigame window, sandwich or plate appears.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_run.py",
+  "picnic",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_nb-pk-flow-a01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "LARECOMP_QA_WALL_S": "1500",
+  "LARECOMP_HJ_PICNIC": "1",
+  "HJ_MH_HOST": "mh-34",
+  "LARECOMP_MP_MEAL": "1",
+  "LARECOMP_IF_PICKER": "1",
+  "LARECOMP_IF_PICKER_TABLE": "D:/Games/Paldea/pc-agent-20261114/private/IF/picker-02/host/recipes.bin",
+  "LARECOMP_IF_PICKER_HASH": "e6ec696bbd5f148d"
+ }
+}

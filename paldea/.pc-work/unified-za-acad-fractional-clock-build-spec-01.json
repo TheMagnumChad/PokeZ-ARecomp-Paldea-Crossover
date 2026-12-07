@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-acad-fractional-clock-build-01",
+  "purpose": "Relink the verified read-only Academy clock host with atomic fractional time publication and an extended observation",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 210,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_fractional_clock.py",
+    "--build"
+  ]
+}

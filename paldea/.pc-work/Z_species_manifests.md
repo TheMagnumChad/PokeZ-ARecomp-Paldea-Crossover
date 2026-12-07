@@ -1,0 +1,9 @@
+# Task Z · First 40 species and form import manifests
+
+The private `chatgpt/Z/species_manifests_02.json` follows Task G’s exact first 40 `(DevID, form)` keys. Twenty-three have original Z-A catalogue assets. For the other seventeen, the inventory retains original Violet sex and model IDs and records 3,104 distinct member paths with their exact owner, decoded size and SHA-256. The inventory uses original assets and does not rely on a native test or save.
+
+Each donor ran through the W4 dependency walker using its original model, exact catalogue paths and verified W12 source folder. The W12 files supply motions, effects, icons and other paths that the scene-oriented walker would miss. The pack census initially had 134 unnamed members. Exact archive hash matches and a second closure verified 84 new paths. Fifty remaining members have recorded pack, hash and declared decoded size. Another 54 nominal catalogue aliases have no exact archived member. The closure walker returned zero unresolved discovered paths within its scope. The path inventory still lacks names for those 50 members, and it does not establish game runtime readiness.
+
+Both direct paths and `pokemon/data/` → `ik_pokemon/data/` translations returned zero existing Z-A owners for the recovered asset set. That check covers source asset paths only. W12 still rebuilds native materials, animation bindings and the non-model registration tables for its target.
+
+The current W12 report covers thirteen of these donor forms at their exact base folders, including the three starters, Lechonk and the five missing Titan model families. The form variants `(27,1)`, `(28,1)`, `(37,1)` and `(38,1)` have original asset inventories here and no verified W12 overlay. Keep those distinct from the existing base-form installs. None of the first 40 uses a remapped DevID. Task G’s existing stock form `665/18` stays distinct from `665/0` and keeps its `666/18` evolution lineage.

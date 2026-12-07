@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-exterior-collider-witness-01",
+  "purpose": "Resolve finite native exterior collision path candidates and compare their owner archive intervals with the saved exit traces",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_exterior_collider_witness.py",
+    "--label", "first"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-so2-shoes-01",
+  "purpose": "Equip School Shoes with the owned-row mirror alias and check f04270 front, f04530 side, f04770 back, f05000 opposite side, and f05350 after confirmation.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SO2_replay.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SO2_shoes_control.json"
+  ]
+}

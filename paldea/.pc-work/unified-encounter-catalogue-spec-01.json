@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-encounter-catalogue-01",
+  "purpose": "Locate shared encounter definitions and progression pack candidates in the two exact local archive directories",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_encounter_catalogue.py"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-fj007",
+  "purpose": "On released mh-03, replay the BT Poco camera and sample f9060 on violet ground with BC2 lighting off. Use the shared clock start and stock weather; verify native clock, weather, scene and light evidence.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BW_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj007.json"
+  ]
+}

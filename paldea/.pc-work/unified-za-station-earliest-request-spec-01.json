@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-station-earliest-request-01",
+  "purpose": "Check one authenticated bounded caller window for the earliest observed station request operands",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_station_earliest_request.py"
+  ]
+}

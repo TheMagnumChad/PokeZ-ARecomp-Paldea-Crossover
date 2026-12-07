@@ -1,0 +1,17 @@
+{
+  "label": "mh-19r",
+  "purpose": "Relink the merged za-mh-19 candidate: mh-18 plus one module (MH_build.py mh-19 block), fol-follow (FOL_follow.c via FOL_build.py, LARECOMP_FOL=trace|follow|face; HR_followers.md): MH-FOL trail followers. main.c only; no new entry: FOL is added outermost on two existing hook chains, 0x3784a4 PlayerSystem update and 0x89eb8c named factory (216 entries, 23 private symbols, unchanged). Data: private fol_defines.h from HR_followers.json (FOL_build.py defines). MH_chain_selftest.py MH_build --build-label mh-19 proves mh-19 = mh-18 + exactly that text, the install call and the gate switch. Every module defaults to off. Compiler job only, no game start.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_build.py",
+    "build",
+    "--build-label",
+    "mh-19"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

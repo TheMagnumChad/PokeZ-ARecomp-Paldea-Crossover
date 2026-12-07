@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-cv-poco-raid-1s-03-tf4-sv",
+  "purpose": "W24 -sv: paldea-unified-za-cv-poco-raid-1s-03-tf4 with its authored NPCs drawn by the converted SV characters (W24_convert2: SV models + SV own / personality animation on a Z-A NPC graph). Same inputs, captures and stop as the held -tf4 control; same prerequisites. 1 NPCs converted, 0 unchanged. Read: SV-looking trainers / staff idle, turn to talk, SV throw/command/lose poses in battle; compare with the -tf4 frames.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24_sv_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24_cv-poco-raid-1s-03-tf4-sv.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "label": "baseline-01",
+  "stop_frame": 1620,
+  "capture_frames": [180, 480, 760, 1020, 1310, 1570],
+  "input": "900:A:10,1220:A:10,1490:A:10",
+  "trace_reads": true
+}

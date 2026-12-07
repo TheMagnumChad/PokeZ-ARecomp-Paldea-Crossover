@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-paldea-launcher-acad-packed-lobby-probe-01",
+  "purpose": "Identify the exact receptionist data Z-A uses and verify fresh window lighting as the original clock reaches dawn",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 285,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_launcher_qa.py",
+    "--academy-packed-lobby-probe"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\RO_raid_run.py",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\RO_gi2-raid-ro-a01.json"
+  ],
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "FT_BC": "on",
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "label": "paldea-unified-za-gi2-raid-ro-a01",
+  "purpose": "Noibat admission checkpoints: arrival at den, attendant talk and ON marker, then battle config read, 450 s timer, shield=0 and Go All Out counted with applied=0.",
+  "timeout_seconds": 3600
+}

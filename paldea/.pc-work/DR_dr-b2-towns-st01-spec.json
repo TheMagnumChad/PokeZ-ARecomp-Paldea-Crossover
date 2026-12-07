@@ -1,0 +1,20 @@
+{
+  "label": "paldea-unified-za-dr-b2-towns-st01",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "purpose": "Heavy resumable DR stage after W4D2 b2-stack-st01. Build selected SV outdoor settlement and landmark grid scenes, physics, full model and animation closures and W24 coordinate inventory; apply to a fresh private p1_db2v release. Refresh the exact window and refuse over 18,000. Interrupted writes resume on the same private release; use a fresh slot label if the runner has consumed this one.",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DR_dlc_towns.py",
+    "--stage",
+    "p1_db2v"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4_SRT_VERSION": "2",
+    "W4_ANIM_COMPANIONS": "1",
+    "W4_ANIM_CLIPS": "1",
+    "W4D_DEPTHFADE": "dist"
+  }
+}

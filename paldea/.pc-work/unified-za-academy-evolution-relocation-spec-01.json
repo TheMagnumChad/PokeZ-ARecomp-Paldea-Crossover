@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-academy-evolution-relocation-01",
+  "purpose": "Authenticate the two exact commits and prove a private Academy location-only seed in memory",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_evolution_relocation.py"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-paldea-launcher-acad-light-passes-01",
+  "purpose": "Find where the Academy veil and halos enter one private native render frame",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 320,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_launcher_qa.py",
+    "--academy-light-passes"
+  ]
+}

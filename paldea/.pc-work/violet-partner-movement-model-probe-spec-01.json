@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-partner-movement-model-probe-01",
+  "purpose": "Inspect one exact original Sprigatito partner movement descriptor for rooted model references",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_partner_movement_model_probe.py"
+  ]
+}

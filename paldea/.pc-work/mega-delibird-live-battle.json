@@ -1,0 +1,7 @@
+{
+  "label": "paldea-delibird-live-battle-130",
+  "purpose": "Replay a live Wild Zone 2 battle using the fitted rig, Mega timing and portraits on a disposable save copy",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 220,
+  "command": ["C:\\Games\\Paldea\\KarPur\\python\\python.exe", "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\replay_delibird_gameplay.py", "live-01", "900:A:10,1750:UP:10,2130:A:10,2490:STICK_UP:55,2650:STICK_LEFT:49,4210:STICK_UP:142,4490:UP:10,4610:ZL:3600,4680:Y:10,4950:A:10,5220:X:10,5490:RSTICK:10,5640:Y:10,5930:RSTICK:10,6180:A:10,6470:X:10,6740:RSTICK:10", "1900,4450,4730,5000,5330,5480,5540,5680,6010,6820,7170"]
+}

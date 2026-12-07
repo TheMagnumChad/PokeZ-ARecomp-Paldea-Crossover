@@ -1,0 +1,12 @@
+{
+  "timeout_seconds": 16,
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "purpose": "Verify paired scene member hashes and inspect one exact member per Violet room witness.",
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_room_child_closure.py",
+    "--paired-owner"
+  ],
+  "label": "paldea-unified-violet-room-child-closure-02"
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-lm-p1-naranja-01",
+  "purpose": "Requires the user-supplied male Lumiose seed lm-lumiose-p1-01 with owned wardrobe rows 208/207/205/210. p1 Full-length wardrobe captures, front / three-quarter / back. Spring 3500/3660/3850, Summer 4500/4660/4850, Autumn 5500/5660/5850, Winter 6500/6660/6850. Verify selection, yaw, feet and both cuffs before sign-off. Confirm all four p1 rows in trace.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\LM_p1_orbit.py",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\LM_p1_naranja_control.json"
+  ]
+}

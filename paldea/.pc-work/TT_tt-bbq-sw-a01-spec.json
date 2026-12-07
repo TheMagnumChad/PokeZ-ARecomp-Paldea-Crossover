@@ -1,0 +1,19 @@
+{
+  "label": "paldea-unified-za-tt-bbq-sw-a01",
+  "purpose": "Complete one solo BBQ mission: the SJ picker sandwich (Peanut Butter) completes the forced SANDWICH mission (row 8) once; BP rises by its reward and save_0/main.bpx binds the saved main with that balance. Needs the lead-assigned tt-bbq host label; static author, unverified.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TT_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TT_tt-bbq-sw-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500",
+    "TT_PROFILE": "compass"
+  }
+}

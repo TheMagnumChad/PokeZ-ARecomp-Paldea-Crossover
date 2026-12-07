@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-grid-gate-inline-preflight-01",
+  "purpose": "Prove the original loaded CBZ and unchanged taken and fallthrough edges in one emitted original owner",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_gate_inline_preflight.py"
+  ]
+}

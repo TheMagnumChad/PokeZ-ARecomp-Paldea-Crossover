@@ -1,0 +1,17 @@
+{
+  "label": "wj-forms-01",
+  "purpose": "WJ r26: form-text proof (owner chose option B). WJ_run_forms.py: wj-forms-text-02 zukan_comment_A (B text, 11 languages) over w12-03c-dex-01, habitat wj-habitat-time-06, seed wj-dex-seen-05 (Voltorb forms 0-1 seen+caught). X x5 to National (grid top 8450, No.0001), 7 DOWN 60 apart (3 x 1 row + 4 x 2 rows = row 11, measured on wj-dex-03; 8800 cursor No.035) + 3 RIGHT = index 80. Captures: 9360 grid, cursor on the single No.100 Voltorb cell (one cell per species); 9790 entry = normal Voltorb page (Electric, Z-A/SV text); 10220 after MINUS = Hisuian Voltorb page (Electric/Grass, own height/weight/model, B text \"A hard, woody shell covers its body...\"); 10650 PLUS = Hisuian form habitat. Not queued.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_run_forms.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_wj-forms-01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "SR_FAST_STAGE": "1",
+    "LARECOMP_QA_WALL_S": "600"
+  }
+}

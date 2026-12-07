@@ -1,0 +1,20 @@
+{
+  "label": "mh-c-69r4",
+  "purpose": "Fresh Continue on stock RomFS with za-mh-68 from the mh-smk-play-68 Save. Check the caught Pokemon in Boxes and cafe travel with zero module switches and no enabled installs. Leave LARECOMP_APP_MEMORY_MB unset. Print RomFS dedup time, time to first frame, and reported application memory. Use the passing release record from wi2-build.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1050,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_smoke.py",
+    "continue",
+    "--build-label",
+    "mh-68",
+    "--build-run",
+    "wi2-build"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "MH_SMOKE_SUFFIX": "r4"
+  }
+}

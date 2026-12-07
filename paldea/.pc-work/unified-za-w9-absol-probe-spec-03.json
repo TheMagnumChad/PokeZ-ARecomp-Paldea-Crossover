@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w9-absol-probe-03",
+  "purpose": "W9 story probe 3 (RUN NEXT): stock, no overlay; camera sweeps at the save start and the ramp landing, then the forward chase route, A presses and the map",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w9-absol-probe-03.json"
+  ]
+}

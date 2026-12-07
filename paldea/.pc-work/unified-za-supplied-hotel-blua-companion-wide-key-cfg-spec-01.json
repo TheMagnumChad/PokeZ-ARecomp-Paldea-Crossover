@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-blua-companion-wide-key-cfg-01",
+  "purpose": "Follow supported structural branch edges in the one exactly selected 16-word Lua body",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_blua_companion_binding.py",
+    "--exact-wide-key-cfg"
+  ]
+}

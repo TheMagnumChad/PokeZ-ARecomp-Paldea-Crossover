@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-reference-academy-mount-flush-build-01",
+  "purpose": "Privately relink one presentation-scoped mount sampling flush against the existing Violet archive observer",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 215,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/build_violet_academy_mount_flush.py"
+  ]
+}

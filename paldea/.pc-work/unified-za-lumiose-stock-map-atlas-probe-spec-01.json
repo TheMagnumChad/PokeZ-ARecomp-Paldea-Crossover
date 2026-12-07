@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-lumiose-stock-map-atlas-probe-01",
+  "purpose": "Measure the private exact checker ARC on the signed stock Lumiose map with the released renderer observer",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_lumiose_stock_map_atlas_probe.py",
+    "--run"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+ "label": "xn-slot-route",
+ "purpose": "XN step 8: route trainers on chars3g-xnpc-01 -> w24/sv-stages/xn-generic-variants-route-02, stage check, table temp/xn/route-variants-02.tsv; fails unless 274 npcs / 264 SV picks and every pack exists. A few minutes. Static slot job (no game). Fails (exit 1) on its own check; log D:/Games/Paldea/temp/xn/slot/. Safe to re-queue after a kill.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XN_slot.py",
+  "route"
+ ],
+ "env": {
+  "XN_SET": "chars3g-xnpc-01",
+  "XN_ROUTE": "xn-generic-variants-route-02",
+  "W24_C3_PIECES": "1",
+  "W24_C3_HATS": "1",
+  "W24_C3_EXTRA": "1",
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

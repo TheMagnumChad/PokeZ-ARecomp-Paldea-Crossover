@@ -1,0 +1,16 @@
+{
+  "label": "so2-hats-01",
+  "stop_frame": 5550,
+  "capture_frames": [
+    3900,
+    4270,
+    4530,
+    4770,
+    5000,
+    5350
+  ],
+  "input": "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2450:X:10,2740:MINUS:10,3290:R:3,3980:A:3,4090:Y:3,4400:RSTICK_RIGHT:28,4630:RSTICK_RIGHT:28,4860:RSTICK_RIGHT:28,5100:PLUS:3",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "so2_mirror": "hats"
+}

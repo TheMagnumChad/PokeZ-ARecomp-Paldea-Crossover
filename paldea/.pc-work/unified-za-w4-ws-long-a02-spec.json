@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4-ws-long-a02",
+  "purpose": "Streamed p1_wrld, blend ground + new LOD bake: dash about 200 s up/right zig-zag across several tiles (no Save); look for textured ground everywhere and no LOD/detail seam",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w4-ws-long-a02.json"
+  ]
+}

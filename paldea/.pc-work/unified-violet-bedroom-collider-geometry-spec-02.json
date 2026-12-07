@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-bedroom-collider-geometry-02",
+  "purpose": "Validate three bedroom collision partitions with bounded zero array alignment",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_collision_probe.py"
+  ]
+}

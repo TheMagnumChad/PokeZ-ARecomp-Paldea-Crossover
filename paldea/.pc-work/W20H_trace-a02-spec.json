@@ -1,0 +1,12 @@
+{
+  "label": "w20h-trace-a02",
+  "purpose": "W20H stage 2 in trace mode on mh-08 (W9T stage 4 and W22 merged, both switches off): install line '[w20h] installed 1 mode=trace hooks=3 aliases=3 w9t=1 w22=1 field=1 stage=2'. Prelude: Ivy Cudgel would-write 10/1 on a heap row; Tera Blast no-tera. The prelude logs Ogerpon's real Attack and Sp. Atk (+0x5c/+0x60; Attack must exceed Sp. Atk). Frames show a stock-typed fight. No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20H_run2.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20H_trace-a02.json"
+  ]
+}

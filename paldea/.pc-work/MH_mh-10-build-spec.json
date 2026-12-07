@@ -1,0 +1,17 @@
+{
+  "label": "mh-10",
+  "purpose": "Relink the merged za-mh-10 candidate: mh-09 with W9T stage 5 (W9T_tera5.c: on-field form refresh, safe point 0x12ee60 and observed submit 0x3aaf00, two new exclusive entries, visual=0) and W22 rev 3 (W22_passives3.c: model refresh requests from w22_set_form and w22_enter). Text order W9T < W22 < W20H, the W9T_BATTLE_SERIAL link and the new W9T_FORM_REFRESH link (refresh_order) are statically gated, so the install lines read [w9t] ... stage=5, [w9t] stage5 refresh=1 ... visual=0, [w22] ... exit=serial rev=2, [w22] rev3 model_refresh=1 and w20h hooks=6 ... serial=1 stage=3 when switched on. 180 hook entries (W9T 24, W22 6, W20H 6 exclusive). Every module defaults to off. Verify that the host import and export sets match stock (22 private symbols, none new). Compiler job only, no game start.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_build.py",
+    "build",
+    "--build-label",
+    "mh-10"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

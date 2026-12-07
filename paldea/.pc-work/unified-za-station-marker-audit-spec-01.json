@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-station-marker-audit-01",
+  "purpose": "Check the exact Z-A 2.0.2 native module for bounded literal and independent reference evidence around the station dialogue markers",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 23,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_station_marker_audit.py"
+  ]
+}

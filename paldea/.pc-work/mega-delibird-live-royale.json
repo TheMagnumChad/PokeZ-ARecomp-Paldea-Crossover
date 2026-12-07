@@ -1,0 +1,7 @@
+{
+  "label": "paldea-delibird-live-royale-131",
+  "purpose": "Use the known full-gauge trainer route, switch to the equipped Delibird, and capture the actual Mega sequence and HUD portrait",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 225,
+  "command": ["C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe", "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\replay_delibird_gameplay.py", "live-02", "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2450:X:10,2740:B:10,3000:PLUS:10,3340:STICK_140:27,3450:A:10,3850:A:10,4380:STICK_UP:100,4570:A:10,4780:STICK_65:360,5800:ZL:2000,5900:Y:10,6260:X:10,6350:LEFT:10,6620:RSTICK:10,6900:RSTICK:10,7300:RSTICK:10", "6220,6310,6450,6590,6630,6650,6680,6720,6790,6960,7100,7470", "--royale-seed"]
+}

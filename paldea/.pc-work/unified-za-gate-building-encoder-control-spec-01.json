@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-gate-building-encoder-control-01",
+  "purpose": "Round-trip the exact 128 stock Z-A collision primitives through the larger native geometry writer without outputting a game asset",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_gate_building_geometry.py",
+    "--encoder-control"
+  ]
+}

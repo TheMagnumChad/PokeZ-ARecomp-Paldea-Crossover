@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-native-camera-parameter-pair-01",
+  "purpose": "Compare only the live-read, SHA-pinned normal and seamless FieldCamera values with one shared reflection",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_camera_parameter_pair.py"
+  ]
+}

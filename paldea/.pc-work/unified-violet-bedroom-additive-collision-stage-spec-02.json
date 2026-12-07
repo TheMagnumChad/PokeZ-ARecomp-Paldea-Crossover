@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-bedroom-additive-collision-stage-02",
+  "purpose": "Stage one exact private bedroom collider using the verified full string cell in the Hotel collision component",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_additive_collision.py"
+  ]
+}

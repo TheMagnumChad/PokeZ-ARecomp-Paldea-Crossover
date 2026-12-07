@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4d-k1b-edge-a01",
+  "purpose": "Kitakami streamed p1_dk1b: grounded start at the SV entry anchor (su1_bus_stop); dash 60 s straight across tile edges, then Save. Pass: field control, standing on textured ground (not seabed), no fall/stall at the edge, neighbour p1_g* read before the crossing, Save keeps the area",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w4d-k1b-edge-a01.json"
+  ]
+}

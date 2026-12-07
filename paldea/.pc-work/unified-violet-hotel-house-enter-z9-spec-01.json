@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-hotel-house-enter-z9-01",
+  "purpose": "Verify direct doorway arrival on the original House geometry and translated floor with no stock main collider, then move and Save",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 335,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\run_unified_za_qa.py",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\unified-violet-hotel-house-enter-z9-01.json"
+  ]
+}

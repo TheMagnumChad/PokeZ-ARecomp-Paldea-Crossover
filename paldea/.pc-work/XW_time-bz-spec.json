@@ -1,0 +1,15 @@
+{
+ "label": "xw-time-bz",
+ "purpose": "XW timing (boot closure): bz-inventory = BZ_transitions.scan_sv() in process, read-only (nothing written but the timing file D:/Games/Paldea/temp/xw/timing/bz.json). Replaces the 120 s guess, one of the two guesses left in the boot closure (the other is xw-time-compass). No game launch. Estimate < 5 min. Not queued.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1200,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XW_timing3.py",
+  "bz"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-native-acad-13",
+  "purpose": "Check hidden Station departure without any bench dialogue inputs and inspect field control afterward",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 225,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_direct_academy.py",
+    "run-handoff"
+  ]
+}

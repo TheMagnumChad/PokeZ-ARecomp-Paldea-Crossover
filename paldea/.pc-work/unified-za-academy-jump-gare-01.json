@@ -1,0 +1,9 @@
+{
+  "label": "academy-jump-gare-01",
+  "stop_frame": 5950,
+  "capture_frames": [2770, 3090, 3750, 4220, 5120, 5420, 5840],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2680:A:10,3010:A:10,4900:X:10,5230:R:10,5580:A:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "academy_area_registry_ingredient": "academy-registry-own-scene"
+}

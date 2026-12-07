@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-members-01",
+  "purpose": "Check exact numbered Hotel Z scene members and the main room model family against catalogue owners and paired native traces",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 18,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_hotel_members.py"
+  ]
+}

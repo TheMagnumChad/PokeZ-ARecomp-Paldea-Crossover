@@ -1,0 +1,14 @@
+{
+  "label": "av-lum-play-01",
+  "purpose": "W15 stacked Lumiose regression: Hotel Z exit, street, stock UI, Wild Zone 1 catch and manual Save.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1050,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "AV_regression.py",
+    "play",
+    "AV_regression_cases.json"
+  ],
+  "env": {"PYTHONIOENCODING": "utf-8"}
+}

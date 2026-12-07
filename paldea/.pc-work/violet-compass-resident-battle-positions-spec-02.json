@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-compass-resident-battle-positions-02",
+  "purpose": "Inventory direct resident battle-position roots and inspect their distinct subtrees within exact payload and existing per-root limits",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 42,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_resident_battle_positions.py", "--root-scoped"]
+}

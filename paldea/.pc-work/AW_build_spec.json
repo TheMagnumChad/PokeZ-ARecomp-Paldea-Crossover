@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w11-aw-build-01",
+  "purpose": "Relink the private Z-A 2.0.2 AW clock and event observer and AF fixtures with the stock host exports and game library preserved.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 420,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AW_build.py",
+    "build"
+  ],
+  "env": {"PYTHONIOENCODING": "utf-8"}
+}

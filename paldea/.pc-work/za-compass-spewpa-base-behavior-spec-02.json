@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-compass-spewpa-base-behavior-02",
+  "purpose": "Check the exact stock Spewpa form 0 behavior marker and paired reflected type using the verified FlatBuffer scalar widths. Emit metadata only.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_spewpa_base_behavior.py"
+  ]
+}

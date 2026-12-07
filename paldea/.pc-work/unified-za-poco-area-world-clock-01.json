@@ -1,0 +1,13 @@
+{
+  "label": "poco-area-world-clock-01",
+  "stop_frame": 4290,
+  "capture_frames": [2180, 2600, 3400, 4230],
+  "input": "900:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "poco-area-terrain-01",
+  "render_at_1x": true,
+  "poco_terrain_ingredient": "poco-registry-outdoor-terrain",
+  "poco_world_clock_weather": true,
+  "fs_read_ordinal": 820,
+  "function_profile": {"frames": [2180, 2365], "entries": []}
+}

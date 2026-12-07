@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w10-ax3-look-01",
+  "purpose": "Compare the Slate & Plum outfit with stock Suspenders in the same Outfit preview and inspect the neck and collar from front, side and back at Y zoom and in field motion",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 350,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\AX3_native_look.py",
+    "--replay"
+  ]
+}

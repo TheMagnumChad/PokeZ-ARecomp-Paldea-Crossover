@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-gare-jump-lane-build-02",
+  "purpose": "Relink a separate private read-only Gare observer for one independently checked indexed lane",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 230,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_gare_jump_lane.py"
+  ]
+}

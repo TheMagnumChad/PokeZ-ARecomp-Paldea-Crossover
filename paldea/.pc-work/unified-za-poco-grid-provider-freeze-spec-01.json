@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-za-poco-grid-provider-freeze-01",
+  "purpose": "Compare the same exact helper range observation on the signed Poco outdoor path",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_provider_primary_freeze.py",
+    "--run",
+    "poco-grid-provider-freeze-01"
+  ]
+}

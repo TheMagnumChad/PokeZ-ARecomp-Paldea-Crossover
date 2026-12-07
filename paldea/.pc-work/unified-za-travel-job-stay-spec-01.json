@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-za-travel-job-stay-01",
+  "purpose": "Observe the exact original Station Stay branch using the same travel-job guards",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 350,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_travel_job_descriptor.py",
+    "--run",
+    "stay"
+  ]
+}

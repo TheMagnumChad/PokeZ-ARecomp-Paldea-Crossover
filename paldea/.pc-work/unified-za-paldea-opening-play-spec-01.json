@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-home-opening-play-01",
+  "purpose": "Start the separate Paldea bedroom through launcher Play from an early native character with an empty party",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 155,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_opening_play.py",
+    "run"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w4v-wrld-st03",
+  "purpose": "W4V static staging (no game, no compiler; HEAVY D: writes, resumable): visual layers for Paldea, composed into a NEW staged area p1_wrlv (p1_wrld is only read and SHA-checked; run w4v-restore-st01 first). lod/clod kept from st01; water rebuilt (empty-tile crash fixed); detail resumes (04_03 empty scenes skipped); wmat patches raw Water rows. Unchanged p1_wrld files are hard-linked into p1_wrlv (same D: volume; ~89k links, small). Writes w4v-poco-shore-b01, w4v-lake-b01, w4v-hzn-clod-b01, w4v-poco-ground-b01 only if compose succeeds.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4V_layers.py",
+    "--stage-apply",
+    "p1_wrld",
+    "lod,water,clod,detail,wmat",
+    "wrld"
+  ]
+}

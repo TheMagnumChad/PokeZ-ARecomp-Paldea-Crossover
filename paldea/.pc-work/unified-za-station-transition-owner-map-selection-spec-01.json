@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-transition-map-selection-01",
+  "purpose": "Separate the live map choice result, destination lookup and original job input",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.4,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_transition_owner.py",
+    "--map-command-selection"
+  ]
+}

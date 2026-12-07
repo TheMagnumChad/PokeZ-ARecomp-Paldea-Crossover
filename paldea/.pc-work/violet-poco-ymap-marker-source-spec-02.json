@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-ymap-marker-source-02",
+  "purpose": "Retry the sealed small Violet Y-map marker scope using the verified cached schema parser",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_ymap_marker_source.py",
+    "--probe"
+  ]
+}

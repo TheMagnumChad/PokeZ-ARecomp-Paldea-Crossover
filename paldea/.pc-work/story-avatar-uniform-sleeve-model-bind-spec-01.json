@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-sleeve-model-bind-01",
+  "purpose": "Verify one model-space bind for the exact active Violet uniform top joint palette against the retained native Z-A fit control",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_sleeve_model_bind.py",
+    "--probe"
+  ]
+}

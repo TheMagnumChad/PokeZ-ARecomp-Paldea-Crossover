@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w10d-uva-03",
+  "purpose": "Re-check the four Uva Academy uniforms built as ONE clothing material per outfit (W10F atlas, the stock Z-A layout): Spring/Winter slim trousers and the Winter tie must take the uniform colour (in -02 they took the body material colours); Summer on the Vest & Ribbon Blouse (real collar, short sleeves, own arm skin); Autumn plain knit vest (no argyle); Winter crest on the left breast clear of the lapel, white shirt front. Same route as -02: Spring front/side/back, Summer, stock Suspender comparison, Autumn (+ fallback shot from Winter), Winter, then Spring in field motion",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W10F_uniforms.py",
+    "--replay",
+    "uva"
+  ]
+}

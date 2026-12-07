@@ -1,0 +1,23 @@
+{
+ "label": "paldea-xn-lp-hats-a01",
+ "purpose": "XN step 9b (after XN_slot-12): Los Platos on dt-los-platos-xp1 (packs chars3g-xnpc-01: SV pieces + hats + hair cut). Land at Los Platos (East) (XG xg-travel-all-05 runtime arrival), turn the camera a full circle, then walk dead-reckoned (camera yaw at arrival is not known statically) with a full camera circle after each leg. Witnesses (contact sheet D:/Games/Paldea/temp/xn/sheet/los-platos-hats-sheet.png): No001 tr0850 old woman 12 m (sheet #1), No024 tr0780 man 35 m (#3), No018 tr0810 woman ~100 m (#2), hat-class students No010 tr0680 (80 m west) and No014 tr0630 (143 m west). SEE: the seated Mesagoza/plaza NPCs are not in this walk; talking pairs (the 7 Speak NPCs, actionId 3703 = SV speak clip): No018 (Speak1) + No019 (Speak2) face each other ~100 m SW of arrival, No030 + No031 (children) ~30 m W, No010 (talks, 80 m W), No021 child (~40 m), No102 (vicinity hill, ~270 m S, only if reached). SEE each pair facing its partner and gesturing (not the stand idle). Also hats on the students sit on the head (pushed back like SV), no hair poking through the crown, the three townspeople wear only their SV-picked pieces (no glasses/cap on #1, #2, #3), tones as on the sheet. Record any witness not seen as unverified.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DT_town_npcs.py",
+  "--run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XN_lp-hats-a01.json"
+ ],
+ "env": {
+  "DT_SV_IDLE": "1",
+  "DT_SV_HALFSIT": "1",
+  "DT_W24_SET": "chars3g-xnpc-01",
+  "W24_C3_REV": "04",
+  "W24_C3_EXTRA": "1",
+  "W24_C3_PIECES": "1",
+  "W24_C3_HATS": "1",
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

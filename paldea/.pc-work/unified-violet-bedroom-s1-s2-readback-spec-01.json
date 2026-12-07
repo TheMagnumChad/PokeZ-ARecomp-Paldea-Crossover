@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-bedroom-s1-s2-readback-01",
+  "purpose": "Verify in-engine coverage of both staged 128-primitive collision sections in the matched ground-floor replay",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/verify_violet_bedroom_runtime.py",
+    "hotel-bedroom-s1-s2-01"
+  ]
+}

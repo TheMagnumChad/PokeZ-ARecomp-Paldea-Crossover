@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-w4c-cave-0102-a01",
+  "purpose": "W4C: p1_wrlv with SV ground models (SV hole map cut into W4 terrain colliders + visible ground; cave/mountain/rock collision with per-instance SRTs; xl fade shells). Arrive on solid heightfield at an Area Six cave mouth on tile 01_02 at [645.51, 162.971, -1153.32] (rim 161.47); SV model ground leads from there 159.8 units on foot to the cave floor at y 204.94 near [778.32, -1127.93] (the area06 trainer cave, under the heightfield lid at ~300.3). Stand through the dawn reload, look 180 deg and back, then walk 4 out-and-back legs (up/right/down/left, 8 s each way; the facing on arrival is not controlled, so one leg should head into the mouth). Pass = the mouth is open (no terrain sheet across it), the player walks onto the cave floor model and back out, is never lifted onto the ~300 lid, never falls through, rocks and cave walls block, inside looks like SV (cave walls/ceiling, no sky through a missing face). Hard-linked sealed assets (BU a03 method).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4C_ground_models.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w4c-cave-0102-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

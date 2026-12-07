@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-bedroom-support-topology-01",
+  "purpose": "Describe original bounded Violet upstairs and downstairs support faces and candidate stair edge links in private metadata",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_support_topology.py"
+  ]
+}

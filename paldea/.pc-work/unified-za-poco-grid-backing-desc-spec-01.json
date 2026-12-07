@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-za-poco-grid-backing-desc-01",
+  "purpose": "Observe the same bounded backing candidate on the signed Poco outdoor route",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_provider_backing_descriptor.py",
+    "--run",
+    "poco-grid-backing-desc-01"
+  ]
+}

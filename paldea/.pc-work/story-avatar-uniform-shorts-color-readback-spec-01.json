@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-shorts-color-readback-01",
+  "purpose": "Verify both independently scoped albedo reads, stock material bytes and the complete exact shorts mesh and buffer",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 17,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_shorts_color_pilot.py",
+    "--verify"
+  ]
+}

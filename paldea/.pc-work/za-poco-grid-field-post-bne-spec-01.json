@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-poco-grid-field-post-bne-01",
+  "purpose": "Find the earliest exact return versus selected-link fork after the two original B.NE fallthrough cohorts",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_field_link_gate.py",
+    "--bne-successor"
+  ]
+}

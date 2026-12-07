@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\RO_raid_run.py",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\RO_gi2-raid-ro-w01.json"
+  ],
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "FT_BC": "on",
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "label": "paldea-unified-za-gi2-raid-ro-w01",
+  "purpose": "Noibat native win, reward screen and manual Save. Require raid-rules win, den clear/sidecar and authenticated completion in saved main.cvx. Inspect the reward captures for item grants.",
+  "timeout_seconds": 3600
+}

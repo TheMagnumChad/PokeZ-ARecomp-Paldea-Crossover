@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-driver-decline-close-01",
+  "purpose": "Check that dismissing the authored Driver refusal restores movement in the same private Academy lobby",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-academy-driver-decline-close-01.json"
+  ]
+}

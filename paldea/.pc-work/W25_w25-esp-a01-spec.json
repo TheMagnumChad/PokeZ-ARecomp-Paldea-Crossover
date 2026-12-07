@@ -1,0 +1,22 @@
+{
+  "label": "paldea-unified-za-w25-esp-a01",
+  "purpose": "W25 Alfornada ESP part 1 on the qa-esper ring: receptionist, Dendra (rules + first call), Joy, Anger, Surprise supporters, first workout battle (Lv43 pair: needs a party that can win), save. Hold as w25-medali-a01.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25_run.py",
+    "--stock",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25_w25-esp-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1"
+  }
+}

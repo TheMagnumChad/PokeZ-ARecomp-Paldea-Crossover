@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-poco-lua-ingress-preflight-01",
+  "purpose": "Verify the original Lua bootstrap call pair from the current private Violet input and matching generated seat without execution",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_lua_ingress_preflight.py"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "label": "supplied-hotel-scene-identity-01",
+  "stop_frame": 5100,
+  "capture_frames": [3350, 3580, 3650, 3750, 3920, 4170, 4540, 4960],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2480:DOWN:10,2680:A:10,3010:A:10,3500:STICK_UP:120,3660:A:10,4050:STICK_UP:48",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "scene_identity_ingredient": "supplied-hotel-scene-identity",
+  "fs_read_ordinal": 2090
+}

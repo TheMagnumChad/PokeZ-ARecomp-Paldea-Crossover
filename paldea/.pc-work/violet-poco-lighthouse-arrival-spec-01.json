@@ -1,0 +1,9 @@
+{
+  "label": "paldea-violet-poco-lighthouse-arrival-01",
+  "purpose": "Join the retained lighthouse Fly and trail arrivals against the original indexed owners",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_lighthouse_arrival.py",
+    "--fly", "7380", "7680", "--trail", "7380", "7780"]
+}

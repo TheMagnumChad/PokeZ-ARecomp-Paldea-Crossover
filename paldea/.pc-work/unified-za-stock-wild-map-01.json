@@ -1,0 +1,9 @@
+{
+  "label": "stock-wild-map-01",
+  "stop_frame": 3000,
+  "capture_frames": [1790, 2190, 2360, 2560, 2860],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2270:MINUS:10,2470:MINUS:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "render_at_1x": true
+}

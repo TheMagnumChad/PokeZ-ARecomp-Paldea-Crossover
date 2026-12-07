@@ -1,0 +1,26 @@
+{
+  "label": "supplied-station-third-choice-01",
+  "stop_frame": 7300,
+  "capture_frames": [
+    3680,
+    5070,
+    5530,
+    5830,
+    6370,
+    6630,
+    6780,
+    6890,
+    7040,
+    7220
+  ],
+  "input": "900:A:10,3000:STICK_LEFT:33,3290:STICK_UP:210,3800:A:10,4010:DOWN:10,4320:A:10,4870:A:10,5300:DOWN:10,5580:A:10,6750:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-station-concourse-03",
+  "render_at_1x": true,
+  "function_profile": {
+    "frames": [
+      4180,
+      4550
+    ]
+  }
+}

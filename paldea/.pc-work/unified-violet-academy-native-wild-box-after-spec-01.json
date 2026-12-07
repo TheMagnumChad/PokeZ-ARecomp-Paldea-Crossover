@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-academy-native-wild-box-after-01",
+  "purpose": "Verify the caught Fletchling in native Box 20 in an independent Continue",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 290,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-violet-academy-native-wild-box-after-01.json"
+  ]
+}

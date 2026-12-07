@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-collision-geometry-01",
+  "purpose": "Test the proven Academy collider section partitions and prior position codecs against each stored section AABB.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 17,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_academy_collision_geometry.py"
+  ]
+}

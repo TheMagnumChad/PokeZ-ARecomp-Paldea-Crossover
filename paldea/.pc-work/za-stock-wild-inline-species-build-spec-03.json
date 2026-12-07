@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-stock-wild-inline-species-build-03",
+  "purpose": "Relink the private count-only inline and normal-return core comparison using the sealed marker DLL",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 165,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_startup_inline_species_return.py",
+    "build"
+  ]
+}

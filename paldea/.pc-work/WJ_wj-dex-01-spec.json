@@ -1,0 +1,16 @@
+{
+  "label": "wj-dex-01",
+  "purpose": "WJ Pokedex order native check on host za-mh-69 (wi4-build), VX shared build + test overlay (W17 dex text + private/w17-dex-order-01), private copy wj-dex-seen-01 of lumiose-open-01 (Snorlax/Smeargle/Flygon forms 0-1 seen). AV Lumiose route to the dex list, then Paldea, Lumiose, Kitakami (+entry), Blueberry, Hyperspace, National (+Bulbasaur, Snorlax, Smeargle entries, end of list), Mega Dex end + Mega Flygon entry. 16 full-res captures, early exit 60 frames after the last. Pass: [w17-dex-views] installed ... rows 400 200 243 national 845, mh-69 gate with 1 switch, frames as in WJ_dex_order.md. Hidden, muted.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_wj-dex-01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "SR_FAST_STAGE": "1"
+  }
+}

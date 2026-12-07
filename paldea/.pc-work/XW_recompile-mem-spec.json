@@ -1,0 +1,16 @@
+{
+ "label": "recompile-mem",
+ "purpose": "XW: the player's recompile (lasrecomp.exe --build-game, stock policy) on the existing passed host za-mh-75, with peak memory (process-tree working set and commit) and CPU (threads busy, 5 s windows) sampled once a second; feeds XW_EST_RECOMPILE_GB / the 8-thread Set 1 and boot-set estimate. Slot job through the queue (compiles; never beside another native job). No game launch. Output private/build-time-stock-mem/timing.json (memory_cpu). Re-running needs that folder removed.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XW_recompile_mem.py",
+  "--host",
+  "za-mh-75"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

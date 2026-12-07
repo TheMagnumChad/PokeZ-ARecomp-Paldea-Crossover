@@ -1,0 +1,15 @@
+{
+  "label": "er-poco-cliffs-a03",
+  "purpose": "Check the short walk on the Poco landing ledge.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\FL_poco.py",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\er-poco-cliffs-a03.json"
+  ],
+  "env": {
+    "W4T_IDX": "keep"
+  }
+}

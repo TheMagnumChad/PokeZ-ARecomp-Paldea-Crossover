@@ -1,0 +1,12 @@
+{
+  "label": "w20h-trace-a01",
+  "purpose": "Observe-only W20H on mh-07 (LARECOMP_W20H_MOVES=trace): moves-03b + W12 -02, Wellspring Mask Ogerpon in slot 1 using Ivy Cudgel, Tera Blast, Thunderclap and Supercell Slam on the Wild Zone 1 Fletchling route. Read the [w20h] installed line (hooks=3), the prelude lines (Ivy Cudgel would-write Water 10/1; Tera Blast no-tera), the 0x2d2fc0 type lines and the row addresses (heap, not image). Nothing is written. Frames must match a stock-typed fight.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20H_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20H_trace-a01.json"
+  ]
+}

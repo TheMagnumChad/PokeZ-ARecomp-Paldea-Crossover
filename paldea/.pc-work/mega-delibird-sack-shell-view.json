@@ -1,0 +1,15 @@
+{
+  "label": "paldea-delibird-sack-shell-view-156",
+  "purpose": "Check the corrected lower sack at the reported angle and from behind with the stock executable",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 120,
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\replay_delibird_gameplay.py",
+    "baseline-05",
+    "900:A:10,1750:UP:10,2020:RSTICK_RIGHT:25,2220:RSTICK_RIGHT:31,2460:STICK_UP:54",
+    "1930,2060,2180,2340,2560,2690",
+    "--form-fixture",
+    "--sack-candidate"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w1-first-trip-01-build",
+  "purpose": "W1 first-trip station opening decision on the AK Driver route (build)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W1_first_trip.py",
+    "build"
+  ]
+}

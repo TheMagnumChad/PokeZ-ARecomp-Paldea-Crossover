@@ -1,9 +1,14 @@
 {
   "data_root": "D:/Games/Paldea/CrossoverData",
+  "za_game_folder": null,
+  "sv_game_folder": null,
+  "za_unified_stack": false,
   "za_ucrt": "D:/Tools/msys64/ucrt64",
   "za_python_packages": "D:/Tools/za-python-packages",
   "karpur_root": null,
   "karpur_ucrt": "D:/Tools/msys64/ucrt64",
   "violet_runtime": null,
-  "violet_integration_lua": null
+  "violet_integration_lua": null,
+  "scarlet_runtime": null,
+  "scarlet_integration_lua": null
 }

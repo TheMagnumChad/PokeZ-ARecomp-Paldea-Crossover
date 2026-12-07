@@ -1,0 +1,21 @@
+{
+ "label": "xd-klawf-t01",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "XD Klawf Titan size proof on za-mh-75 + pc6gc, VX shared build + candidate_layers ['un-titans-06', 'un-titans-06-w12', 'w9-bosses-cr02', 'xd-event-compose-01'] + XD overlay (arrival, event, pc6gc, then titan-scale-03 last, input-hash checked). Hidden, muted, private save copy. xd-klawf-t01 (Titan size proof). Frames: 3400/4200 player at the Stony Cliff arrival, Klawf up-slope; 8800/9300/9400 camera on Klawf: PASS = Klawf on the cliff about 5x a normal Klawf (body ~12 m wide, ~5 m tall, several times the player's height), standing on ground, not clipped into rock; 9550-10700 PASS = lock-on reticle on Klawf, Rogue boss HP bar, moves land; fight starts within ~2 s of the lock (no white-screen/arena wait). FAIL = normal-size or alpha-size (~1.65x) Klawf, white or black screen after the fight trigger, or a layer refusal in the log. Log: overlay state titan_scale=titan-scale-03 titan_files=71. Phase 2 is the same size in SV (5x/5x); it is seen in the b-step (b05 + this layer), not reachable in this spec.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD8_klawf.py",
+  "run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD8_xd-klawf-t01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "VP_TEST_HOST": "za-mh-75",
+  "LARECOMP_APP_MEMORY_MB": "6336"
+ }
+}

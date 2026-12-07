@@ -1,0 +1,24 @@
+{
+  "label": "supplied-station-leave-05",
+  "stop_frame": 4820,
+  "capture_frames": [
+    2890,
+    3200,
+    3400,
+    3680,
+    3900,
+    4160,
+    4450,
+    4750
+  ],
+  "input": "900:A:10,3000:STICK_LEFT:23,3290:STICK_UP:150,3800:A:10,4010:DOWN:10,4320:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-station-concourse-03",
+  "render_at_1x": true,
+  "function_profile": {
+    "frames": [
+      4180,
+      4550
+    ]
+  }
+}

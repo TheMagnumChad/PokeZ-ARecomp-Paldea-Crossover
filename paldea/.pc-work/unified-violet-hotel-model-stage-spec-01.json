@@ -1,0 +1,21 @@
+{
+  "label": "paldea-unified-violet-hotel-model-stage-01",
+  "purpose": "Stage the same Violet studio model with its collision component detached for the matched comparison",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 23,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_stage.py",
+    "--ingredient",
+    "violet-hotel-model-only-01",
+    "--identity-ingredient",
+    "supplied-hotel-scene-identity",
+    "--identity-run",
+    "supplied-hotel-scene-identity-01",
+    "--include-material-textures",
+    "--preserve-native-scene",
+    "--donor-component",
+    "model-only"
+  ]
+}

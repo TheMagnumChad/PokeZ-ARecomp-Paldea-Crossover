@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w5r-0501-zone-fa01",
+  "purpose": "W5R zone-05 follow-up (no build: reuses the closed w5r-lottery-host-03). Zone-05 did create a wild Pokemon: the carrier's first spawn went slot 54 (0xdc621c, from 0x29c855c) -> scheduler -> picker -> wild create 0x5e5a38 -> commit 0x5e8644 at f3336, and after leaving/re-entering the outer trigger slot 53 respawned it at f4968; provider_sum_zero only meant that one Pokemon was alive (the 24-byte record's +0x10 byte is the released token). It was never captured because the carrier sat 11 m directly behind the camera (STICK_UP heads (0.60, 0.80); carrier (-0.45, -0.89) from the arrival). Hidden muted p1_0501 run (private save copy of lumiose-open-01, zone-02 map route) on host-03 with LARECOMP_W5R_ZONE_LOTTERY=1 and LARECOMP_W5R_GATE_TRACE=1, data reg-04 (manifest c89abc75: reg-03 gate carrier kept at (2745, 2.857, -760); Fletchling control spn_p0501_w01_v01_002 at 14 m straight ahead of the arrival view; AO object spn_p0501_w01_v01_012 22 m ahead + 6 m aside; AO entries limited to species present in base Z-A, Magikarp/Qwilfish). Route: front view f3420-3500, ZL lock-on f3520, RSTICK_LEFT 80 (~180 deg) at f3600 to face the carrier, ZL f3780, STICK_DOWN 600 out past 51 m, STICK_UP 700 back toward the carrier (slot-53 respawn on re-entry), ZL f5200. 16 captures, stop f5500 (before the dawn reload that blacked out zone-05 from ~f6200), x0 profile f3100-4500 on slot 21/53/54, picker, create, commit, provider sum, record create. Pass: a wild Fletchling (or Magikarp/Qwilfish) visible or lock-on labelled in a capture, with W5R_summary.json gate.carrier_slot54_x0 / wild_create_x0_frames showing the create. No compiler or other competing work may run during it.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 480,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FA_w16_run.py",
+    "W5R_unified-za-w5r-0501-zone-06",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FA_w5r-0501-zone-fa01.json"
+  ]
+}

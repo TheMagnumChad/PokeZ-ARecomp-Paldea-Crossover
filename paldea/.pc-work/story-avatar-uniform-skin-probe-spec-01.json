@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-violet-uniform-skin-probe-01",
+  "purpose": "Read only the verified p2 primary uniform mesh and exact native trace-covered buffer and measure the active skin palette",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_skin_probe.py"
+  ]
+}

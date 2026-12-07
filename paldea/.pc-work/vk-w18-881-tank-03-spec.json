@@ -1,0 +1,18 @@
+{
+  "label": "paldea-vk-w18-881-tank-03",
+  "purpose": "VK: observe 881 Rushing Currents revision -03 (stage w18-vk-881-03: texture pass 2, Dewpider-glass water tank, inset water + rising bubbles, water_slosh spring joint; his model/motions unchanged) with VJ's closer framing; dense captures over a longer roam window to catch a walk then stop (slosh lag/settle + bubbles).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1100,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VK_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/vk-w18-881-tank-03.json"
+  ],
+  "qa_save_seed": "stock-wild-target-01",
+  "hidden": true,
+  "muted": true,
+  "env": {
+    "W16_OVERLAY": "D:/Games/Paldea/pc-agent-20261114/private/w16/overlay-v7-mn"
+  }
+}

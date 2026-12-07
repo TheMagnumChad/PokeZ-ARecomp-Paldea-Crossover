@@ -1,0 +1,16 @@
+{
+  "label": "ob-egg-party-01",
+  "purpose": "TR-KE-3 on the provisional OB host label. Replay the retained mx-egg-party-01 Boxes route. Match a live party slot 5 removal, decoded Lucario species/form/egg, occupied length 6 to 5 and unchanged private main hashes. Review Box 20 and the party screenshots. Hidden, muted, internal input only. No Save command.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OB_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OB_ob-egg-party-01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "OB_MH_HOST": "mh-35"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-blua-numeric-plus2-02",
+  "purpose": "Check exact immediate Lua child upvalues before proving one in-memory numeric control at the stock station call",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 34,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_station_blua_numeric_plus2.py",
+    "--check-prior-refusal"
+  ]
+}

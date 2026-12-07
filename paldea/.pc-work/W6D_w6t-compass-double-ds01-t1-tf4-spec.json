@@ -1,0 +1,21 @@
+{
+  "label": "paldea-unified-za-w6t-compass-double-ds01-t1-tf4",
+  "purpose": "Hold until w6c-yng1-a07 shows a battle and stock w6t-trio-a02-t1-tf4 passes. W6D (user decision 2026-11-30: SV doubles become singles). compass W6T stage paldea-w6t-trainers-compass-ds01-t1-tf4 (210 trainers, 59 SV doubles as singles). Start beside area07_trainer_sch_girl_1 (student, tr0048_schoolkids_f), the converted double nearest the Poco start (438 units). Talk -> EventBattle btl_pld_w6t_area07_trainer_sch_girl_1 in bae_pld_w6t_0051: expect ONE opponent sending out the full party in SV slot order (DEV_HURAMINGO Lv26, DEV_SURIIPAA Lv27); -> win -> talk again (no rematch, won flag set) -> camera pan + walk. A party of more than two may outlast the scripted fight window; the battle start, send-out order and HUD are the main checks. Fresh hidden muted QA run, private lumiose-open-01 save copy; sealed W4 assets hard-linked.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6T_trainers.py",
+    "--compass",
+    "--doubles",
+    "singles",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6D_w6t-compass-double-ds01-t1-tf4.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W6T_DOUBLES": "singles",
+    "W6T_PROFILE": "compass"
+  }
+}

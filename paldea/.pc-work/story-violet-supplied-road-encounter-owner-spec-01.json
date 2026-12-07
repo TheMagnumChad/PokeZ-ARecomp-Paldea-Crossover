@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-supplied-road-encounter-owner-01",
+  "purpose": "Check repeat delivery of the exact verified original encounter owner in the supplied-save South Province road trace",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_supplied_road_encounter_owner.py"
+  ]
+}

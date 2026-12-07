@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-reference-lua-lookup-build-01",
+  "purpose": "Relink the verified Violet reference with an opt-in observer for two exact RomFS lookups",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 225,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/build_violet_reference_lua_lookup.py"
+  ]
+}

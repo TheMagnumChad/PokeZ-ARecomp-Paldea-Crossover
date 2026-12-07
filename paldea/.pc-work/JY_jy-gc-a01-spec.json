@@ -1,0 +1,16 @@
+{
+  "label": "paldea-jy-gc-a01",
+  "purpose": "JY GC first beat on gc1-tf21, no p1_wrld: boot straight into the Zero Gate landing in p1_az0b (W4Z stage, BC5), talk to the Zero Gate NPC: two SV lines, sets PLD_GC_ENTRY, talk again for the repeat line. HELD until the W4Z p1_az0b stage exists (W4Z_w4z-az-st01-spec). Rooms (p1_ei11-14, p1_ei21) are not mounted: DU-imported rooms still need the p1_ekhm hang cause resolved.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/JY_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/JY_jy-gc-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W6_TALK": "tf21"
+  }
+}

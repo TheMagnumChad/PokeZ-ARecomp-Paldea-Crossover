@@ -1,0 +1,22 @@
+{
+  "label": "hotel-academy-floor-entry-01",
+  "stop_frame": 4050,
+  "capture_frames": [
+    1740,
+    1900,
+    2250,
+    2430,
+    2650,
+    2780,
+    2940,
+    3140,
+    3430,
+    3870
+  ],
+  "input": "900:A:10,1960:A:10,2480:STICK_UP:42,2800:STICK_DOWN:98,2990:A:10,3570:X:10",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-hotel-door-save-01",
+  "fs_read_ordinal": 1737,
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "violet-hotel-academy-floor-01"
+}

@@ -13,6 +13,7 @@ ditto "$APP" "$STAGE/LAS Recomp.app"
 ln -s /Applications "$STAGE/Applications"
 mkdir -p build/dist
 rm -f "$OUT"
+python3 -B tools/verify_release.py --tree "$STAGE" --recipe macos-dmg
 hdiutil create -volname "LAS Recomp $VERSION" -srcfolder "$STAGE" -fs HFS+ -format UDZO -imagekey zlib-level=9 \
     -ov "$OUT" >/dev/null
 echo "$OUT ($(du -h "$OUT" | cut -f1))"

@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-sg-a02",
+  "purpose": "SG Medali chef front end (talk -> menu -> party pick -> KP transaction -> SV text) QA on the private Lumiose save copy: [kp-tera] chef: 49 Fire shards offers no row: cook_04 + cook_05 (SV refusal), no menu, no request, bag Fire stays 49, companion unchanged, qa_kp_result 0. Needs za-mh-49 built; hidden, muted, scripted.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SG_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SG_sg-a02.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "label": "xd-arven-l02",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "XD13 Path of Legends finale proof (Arven + Mabosstiff, lighthouse; twin of xd-arven-l01) on za-mh-75 + pc6gc, VX shared build + candidate_layers [\"un-titans-06\", \"un-titans-06-w12\", \"w9-bosses-cr02\", \"xd-event-compose-01\"] + XD overlay (arrival [2566.424, 80.054, -920.029], stage private/xd/legends-arven-02 composed into the test overlay, titan-scale-03d). Hidden, muted, private save copy. xd-arven-l02 (twin of l01): Path of Legends finale. f9200: Arven (QA copy) at the lighthouse, NO Mabosstiff (real cast hidden until the five Titan flags). Talk 1 (f9300): \"The lab is off Poco Path...\" only, no battle. f9800-9900: QA Arven replaced by Arven + Mabosstiff beside him (live spawn re-evaluation; if talk 2 does nothing, an area reload is needed). Talk 2: legend_0110 Arven lines (\"Area Zero... bad news\" ... \"Outside!\"), legend_0120 lines, VS, SINGLES battle vs Compass pepper_01 (Arboliva first). After the win, SAME talk: \"Dang... This is the strength of someone who could take down those Titan Pokemon\" ... \"Get in touch if you make progress\"; then Arven and Mabosstiff leave. Flags: WON + CROSSOVER_PATH_LEGENDS_DONE + NUSHI_FINAL/_02.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD13_legends.py",
+  "run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD13_xd-arven-l02.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "VP_TEST_HOST": "za-mh-75",
+  "LARECOMP_APP_MEMORY_MB": "6336"
+ }
+}

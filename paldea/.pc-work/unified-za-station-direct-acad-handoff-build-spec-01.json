@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-native-acad-handoff-build",
+  "purpose": "Build the private Station callback to Academy scene request bridge",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 75,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_direct_academy.py",
+    "build-handoff"
+  ]
+}

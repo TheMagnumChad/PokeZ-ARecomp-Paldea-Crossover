@@ -1,0 +1,10 @@
+{
+  "label": "hotel-bedroom-floor-talk-02",
+  "stop_frame": 3730,
+  "capture_frames": [2390, 2580, 2720, 2900, 3100, 3280, 3460, 3690],
+  "input": "900:A:10,1960:A:10,2480:STICK_DOWN:27,2790:STICK_UP:7,3180:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-hotel-door-save-01",
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "vb-house-stock-npc-01"
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w8-b07-g",
+  "purpose": "W8 B-07g on ride-mount-09 (Vert Street): separate root ride object (species 25) found by marker/sentinel and driven from the player each present",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 360,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_w8_t85_run_09.py",
+    "g"
+  ]
+}

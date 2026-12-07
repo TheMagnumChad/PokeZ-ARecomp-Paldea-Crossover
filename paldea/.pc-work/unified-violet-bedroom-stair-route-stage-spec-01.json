@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-bedroom-stair-route-stage-01",
+  "purpose": "Stage the exact original connected stair route and the preserved upstairs support in the existing bounded native template",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_stair_route_stage.py"
+  ]
+}

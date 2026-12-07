@@ -1,0 +1,15 @@
+{
+  "label": "id-poco-a",
+  "purpose": "ID Poco fix A: fixture p1_vga1-w4t2cxn (lod pin + EnableDepthFade False) with env_bc_wrld6 (BC3 ambient/sun + BC5 Violet sky, Z-A tone curve). Same views as w4p2-poco3. Pass: rock cliff opaque, no stipple or green bands, sharp detail; grass green not cyan, blue sky not lavender, shadows not lifted; compare with w4p2-poco3, ft-er-off and SV Poco Path.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/ID_poco.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/id-poco-a.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

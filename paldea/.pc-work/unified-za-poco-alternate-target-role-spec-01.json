@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-poco-alternate-target-role-01",
+  "purpose": "Authenticate the single private alternate Poco dispatch target and inspect only its original symbol and bounded receiver entry shape",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_alternate_target_role.py"
+  ]
+}

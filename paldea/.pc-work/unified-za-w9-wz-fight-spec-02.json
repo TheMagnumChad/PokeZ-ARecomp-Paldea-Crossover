@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w9-wz-fight-02",
+  "purpose": "TR-W9-WZF2: converted Garchomp (x2 HP) fought with short ZL lock-on cycles, spaced moves and dodge rolls, to the half-HP Tera shield, then a catch try",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 721,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w9-wz-fight-02.json"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "label": "w5r-stock-trace-01",
+  "stop_frame": 2300,
+  "capture_frames": [1270, 1800, 2290],
+  "input": "900:A:10,2200:STICK_UP:90",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "function_profile": {"frames": [905, 2295], "entries": ["70008ab490", "70008a197c", "700036b3d8", "70029c7df0", "70006ad118", "7000424e7c", "70002de390", "70000c5dbc"]}
+}

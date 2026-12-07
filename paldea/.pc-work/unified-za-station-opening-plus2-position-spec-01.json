@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-za-station-opening-plus2-position-01",
+  "purpose": "Compare the exact saved-position words from the original platform and the one-argument native opening replay",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_station_opening_variant_compare.py",
+    "--receipt", "07099c04f2a294f7a92c1f8b955f4b595e0583a4a1454c281960f81eee78fc87",
+    "--frame", "f34a602ed42c4f839f56ea837ac9c48620a8ad0112bba82f32c8194863378fe5",
+    "--main", "8207d228d3282d50cf7e446d30eb7d39fb5d16aa2077092153079277602ebd9c"
+  ]
+}

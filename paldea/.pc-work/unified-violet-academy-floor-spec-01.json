@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-academy-floor-01",
+  "purpose": "Verify support, movement, and native Save on the exact translated Academy floor slice beside the original Academy renderer",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 335,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\run_unified_za_qa.py",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\unified-violet-academy-floor-01.json"
+  ]
+}

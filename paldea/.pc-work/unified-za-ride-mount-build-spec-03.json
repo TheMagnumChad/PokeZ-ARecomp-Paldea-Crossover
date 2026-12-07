@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-ride-mount-03-build",
+  "purpose": "W8 T-W8-4 host link with private ride helpers",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 350,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_ride_mount_lead_build.py",
+    "build"
+  ]
+}

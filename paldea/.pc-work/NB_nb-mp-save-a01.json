@@ -1,0 +1,24 @@
+{
+ "label": "nb-mp-save-a01",
+ "stop_frame": 6400,
+ "capture_frames": [
+  4440,
+  5000,
+  5400,
+  5600,
+  6000
+ ],
+ "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2480:DOWN:10,2680:A:10,3010:A:10,3500:STICK_UP:120,3660:A:10,4050:STICK_UP:48,4300:STICK_DOWN:112,4450:A:10,5200:X:10,5350:R:10,5500:A:10,5800:A:10",
+ "trace_reads": true,
+ "supplied_save_seed": "lumiose-open-01",
+ "mp_host": {
+  "module": "meal-power",
+  "env": {
+   "LARECOMP_MP_MEAL": "qa",
+   "LARECOMP_MP_QA_MEAL": "0",
+   "LARECOMP_MP_QA_SECONDS": "900",
+   "LARECOMP_MP_HUD": "write"
+  },
+  "log_prefix": "[mp]"
+ }
+}

@@ -1,0 +1,21 @@
+{
+  "label": "paldea-unified-za-nb-ou-los-a01",
+  "purpose": "mh-23 picnic in the Los Platos outskirts via the p1_wrlv arrival from gr2-los-platos.json. At f10090 identify the field setting. Hold R and press Minus at f10120. By f10650 verify a grounded table, basket, lantern, chairs and nearby party, with [hj1] snap ok and party spawned in the log. Compare f10650 and f11050 before the camera turns to verify party movement relative to the table. Check wider views during the orbit and the logged roaming radius. Repeat the chord at f13920. At f14300 and f14750 verify the table and roaming party are cleared and field view is restored. Require [hj1] pack ok with all carriers home and no Pokedex page on either chord.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_run.py",
+    "picnic",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OU_nb-ou-los-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500",
+    "LARECOMP_HJ_PICNIC": "1",
+    "HJ_MH_HOST": "mh-23"
+  }
+}

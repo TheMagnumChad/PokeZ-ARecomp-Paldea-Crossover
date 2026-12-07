@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w12p-a22t",
+  "purpose": "W12P (W12P_trainer_species.md). a17a: a W12 species in a trainer party reads only its loose trpokecfg; stock species come as one folder pack (trpokecfg + model + motions) and the battle uses what the pack brought. W12P registers a stock-shaped pack for pm1022 (Tarountula) via a merged data.trpfd + data.trpfs tail (host merge W12P_fs_packs.c, MH module w12p-packs in za-mh-17, LARECOMP_W12P_PACKS=1 via MH17_run.py). This run: a20b/a21b setup (Distan whole row, stock s14) with poke1 = Tarountula L16 [Tackle, String Shot], Fletchling/Skiddo unchanged. Readout: game.log \"[w12p-packs] merged\" and a pack read of ik_pokemondatapm1022...base.trmdt.trpak at the preloads (no loose pm1022 trpokecfg), then a Pokemon at the opponent spot by f10200 and a send-out = W12 species are trainer-usable: pack every W12 folder. \"withheld\" in the log = guard failed (read nothing else). Merged + pack read but stall = the trainer path needs more than the pack (compare with a21b).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W12P_t1_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W12P_w12p-a22t.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

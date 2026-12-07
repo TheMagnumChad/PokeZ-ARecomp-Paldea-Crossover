@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-jump-point-append-01",
+  "purpose": "Verify a dedicated Academy jump row and preserve all 83 original Z-A jump points",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_jump_point.py",
+    "check-append-source"
+  ]
+}

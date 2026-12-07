@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-poco-field-01",
+  "purpose": "Use the reviewed private Poco Path checkpoint to follow the native field trail and look for wild or trainer encounters",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 185,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-poco-field-01.json",
+    "--archive-trace"
+  ]
+}

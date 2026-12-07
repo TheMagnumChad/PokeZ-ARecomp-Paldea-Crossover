@@ -1,0 +1,10 @@
+{
+  "label": "hotel-acad-full-stock-npc-02",
+  "stop_frame": 3730,
+  "capture_frames": [2390, 2580, 2720, 2900, 3090, 3260, 3500, 3690],
+  "input": "900:A:10,1960:A:10,2480:STICK_LEFT:15,2780:STICK_DOWN:13,3180:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-hotel-door-save-01",
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "violet-acad-full-npc-01"
+}

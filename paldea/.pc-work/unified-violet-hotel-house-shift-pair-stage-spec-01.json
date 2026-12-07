@@ -1,0 +1,17 @@
+{
+  "label": "paldea-unified-violet-hotel-house-shift-pair-stage-01",
+  "purpose": "Prepare a matched House pair control at +5.5 Z with the exact stock Hotel scene retained",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_hotel_house_material_pair.py",
+    "--ingredient",
+    "violet-hotel-house-shift-pair-01",
+    "--house-shift",
+    "0",
+    "0",
+    "5.5"
+  ]
+}

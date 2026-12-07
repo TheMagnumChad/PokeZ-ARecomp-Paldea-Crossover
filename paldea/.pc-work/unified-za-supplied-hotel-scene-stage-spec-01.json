@@ -1,0 +1,17 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-scene-stage-01",
+  "purpose": "Inspect the one exact Hotel Z room pack first read after entry and stage its verified native scene unchanged for a private delivery control",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_scene_delivery.py",
+    "stage",
+    "--ingredient", "supplied-hotel-scene-identity",
+    "--arrival", "D:\\Games\\Paldea\\pc-agent-20261114\\private\\unified-za-qa\\supplied-hotel-enter-01\\romfs-reads.log",
+    "--control", "D:\\Games\\Paldea\\pc-agent-20261114\\private\\unified-za-qa\\supplied-hotel-travel-01\\romfs-reads.log",
+    "--pack", "arc/worldik_scenefieldareat1_i001sub_scenet1_i001_gimmick_t1_i001_gimmick_0.trscn.trpak",
+    "--hotel-triage"
+  ]
+}

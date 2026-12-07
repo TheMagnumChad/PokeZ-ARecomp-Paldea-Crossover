@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-p1-home-camera-copy-cfg-01",
+  "purpose": "Trace both sides of the exact bedroom record branch to proved local reads or handoffs",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_home_camera_copy_cfg.py"
+  ]
+}

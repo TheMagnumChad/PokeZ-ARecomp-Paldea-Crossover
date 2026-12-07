@@ -1,0 +1,13 @@
+{
+  "label": "bj-poco-r04",
+  "purpose": "After W5R zone-04 or a later repeat demonstrates registration, picker, and a visible wild Pokemon, run the hidden and muted private-save Poco check. Confirm the streamed p1_wrld draw and spawner leaf, slot 21, slot 53, and the picker. Review captures for the single level 6 Ralts from Violet area01_10. RERUN of bj-poco-r01 (failed on the damaged p1_wrld root scene) after unified-za-w4v-restore-st01. Same BJ stage (pins W4 a106be..., unchanged by the restore); RR_bj_poco_run4.py only swaps the hardcoded label.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RR_bj_poco_run4.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RR_bj-poco-r04.json"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "paldea-go-hab-02",
+  "purpose": "GO2 CT habitat pages in the Paldea view on the merged mh-32 host (ct-habitat, LARECOMP_W17_HABITAT=1), replacing GO_hab-spec.json (w17-habitat-host-02). Needs za-mh-32 built and passed (MH_mh-32-build-spec.json; MH_label_order.md). Runner LX_run.py = GO_run on the MH host. Check frames 5620, 7000, 8610 as in CT_dex_distribution.md; the log must show '[ct-habitat] installed 1 hooks=6/6'; hidden, muted, private save copy.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 600,
+  "env": {
+    "W16_OVERLAY": "D:/Games/Paldea/pc-agent-20261114/private/w16/EZ-v6-01"
+  },
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/LX_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/LX_GO_hab.json"
+  ]
+}

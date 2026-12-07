@@ -1,0 +1,10 @@
+{
+  "label": "hotel-bedroom-s1-control-01",
+  "stop_frame": 5270,
+  "capture_frames": [4170, 4430, 4520, 4580, 4680, 4780, 4980, 5240],
+  "input": "900:A:10,1960:A:10,2490:STICK_LEFT:29,2890:STICK_LEFT:22,3390:STICK_LEFT:19,3650:STICK_DOWN:45,4300:STICK_DOWN:12,4525:STICK_LEFT:88",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-hotel-door-save-01",
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "violet-bedroom-large-s1-01"
+}

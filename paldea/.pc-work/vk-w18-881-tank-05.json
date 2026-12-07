@@ -1,0 +1,40 @@
+{
+ "label": "vk-w18-881-tank-05",
+ "stop_frame": 9800,
+ "capture_frames": [
+  5600,
+  5720,
+  5900,
+  6060,
+  6260,
+  6460,
+  6660,
+  6900,
+  7200,
+  7500,
+  7800,
+  8100,
+  8400,
+  8700,
+  9000,
+  9360,
+  9420,
+  9600
+ ],
+ "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:650,3478:ZR:24,5350:STICK_UP:45,5420:RSTICK_RIGHT:4,5440:ZL:4400,5500:STICK_UP:60,5640:STICK_UP:40,5950:STICK_LEFT:75,6150:STICK_LEFT:75,6350:STICK_LEFT:75,6550:STICK_LEFT:75,9300:STICK_UP:120",
+ "trace_reads": true,
+ "qa_save_seed": "stock-wild-target-01",
+ "render_at_1x": true,
+ "hidden": true,
+ "muted": true,
+ "overworld_encounter": {
+  "species_form": "881-0",
+  "display_name": "Great Tusk",
+  "require_visible": true,
+  "require_behavior_frames": 4,
+  "behavior": "idle_or_roam"
+ },
+ "w16_behavior_ingredient": "full",
+ "nc_spawn_ingredient": "881-0",
+ "purpose": "Close walk-around of Rushing Currents using w18-vk-881-04 with spring slosh. Lock-on, two approaches, front/side/rear/side/front strafes, roaming and walking-alongside captures."
+}

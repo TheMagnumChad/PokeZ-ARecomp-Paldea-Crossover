@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-academy-driver-binary-choice-01",
+  "purpose": "Check the exact stock station two-choice branch for an independently rooted result boundary also used by the original Academy Driver",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 75,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_driver_binary_choice.py"
+  ]
+}

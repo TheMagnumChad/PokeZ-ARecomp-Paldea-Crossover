@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-fieldnpc-progression-02",
+  "purpose": "Check unique instantiated Violet Academy FieldNpc method bodies and distinguish aliases, conflicting method assignments and scope overflow",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 50,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_fieldnpc_progression.py"
+  ]
+}

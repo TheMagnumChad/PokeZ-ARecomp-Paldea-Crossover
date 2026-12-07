@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w7-flag-save-01",
+  "purpose": "W7 one protected existing-key write on the original Station route, then private manual Save",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 450,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W7_persistence.py",
+    "save"
+  ]
+}

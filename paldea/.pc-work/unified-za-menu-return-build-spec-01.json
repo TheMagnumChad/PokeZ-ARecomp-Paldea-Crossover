@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-menu-return-build-01",
+  "purpose": "Relink one stock host unit for the exact native entry and return observation",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_menu_presenter_return.py",
+    "--build"
+  ]
+}

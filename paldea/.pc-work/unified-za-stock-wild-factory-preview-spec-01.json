@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-stock-wild-factory-preview-01",
+  "purpose": "Replay the exact signed stock aim-only control and compare its original held preview reference to the retained startup actor generations",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 355,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_stock_wild_factory_preview.py",
+    "run-private"
+  ]
+}

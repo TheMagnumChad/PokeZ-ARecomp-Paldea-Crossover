@@ -1,0 +1,20 @@
+{
+  "label": "paldea-unified-za-ud-bbq-lists-a01-uh01",
+  "purpose": "TT2 lists: hold L + Minus opens the BBQ quest page (SV names, progress, BP reward, BP total), DOWN x3, X to the Support Board (SV titles, BP cost, locked/available by the v2 rules, BP total), cursor to the Coastal request, B. Captures on both lists and the BP total. TT2_LIST_PINNED 0: log evidence; frames are for the pinned revision. Requires za-mh-60 with BBQ v2.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UH_replay.py",
+    "board",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UH_ud-bbq-lists-a01-uh01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500",
+    "TT_PROFILE": "compass"
+  }
+}

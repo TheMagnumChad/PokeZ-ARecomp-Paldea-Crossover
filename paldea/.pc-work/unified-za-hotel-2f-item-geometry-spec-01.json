@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-hotel-2f-item-geometry-01",
+  "purpose": "Test the proven 1F Havok ITEM allocation and independent bounds rules on one exact 2F collider, with axis-neutral candidate planes",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_2f_item_geometry.py"]
+}

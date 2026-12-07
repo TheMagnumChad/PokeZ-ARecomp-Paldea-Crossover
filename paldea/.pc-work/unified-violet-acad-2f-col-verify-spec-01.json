@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-violet-acad-2f-col-verify-01",
+  "purpose": "Check exact native delivery of the Academy child, renderer and seventeen collider payloads during the matched arrival",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 75,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_academy_2f_collision.py", "verify"]
+}

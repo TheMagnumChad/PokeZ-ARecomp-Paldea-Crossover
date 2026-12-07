@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-royale-live-pose-01-build",
+  "purpose": "Relink a private stock host for bounded field player and zone observations",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_royale_live_pose_observer.py",
+    "--build"
+  ]
+}

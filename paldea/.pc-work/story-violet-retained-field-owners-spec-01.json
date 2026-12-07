@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-retained-field-owners-01",
+  "purpose": "Attribute exact retained Violet outdoor read intervals and bounded wild candidates to the local archive index",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_retained_field_owners.py"
+  ]
+}

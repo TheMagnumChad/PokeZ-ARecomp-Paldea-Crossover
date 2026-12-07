@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-collision-blocks-01",
+  "purpose": "Find a complete ordered Academy partition and read back one exact cross-block wall join in two existing native-sized colliders",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_academy_collision_blocks.py"
+  ]
+}

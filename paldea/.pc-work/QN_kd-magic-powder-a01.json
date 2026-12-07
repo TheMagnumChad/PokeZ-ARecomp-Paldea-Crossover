@@ -1,0 +1,47 @@
+{
+  "label": "kd-magic-powder-a01",
+  "qa_save_seed": "stock-wild-target-01",
+  "w20h_ingredient": "lead2-teal-wellspring+wz1",
+  "kd_host": {
+    "module": "kd-moves",
+    "env": {
+      "LARECOMP_KD_MOVES": "on",
+      "LARECOMP_W20H_MOVES": "trace"
+    },
+    "log_prefix": "[kd]"
+  },
+  "qn_case": {
+    "name": "magic-powder",
+    "moves": [
+      750,
+      421,
+      487,
+      904
+    ],
+    "visual_check": "Garchomp turns pure Psychic. Review the Psychic conversion message or the super-effective Shadow Claw on that same Garchomp (neutral against unmodified Ground/Dragon)."
+  },
+  "trace_reads": true,
+  "render_at_1x": true,
+  "stop_frame": 8170,
+  "capture_frames": [
+    5960,
+    6020,
+    6080,
+    6140,
+    6200,
+    6260,
+    6320,
+    6380,
+    6440,
+    6500,
+    6560,
+    6620,
+    6680,
+    6740,
+    6800,
+    6880,
+    6960,
+    7100
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:650,3478:ZR:24,5600:STICK_UP:120,5800:RSTICK_LEFT:60,5950:ZL:290,5980:Y:10,6190:Y:10,6250:STICK_DOWN:45,6260:B:10,6330:ZL:290,6360:Y:10,6430:X:10,6570:Y:10,6630:STICK_DOWN:45,6640:B:10,6710:ZL:290,6740:Y:10,6810:X:10,6950:Y:10,7010:STICK_DOWN:45,7020:B:10"
+}

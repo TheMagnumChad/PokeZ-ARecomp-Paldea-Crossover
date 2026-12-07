@@ -1,0 +1,22 @@
+{
+  "label": "w5sv-m7-obs-01",
+  "stop_frame": 2900,
+  "capture_frames": [
+    1270,
+    1800,
+    2290,
+    2600,
+    2890
+  ],
+  "input": "900:A:10,2200:STICK_UP:90",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "w5sv_host": {
+    "module": "w5sv",
+    "env": {
+      "LARECOMP_W5SV": "observe"
+    },
+    "log_prefix": "[w5sv]"
+  }
+}

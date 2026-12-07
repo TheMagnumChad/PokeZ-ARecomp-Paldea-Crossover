@@ -1,0 +1,10 @@
+{
+  "label": "paldea-delibird-native-reference-04",
+  "purpose": "Read the user's local pm0225 native model and render buffers as a private anatomical/topology reference; no game runs or remote work",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 120,
+  "command": [
+    "C:\\Games\\Paldea\\KarPur\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\extract_delibird_reference.py"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-delibird-native-assets-85",
+  "purpose": "Encode and read back native geometry, normal and shiny vector color materials, and scaled main skeleton",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 180,
+  "env": {"PYTHONDONTWRITEBYTECODE": "1"},
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\build_delibird_native_assets.py"
+  ]
+}

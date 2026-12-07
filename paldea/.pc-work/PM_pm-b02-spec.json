@@ -1,0 +1,26 @@
+{
+  "label": "paldea-unified-za-pm-b02",
+  "purpose": "PM seed leg: the second PG badge. From the lf2-061 save (Katy won, Bug badge held, REACHED_2 clear) win kusa leader (QA-open ET-combined tf22 stack): four facing taps one unit +x of the leader, battle 3400, re-talk, save. Save must gain the leader win, the kusa badge and CROSSOVER_PG_BADGES_2 (the pm-n0x Nemona legs seed from it). If the leader wins the flags stay clear and W25-outcome.json reports ok=false: rerun with a stronger party. Run lf2-06 (leg 1 = lf2-061) first.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OZ_run.py",
+    "--stock",
+    "--tf22",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--mode",
+    "pg",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/PM_pm-b02.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1",
+    "W6_TALK": "tf22"
+  }
+}

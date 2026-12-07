@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w4v-grass-st01",
+  "purpose": "W4V static staging (no game, no compiler; HEAVY D: writes ~1.6 GB, resumable per tile; RAM < 2 GB per watched child): SV procedural ground grass for Paldea from the 100 tiles' detailmaps (~25M tufts in ~4.5k 62.5-unit cells, each its own small streamed part loaded within 40 units of the cell), Violet grass models with Z-A Standard grass rows, composed with the already staged lod/water/clod/detail/wmat into p1_wrlv (p1_wrld only read). lod/clod/water are kept, detail resumes; run after w4v-wrld-st02 (if that has not run, this does its work too; rerun on timeout, it resumes). Writes w4v-grass-poco-a01 only if compose succeeds.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4V_layers.py",
+    "--stage-apply",
+    "p1_wrld",
+    "lod,water,clod,detail,wmat,grass",
+    "grass"
+  ]
+}

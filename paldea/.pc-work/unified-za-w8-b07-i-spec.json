@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w8-b07-i",
+  "purpose": "W8 B-07i (Vert Street), player T-pose diagnosis, root order: ride object root 0, Player root 1, species 25, ride-mount-08b",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 360,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_w8_t85_run_10.py",
+    "i"
+  ]
+}

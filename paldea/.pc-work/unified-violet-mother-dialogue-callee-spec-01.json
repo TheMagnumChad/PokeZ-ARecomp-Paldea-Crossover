@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-mother-dialogue-callee-01",
+  "purpose": "Resolve the one observed MotherBehavior Lua call to its exact static registration and direct metadata",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 52,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_mother_dialogue_callee.py"
+  ]
+}

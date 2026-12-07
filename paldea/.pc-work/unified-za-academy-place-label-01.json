@@ -1,0 +1,11 @@
+{
+  "label": "academy-place-label-01",
+  "stop_frame": 4290,
+  "capture_frames": [2180, 3260, 3650, 3900, 4230],
+  "input": "900:A:10,2990:X:10,3360:R:10",
+  "trace_reads": true,
+  "fs_read_ordinal": 715,
+  "qa_save_seed": "academy-evolve-commit-01",
+  "render_at_1x": true,
+  "academy_area_registry_ingredient": "academy-registry-own-scene"
+}

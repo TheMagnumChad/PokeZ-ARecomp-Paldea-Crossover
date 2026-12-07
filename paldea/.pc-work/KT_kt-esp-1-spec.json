@@ -1,0 +1,18 @@
+{
+  "label": "paldea-unified-za-kt-esp-1",
+  "purpose": "Needs za-mh-26 and tf21. Start round one and fail by withholding responses.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/KT_esp_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/KT_kt-esp-1.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1",
+    "W6_TALK": "tf21"
+  }
+}

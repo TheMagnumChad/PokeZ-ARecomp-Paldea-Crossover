@@ -1,0 +1,46 @@
+{
+  "label": "pi-poco-a01",
+  "stop_frame": 14700,
+  "capture_frames": [
+    9150,
+    10145,
+    10540,
+    10625,
+    11020,
+    11105,
+    11500,
+    11585,
+    11980,
+    12065,
+    12460,
+    12545,
+    12940,
+    13025,
+    13420,
+    13505,
+    13900,
+    14550
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9200:STICK_LEFT:6,9224:A:8,9260:A:8,9320:STICK_UP:6,9344:A:8,9380:A:8,9440:STICK_RIGHT:6,9464:A:8,9500:A:8,9560:STICK_DOWN:6,9584:A:8,9620:A:8,9720:A:10,9780:A:10,9840:A:10,9900:A:10,9960:A:10,10100:ZL:60,10190:STICK_UP:150,10400:RSTICK_LEFT:40,10580:ZL:60,10670:STICK_UP:150,10880:RSTICK_LEFT:40,11060:ZL:60,11150:STICK_UP:150,11360:RSTICK_LEFT:40,11540:ZL:60,11630:STICK_UP:150,11840:RSTICK_LEFT:40,12020:ZL:60,12110:STICK_UP:150,12320:RSTICK_LEFT:40,12500:ZL:60,12590:STICK_UP:150,12800:RSTICK_LEFT:40,12980:ZL:60,13070:STICK_UP:150,13280:RSTICK_LEFT:40,13460:ZL:60,13550:STICK_UP:150,13760:RSTICK_LEFT:40",
+  "trace_reads": true,
+  "qa_save_seed": "mh-smk-play-09",
+  "function_profile": {
+    "frames": [
+      10050,
+      11450
+    ],
+    "entries": [
+      "7000731f38",
+      "70008ab490",
+      "700036b3d8",
+      "70006ad118",
+      "7000dc621c",
+      "70002de390",
+      "70005e5a38",
+      "70005e8644"
+    ]
+  },
+  "pi_ingredient": {
+    "label": "pi-poco-a01"
+  }
+}

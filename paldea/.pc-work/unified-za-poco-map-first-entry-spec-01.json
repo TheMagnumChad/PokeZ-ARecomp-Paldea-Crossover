@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-poco-map-first-travel-01",
+  "purpose": "Observe ordered first map calls on the signed Poco field and open Travel Spots without confirming travel",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_map_first_entry.py",
+    "--run",
+    "--travel-spots"
+  ]
+}

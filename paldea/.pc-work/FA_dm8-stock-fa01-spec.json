@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-dm8-stock-fa01",
+  "purpose": "After dm8-obs passes, test stock placement on mh-08 with the W5R lottery and reg-03 carrier. Require a wild record at a staged point and review the saved frames.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FA_w16_run.py",
+    "DM_m8-stock",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FA_dm8-stock-fa01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

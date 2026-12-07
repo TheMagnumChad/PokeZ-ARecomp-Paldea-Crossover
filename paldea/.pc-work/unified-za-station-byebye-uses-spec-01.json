@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-byebye-uses-01",
+  "purpose": "Replay only the four exact byebye value loads in the sealed stock Lua body and report proved uses, rooted call groups, and uncategorized loads",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 34,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_elevator_2f_marker.py",
+    "--byebye-uses"
+  ]
+}

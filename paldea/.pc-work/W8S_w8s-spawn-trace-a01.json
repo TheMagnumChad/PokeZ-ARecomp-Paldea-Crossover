@@ -1,0 +1,20 @@
+{
+    "label":  "w8s-spawn-trace-a01",
+    "stop_frame":  2300,
+    "capture_frames":  [
+                           1270,
+                           1800,
+                           2290
+                       ],
+    "input":  "900:A:10,2200:STICK_UP:90",
+    "trace_reads":  true,
+    "qa_save_seed":  "stock-wild-target-01",
+    "render_at_1x":  true,
+    "w8s_host":  {
+                     "module":  "w8s-spawn-trace",
+                     "env":  {
+                                 "LARECOMP_W8S_SPAWN_TRACE":  "1"
+                             },
+                     "log_prefix":  "[w8s]"
+                 }
+}

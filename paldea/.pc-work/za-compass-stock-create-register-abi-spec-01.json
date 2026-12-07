@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-compass-stock-create-register-abi-01",
+  "purpose": "Check exact stock CreateAndRegister x1 name view and x8 result storage at the signed Row 58 25-entry boundary",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_create_register_abi.py"
+  ]
+}

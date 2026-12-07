@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-hotel-2f-storage-request-build-01",
+  "purpose": "Relink a private exact IStorage request observer and preserve the stock import symbol set",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 220,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_hotel_2f_storage_request.py",
+    "--build"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-grid-post-bne-frame-slot-01",
+  "purpose": "Trace the original [fp+24] slot feeding the next CBZ and preserve unresolved call or alias boundaries",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_post_bne_frame_slot.py"
+  ]
+}

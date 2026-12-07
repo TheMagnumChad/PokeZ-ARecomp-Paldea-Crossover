@@ -1,0 +1,10 @@
+{
+  "label": "acad-2f-sv-resume-01",
+  "stop_frame": 3460,
+  "capture_frames": [1800, 2180, 2900, 3400],
+  "input": "900:A:10",
+  "qa_save_seed": "acad-2f-sv-walk-01",
+  "trace_reads": true,
+  "fs_read_ordinal": 850,
+  "violet_courtyard_additive_ingredient": "acad-2f-col-01"
+}

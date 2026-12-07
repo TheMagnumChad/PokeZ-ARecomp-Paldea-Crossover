@@ -1,0 +1,17 @@
+{
+  "label": "fk-ter",
+  "purpose": "Run all three terrain routes against st02 with intact collision.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4T_terrain.py",
+    "--run",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\fk-ter.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4T_IDX": "keep"
+  }
+}

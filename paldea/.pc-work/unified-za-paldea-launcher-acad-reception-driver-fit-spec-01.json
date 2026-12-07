@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-paldea-launcher-acad-reception-driver-fit-01",
+  "purpose": "Check that the native Academy receptionist controller loads the fitted original Violet head",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 285,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_launcher_qa.py",
+    "--academy-driver-reception-fit"
+  ]
+}

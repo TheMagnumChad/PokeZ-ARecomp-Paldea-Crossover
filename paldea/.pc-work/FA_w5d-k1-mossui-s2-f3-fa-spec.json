@@ -1,0 +1,17 @@
+{
+  "label": "paldea-unified-za-w5d-k1-mossui-s2-f3-fa",
+  "purpose": "Hold until W12 -03b is sealed and its Wild Zone replay passes. Mount W12 -03b and W16 v6. After W5R zone-05 passes and the k1 W4D world is sealed, replay the stock mossui arrival with the W5D lottery host. Review provider delivery and visible encounters.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FA_w16_run.py",
+    "DI_w5d-k1-mossui-s2-f3",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FA_w5d-k1-mossui-s2-f3-fa.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "qa-terapagos-a01",
+  "purpose": "QA passives on mh-35 (W22 rev 3 + W9T tera from f6500 + W20H on; needs mh-35 built and smoked): Terapagos (slot 2) entering the field shifts Normal -> Terastal form (\"form ... species=796 to=1 why=tera-shift model=ready applied\", \"hp ... wrote\"); an incoming hit at full HP logs \"shell ... wrote\" (Tera Shell x0.5); on Tera \"[w9t] tera ... type=Stellar source=lock\", \"tera ... species=796 on\", \"form ... to=2 why=teraform-zero\". Same plan, party and route as w22-terapagos-a02, fresh label. Install exit=serial rev=3. No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QA_w22_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QA_terapagos-a01.json"
+  ]
+}

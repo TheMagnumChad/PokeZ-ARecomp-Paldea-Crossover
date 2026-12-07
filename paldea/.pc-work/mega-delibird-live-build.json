@@ -1,0 +1,7 @@
+{
+  "label": "paldea-delibird-live-build-126",
+  "purpose": "Fit the sack grip and lower beak, and bind the Mega's complete ground, air, and appeal motions in private staging",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 90,
+  "command": ["C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe", "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\build_delibird_live_revision.py"]
+}

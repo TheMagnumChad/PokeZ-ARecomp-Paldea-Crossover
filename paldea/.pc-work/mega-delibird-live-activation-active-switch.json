@@ -1,0 +1,16 @@
+{
+  "label": "paldea-delibird-live-activation-148",
+  "purpose": "Finish charging on the second opponent, switch Delibird during active combat, and trigger Mega Evolution",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 155,
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\replay_delibird_gameplay.py",
+    "live-11",
+    "900:A:10,1495:STICK_UP:70,1590:A:10,1740:STICK_65:360,2650:ZL:540,2725:Y:10,3025:X:10,3370:ZL:215,3450:Y:10,3780:LEFT:10,3820:UP:12,3920:ZL:1000,3970:RSTICK:8,4090:RSTICK:8,4230:RSTICK:8",
+    "3170,3459,3520,3610,3775,3800,3842,3880,3965,3985,4015,4050,4110,4190,4290,4430",
+    "--royale-seed",
+    "--royale-aftermath",
+    "--portrait-path-probe"
+  ]
+}

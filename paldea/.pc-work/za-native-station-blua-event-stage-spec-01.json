@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-station-blua-event-stage-01",
+  "purpose": "Stream the sealed station event pack into one private stock archive replacement",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 260,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_station_blua_event_stage.py"
+  ]
+}

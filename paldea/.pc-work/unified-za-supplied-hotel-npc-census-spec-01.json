@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-npc-census-01",
+  "purpose": "Count the actual types and sample one representative per repeated shape in the same verified stock Hotel Z spawner",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 32,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_npc_control.py",
+    "--census"
+  ]
+}

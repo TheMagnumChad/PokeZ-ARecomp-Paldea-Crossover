@@ -1,0 +1,7 @@
+# Artazon stopper host handoff
+
+The lead needs to assign a fresh MH label and merge `UM_gate.source_patch` in place of the PU source patch for that label. Preserve `pu-door` with `LARECOMP_PU_DOOR` and declare `um-artazon` with `LARECOMP_UM_ARTAZON`. The adapter emits one claim on the existing PU room-submit entry and calls the original PU dispatch for all unrelated requests. It scopes the new stopper to the Artazon arrival area and counterpart point.
+
+Violet names `event_pos_stopper_gym_kusa_020` as the marker and `sub_001_npc` as the related scripted event. The stopper script reads `FEVT_GYM_KUSA_TEST_AGREE` and `FEVT_GYM_KUSA_SUB_EVENT_AGREE`. The compiled Lua functions and their exact flag operands were checked from the local Violet copy. W7 registers both names. The adapter also treats the production W25 keeper acknowledgment as active until the test is passed. The material companion records the confirmed W25 flag binding. The sealed doorway receipt retains the earlier spelling of the keeper flag.
+
+W21 requires a host advertising the new switch and checks the four names after merging the release flag table. The adapter refuses entry during either active Violet state or an unfinished W25 test. SV stopper dialogue and post-gym Sunflora handling still need a native implementation. The three ordinary door replays omit the Artazon exterior contact from their private copies and require no new host.

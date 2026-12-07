@@ -1,0 +1,15 @@
+{
+  "label": "paldea-violet-academy-ride-draw-mount-02",
+  "purpose": "Compare matched complete ride draw scopes using the same private v02 build and fresh v02 foot replay",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 245,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_ride_draw_class.py",
+    "mount",
+    "--revision",
+    "02"
+  ]
+}

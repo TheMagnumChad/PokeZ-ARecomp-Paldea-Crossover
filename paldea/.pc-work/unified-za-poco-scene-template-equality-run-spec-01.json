@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-poco-dest-continue-03",
+  "purpose": "Observe exact template field and direct vector equality on the signed A-only private Poco Continue.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_scene_template_equality.py",
+    "--run"
+  ]
+}

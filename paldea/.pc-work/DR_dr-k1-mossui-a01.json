@@ -1,0 +1,36 @@
+{
+  "label": "dr-k1-mossui-a01",
+  "stop_frame": 16120,
+  "capture_frames": [
+    2780,
+    4220,
+    8980,
+    9360,
+    9710,
+    10447,
+    10860,
+    11210,
+    11947,
+    12360,
+    12710,
+    13447,
+    13860,
+    14210,
+    14947,
+    15290,
+    15875,
+    16050
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9060:STICK_UP:650,9795:STICK_DOWN:650,10560:STICK_RIGHT:650,11295:STICK_LEFT:650,12060:STICK_DOWN:650,12795:STICK_UP:650,13560:STICK_LEFT:650,14295:STICK_RIGHT:650,15120:RSTICK_RIGHT:160,15500:STICK_UP:360",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "dr_dlc_ingredient": {
+    "area": "p1_dk1v",
+    "travel_position": [
+      1120,
+      108.732,
+      -461
+    ],
+    "link_readonly_w4_assets": true
+  }
+}

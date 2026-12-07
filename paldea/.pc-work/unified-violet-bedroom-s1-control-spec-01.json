@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-bedroom-s1-control-01",
+  "purpose": "Calibrate the ground-floor walk beyond the original stair section with only that complete section mounted",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 260,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-violet-bedroom-s1-control-01.json"
+  ]
+}

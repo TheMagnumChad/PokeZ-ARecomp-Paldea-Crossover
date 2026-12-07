@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-clerk-flow-warm-03",
+  "purpose": "Compare the native character request and task after Station travel",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 160,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_clerk_flow.py",
+    "warm"
+  ]
+}

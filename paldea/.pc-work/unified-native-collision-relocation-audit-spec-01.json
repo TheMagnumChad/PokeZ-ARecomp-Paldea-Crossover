@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-native-collision-relocation-audit-01",
+  "purpose": "Project exact native 40 and 128 collider ITEM layouts and verified reference metadata without writing payloads",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_native_collision_relocation_audit.py"
+  ]
+}

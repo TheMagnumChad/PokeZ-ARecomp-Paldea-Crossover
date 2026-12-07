@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-wild-pass-point-operands-01",
+  "purpose": "Check the exact normal Z-A wild pass caller and bounded incoming point-record roles",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 23,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_pass_point_operands.py"
+  ]
+}

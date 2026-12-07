@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-royale-trainer-approach-01",
+  "purpose": "Replay the confirmed stock Battle Zone entry, then approach the person and Pokemon visible just right of the scaffold before dawn. Capture any native trainer prompt.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-stock-royale-trainer-approach-01.json"
+  ]
+}

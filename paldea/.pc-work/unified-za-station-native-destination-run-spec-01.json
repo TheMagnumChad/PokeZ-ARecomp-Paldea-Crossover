@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-adieu-native-destination-01",
+  "purpose": "Verify that first Adieu reaches the independent lobby and saves the same party there",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 235,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_native_destination.py",
+    "run"
+  ]
+}

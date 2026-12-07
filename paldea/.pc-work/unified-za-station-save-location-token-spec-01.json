@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-station-save-location-token-01",
+  "purpose": "Test one canonical station area token at the same independently identified record in the private stock save",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_station_save_location_token.py",
+    "--corridor-main-sha256",
+    "d404e00e743a3bcbc1917b337c785b1ccb1bf45d243b2b8a632e76c5fdcd882e"
+  ]
+}

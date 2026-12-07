@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-station-first-adieu-source-01",
+  "purpose": "Trace the initial and follow-up Station warning labels in the sealed native script, read-only",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_first_adieu_source.py"
+  ]
+}

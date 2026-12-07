@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-academy-courtyard-partition-preflight-01",
+  "purpose": "Find a minimum order-preserving partition of sealed courtyard triangles within the verified native coordinate and resource limits",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_courtyard_partition_preflight.py",
+    "--grid-preflight-sha256", "1b807f3f3300cebc585abd144b77214003c846978fa099dcd426f5d54e6c42c1"
+  ]
+}

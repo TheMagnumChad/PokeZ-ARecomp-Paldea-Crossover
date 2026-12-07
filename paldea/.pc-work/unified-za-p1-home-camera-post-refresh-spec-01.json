@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-p1-home-camera-post-refresh-01",
+  "purpose": "Classify the first local effects at the one verified bedroom camera refresh call and return site",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_home_camera_post_refresh.py"
+  ]
+}

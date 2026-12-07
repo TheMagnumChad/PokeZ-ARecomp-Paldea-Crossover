@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-reference-lua-lookup-01",
+  "purpose": "Check exact Lua and prefetch path lookups on the original private post-Rotom Continue",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 230,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--resume-after-rotom",
+    "--lua-path-lookup"
+  ]
+}

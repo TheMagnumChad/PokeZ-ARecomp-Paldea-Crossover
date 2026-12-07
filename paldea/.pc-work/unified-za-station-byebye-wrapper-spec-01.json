@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-byebye-wrapper-01",
+  "purpose": "Check whether the exact admitted stock byebye body calls a separately verified four-argument Hotel event wrapper",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 34,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_elevator_2f_marker.py",
+    "--byebye-wrapper"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "label": "paldea-unified-za-dk-katy-cortondo-01-tf6",
+  "purpose": "Hold until w6c-yng1-a09 shows a battle (W6F -tf6: Fix 4-6 stack). Challenge Katy at the Cortondo gym entrance, win, talk again, then save. Inspect battle and repeat-talk captures. Require the authenticated save to gain the trainer win, Bug Badge, one Pounce TM and prize money. Use the sealed W12 -03b and W16 v6 stack after its lead qualification.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DK_run.py",
+    "--stock",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DK_katy_cortondo_01-tf6.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1"
+  }
+}

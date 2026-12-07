@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-compass-stock-map-marker-join-01",
+  "purpose": "Join the nearest exact t1 jump row to stock typed map-marker and English label records",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_map_marker_join.py"
+  ]
+}

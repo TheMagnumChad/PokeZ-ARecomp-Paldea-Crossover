@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-stock-6acd5c-saved-return-01-build",
+  "purpose": "Relink the private stock profiler with one default-off saved return count observer",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_6acd5c_saved_return.py",
+    "--build"
+  ]
+}

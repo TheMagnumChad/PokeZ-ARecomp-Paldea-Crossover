@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-bedroom-ground-s1-s2-readback-01",
+  "purpose": "Verify the two exact full collision sections and shared-edge entry delivered in the native ground replay",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/verify_violet_bedroom_runtime.py",
+    "hotel-bedroom-ground-s1-s2-01"
+  ]
+}

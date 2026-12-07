@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-splat-alpha-draw-source-01",
+  "purpose": "Fingerprint the exact original 05_01 SplatAlpha tiled upload and exclude the known small HeightMap draw as proof of color array composition",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_splat_alpha_draw_source.py"
+  ]
+}

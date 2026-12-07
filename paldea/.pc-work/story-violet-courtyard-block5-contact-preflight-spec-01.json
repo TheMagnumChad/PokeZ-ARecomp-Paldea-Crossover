@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-courtyard-block5-contact-preflight-01",
+  "purpose": "Find one exact level isolated footprint for the sealed block 5 and previously calibrated lobby sweep",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_courtyard_block5_contact_preflight.py"
+  ]
+}

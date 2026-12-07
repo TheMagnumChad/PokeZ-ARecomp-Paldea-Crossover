@@ -1,0 +1,9 @@
+{
+  "label": "w4c1",
+  "w4_area_ingredient": "p1_0501",
+  "qa_save_seed": "w4a1",
+  "trace_reads": true,
+  "stop_frame": 4450,
+  "capture_frames": [3600, 4190],
+  "input": "900:A:10"
+}

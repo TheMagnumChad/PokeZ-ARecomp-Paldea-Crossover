@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-courtyard-four-face-preflight-01",
+  "purpose": "Dry-check the exact four-face courtyard blocks 2 and 4 separately against the verified small one-section layout",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_courtyard_four_face_preflight.py"
+  ]
+}

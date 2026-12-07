@@ -1,0 +1,13 @@
+{
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DD_native.py",
+    "build"
+  ],
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "env": {"BX_SV_FIXTURE": "1", "PYTHONIOENCODING": "utf-8"},
+  "label": "paldea-unified-za-dd-flags-build-01",
+  "purpose": "After CH Los Platos 02 passes and its zero-badge Mart is visible, relink the QA-only two-badge setter and readback host against the unchanged Z-A library.",
+  "timeout_seconds": 2400
+}

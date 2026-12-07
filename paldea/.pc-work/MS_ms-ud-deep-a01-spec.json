@@ -1,0 +1,18 @@
+{
+  "label": "paldea-unified-za-ms-ud-deep-a01",
+  "purpose": "MS room view, Underdepths main cave (a_w23_d10) at the lab-lift arrival, large collider room: private save copy, player placed at the stored spawn in p1_ed10; default pitch, 8 x 45 deg yaw after dawn, then a short walk. Pass: floor, walls, props and lighting render with materials, no void or fall, no missing-model fallback, no loading screen. Door traversal and story state are NOT covered.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MS_room_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MS_ms-ud-deep-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4_SRT_VERSION": "2",
+    "W4_ANIM_COMPANIONS": "1",
+    "W4_ANIM_CLIPS": "1"
+  }
+}

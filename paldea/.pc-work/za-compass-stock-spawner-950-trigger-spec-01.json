@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-compass-stock-spawner-950-trigger-01",
+  "purpose": "Verify original _950 attached capsule fields and source-conditioned bounds to the signed Row 58 landing",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_spawner_950_trigger.py"
+  ]
+}

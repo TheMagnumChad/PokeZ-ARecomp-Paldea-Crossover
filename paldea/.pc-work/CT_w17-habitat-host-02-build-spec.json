@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w17-habitat-host-02-build",
+  "purpose": "Build private/w17-habitat-host-02 with the W17 -03 regional Habitat readers for CT.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 350,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CT_habitat_qa.py",
+    "build"
+  ]
+}

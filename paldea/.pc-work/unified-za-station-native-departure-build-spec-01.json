@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-station-first-native-01-build",
+  "purpose": "Privately compile the scoped Station warning skip against the existing Z-A host",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 80,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+              "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_native_departure.py", "build"]
+}

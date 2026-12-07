@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-native-driver-placement-01",
+  "purpose": "Inspect the original reflected placement spawner data for the exact stock Driver and Academy QA actor selectors",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_driver_placement.py"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-gare-empty-holder-01",
+  "purpose": "Mount the exact read-only stock named empty holder in independent visible Poco and measure native encounter phases",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-poco-gare-empty-holder-01.json"
+  ]
+}

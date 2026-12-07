@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-academy-miraidon-01",
+  "purpose": "Check the original Miraidon mount and movement in the courtyard from an independent private profile",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 215,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-academy-miraidon-01.json",
+    "--archive-trace"
+  ]
+}

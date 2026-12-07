@@ -1,0 +1,11 @@
+{
+  "timeout_seconds": 16,
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "purpose": "Resolve five verified Violet room-relative scene strings and inspect only exact scene member matches.",
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_room_child_closure.py"
+  ],
+  "label": "paldea-unified-violet-room-child-closure-01"
+}

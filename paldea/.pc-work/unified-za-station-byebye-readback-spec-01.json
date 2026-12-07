@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-byebye-readback-01",
+  "purpose": "Explain the sealed byebye value-load refusal from its single bounded stock Lua body and report a child signature only for an exact adjacent closure store",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 34,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_elevator_2f_marker.py",
+    "--byebye-readback"
+  ]
+}

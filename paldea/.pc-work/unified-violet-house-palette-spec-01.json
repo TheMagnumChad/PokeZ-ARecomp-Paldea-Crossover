@@ -1,0 +1,11 @@
+{
+  "timeout_seconds": 16,
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "purpose": "Verify one exact Violet house collider's candidate shared-palette index map, face cardinality, and packed bounds.",
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_house_palette_probe.py"
+  ],
+  "label": "paldea-unified-violet-house-palette-01"
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-grid-frame-helper-owner-01",
+  "purpose": "Resolve the exact original helper owner or named jump-slot import for the x0 frame-cell address",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_frame_helper_owner.py"
+  ]
+}

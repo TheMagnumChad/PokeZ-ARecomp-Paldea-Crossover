@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-opening-room-01",
+  "purpose": "Pass the remaining Violet introduction and observe its transition to the first room under hidden internal input",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 365,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--progression",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-opening-room-01.json",
+    "--archive-trace"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-stock-map-view-texture-binding-01",
+  "purpose": "Check whether the two exact full-map archives share one compatible picture texture with different stored bytes",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_stock_map_view_texture_binding.py",
+    "--probe"
+  ]
+}

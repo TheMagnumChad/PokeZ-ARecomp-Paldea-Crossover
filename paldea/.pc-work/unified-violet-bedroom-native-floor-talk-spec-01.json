@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-bedroom-native-floor-talk-01",
+  "purpose": "Enter on the proven original Violet ground support and check the single native actor beside the entry cabinet",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 230,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-violet-bedroom-native-floor-talk-01.json"
+  ]
+}

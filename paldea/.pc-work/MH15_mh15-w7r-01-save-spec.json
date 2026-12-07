@@ -1,0 +1,15 @@
+{
+  "label": "paldea-mh15-w7r-01-save",
+  "purpose": "TR-W7-3 save: AJ's Station route (stop 15020, 11 captures) with the 1,958-row final table; the Station trigger sets CROSSOVER_PG_BADGES_4 (row 1949, above 1,892) through the native setter, then the scripted manual Save. Pass: [qa-w7-sv] written <8750..13719> 1958 0 1 0 0, authenticated same-party Save.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 450,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH15_w7_persist.py",
+    "save"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

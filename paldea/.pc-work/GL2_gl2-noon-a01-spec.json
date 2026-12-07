@@ -1,0 +1,19 @@
+{
+  "label": "paldea-unified-za-gl2-noon-a01",
+  "purpose": "GL2 noon: GL carrier on p1_wrlv (W4T st02, BC5) with the private save clock set to 10:00. Arrive by the Poco carrier, page tutorials, walk a short loop with ZL lock-ons, save. Pass: wild Pokemon visible; fixture points show Espeon, no Umbreon; the water rows are all-day in Violet and may appear in both; GL2_summary.json clock stays in the phase band. Hidden, muted, private save.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/GL2_poco.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/GL2_gl2-noon-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500"
+  }
+}

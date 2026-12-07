@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-shoulder-clearance-01",
+  "purpose": "Identify exact native stock skin clearance targets on the weighted original Violet shoulder and collar only",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 55,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_shoulder_clearance.py",
+    "--probe"
+  ]
+}

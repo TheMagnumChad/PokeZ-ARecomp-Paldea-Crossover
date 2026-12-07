@@ -1,0 +1,20 @@
+{
+  "label": "paldea-unified-za-fy-k1",
+  "purpose": "Kitakami streamed p1_dk1b: Mossui Town in view from just outside it; default pitch, 8 x 45 deg yaw after dawn, then a walk. Pass: the place renders (buildings/trees with materials, animated parts), no loading screen, no pop-in seam",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FY_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/fy-k1.json"
+  ],
+  "env": {
+    "FS_STAGE_ROOT": "D:/Games/Paldea/pc-agent-20261114/private/fs",
+    "W4T_IDX": "keep",
+    "W4T_CLIFF_LOD": "pin",
+    "W4T_CLIFF_FADE": "min",
+    "W4T_CLOD_SHADOW": "off",
+    "FT_BC": "on"
+  }
+}

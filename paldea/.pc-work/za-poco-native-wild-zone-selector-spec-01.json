@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-native-wild-zone-selector-01",
+  "purpose": "Read the two exact original typed wild-zone selector pairs and test whether they bind the active original zone or its registered object",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 48,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_native_wild_zone_selector.py"
+  ]
+}

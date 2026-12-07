@@ -1,0 +1,25 @@
+{
+  "label": "w9-absol-probe-04",
+  "stop_frame": 4140,
+  "capture_frames": [
+    1300,
+    2100,
+    2220,
+    2330,
+    2420,
+    2580,
+    2770,
+    2880,
+    3000,
+    3120,
+    3240,
+    3500,
+    3710,
+    3920,
+    4080
+  ],
+  "input": "900:A:10,1320:RSTICK_LEFT:40,1440:RSTICK_LEFT:40,1560:RSTICK_LEFT:40,1680:RSTICK_LEFT:40,1820:STICK_UP:160,2020:RSTICK_LEFT:40,2120:STICK_UP:200,2360:ZL:420,2370:STICK_UP:400,2790:A:10,2800:RSTICK_LEFT:40,2920:RSTICK_LEFT:40,3040:RSTICK_LEFT:40,3160:RSTICK_LEFT:40,3300:ZL:420,3310:STICK_UP:400,3740:A:10,3780:X:10,3980:B:10",
+  "trace_reads": true,
+  "supplied_save_seed": "absol-pre-01",
+  "render_at_1x": true
+}

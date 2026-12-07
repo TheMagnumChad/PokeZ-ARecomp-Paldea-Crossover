@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-academy-lobby-entry-02",
+  "purpose": "Cross the remaining paved approach and use the original Uva Academy main door",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 280,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-academy-lobby-entry-02.json",
+    "--archive-trace"
+  ]
+}

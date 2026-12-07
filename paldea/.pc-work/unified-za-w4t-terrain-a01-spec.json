@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-w4t-terrain-a01",
+  "purpose": "W4T: SV terrain look in p1_wrlv (SV normals, steep-face world projection, SV cliff/rock models with the depth-fade fix). Three hidden, muted legs on private save copies (labels w4t-poco-cliff-a01, w4t-south-hills-a01, w4t-desert-face-a01): Cabo Poco cliff, South Province hills, Asado-side desert face. Each: stand through the dawn reload, pan 360, walk toward the face and back, pan at the face. 18 captures in total. Pass = no stretched-grass walls; cliffs are SV rock models or SV layers at true scale; no dither stripes where cliffs meet the ground. Hard-linked sealed assets.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4T_terrain.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4T_native_plan.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

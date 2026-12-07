@@ -1,0 +1,28 @@
+{
+  "trace_reads": true,
+  "w17_pokedex_ingredient": "lumiose",
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "go_dex": {
+    "view": "dex",
+    "unlock": true
+  },
+  "label": "go-list-01",
+  "stop_frame": 11300,
+  "capture_frames": [
+    3700,
+    4150,
+    4700,
+    5400,
+    6450,
+    6900,
+    7400,
+    7900,
+    8650,
+    9100,
+    9600,
+    10150,
+    10900
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,3000:X:10,3200:DOWN:8,3320:DOWN:8,3450:A:10,3800:A:10,4300:STICK_DOWN:900,5600:B:10,5900:X:10,6150:X:10,6550:A:10,7000:STICK_DOWN:700,8100:B:10,8350:X:10,8800:A:10,9250:STICK_DOWN:700,10300:B:10,10600:X:10"
+}

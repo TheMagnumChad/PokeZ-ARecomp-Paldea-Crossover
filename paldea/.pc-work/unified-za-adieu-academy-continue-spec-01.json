@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-adieu-academy-continue-01",
+  "purpose": "Reload the exact Academy autosave written after the first Adieu in the private handoff",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 130,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+              "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_adieu_travel.py", "--continue-arrival"]
+}

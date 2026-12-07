@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-poco-map-hold-01",
+  "purpose": "Record a bounded native field profile after Continue from the signed Poco checkpoint",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_map_open_qa.py",
+    "--run",
+    "hold"
+  ]
+}

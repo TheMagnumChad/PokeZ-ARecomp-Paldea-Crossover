@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w10c-uva-01",
+  "purpose": "Check the Uva Spring Uniform (stock Z-A Suspender Pants Set + stock Z-A tie, Uva palette and crest from the player's Violet copy) in the Outfit preview at Y zoom from front, side and back, attempt a stock Suspender Pants comparison, then check collar, tie, cuffs and crest in field motion",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 350,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\W10C_uva_spring.py",
+    "--replay"
+  ]
+}

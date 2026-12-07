@@ -1,0 +1,15 @@
+{
+ "label": "xw-time-gym",
+ "purpose": "XW timing (Cortondo/Set 4 guesses): EY_gym_stage.py (W21 w25-gym-tests argv, stock) into XW root D:/Games/Paldea/temp/xw/time-gym (deleted). Exits 'blocked' at once while chatgpt/CH/stock-w21-violet or w12-sv-pokemon-03-b is missing: queue after those W21 steps exist. Estimate < 30 min. No game launch. Report D:/Games/Paldea/temp/xw/timing/gym.json. Not queued.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XW_timing3.py",
+  "gym"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

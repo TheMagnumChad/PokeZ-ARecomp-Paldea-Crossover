@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-gare-wild-zone-01",
+  "purpose": "Replay the exact native Poco Continue with one original-shape zone volume and paired zone tables under unchanged conditions",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-poco-gare-wild-zone-01.json"
+  ]
+}

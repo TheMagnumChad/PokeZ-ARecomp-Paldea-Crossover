@@ -1,0 +1,8 @@
+{
+  "label": "paldea-story-avatar-za-thighhigh-marker-stage-01",
+  "purpose": "Check exclusive skin X lanes and stage one private LOD0 marker only if all geometry and alias gates pass",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 34,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_za_thighhigh_marker.py", "stage"]
+}

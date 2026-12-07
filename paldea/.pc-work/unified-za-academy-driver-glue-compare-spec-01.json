@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-academy-driver-glue-compare-01",
+  "purpose": "Compare the exact Gare and Academy Driver placement plugin shapes and digests without editing either",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_driver_glue_compare.py"
+  ]
+}

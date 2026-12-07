@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-lh-fly-mega-nm-21",
+  "purpose": "PV: nm-08 route/capture (X/A attacks with ZL re-press cadence, right-stick-click Mega pulses f12420-f13215, turn-back + L resets, frames f12410-f13430) on w18-pv-stage-01: Mega Flygon poke_model_param voiceFormNo 330-1 = 1 (stock Mega convention; was -1) plus a pm0330_51_00_00620_megaappeal01 animation trio (copy of Flygon's own appeal01; every stock Mega has one). Cause of nm-04 (HP 285->325, zero reads of pm0330_51_00, HUD portrait stayed base) is NOT proven: these are the only data differences found against stock Mega rows. PASS requires ALL: (1) mount state lists pv with the two changes; (2) romfs-reads.log contains pm0330_51_00 reads (model/trmdl, trmmt, trskl, animations or icon) after the Mega pulse, i.e. grep pm0330_51_00 romfs-reads.log is non-zero; (3) fnprof 70003aa940 >= 1 and HUD HP 325 at Lv100; (4) a frame shows the Mega Flygon model or HUD portrait. If (2) is still zero the swap is not requested by the data tables: next step is exefs-side tracing of the form-change path, not more table edits. Fail honestly if the Mega fires without the reads.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/PV_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/PV_flygon_mega_21.json"
+  ],
+  "qa_save_seed": "stock-wild-target-01",
+  "hidden": true,
+  "muted": true
+}

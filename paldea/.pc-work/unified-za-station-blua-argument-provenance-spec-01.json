@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-blua-argument-provenance-01",
+  "purpose": "Classify local sources of the remaining arguments in the one sealed station Lua call",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_station_blua_area_argument.py",
+    "--argument-provenance"
+  ]
+}

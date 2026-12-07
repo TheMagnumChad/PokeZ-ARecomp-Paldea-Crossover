@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-summary-range-join-01",
+  "purpose": "Join four exact retained species-summary reads to directory metadata while withholding archive names",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_summary_range_join.py"
+  ]
+}

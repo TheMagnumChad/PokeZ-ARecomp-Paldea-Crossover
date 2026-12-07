@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-academy-environment-01",
+  "purpose": "Read one exact original Violet Academy environment SubScene and report only its bounded typed components and direct references",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_academy_environment.py"
+  ]
+}

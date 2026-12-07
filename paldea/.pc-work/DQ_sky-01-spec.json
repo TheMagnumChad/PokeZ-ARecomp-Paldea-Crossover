@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-za-dq-sky-01",
+  "purpose": "Capture the animated BC5 sky in Poco at noon, 18:30 and midnight on mh-08 using three private timed copies of the retained Poco save. Check the native clock after each camera sequence.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DQ_capture.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DQ_sky_noon-01.json",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DQ_sky_dusk-01.json",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DQ_sky_night-01.json"
+  ]
+}

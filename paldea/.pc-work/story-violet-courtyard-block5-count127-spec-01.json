@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-courtyard-block5-count127-01",
+  "purpose": "Verify the exact last courtyard triangle and native gate prerequisites for a same-surface 128-to-127 trial",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_courtyard_block5_count127_preflight.py"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-compass-trainer-environment-reverse-01",
+  "purpose": "Check exact reflected TrainerData environment ID references against stock and Compass TrainerEnvironment",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 16,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_trainer_environment_reverse.py"]
+}

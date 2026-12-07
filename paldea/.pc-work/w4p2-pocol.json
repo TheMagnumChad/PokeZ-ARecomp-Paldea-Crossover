@@ -1,0 +1,33 @@
+{
+  "label": "w4p2-pocol",
+  "stop_frame": 14800,
+  "capture_frames": [
+    9700,
+    9900,
+    10200,
+    10400,
+    10800,
+    11400,
+    11700,
+    12000,
+    12300,
+    12600,
+    12900,
+    13400,
+    14000,
+    14600
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9000:RSTICK_RIGHT:90,9400:RSTICK_RIGHT:90,9800:STICK_DOWN:12,10000:STICK_DOWN:54,10300:STICK_DOWN:54,10700:STICK_UP:6,11200:STICK_UP:36,11800:RSTICK_LEFT:12,12100:RSTICK_LEFT:12,12400:RSTICK_LEFT:12,12700:RSTICK_LEFT:12,13200:RSTICK_DOWN:24",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "w4_area_ingredient": {
+    "area": "p1_vga1",
+    "w4t2_fixture": "p1_vga1-w4t2cxl",
+    "travel_position": [
+      2545.0,
+      80.908,
+      -925.0
+    ],
+    "bw_light": true
+  }
+}

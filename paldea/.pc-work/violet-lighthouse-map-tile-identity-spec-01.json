@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-reference-lighthouse-map-tile-identity-01",
+  "purpose": "Join three exact stock tile fingerprints to the signed Lighthouse map draw",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 235,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_map_tile_identity.py",
+    "--run"
+  ]
+}

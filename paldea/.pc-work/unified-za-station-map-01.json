@@ -1,0 +1,8 @@
+{
+  "label": "station-map-01",
+  "stop_frame": 2580,
+  "capture_frames": [1840, 2070, 2280, 2530],
+  "input": "900:A:10,1920:PLUS:10",
+  "trace_reads": true,
+  "qa_save_seed": "station-manual-save-01"
+}

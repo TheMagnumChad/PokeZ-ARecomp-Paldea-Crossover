@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-stock-driver-talk-01",
+  "purpose": "Approach the verified stock Driver in the independent Academy and capture the native UI before and after one Talk press",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-academy-stock-driver-talk-01.json"
+  ]
+}

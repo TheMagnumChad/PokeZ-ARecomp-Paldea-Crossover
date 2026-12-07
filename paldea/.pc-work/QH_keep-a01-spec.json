@@ -1,0 +1,12 @@
+{
+  "label": "qh-keep-a01",
+  "purpose": "MH-26 W22 rev 3 and W20H stage 3 only, private Wild Zone 1 seed copy. Great Tusk holds Booster Energy and activates it in neutral weather with no terrain, then follows the JQ switch route and fights to a battle result before f10100. Require active held, Attack source=booster and battle-result item=2850, then authenticate a newly written private main and decode slot 2 as species 978 holding 2850. Review f5990/f6400 for battle, f9500/f9680/f10050 for result or return to field, and f10240/f10410/f10700 for menu, save and confirmation. No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QH_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QH_keep-a01.json"
+  ]
+}

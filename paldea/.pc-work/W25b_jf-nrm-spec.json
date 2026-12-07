@@ -1,0 +1,24 @@
+{
+  "label": "paldea-unified-za-jf-nrm",
+  "purpose": "IU Medali: a wrong order first (grilled fish; all four menus asked, SV fail lines shop_05, system_01, shop_06, system_02, nothing kept), then the right one from the first menu again (0,1,2,1) -> SV reveal shop_07, cook_01, system_03, shop_08..10 -> PASSED; save then Larry: talk, battle (3,200 frames), capture on the field after it (f16032), save. JF: stop 16898 for this spec only. IU: SV rule decoded from Violet main.blua / main_dynamic.blua (IM_gyms.md, IU). -tf21: talk battles make the stock pre-battle call (IE_tf21.md). Hold until w6c-yng1-a10 (Fix 7) shows a trainer battle with party and field return, and the W4Town/DU stages are sealed. Every tap is followed by a capture; if the wrong NPC answers, rerun W25b_run.py --specs --offset K with fresh labels.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25b_run.py",
+    "--stock",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--tf21",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25b_jf-nrm.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1",
+    "W6_TALK": "tf21"
+  }
+}

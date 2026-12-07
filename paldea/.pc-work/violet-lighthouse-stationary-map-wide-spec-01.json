@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-reference-lighthouse-stationary-map-wide-01",
+  "purpose": "Keep the two signed Lighthouse map captures and take one verified map zoom step for a shared geography comparison",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 185,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_lighthouse_stationary_map_wide.py"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-hotel-2f-destination-operands-01",
+  "purpose": "Classify only fixed operand windows in the already-verified native lobby call chain",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_hotel_2f_destination_operands.py"
+  ]
+}

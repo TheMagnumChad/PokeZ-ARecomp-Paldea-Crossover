@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-wild-table-owner-incoming-02",
+  "purpose": "Count all exact branches to the three sealed destinations and review only bounded recorded caller owners",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_table_owner_incoming.py"
+  ]
+}

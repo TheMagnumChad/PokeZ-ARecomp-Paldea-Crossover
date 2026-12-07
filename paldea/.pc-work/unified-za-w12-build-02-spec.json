@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w12-b02",
+  "purpose": "W12 static slot job (no game, no compiler, HEAVY D: writes ~5.2 GB in ~10-25 min, Blender's Python for one step): build the sealed mod w12-sv-pokemon-02 next to the sealed w12-sv-pokemon (only read; its manifest 90fd765b... is pinned and every source file is hash-checked while copying). Adds the 7 forms past #1010 (832-1..3, 796-1..2, 793-1, 788-1), the Koraidon/Miraidon ride builds 998-1..4 / 999-1..4 (pm1102_12_00 / pm1103_12_00 with their SV ride clips, for W8) and AR's 982 real icons, then seals. Pass: build-02.log ends with 'sealed w12-sv-pokemon-02 ...' and 'end'; private/w12/build-02-receipt.json written. Run in a gap with no W12 build; tests mounting w12-sv-pokemon may keep running (read-only source). On failure: delete D:/Games/Paldea/pc-agent-20261114/private/w12/mods/w12-sv-pokemon-02 and rerun.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W12_build_02.py"
+  ],
+  "log": "D:/Games/Paldea/pc-agent-20261114/private/w12/build-02.log",
+  "receipt": "D:/Games/Paldea/pc-agent-20261114/private/w12/build-02-receipt.json"
+}

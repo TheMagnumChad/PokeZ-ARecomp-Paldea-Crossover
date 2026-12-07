@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-opening-bedroom-camera-parameters-01",
+  "purpose": "Follow the original bedroom camera's exact reflected preset reference and exact same-stem binary candidate",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_opening_bedroom_camera_parameters.py"
+  ]
+}

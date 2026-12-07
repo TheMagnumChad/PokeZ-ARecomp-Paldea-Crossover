@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-hotel-2f-points-012-stage-01",
+  "purpose": "Stage only the first three of the five verified interaction display-point markers for a causal subgroup replay",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_2f_display_point.py", "stage", "--doors", "012"]
+}

@@ -1,0 +1,18 @@
+{
+  "label": "paldea-unified-za-sz-lc1",
+  "purpose": "Start with only Terarium arrival, pass Lacey\u2019s quiz, then enter and win her battle. Authenticate the saved trial and victory flags and confirm one TM reward.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SZ_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SZ_sz-lc1.json"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "W6T_PROFILE": "stock",
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-academy-lobby-light-03",
+  "purpose": "Verify the Academy-only inherited point-light correction with the exact original comparison save and inputs",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 275,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_lobby_light.py"
+  ]
+}

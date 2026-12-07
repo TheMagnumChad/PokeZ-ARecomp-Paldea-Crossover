@@ -1,0 +1,15 @@
+{
+  "label": "w5sv-t1-obs-06",
+  "stop_frame": 2900,
+  "capture_frames": [
+    1270,
+    1800,
+    2290,
+    2600,
+    2890
+  ],
+  "input": "900:A:10,2200:STICK_UP:90",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true
+}

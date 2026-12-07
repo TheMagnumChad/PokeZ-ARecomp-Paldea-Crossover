@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-compass-blueberry-board-inventory-01",
+  "purpose": "Inventory named MissionInfo and ClubRoomBoardInfo tables and exact Violet stock data/schema owners",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_blueberry_board_inventory.py",
+    "--probe"
+  ]
+}

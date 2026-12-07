@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-native-seamless-camera-contract-01",
+  "purpose": "Read the one reflected native seamless-camera pair actually referenced by the pinned camera template",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_seamless_camera_contract.py"
+  ]
+}

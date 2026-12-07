@@ -1,0 +1,17 @@
+{
+ "label": "vt4-regen-07-learnsets",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "purpose": "VT4 Compass regeneration step 7/11 (W20): env W21_COMPASS_PROFILE=compass; W20 must be the ONLY personal provider on mount (W20_moves03.md:98): W21 install then stages it instead of w12-forms-03b. Static data job (no game launch); never beside the queue. Writes only new labels ['D:/Games/Paldea/pc-agent-20261114/private/w20/moves-03-compass-01']; refuses if they exist. ~20 min, ~0.6 GB. Run `VT4_regen.py dry learnsets` first.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT4_regen.py",
+  "run",
+  "learnsets"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "W21_COMPASS_PROFILE": "compass"
+ }
+}

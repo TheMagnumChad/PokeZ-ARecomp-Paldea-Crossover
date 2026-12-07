@@ -1,0 +1,36 @@
+{
+ "trace_reads": true,
+ "shared_build": true,
+ "fail_fast_boot_s": 300,
+ "candidate_layers": [
+  "un-titans-06",
+  "un-titans-06-w12",
+  "w9-bosses-cr02",
+  "xd-event-compose-01",
+  "ja-ride"
+ ],
+ "label": "xd-dash-c06",
+ "qa_save_seed": "site-xd-klawf-dash",
+ "stop_frame": 4600,
+ "input": "900:A:10,3000:R:10,3500:STICK_UP:150,3900:STICK_UP:200,3900:ZR:200,4300:R:10",
+ "capture_frames": [
+  2400,
+  2700,
+  3200,
+  3550,
+  3640,
+  3950,
+  4050,
+  4400
+ ],
+ "xd": {
+  "step": "c",
+  "gate": "open",
+  "flags": []
+ },
+ "xd_klawf": {
+  "arrival": false,
+  "event": true,
+  "memory": "pc6gc"
+ }
+}

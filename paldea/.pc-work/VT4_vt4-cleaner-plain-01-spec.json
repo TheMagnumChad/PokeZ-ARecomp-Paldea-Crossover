@@ -1,0 +1,21 @@
+{
+ "label": "paldea-unified-za-vt4-cleaner-plain-01",
+ "purpose": "VT4 Compass check (plain): Area One Janitor paldea_w6t_983611a89651cf5c talk + battle on za-mh-75 + pc6gc, VX shared build + candidate_layers ['vx-proven-merge-02'] + VT4 overlay (Poco arrival 2 m from the Janitor, pc6gc). Inputs = proven Fix 21 run w6c-yng1-a23h. SEE: the opponent sends out Gokurin Lv5 (one). Hidden, muted, private save copy.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT4_cleaner.py",
+  "run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT4_vt4-cleaner-plain-01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "VP_TEST_HOST": "za-mh-75",
+  "LARECOMP_APP_MEMORY_MB": "6336"
+ }
+}

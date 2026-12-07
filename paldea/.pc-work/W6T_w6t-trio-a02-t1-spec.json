@@ -1,0 +1,19 @@
+{
+  "label": "paldea-unified-za-w6t-trio-a02-t1",
+  "purpose": "W6C npc-proof-03 confirmed spawner registration. Run on paldea-w6t-trainers-03-t1. W6T: converted SV overworld trainers in p1_wrld on top of W6C (W6T stage, 250 trainers). Start beside area01_trainer_sch_infant_m; trio within 80 units: area01_trainer_sch_infant_m (student, tr0047_schoolkids_m, Lv5), area01_trainer_cleaning (cleaning, tr0035_operator_m, Lv5), area01_trainer_mountain (mountaingirl, tr0056_backpacker_f, Lv7). Talk -> EventBattle btl_pld_w6t_area01_trainer_sch_infant_m in bae_pld_w6t_0006 -> win -> talk again (no rematch) -> camera pan + walk toward the other two. Fresh hidden QA run; sealed W4 assets hard-linked.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6T_trainers.py",
+    "--stock",
+    "--doubles",
+    "skip",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6T_w6t-trio-a02-t1.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

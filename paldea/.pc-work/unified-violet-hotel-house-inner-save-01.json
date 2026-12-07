@@ -1,0 +1,17 @@
+{
+  "label": "hotel-house-inner-save-01",
+  "stop_frame": 3520,
+  "capture_frames": [
+    1740,
+    1940,
+    2260,
+    2530,
+    2830,
+    3160,
+    3460
+  ],
+  "input": "900:A:10,2080:STICK_UP:76,2380:X:10,2690:R:10,3000:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-hotel-save-01",
+  "violet_station_asset_ingredient": "violet-hotel-house-main-01"
+}

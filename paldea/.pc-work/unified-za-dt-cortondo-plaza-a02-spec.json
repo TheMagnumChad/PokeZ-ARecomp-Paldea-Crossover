@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-dt-cortondo-plaza-a02",
+  "purpose": "Test whether the original route passes the shared access violation with W4C model colliders omitted from private scene copies. Record exit, completed captures and movement. Collision and full-stage acceptance require a subsequent intact run.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DT_town_npcs.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-dt-cortondo-plaza-a02.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

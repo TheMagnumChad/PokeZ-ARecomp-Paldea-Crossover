@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-fieldplayer-receiver-01",
+  "purpose": "Check the exact current Violet FieldPlayer update and one unique same-object delegate for the position receiver",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 65,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_fieldplayer_receiver.py"
+  ]
+}

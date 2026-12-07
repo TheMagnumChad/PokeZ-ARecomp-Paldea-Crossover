@@ -1,0 +1,19 @@
+{
+  "label": "paldea-unified-za-oh-ne01",
+  "purpose": "View REV 04 SV Nemona at her early Poco Path rival encounter in p1_wrld, using the W6C Nemona approach in the rebuilt W6T world. First camera turn targets the actor. Compare f9610, f9680 and f9750 for idle, then use the seven 45-degree views if framing varies. No interaction or save input.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24_sv_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OH_oh-ne01.json",
+    "--stock",
+    "--doubles",
+    "skip",
+    "--tf6"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

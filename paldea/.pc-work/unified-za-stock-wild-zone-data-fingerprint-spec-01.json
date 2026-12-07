@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-stock-wild-zone-data-fingerprint-01",
+  "purpose": "Check only the exact native zone token and seven proven icon codes for a referenced initialized-data record",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_wild_zone_data_fingerprint.py"
+  ]
+}

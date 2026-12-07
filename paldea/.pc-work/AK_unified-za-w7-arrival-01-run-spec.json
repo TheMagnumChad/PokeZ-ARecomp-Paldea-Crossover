@@ -1,0 +1,12 @@
+{
+    "label":  "paldea-unified-za-w7-arrival-01-run",
+    "purpose":  "W7 first-arrival flags, run on the hidden Academy Driver route",
+    "cwd":  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+    "timeout_seconds":  750,
+    "command":  [
+                    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+                    "-B",
+                    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AK_W7_arrival.py",
+                    "run"
+                ]
+}

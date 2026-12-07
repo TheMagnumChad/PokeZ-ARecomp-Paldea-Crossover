@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-grid-successor-inline-preflight-01",
+  "purpose": "Seal the exact original w10, x11, x9 and Z inputs at the native B.NE while preserving the source and selected link",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_successor_inline_preflight.py"
+  ]
+}

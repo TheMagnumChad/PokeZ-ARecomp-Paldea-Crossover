@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-za-acad-driver-menu-stack-01",
+  "purpose": "Measure the relative guest stack registers at one reviewed Driver menu opening",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_menu_presenter_stack_live.py",
+    "--run",
+    "driver"
+  ]
+}

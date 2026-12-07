@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-kp-tera-a02",
+  "purpose": "After MH_mh-30-build-spec.json and the mh-30 smokes (play/continue 31), exercise the 50-Fire-Shard transaction through kp-tera QA on the private Lumiose seed. Attempt native Save with X/R/A and review captures and companion publication. The Medali chef interaction and fresh Continue are separate acceptance gates.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/KP_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/KP_kp-tera-a02.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

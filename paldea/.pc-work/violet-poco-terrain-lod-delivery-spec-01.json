@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-poco-terrain-lod-delivery-01",
+  "purpose": "Project original same-tile terrain LOD labels through the sealed native Violet Fly and trail archive traces with the far-cliff control",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_terrain_lod_delivery.py"]
+}

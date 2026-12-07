@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-violet-uniform-model-probe-01",
+  "purpose": "Resolve the exact two already traced Violet uniform root descriptors and one-hop typed mesh owners",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_model_probe.py"
+  ]
+}

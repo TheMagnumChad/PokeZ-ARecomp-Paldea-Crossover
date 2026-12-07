@@ -1,0 +1,14 @@
+{
+  "label": "paldea-delibird-sack-walk-control-158",
+  "purpose": "Reproduce sack penetration while walking and turning before the dawn cutscene",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 120,
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\replay_delibird_gameplay.py",
+    "baseline-06",
+    "900:A:10,1750:UP:10,1850:STICK_DOWN:100,1990:STICK_LEFT:80,2100:STICK_UP:110,2240:STICK_RIGHT:100",
+    "1820,1870,1910,1950,2000,2040,2080,2120,2160,2200,2260,2300,2340,2390",
+    "--form-fixture"
+  ]
+}

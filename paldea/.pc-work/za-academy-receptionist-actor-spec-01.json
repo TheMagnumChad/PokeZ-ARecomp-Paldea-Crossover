@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-academy-receptionist-actor-01",
+  "purpose": "Prepare the exact original Violet receptionist recipe and placement on the authenticated native female actor carrier in memory",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 46,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_receptionist_actor.py"
+  ]
+}

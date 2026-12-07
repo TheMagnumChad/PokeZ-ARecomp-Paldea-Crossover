@@ -1,0 +1,9 @@
+{
+  "label": "supplied-wardrobe-skin-marker-01",
+  "stop_frame": 3590,
+  "capture_frames": [1770, 1960, 2140, 2300, 2580, 2840, 3200, 3500],
+  "input": "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2450:X:10,2740:MINUS:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "violet_uniform_bottoms_pilot_ingredient": "za-thighhigh-skin-marker-01"
+}

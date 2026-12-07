@@ -1,0 +1,39 @@
+{
+  "label": "lh-fly-mega-route-03",
+  "stop_frame": 7550,
+  "capture_frames": [
+    3400,
+    3550,
+    3850,
+    4700,
+    5740,
+    5890,
+    5935,
+    6030,
+    6250,
+    6415,
+    6470,
+    6695,
+    6760,
+    6930,
+    6980,
+    7210,
+    7260,
+    7420
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:650,3478:ZR:24,5600:STICK_UP:120,5800:RSTICK_LEFT:60,5905:ZR:12,5950:ZL:1500,6430:RSTICK:6,6710:RSTICK:6,6945:RSTICK:6,7225:RSTICK:6",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "lh_variant": "flygon",
+  "render_at_1x": true,
+  "function_profile": {
+    "frames": [
+      6010,
+      7410
+    ],
+    "entries": [
+      "70003aa940"
+    ]
+  },
+  "w18_custom_ingredient": "six-custom-on-fletchling"
+}

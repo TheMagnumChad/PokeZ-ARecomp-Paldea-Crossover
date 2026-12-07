@@ -1,0 +1,26 @@
+{
+  "label": "paldea-unified-za-pm-n01",
+  "purpose": "PM: PG badge-battle Nemona at the kusa gym (npc_pld_w6t_pg_nemona_kusa, rival 4) with her W24 REV 04 SV model and tf22 name key: ET-combined tf22 stack + W25_run route (four facing taps one unit +x of her, battle 3400, re-talk, save), stage pg2-tf22-qaopen-ozsv. SEED = the pm-b02 save (two badges, CROSSOVER_PG_BADGES_2 set, NEMONA_04_DONE clear); run lf2-06 then pm-b02 first. She appears only while that flag state holds, so seeing her at all is the first check (placement NPC after a Continue load); win or loss sets CROSSOVER_PG_NEMONA_04_DONE. Check the SV model and the intro name \"Nemona\".",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OZ_run.py",
+    "--stock",
+    "--tf22",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--mode",
+    "pg",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/PM_pm-n01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1",
+    "W6_TALK": "tf22"
+  }
+}

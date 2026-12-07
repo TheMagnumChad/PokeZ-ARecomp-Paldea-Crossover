@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-shorts-refit-preflight-01",
+  "purpose": "Measure an in-memory weighted shorts refit at the same sealed bilateral hem slice heights without writing any payload",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 44,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_calf_sections.py",
+    "--hem-refit-preflight"
+  ]
+}

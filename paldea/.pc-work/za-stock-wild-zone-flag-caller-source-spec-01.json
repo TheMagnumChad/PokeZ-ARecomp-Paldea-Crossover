@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-stock-wild-zone-flag-caller-source-01",
+  "purpose": "Type the single original return site observed for the exact stock Wild Zone flag",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 22,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_stock_zone_flag_caller_source.py",
+    "--probe"
+  ]
+}

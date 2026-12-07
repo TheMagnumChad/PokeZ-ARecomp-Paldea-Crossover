@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-clerk-helper-terms-10-cold",
+  "purpose": "Observe helper terms and ctx lookups on the signed Academy Continue positive with the entry ctx list appender probe",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 120,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_clerk_helper_terms.py",
+    "cold"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "label": "paldea-unified-za-fs-az-stage",
+  "purpose": "W4Z static staging (no game, no compiler; HEAVY D: writes, resumable): Area Zero (SV room a_w23_field) as the streamed area p1_az0b. Census of the player's SV copy, then one watched child per part (4 GB cap): ground (67 xl ground meshes + base05 + waterfall), walls (l band), stations/Zero Lab/machine/doors (ObjectTemplates unwrapped), and the m / s band cells; Z-A converted colliders with each instance collider's own SRT, W4D depth-fade/wmat fixes, BGJewel -> Standard substitute; then blocks (m 660 / s 220 load radius), SV LOD-rule scene, root, registry row, manifest and the run specs. If the slot ends first or a part fails, rerun this same spec: finished parts are skipped.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4Z_area_zero.py",
+    "--stage",
+    "--col",
+    "za"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FS_STAGE_ROOT": "D:/Games/Paldea/pc-agent-20261114/private/fs",
+    "W4T_IDX": "keep"
+  }
+}

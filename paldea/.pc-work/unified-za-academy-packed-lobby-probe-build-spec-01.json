@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-academy-packed-lobby-probe-build-01",
+  "purpose": "Build one private host to trace the original receptionist recipe and observe windows through the native dawn",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 265,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_packed_lobby_probe_host.py",
+    "--build"
+  ]
+}

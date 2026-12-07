@@ -1,0 +1,22 @@
+{
+  "label": "w12-spawn-lead-01",
+  "stop_frame": 7250,
+  "capture_frames": [
+    2880,
+    3250,
+    3470,
+    3540,
+    3650,
+    3780,
+    4110,
+    5500,
+    6340,
+    6660,
+    7110
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:650,3478:ZR:24,6200:X:10,6520:R:10,6850:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "w12_spawn_ingredient": "stock-fletchling-ports"
+}

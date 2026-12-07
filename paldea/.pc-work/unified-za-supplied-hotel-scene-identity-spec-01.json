@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-scene-identity-01",
+  "purpose": "Repeat the matched Hotel Z entry route with the exact native room scene mounted and check the logical request and byte digest",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 335,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\run_unified_za_qa.py",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\unified-za-supplied-hotel-scene-identity-01.json"
+  ]
+}

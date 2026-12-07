@@ -1,0 +1,10 @@
+{
+  "label": "paldea-violet-bedroom-camera-c5-build-01-retry",
+  "purpose": "Relink the exact original bedroom observer with one read-only native camera-block check",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_bedroom_camera_c5.py", "--build"
+  ]
+}

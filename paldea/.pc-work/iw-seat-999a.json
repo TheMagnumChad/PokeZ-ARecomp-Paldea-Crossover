@@ -1,0 +1,27 @@
+{
+  "label": "iw-seat-999a",
+  "stop_frame": 3300,
+  "capture_frames": [
+    2050,
+    2150,
+    2290,
+    2390,
+    2490,
+    2590,
+    3000,
+    3150
+  ],
+  "input": "900:A:10,1500:R:10,2200:RSTICK_LEFT:20,2300:RSTICK_LEFT:20,2400:RSTICK_LEFT:20,2500:RSTICK_LEFT:20,2700:STICK_UP:150",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "iw_rider_seat": 999,
+  "w8_ride_host": {
+    "module": "w8-ride",
+    "env": {
+      "LARECOMP_QA_RIDE": "1"
+    },
+    "log_prefix": "[qa-ride]",
+    "expect": "[qa-ride] installed 1; mount line after R at 1500; rider seated (origin ~1.04 m, hips ~1.18 m) in every frame: 2050/2150 back view, 2290-2590 camera orbit (side), 3000/3150 seated while moving; save's own look kept (no T-pose)"
+  }
+}

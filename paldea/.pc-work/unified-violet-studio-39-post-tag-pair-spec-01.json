@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-studio-39-post-tag-pair-01",
+  "purpose": "Check the one remaining Studio AC pair candidate inside the same recorded shape-key band",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_studio_39_preflight.py",
+    "--post-74-pair"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "label": "wj-dex-04",
+ "purpose": "WJ title page + crowns, BASELINE on za-mh-69 (no fix module): shows the defects. Shared build + w17-dex-order-01 overlay, seed wj-dex-seen-01 (post-game: Lumiose and Hyperspace complete; Paldea, Kitakami, Blueberry, National not). Menu guard, Pokedex title, X through all six title pages (subheading art + N_comp crowns), then A into National, X to Paldea and Lumiose grids (header crowns). 10 captures, exit 60 frames after the last; prep <60 s (WJ_run check first), boot ~290 s, game ~170 s.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 800,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_run.py",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_wj-dex-04.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "LARECOMP_QA_WALL_S": "600",
+  "VP_TEST_HOST": "za-mh-69"
+ }
+}

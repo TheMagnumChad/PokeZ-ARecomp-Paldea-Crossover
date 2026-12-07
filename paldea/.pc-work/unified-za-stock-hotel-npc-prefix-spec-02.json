@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-hotel-npc-prefix-02",
+  "purpose": "Verify whether Naveen's stock talk still runs with the original ordered prefix reduced from 54 to 27",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-stock-hotel-npc-prefix-02.json"
+  ]
+}

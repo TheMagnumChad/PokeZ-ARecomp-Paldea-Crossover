@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-map-submit-source-01",
+  "purpose": "Project receiver inputs and native effects for the four witnessed pre-travel map calls, read-only",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_map_submit_probe.py",
+    "--source"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "label": "mh-60",
+  "purpose": "Relink za-mh-60 from mh-59 with the TT2 Blueberry Quests, BP and Support Board module.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_build.py",
+    "build",
+    "--build-label",
+    "mh-60"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

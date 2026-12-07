@@ -1,0 +1,15 @@
+{
+  "label": "qz-qa-steps-01",
+  "purpose": "Run za-mh-42 with one synthetic party egg, two cycles and eight steps per cycle. Replay the retained KR outdoor approach, then idle for 1200 frames. Require one stub hatch request and unchanged private save with no main.qzx. Hidden and muted.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_qz_qa_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_qz-qa-steps-01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

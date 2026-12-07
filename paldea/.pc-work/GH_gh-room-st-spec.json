@@ -1,0 +1,17 @@
+{
+  "label": "gh-room-st",
+  "purpose": "Prepare private Violet Academy room checkpoints and reciprocal contacts over DY city-02.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/GH_mesagoza.py",
+    "rooms"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4T_IDX": "keep",
+    "FT_BC": "on"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-ymap-point-name-01",
+  "purpose": "Resolve the exact original English Y-map DAT key and pair it with the sealed point-name table within two bounded owners",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_ymap_point_name.py",
+    "--probe"
+  ]
+}

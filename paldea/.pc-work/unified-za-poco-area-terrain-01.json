@@ -1,0 +1,11 @@
+{
+  "label": "poco-area-terrain-01",
+  "stop_frame": 4290,
+  "capture_frames": [2180, 2440, 2670, 3260, 3930, 4230],
+  "input": "900:A:10,2460:STICK_LEFT:16,2990:X:10,3360:R:10,3710:A:10",
+  "trace_reads": true,
+  "fs_read_ordinal": 820,
+  "qa_save_seed": "academy-evolve-commit-01",
+  "render_at_1x": true,
+  "poco_terrain_ingredient": "poco-registry-terrain"
+}

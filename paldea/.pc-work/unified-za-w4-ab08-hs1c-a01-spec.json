@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4-ab08-hs1c-a01",
+  "purpose": "Anim bisect: one t08 house root WITH its .tracm clip (za colliders)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w4-ab08-hs1c-a01.json"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-za-wardrobe-resident-outfit-descriptors-01",
+  "purpose": "Read only the exact shared resident full-outfit candidate model and its same-owner first typed mesh",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 32,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_za_wardrobe_skinny_descriptors.py",
+    "--resident-outfit"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-receptionist-recipe-preflight-08",
+  "purpose": "Verify the two linked labels needed to address the head as a native Z-A face part",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_receptionist_recipe_redirect.py",
+    "--native-face-role"
+  ]
+}

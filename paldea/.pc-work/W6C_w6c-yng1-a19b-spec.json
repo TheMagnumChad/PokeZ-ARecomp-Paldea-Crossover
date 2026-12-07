@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a19b",
+  "purpose": "W6C Fix 17 variant a19b (a18 review). Only a17b (stock trid Ev_sub_004_010) sent out; every run with our trid (a17a, a18, a18b Distan header, a18c stock Spinarak only) walked the NPC to the spot and stopped. No stock trid-keyed table is held by all stock btl trids except TrainerData; the one universal property ours lack is length <= 27 (ours 31). This run: CONTROL: a17b with ONLY the trid string changed: our long trid paldea_w6_area01_trainer_tanpan (31) whose TrainerData row is the whole Distan stock row (header + Binacle/Fletchling/Skiddo), btl s14 TRID_EV_SUB_004_010_LOSE, stock court, s13 12, our NPC. Same boot, taps and captures as a18. Readout (W6C_trainer_battles.md Fix 17): a19 battles + a19b stalls: trid length; both battle: content; a19 stalls + a19b battles: Distan row/s14; both stall: trid string but not length.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_t1_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a19b.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

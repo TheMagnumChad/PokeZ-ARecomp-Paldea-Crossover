@@ -1,0 +1,18 @@
+{
+  "label": "mh-c-71",
+  "purpose": "Stock mh-70 continue smoke after wi5-build, with scan, first-frame and application-memory readout.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1050,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_mh70_checks.py",
+    "--smoke",
+    "continue",
+    "--build-run",
+    "wi5-build"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

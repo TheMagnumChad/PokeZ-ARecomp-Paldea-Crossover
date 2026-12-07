@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-room-arrival-marker-01",
+  "purpose": "Identify the native landing marker lookup after the direct Academy room load",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_transition_owner.py",
+    "--room-arrival-marker-lookup"
+  ]
+}

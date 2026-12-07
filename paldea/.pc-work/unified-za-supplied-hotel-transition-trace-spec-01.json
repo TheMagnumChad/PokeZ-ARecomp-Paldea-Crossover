@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-transition-trace-01",
+  "purpose": "Check existing Hotel Z transition traces for exact upstream destination or placement pack names using archive metadata only",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_hotel_transition_trace.py"
+  ]
+}

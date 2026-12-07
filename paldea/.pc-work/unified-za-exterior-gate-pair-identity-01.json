@@ -1,0 +1,10 @@
+{
+  "label": "exterior-gate-pair-identity-01",
+  "stop_frame": 3840,
+  "capture_frames": [2030, 2145, 2220, 2340, 2480, 2770, 3180, 3650],
+  "input": "900:A:10,2100:STICK_LEFT:38,2160:STICK_UP:180",
+  "trace_reads": true,
+  "qa_save_seed": "station-gate-checkpoint-01",
+  "fs_read_ordinal": 1482,
+  "station_asset_identity_ingredient": "exterior-gate-pair-identity-01"
+}

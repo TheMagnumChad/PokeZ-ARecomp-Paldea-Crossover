@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-stock-ordinary-dawn-scene-role-01",
+  "purpose": "Identify the typed roles of the exact 720-byte ee801 scene shared by both ordinary dawns",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 23,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_dawn_scene_role.py"
+  ]
+}

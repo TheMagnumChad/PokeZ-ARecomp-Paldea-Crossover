@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-map-copy-onset-01",
+  "purpose": "Trace exact stock map image provenance across the signed PLUS opening and settled consumer frames",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_map_copy_trace_qa.py",
+    "--run-opening"
+  ]
+}

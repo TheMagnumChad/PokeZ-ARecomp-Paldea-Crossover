@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-academy-grade-host-build-01",
+  "purpose": "Relink the existing host with the optional Academy-only pre-HUD grade",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 210,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/build_za_academy_grade_host.py"
+  ]
+}

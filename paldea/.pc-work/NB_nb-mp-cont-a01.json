@@ -1,0 +1,22 @@
+{
+ "label": "nb-mp-cont-a01",
+ "stop_frame": 5800,
+ "capture_frames": [
+  3400,
+  3700,
+  4300,
+  4900,
+  5500
+ ],
+ "input": "900:A:10",
+ "trace_reads": true,
+ "qa_save_seed": "nb-mp-save-a01",
+ "mp_host": {
+  "module": "meal-power",
+  "env": {
+   "LARECOMP_MP_MEAL": "qa",
+   "LARECOMP_MP_HUD": "write"
+  },
+  "log_prefix": "[mp]"
+ }
+}

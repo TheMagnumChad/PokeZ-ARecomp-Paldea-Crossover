@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w5sv-build-05",
+  "purpose": "W5SV v3: relink one private host into the NEW folder private/za-w5sv-host-05 from W5SV_v3_spawner.c (8 hooks, all static, stock import set): v2's six + record constructor 0x4529d8 (observe; creation transform record+0xb0 joined to its commit by guest thread, x4 and a per-commit id) + release request 0x6a119c (observe only, BM). The commit hook now reads the create info x4+0x30 XYZ / x4+0x40 present ('cpos' lines; v2 read noise from x5). Stages private/w5/w5sv-03 first if missing: rules from the player's Violet copy, SettingData spawn_time 1.0 s and the EncountPokemon object_generation_range row (create ring 25-40 m, despawn 45 m, max alive 15), points/carriers on the W5R reg-02 layer. Compiler job only, no game start. Run after the queued RR_w5sv-build-04 (host-04) or instead of it; no other native job may overlap.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_v3_build.py",
+    "build"
+  ]
+}

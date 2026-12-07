@@ -1,0 +1,13 @@
+{
+  "label": "bj-poco-r01",
+  "purpose": "After W5R zone-04 or a later repeat demonstrates registration, picker, and a visible wild Pokemon, run the hidden and muted private-save Poco check. Confirm the streamed p1_wrld draw and spawner leaf, slot 21, slot 53, and the picker. Review captures for the single level 6 Ralts from Violet area01_10.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 480,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BJ_poco_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BJ_poco_control.json"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+ "label": "wj-gift-01",
+ "stop_frame": 3300,
+ "capture_frames": [
+  2400,
+  3200
+ ],
+ "input": "900:A:10,1850:PLUS:10,2080:B:10",
+ "supplied_save_seed": "wj-dex-seen-01",
+ "shared_build": true,
+ "render_at_1x": true,
+ "wj_dex_order_ingredient": "w17-dex-order-01",
+ "w17_host": {
+  "views": "D:/Games/Paldea/pc-agent-20261114/private/w17-dex-order-01/data/w17-dex-views-wj.txt",
+  "unlock": "lumiose,kitakami,blueberry,hyperspace"
+ },
+ "host_job": "mh-82",
+ "build_run": "set-by-MH-editor",
+ "wj_give": {
+  "key": "common_0065_kusa",
+  "expect": "unpinned"
+ }
+}

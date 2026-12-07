@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-poco-lighting-fields-01",
+  "purpose": "Resolve one exact original 05_01 lighting member from its verified native owner and project named root roles only from a matching companion schema",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 38,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_lighting_fields.py"]
+}

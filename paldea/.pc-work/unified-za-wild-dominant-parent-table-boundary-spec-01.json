@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-wild-dominant-parent-table-boundary-01",
+  "purpose": "Compare exactly seven parent and tail relocation pairs and query corroborated run starts for bounded exact references",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_dominant_parent_table_boundary.py"
+  ]
+}

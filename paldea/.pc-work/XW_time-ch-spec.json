@@ -1,0 +1,16 @@
+{
+ "label": "xw-time-ch",
+ "purpose": "XW timing (ch) for the boot-set guess: CH_services.py stage (W21 argv: --stock, W7 flags, w19 vb items-07, --fixture) into the new stage chatgpt/CH/stock-xw-time-01, deleted at the end; real CH stages untouched. Writes only D:/Games/Paldea/temp/xw/timing/ch.json. Fixture image; no game launch. Not queued.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1800,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XW_timing2.py",
+  "ch"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "BX_SV_FIXTURE": "1"
+ }
+}

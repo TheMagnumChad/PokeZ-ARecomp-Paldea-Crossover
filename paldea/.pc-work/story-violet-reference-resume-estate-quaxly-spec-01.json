@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-reference-resume-estate-quaxly-01",
+  "purpose": "Verify the real estate location and Quaxly party from a fresh copy of the sealed original Violet autosave",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--resume-estate-quaxly",
+    "--archive-trace"
+  ]
+}

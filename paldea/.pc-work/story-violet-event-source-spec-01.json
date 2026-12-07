@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-story-event-source-01",
+  "purpose": "Locate Violet event-script archives and inspect exact named progression references",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_story_event_source.py"
+  ]
+}

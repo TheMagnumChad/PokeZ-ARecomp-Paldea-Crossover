@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-stock-royale-trainer-timelines-01",
+  "purpose": "Verify exact covered EE140 and EE141 presentation timeline member paths and direct same-family resource links",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_trainer_timeline_members.py"
+  ]
+}

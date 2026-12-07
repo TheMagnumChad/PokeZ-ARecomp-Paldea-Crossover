@@ -1,0 +1,18 @@
+{
+  "label": "rl-ingredient-a01",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QY_qa.py",
+    "D:/Games/Paldea/temp/RL_rl-ingredient-a01.json"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "FT_BC": "on",
+    "PYTHONIOENCODING": "utf-8",
+    "W4T_IDX": "keep"
+  },
+  "purpose": "Hidden muted QY fixture on a private save copy. Open Sure Cans in place, choose Buy and the first ingredient, leave quantity at one, confirm, then back out. Require a named ingredient with the SV+Compass unit price, a one-unit increase and the matching money debit in the captures. Verify continuous scene rendering, no service-room scene read, and return to field movement."
+}

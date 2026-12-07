@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-stock-royale-battle-area-01",
+  "purpose": "Resolve only the stock t1 event battle scene and test exact member delivery in the retained Royale approach and hold",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_trainer_battle_area.py"
+  ]
+}

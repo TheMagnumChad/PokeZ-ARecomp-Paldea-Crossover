@@ -1,0 +1,15 @@
+{
+  "label": "paldea-za-poco-grid-field-suffix-compare-01",
+  "purpose": "Compare every verified original branch edge in the released signed stock and Poco replays",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_suffix_compare.py",
+    "--poco-sha",
+    "ec2ee187bd747f6b5a77c0b0cac7b067a38da11cd4acade57f85e927bebdd3fd",
+    "--stock-sha",
+    "3fe4b6839bd73538a0156efee11269afe0dda2a33a7f42731b9672366bf86811"
+  ]
+}

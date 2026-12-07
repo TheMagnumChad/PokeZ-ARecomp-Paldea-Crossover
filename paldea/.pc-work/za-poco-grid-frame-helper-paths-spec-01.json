@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-grid-frame-helper-paths-01",
+  "purpose": "Classify only the sealed 23-word helper x0 cell effects with bounded original branch handling",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_frame_helper_paths.py"
+  ]
+}

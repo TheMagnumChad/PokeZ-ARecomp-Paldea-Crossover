@@ -1,0 +1,21 @@
+{
+  "label": "paldea-unified-za-w4town-wrld-st01",
+  "purpose": "W4Town static staging (no game, no compiler; HEAVY D: writes, resumable: rerun the same spec if it times out). Builds the SV town layer (12 towns: render parts at SV band distances, Z-A collision blocks with the per-component SRT under W4_SRT_VERSION=2, all animation companions and clips, depth-fade/helper material fix) and composes p1_wrlv from lod,water,clod,detail,wmat,w4t,w4c,town. Layers already staged are kept. p1_wrld is only read and SHA-checked. W4C_COL_BANDS=m,l,xl,xxl is the W4C documented budget fallback: the base world alone (tiles + W4C all bands) is 18,851 near Levincia/Zapapico (3650,-3150); with it and all towns the worst window is 17,660 (W4Town_towns.md). Further town fallback: W4TOWN_COL_BANDS=resident,m,l,xl.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4V_layers.py",
+    "--stage-apply",
+    "p1_wrld",
+    "lod,water,clod,detail,wmat,w4t,w4c,town"
+  ],
+  "env": {
+    "W4V_DETAIL_COL": "none",
+    "W4_SRT_VERSION": "2",
+    "W4TOWN_COL": "sv",
+    "W4C_COL_BANDS": "m,l,xl,xxl",
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

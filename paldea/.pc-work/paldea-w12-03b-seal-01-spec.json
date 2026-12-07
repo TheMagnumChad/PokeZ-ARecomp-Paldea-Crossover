@@ -1,0 +1,15 @@
+{
+  "label": "paldea-w12-03b-seal-01",
+  "purpose": "Link sealed W12 -03 plus the -03b tables into w12-sv-pokemon-03-b and write build-03b-receipt.json. Rerun if repeat is true.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W12_build_03b.py",
+    "seal"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  }
+}

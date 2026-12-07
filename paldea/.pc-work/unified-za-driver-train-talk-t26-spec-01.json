@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-driver-train-talk-t26",
+  "purpose": "Driver t26 on clerk-unpause-13: Yes to Gare, no A after arrival, Save",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 360,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_driver_t26.py",
+    "t26"
+  ]
+}

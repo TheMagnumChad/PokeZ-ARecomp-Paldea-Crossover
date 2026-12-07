@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-poco-lighthouse-landing-sample-01",
+  "purpose": "Read two stationary original Violet poses after Continue from the reviewed Lighthouse landing Save",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_poco_lighthouse_landing_sample.py"
+  ]
+}

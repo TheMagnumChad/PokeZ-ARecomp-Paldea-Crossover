@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-xf-gate-after",
+  "purpose": "Driver trip offer OPEN: host writes FSYS_UI_SCHOOLMAP_COMMON_0300 as common_0300 does, Academy settle derives CROSSOVER_TREASURE_HUNT_OPEN, Driver shows the prompt and Yes/No. Fresh Continue d9 route, no choice, no Save.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XF_trip.py",
+    "after"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-compass-encounter-compat-02",
+  "purpose": "Verify the three exact loose Compass wild tables against the sealed Violet 4.0.0 reflection members with exact packed and decoded sizes",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_encounter_compat.py"]
+}

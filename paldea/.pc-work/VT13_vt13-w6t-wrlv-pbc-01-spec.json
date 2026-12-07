@@ -1,0 +1,24 @@
+{
+ "label": "vt13-w6t-wrlv-pbc-01",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1800,
+ "depends_on": "vt13-w6t-pbc-01a (its w6t-ds01-t1-r2-tf22-pbc1 output)",
+ "purpose": "DATA JOB (static). IT_wrlv relocation (step w6t, same base as temp/up/tf22) of the clean stock stage w6t-ds01-t1-r2-tf22-pbc1 -> private/w6t-wrlv-ds01-t1-r2-tf22-pbc1. Then: VT13_w6t_pbc.py store-check must print IDENTICAL against shared-build/store/w6t-paldea-trainers@d7f3290cfd (682 files incl. trigger 4e40362f and t1_0.trscn). That makes the store entry rebuildable by one generator chain.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/IT_wrlv.py",
+  "stage",
+  "--step",
+  "w6t",
+  "--src",
+  "D:/Games/Paldea/pc-agent-20261114/private/w6t-ds01-t1-r2-tf22-pbc1/overlay",
+  "--base",
+  "D:/Games/Paldea/pc-agent-20261114/private/claude2/w4-staging/p1_wrld/overlay",
+  "--out",
+  "D:/Games/Paldea/pc-agent-20261114/private/w6t-wrlv-ds01-t1-r2-tf22-pbc1"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

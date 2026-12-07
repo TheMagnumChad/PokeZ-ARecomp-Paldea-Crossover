@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-poco-encounter-point-projection-01",
+  "purpose": "Compare exact original typed Violet encounter point candidates with the sealed Poco player and Fletchling sample",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 120,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_encounter_point_projection.py"
+  ]
+}

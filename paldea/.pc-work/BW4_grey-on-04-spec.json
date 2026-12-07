@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-bw-grey-on-04",
+  "purpose": "Hidden mh-08 Poco replay with neutral grey ground and env_bc_wrld4. Measure f9060 ground and f10400 ground and sky against BW3 and the retained Violet reference. Use the BC observer and fixed clock seed.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BW4_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BW4_grey-on-04.json"
+  ]
+}

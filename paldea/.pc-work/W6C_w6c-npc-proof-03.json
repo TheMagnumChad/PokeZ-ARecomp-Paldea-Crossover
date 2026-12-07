@@ -1,0 +1,33 @@
+{
+  "label": "w6c-npc-proof-03",
+  "stop_frame": 12800,
+  "capture_frames": [
+    4220,
+    6400,
+    8900,
+    9260,
+    9350,
+    9710,
+    10070,
+    10430,
+    10790,
+    11150,
+    11510,
+    11870,
+    12200,
+    12600
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9200:RSTICK_RIGHT:90,9560:RSTICK_RIGHT:90,9920:RSTICK_RIGHT:90,10280:RSTICK_RIGHT:90,10640:RSTICK_RIGHT:90,11000:RSTICK_RIGHT:90,11360:RSTICK_RIGHT:90,11720:RSTICK_RIGHT:90",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "w6c_ingredient": {
+    "area": "p1_wrld",
+    "travel_position": [
+      2544.064,
+      73.217,
+      -970.433
+    ],
+    "w6c": "paldea-w6-npc-proof-03",
+    "link_readonly_w4_assets": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-own-scene-reload-01",
+  "purpose": "Resume the newly committed checkpoint with the independent Academy room and no Hotel scene resources",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 190,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-academy-own-scene-reload-01.json"
+  ]
+}

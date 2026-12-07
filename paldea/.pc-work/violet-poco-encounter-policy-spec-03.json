@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-encounter-policy-03",
+  "purpose": "Describe the exact original Fletchling area-group string and distinguish numeric biome equality from declared enum identity",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_encounter_policy.py",
+    "--area-group"
+  ]
+}

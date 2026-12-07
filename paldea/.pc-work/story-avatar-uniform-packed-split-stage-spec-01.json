@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-uniform-packed-split-stage-01",
+  "purpose": "Stage the verified three-member Wide archive and the exact independent donor albedo privately",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_packed_split_stage.py"
+  ]
+}

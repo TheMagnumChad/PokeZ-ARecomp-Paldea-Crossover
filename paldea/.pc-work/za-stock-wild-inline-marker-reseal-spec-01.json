@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-stock-wild-inline-marker-reseal-01",
+  "purpose": "Read-only revalidation of the exact private inline-marker DLL and the original same-source COFF entry timestamp",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_startup_inline_marker_reseal.py"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-compass-vivillon-pattern-name-readback-01",
+  "purpose": "Check the exact stock English form bank for a typed label and known display name associated with form 18",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_vivillon_pattern_name.py",
+    "--readback"
+  ]
+}

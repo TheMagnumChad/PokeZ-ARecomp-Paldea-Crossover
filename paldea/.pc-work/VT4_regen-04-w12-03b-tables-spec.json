@@ -1,0 +1,16 @@
+{
+ "label": "vt4-regen-04-w12-03b-tables",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "purpose": "VT4 Compass regeneration step 4/11 (W12): toolkit flatc + Blender worker (900 s per table call). Static data job (no game launch); never beside the queue. Writes only new labels (sealed applied stage); refuses if they exist. ~30 min, ~1.5 GB. Run `VT4_regen.py dry w12-03b-tables` first.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT4_regen.py",
+  "run",
+  "w12-03b-tables"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

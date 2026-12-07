@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-w9-star-cu-fa01",
+  "purpose": "Lead-only Segin Starmobile arena entry, Wicked Torque, hit reaction and faint on the CR t1y-10 controller",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 908,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FA_w16_run.py",
+    "CU_w9-star-cu01",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FA_w9-star-cu-fa01.json"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-mega-wild-daylight-lock-01",
+  "purpose": "Expose the stock gauge after sunrise using one ZL hold on the exact reviewed route",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_mega_wild_daylight_lock.py",
+    "--run"
+  ]
+}

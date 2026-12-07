@@ -1,0 +1,17 @@
+{
+  "label": "mh-06",
+  "purpose": "Relink the merged za-mh-06 candidate with BC3 and W9T stage 3. Every module defaults to off. Verify that the host import and export sets match stock.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_build.py",
+    "build",
+    "--build-label",
+    "mh-06"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

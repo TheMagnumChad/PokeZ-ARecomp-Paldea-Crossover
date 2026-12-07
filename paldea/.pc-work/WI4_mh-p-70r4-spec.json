@@ -1,0 +1,20 @@
+{
+  "label": "mh-p-70r4",
+  "purpose": "Smoke za-mh-69 on stock RomFS from lumiose-open-01 with zero module switches. Check the Hotel Z exit, street walk, menu, Boxes, Pokedex, map, Wild Zone 1 catch and manual Save. The boot gate must report zero switches and the log must be clear of enabled module installs. Leave LARECOMP_APP_MEMORY_MB unset. Print RomFS dedup time, time to first frame, and reported application memory. Leave LARECOMP_W17_DEX_VIEWS unset. Use the passing release record from wi4-build.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1050,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_smoke.py",
+    "play",
+    "--build-label",
+    "mh-69",
+    "--build-run",
+    "wi4-build"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "MH_SMOKE_SUFFIX": "r4"
+  }
+}

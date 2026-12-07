@@ -1,0 +1,12 @@
+{
+  "label": "bc2-build-a01",
+  "purpose": "Build the private BC2 host with opt-in Royale dispatch, Violet biome selection and continuous p1 lighting against the pinned Z-A 2.0.2 library.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BC_build.py",
+    "build"
+  ]
+}

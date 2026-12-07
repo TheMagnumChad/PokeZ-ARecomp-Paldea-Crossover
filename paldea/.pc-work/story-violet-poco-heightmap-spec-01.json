@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-heightmap-01",
+  "purpose": "Read the original Poco HeightMap texel grid and exact terrain row-bound metadata without assigning a world-height transform",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_heightmap.py"
+  ]
+}

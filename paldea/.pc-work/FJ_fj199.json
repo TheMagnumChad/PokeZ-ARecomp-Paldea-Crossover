@@ -1,0 +1,21 @@
+{
+  "label": "fj199",
+  "stop_frame": 2300,
+  "capture_frames": [
+    1270,
+    1800,
+    2290
+  ],
+  "input": "900:A:10,2200:STICK_UP:90",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "w8t_host": {
+    "module": "w8t-spawn-trace",
+    "env": {
+      "LARECOMP_W8T_SPAWN_TRACE": "1"
+    },
+    "log_prefix": "[w8t]",
+    "expect": "installed 1 mode=trace hooks=7/7 writes=0; create/commit lines around the Wild Zone 1 entry; actor lines for candidates; player lines with valid=1"
+  }
+}

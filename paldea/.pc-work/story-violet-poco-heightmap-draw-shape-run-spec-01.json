@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-poco-heightmap-draw-shape-run-01",
+  "purpose": "Identify the original Violet heightmap draw's actual topology and shader pair in a hidden replay",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 170,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--resume-poco-path",
+    "--poco-heightmap-draw-shape"
+  ]
+}

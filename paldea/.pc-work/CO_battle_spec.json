@@ -1,0 +1,12 @@
+{
+  "label": "bs-w20-moves02b-battle-b01",
+  "purpose": "Replay the four BS casts with moves-02b and stock encounters. Check the post-Continue frame first, then Dragon Dance's two buffs, Double Kick's two impacts, Flower Trick's critical cue and Accelerock's quick contact where target HP permits.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BS_check.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CO_battle_plan.json"
+  ]
+}

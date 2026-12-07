@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-poco-fly-sample-hold-01",
+  "purpose": "Sample the same original Lighthouse prompt window on the matched signed Violet control",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 250,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_fly_sample.py",
+    "--run",
+    "hold"
+  ]
+}

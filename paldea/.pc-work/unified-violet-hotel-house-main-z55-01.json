@@ -1,0 +1,22 @@
+{
+  "label": "hotel-house-main-z55-01",
+  "stop_frame": 5410,
+  "capture_frames": [
+    3350,
+    3650,
+    3920,
+    4170,
+    4320,
+    4360,
+    4395,
+    4425,
+    4530,
+    4800,
+    5240
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2480:DOWN:10,2680:A:10,3010:A:10,3500:STICK_UP:120,3660:A:10,4050:STICK_UP:48,4300:STICK_DOWN:112,4450:A:10,5050:X:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "fs_read_ordinal": 2098,
+  "violet_station_asset_ingredient": "violet-hotel-house-main-z55-01"
+}

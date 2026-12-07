@@ -1,0 +1,17 @@
+{
+  "label": "wj-dex-10b",
+  "purpose": "WJ r25: twin of wj-dex-10 with National taps measured on wj-dex-03 (same X x5 path, 8-frame taps 60 apart): the grid opens at No.0001 (row 0), the first 3 DOWN taps move 1 row, then the list scrolls and every DOWN moves 2 rows (wj-dex-03: 16 taps -> row 29, 11 more -> row 51). Target National index 719 (No.903 Sneasler) = row 102 col 5: 53 DOWN (row 3 + 50x2 = 103), 1 UP inside the view (row 102), 5 RIGHT. Seed wj-dex-seen-04, habitat -05 (WJ_run_hab05.py). Captures: 8450 grid top, 8800 cursor on No.035 Clefairy (row 3), 11800 on No.905 (row 103 col 0), 11900 on No.898 (row 102 col 0), 12360 cursor on Sneasler, 12790 entry, 13220 MINUS, 13650 PLUS habitat: expect \"Near Montenevera, Glaseado Mountain\". Not queued.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_run_hab05.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_wj-dex-10b.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "SR_FAST_STAGE": "1",
+    "LARECOMP_QA_WALL_S": "600"
+  }
+}

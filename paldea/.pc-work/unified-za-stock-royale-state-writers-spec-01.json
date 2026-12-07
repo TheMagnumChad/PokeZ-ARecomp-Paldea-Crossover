@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-royale-state-writers-01",
+  "purpose": "Check bounded stock StateMgr cell direct stores and address uses for the matched Royale EventBattle samples",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 50,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_royale_state_writers.py",
+    "--probe"
+  ]
+}

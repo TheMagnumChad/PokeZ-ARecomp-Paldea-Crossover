@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CL_raids.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CL_cl-poco-raid-01.json"
+  ],
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "label": "paldea-unified-za-cl-poco-raid-01",
+  "purpose": "Lead slot only after w6c-npc-proof-01 shows the new NPCs and w9-absol-t1cfg-09 confirms the Garchomp _bousou fix. Use the private save copy to arrive by the closest authored Poco crystal, talk to its attendant and check command 39 admits the solo Steel Tera boss into the existing test arena. Inspect the crystal, attendant, arena, model, intro and active battle. The replay ends before testing reward delivery.",
+  "timeout_seconds": 2400
+}

@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-poco-dest-continue-02",
+  "purpose": "Compare qualified SceneRoot base and interface on the same signed A-only native Poco Continue.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_scene_name_interface.py",
+    "--run"
+  ]
+}

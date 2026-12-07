@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-clerk-owner-gate-static-01",
+  "purpose": "Static read of the scheduler owner gate 0x10c04b0",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 120,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_clerk_owner_gate_static.py"
+  ]
+}

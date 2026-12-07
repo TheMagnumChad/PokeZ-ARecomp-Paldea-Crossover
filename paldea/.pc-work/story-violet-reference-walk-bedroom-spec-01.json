@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-reference-walk-bedroom-01",
+  "purpose": "Replay the verified bedroom Get Up action and check the first Walk movement using the committed private source checkpoint",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 250,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--walk-bedroom",
+    "--archive-trace"
+  ]
+}

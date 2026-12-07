@@ -1,0 +1,10 @@
+{
+  "label": "p1-home-commit-02",
+  "stop_frame": 4210,
+  "capture_frames": [2180, 3000, 3350, 4020],
+  "input": "900:A:10,2800:X:10,3180:R:10,3600:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-bedroom-upper-reload-01",
+  "render_at_1x": true,
+  "violet_opening_bedroom_ingredient": "violet-opening-bedroom"
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-destination-argument-02",
+  "purpose": "Check the original Lua adapter and its exact native string call",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.65,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_taxi_destination_caller.py",
+    "--input-adapter"
+  ]
+}

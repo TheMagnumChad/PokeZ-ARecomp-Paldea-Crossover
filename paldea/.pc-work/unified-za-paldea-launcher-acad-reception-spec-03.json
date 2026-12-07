@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-paldea-launcher-acad-reception-03",
+  "purpose": "Verify Violet reception, crests and monitor with their typed material dependencies and the corrected lighting",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 320,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_launcher_qa.py",
+    "--academy-reception"
+  ]
+}

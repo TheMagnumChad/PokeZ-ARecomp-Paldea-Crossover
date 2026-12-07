@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-mega-request-grade-origin-02",
+  "purpose": "Classify the exact stored RequestState lane by its reaching-definition sites and bounded upstream producer categories",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_mega_request_grade_origin_recovery.py"
+  ]
+}

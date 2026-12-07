@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\RO_raid_run.py",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\RS_gi2-raid-rs-c01.json"
+  ],
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "FT_BC": "on",
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "label": "paldea-unified-za-gi2-raid-rs-c01",
+  "purpose": "Continue from the RS Noibat win, then return to the cleared den. Require the saved completion and authenticated Bag counts to persist, including the exact gain of two Normal Tera Shards.",
+  "timeout_seconds": 3600
+}

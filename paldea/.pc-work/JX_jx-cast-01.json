@@ -1,0 +1,35 @@
+{
+  "label": "jx-cast-01",
+  "stop_frame": 11500,
+  "capture_frames": [
+    4220,
+    8900,
+    8945,
+    9000,
+    9360,
+    9600,
+    9640,
+    9840,
+    10080,
+    10320,
+    10560,
+    10600,
+    10800,
+    11040,
+    11300,
+    11380
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9200:RSTICK_RIGHT:90,9440:RSTICK_RIGHT:90,9680:RSTICK_RIGHT:90,9920:RSTICK_RIGHT:90,10160:RSTICK_RIGHT:90,10400:RSTICK_RIGHT:90,10640:RSTICK_RIGHT:90,10880:RSTICK_RIGHT:90,11200:STICK_UP:16",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "w24_ingredient": {
+    "area": "p1_wrld",
+    "travel_position": [
+      2540.564,
+      72.302,
+      -977.033
+    ],
+    "link_readonly_w4_assets": true,
+    "w24": "paldea-w24-sv-npcs-jx-cast-01"
+  }
+}

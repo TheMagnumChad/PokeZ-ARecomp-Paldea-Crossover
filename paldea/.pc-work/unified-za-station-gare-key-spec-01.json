@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-gare-key-01",
+  "purpose": "Check the exact verified Gare jump-point key in the two sealed stock Lua members",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 34,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_elevator_2f_marker.py",
+    "--gare-key"
+  ]
+}

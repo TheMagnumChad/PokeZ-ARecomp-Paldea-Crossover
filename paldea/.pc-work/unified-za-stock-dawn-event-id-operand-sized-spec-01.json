@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-dawn-event-id-operand-sized-01",
+  "purpose": "Report the exact refused dawn prototype sizes and conditionally retry one bounded operand projection",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 75,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_dawn_event_identity.py",
+    "--operand-sized"
+  ]
+}

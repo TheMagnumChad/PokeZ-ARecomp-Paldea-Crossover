@@ -1,0 +1,18 @@
+{
+  "label": "ik-syn-01",
+  "purpose": "Syntax-only clang over the merged mh-17 units (IK_syntax.py): MH_build.prepared + compile_bodies (link rename, W9T float fix, new W9T6 LOG newline fix), the relink's Makefile RTFLAGS/env/-iquote, plus -fsyntax-only -ferror-limit=0. No objects, no link, no private host dir, no game start. Full transcript D:/Games/Paldea/temp/ik-syn-01.log, per-unit counts ik-syn-01.json. Compiler job only.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/IK_syntax.py",
+    "--build-label",
+    "mh-17",
+    "--label",
+    "ik-syn-01"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

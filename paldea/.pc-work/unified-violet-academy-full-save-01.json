@@ -1,0 +1,11 @@
+{
+  "label": "hotel-acad-full-save-01",
+  "stop_frame": 4110,
+  "capture_frames": [2390, 2505, 2525, 2710, 3020, 3250, 3590, 4050],
+  "input": "900:A:10,1960:A:10,2490:STICK_RIGHT:42,3110:X:10,3430:R:10,3750:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-hotel-door-save-01",
+  "fs_read_ordinal": 1737,
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "violet-acad-full-col-01"
+}

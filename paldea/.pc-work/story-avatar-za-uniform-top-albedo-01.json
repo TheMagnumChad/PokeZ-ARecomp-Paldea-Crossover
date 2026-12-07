@@ -1,0 +1,10 @@
+{
+  "label": "za-uniform-top-albedo-01",
+  "stop_frame": 4120,
+  "capture_frames": [2500, 2920, 3200, 3540, 3780, 4010],
+  "input": "900:A:10,1500:A:10,2190:A:10,2850:RSTICK_RIGHT:38,3390:RSTICK_DOWN:17,3670:STICK_LEFT:32",
+  "trace_reads": true,
+  "qa_save_seed": "station-gate-exterior-04",
+  "render_at_1x": true,
+  "violet_uniform_bottoms_pilot_ingredient": "violet-uniform-top-albedo-01"
+}

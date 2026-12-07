@@ -1,0 +1,17 @@
+{
+  "label": "dq-sky-dusk-02",
+  "stop_frame": 5000,
+  "capture_frames": [
+    2080,
+    2510,
+    2750,
+    3080,
+    3320
+  ],
+  "input": "900:A:10,2150:RSTICK_UP:50,2570:RSTICK_RIGHT:75,2800:RSTICK_DOWN:100,3130:RSTICK_UP:100,3500:X:10,3860:R:10,4370:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "dq-sky-noon-01",
+  "w4_area_ingredient": {
+    "area": "p1_vga1"
+  }
+}

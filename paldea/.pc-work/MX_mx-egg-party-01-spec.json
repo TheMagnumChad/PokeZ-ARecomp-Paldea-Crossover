@@ -1,0 +1,15 @@
+{
+  "label": "mx-egg-party-01",
+  "purpose": "TR-KE-3 on za-mh-24. Reuse the stock-wild-target-01 private seed and retained Box 20 route through f5700 (empty row 2 column 6). Script a deposit of party slot 6 into that cell and return to the menu. Require visible 6-to-5 party change and matching live party_ref counts with owner, caller LR, and pointer, plus unchanged input/output main hashes. Treat cursor or timing misses as inconclusive. Hidden, muted, internal input only; no Save command.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/KR_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MX_mx-egg-party-01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

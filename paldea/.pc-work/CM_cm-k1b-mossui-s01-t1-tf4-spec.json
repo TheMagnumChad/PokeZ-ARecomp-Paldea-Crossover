@@ -1,0 +1,20 @@
+{
+  "label": "paldea-unified-za-cm-k1b-mossui-s01-t1-tf4",
+  "purpose": "Hold until w6c-yng1-a07 shows a battle and unified-za-w4d-k1b-st01 passes. stock W6T with sealed W4D assets hard-linked into private hidden QA. Arrive beside area02_dlc1_trainer_j_child_m, the nearest eligible trainer to the Mossui Town view (77.7 units). Talk, enter btl_pld_w6t_area02_dlc1_trainer_j_child_m in bae_pld_w6t_0254, check the party and battle. If the script wins, check field return and rematch suppression.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6T_trainers.py",
+    "--dlc",
+    "--stock",
+    "--doubles",
+    "skip",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CM_cm-k1b-mossui-s01-t1-tf4.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-wild-named-scope-01",
+  "purpose": "Check whether either known wild startup dispatch enters the named creation routine",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 115,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_startup_named_scope_run.py",
+    "run"
+  ]
+}

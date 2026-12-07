@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-model-proof-01",
+  "purpose": "Verify exact private Z-A base and footwear archive members, then compare one Violet footwear descriptor and their exact one-hop references",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\story_avatar_model_probe.py"
+  ]
+}

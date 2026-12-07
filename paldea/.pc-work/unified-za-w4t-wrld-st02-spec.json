@@ -1,0 +1,19 @@
+{
+  "label": "paldea-unified-za-w4t-wrld-st02",
+  "purpose": "W4X restage of the w4t layer as revision w4t-2 (W4T_IDX=keep): identical ground geometry, but every .trmsh stores its i32 index fields (vertexElementSizeIndex, vertexDeclarationIndex) as stock files do. w4t-1 omitted them; Z-A reads them as -1 and faults at f_7000a3fccc+b9 (W4X_crash.md). Rebuilds all 100 tiles (resumable; the revision key invalidates w4t-1 parts), then recomposes p1_wrlv from lod,water,clod,detail,wmat,w4t,w4c. HEAVY D: writes, no game, no compiler. Afterwards rerun W4T/W4Town/DT/DU with fresh labels.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4V_layers.py",
+    "--stage-apply",
+    "p1_wrld",
+    "lod,water,clod,detail,wmat,w4t,w4c"
+  ],
+  "env": {
+    "W4V_DETAIL_COL": "none",
+    "PYTHONIOENCODING": "utf-8",
+    "W4T_IDX": "keep"
+  }
+}

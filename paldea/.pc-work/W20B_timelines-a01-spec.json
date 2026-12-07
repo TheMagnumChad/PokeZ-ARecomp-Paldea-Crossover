@@ -1,0 +1,12 @@
+{
+  "label": "w20b-timelines-a01",
+  "purpose": "Bisect the W20 startup abort: mount ONLY the 123 moves-02b timelines (17 replace archived stock timelines, 106 new paths) over the unmodified stock seed party, stock tables and encounters. An abort near frame 1016 (exit 3, 2002-6065) means the timeline files alone trigger it; a clean frame 1050 means they do not.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20B_bisect.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20B_timelines_plan.json"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a11",
+  "purpose": "W6C Fix 8 (a10c review: Fix 7 works - the schoolkid now spawns its field partner and pm1022 trpokecfg is read - but the partner model is never loaded because dev 918 has no wild_single/chara_anime record without W16; the game read the stock wild_single0025 fallback and stopped; the ~374 s 'hang' was the runner's 375 s wall timeout). Stage w6c-10 = w6c-09 files byte-equal + manifest fix8: the W6C layer also mounts w16-overworld-behavior. Same route as a10c (talk f9200). Expect at NPC spawn: wild_single/0918_00_00.bin then pm1022 trpokecfg AND trmdl/trskl/trmtr (Tarountula visible beside the schoolkid); after the talk: ee140/ee141, court, pm1022 base.trmdt, ee130 trail, Poke Ball effect, btl_app trainer ball, VS/send-out by f10600. Stop 14600 (>14500 keeps the runner's 375 s budget; second-talk control dropped). If boot is slow (a10c: 189 s to f108) the runner may still kill it near f10500; the battle-start evidence is in the f9250-f10350 captures and the read log either way.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a11.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

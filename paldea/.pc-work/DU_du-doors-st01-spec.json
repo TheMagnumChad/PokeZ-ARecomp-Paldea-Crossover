@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-du-doors-st01",
+  "purpose": "Requires the completed W4Town p1_wrlv stage. Resume verified room and door checkpoints, then publish doors-03 against its exact exterior root and registry.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DU_interiors.py",
+    "stage"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

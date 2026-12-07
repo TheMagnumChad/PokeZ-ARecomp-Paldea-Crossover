@@ -1,0 +1,17 @@
+{
+ "label": "paldea-unified-za-wj-trace-gp-01",
+ "purpose": "WJ r16 TR-GP-1 (trace only, not queued; placeholder host za-mh-82-trace = the trace label carrying wj-gift-trace with xa-navtrace/xg-travel). Stock Lumiose, seed lumiose-open-01 (no seed reaches a stock gift by play: all quests 255). Layer wj-ctl-gp-01: one trigger_sub_0004 row [QUEST_4 == 255] on stock npc_sub004_001 -> command 10 test_encount_init_poke_0 (the stock starter award, Chikorita Lv5); a16c talk route, then A taps through the receive text and B for the nickname prompt. Pass: [wj-gift-trace] installed 1 hooks=5/5; a gen line (lr not 0x5e6dc4) with the 0xc0-byte row (+0x00..0x47 header, row_alloc_vt) and desc; room line w0=1; add line with w1; capture shows the received Chikorita. If no gen line: command 10 builds the param without 0x656060 (record lr of add).",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_trace_run.py",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_wj-trace-gp-01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "LARECOMP_WJ_GIFT_TRACE": "trace",
+  "VP_TEST_HOST": "za-mh-82-trace"
+ }
+}

@@ -1,0 +1,12 @@
+{
+    "label":  "fw1",
+    "purpose":  "Travel to the Segin yard, attempt gate talk and capture the menu and yard.",
+    "cwd":  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+    "timeout_seconds":  420,
+    "command":  [
+                    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+                    "-B",
+                    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FW_run.py",
+                    "D:/Games/Paldea/pc-agent-20261114/private/chatgpt/FW/segin/control.json"
+                ]
+}

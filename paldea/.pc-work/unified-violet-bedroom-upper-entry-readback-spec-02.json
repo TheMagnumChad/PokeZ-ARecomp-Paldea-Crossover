@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-bedroom-upper-entry-readback-02",
+  "purpose": "Match the corrected in-game bedroom replay’s exact private doorway, floor and renderer bytes",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/verify_violet_bedroom_runtime.py",
+    "hotel-bedroom-upper-entry-02"
+  ]
+}

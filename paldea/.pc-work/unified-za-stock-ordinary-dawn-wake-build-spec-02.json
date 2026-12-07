@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-ordinary-dawn-wake-02-build-01",
+  "purpose": "Relink the exact ordinary dawn directed-wait join with a later failsafe cutoff",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_dawn_directed_wake_02.py",
+    "--build"
+  ]
+}

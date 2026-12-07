@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-za-poco-grid-provider-primary-01",
+  "purpose": "Join the exact empty Poco native provider to the matching released original field result",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_provider_primary_qa.py",
+    "--run",
+    "poco-grid-provider-primary-01"
+  ]
+}

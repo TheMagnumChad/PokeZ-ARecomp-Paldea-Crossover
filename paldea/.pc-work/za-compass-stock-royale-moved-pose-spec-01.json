@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-compass-stock-royale-moved-pose-01",
+  "purpose": "Compare the independently persisted moved Royale position with the sealed stationary conditional source-distance bounds",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_royale_moved_pose.py"
+  ]
+}

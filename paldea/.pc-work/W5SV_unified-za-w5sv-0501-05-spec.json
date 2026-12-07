@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w5sv-0501-05",
+  "purpose": "W5SV v4 place mode in p1_0501 on host-06 with the runtime table w5sv-04/paldea-0501-stock.bin (the w5sv-03 points and stock Violet rules 25-40 m / 45 m / 15, read from file). Same route, captures and gates as 0501-04 plus table_loaded and table_matches_receipt. PREREQUISITES: build-06 passed, a W5R run showed slot 53 on a p1_0501 carrier (zone-05) and obs-06 passed. No compiler may run during it.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 600,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_v4_build.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_unified-za-w5sv-0501-05.json"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-fj136",
+  "purpose": "Continue the authenticated private Lumiose fixture and use the hidden muted Bag route. Verify the stock ball and the two W19 names, descriptions, distinct icons and quantities. Calibrate the pocket timing if the ball entries are visible only later in the sweep. Do not use an item or save.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W19_bag.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj136.json"
+  ]
+}

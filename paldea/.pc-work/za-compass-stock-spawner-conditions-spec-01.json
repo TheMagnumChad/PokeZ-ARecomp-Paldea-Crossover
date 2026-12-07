@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-compass-stock-spawner-conditions-01",
+  "purpose": "Verify the original form-six and Fletchling stock definition, appearance, admission, condition and weight fields in one bounded stock owner",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_spawner_conditions.py"
+  ]
+}

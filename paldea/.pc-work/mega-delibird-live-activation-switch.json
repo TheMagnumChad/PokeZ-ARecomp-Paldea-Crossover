@@ -1,0 +1,16 @@
+{
+  "label": "paldea-delibird-live-activation-143",
+  "purpose": "Send the selected Delibird after the knockout and capture its Mega sequence",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 155,
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\replay_delibird_gameplay.py",
+    "live-09",
+    "900:A:10,1495:STICK_UP:70,1590:A:10,1740:STICK_65:360,2650:ZL:540,2725:Y:10,3025:X:10,3205:LEFT:10,3440:UP:10,3540:UP:10,3640:UP:10,3720:ZL:1000,3780:RSTICK:8,3880:RSTICK:8,4010:RSTICK:8,4200:RSTICK:8",
+    "3180,3420,3470,3560,3660,3720,3770,3791,3805,3828,3850,3884,3920,3970,4070,4300",
+    "--royale-seed",
+    "--royale-aftermath",
+    "--portrait-path-probe"
+  ]
+}

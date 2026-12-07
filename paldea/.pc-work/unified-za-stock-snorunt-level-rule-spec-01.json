@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-stock-snorunt-rule-01",
+  "purpose": "Verify the current stock Snorunt level rule from the exact personal-array member and independently verified private party slot",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 32,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_snorunt_evolution_rule.py"
+  ]
+}

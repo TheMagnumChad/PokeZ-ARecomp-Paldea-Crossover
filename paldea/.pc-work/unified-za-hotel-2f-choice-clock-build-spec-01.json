@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-hotel-2f-choice-clock-build-01",
+  "purpose": "Relink the private offline host with an exact lobby read clock and one bounded archive entry witness for the native floor choice",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 220,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_hotel_2f_dispatch_clock.py", "--build"]
+}

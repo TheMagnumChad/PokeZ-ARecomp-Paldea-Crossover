@@ -1,0 +1,11 @@
+{
+  "label": "academy-evolve-reload-01",
+  "stop_frame": 3750,
+  "capture_frames": [2180, 3100, 3400],
+  "input": "900:A:10,2890:X:10,3150:RIGHT:10",
+  "trace_reads": true,
+  "qa_save_seed": "academy-evolve-commit-01",
+  "render_at_1x": true,
+  "academy_area_registry_ingredient": "academy-registry-own-scene",
+  "fs_read_ordinal": 12
+}

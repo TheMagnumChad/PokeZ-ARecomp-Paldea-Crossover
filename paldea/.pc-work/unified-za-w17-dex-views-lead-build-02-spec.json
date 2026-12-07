@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w17-dex-views-lead-build-02",
+  "purpose": "TR-W17-3 relink corrected exact eight-byte runtime ID check",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 350,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w17_region_lead_qa_v2.py",
+    "build",
+    "lumiose"
+  ]
+}

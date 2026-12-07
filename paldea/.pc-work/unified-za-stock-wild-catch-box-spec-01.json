@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-wild-catch-box-01",
+  "purpose": "Verify the species, level, and markings of the highlighted Pokémon in the fresh native catch save",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 305,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-stock-wild-catch-box-01.json"
+  ]
+}

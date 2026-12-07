@@ -1,0 +1,10 @@
+{
+  "label": "w9-boss-swap-load-01",
+  "stop_frame": 3700,
+  "capture_frames": [3000, 3300, 3600],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38",
+  "trace_reads": true,
+  "w9_boss_ingredient": "paldea-boss-swap",
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true
+}

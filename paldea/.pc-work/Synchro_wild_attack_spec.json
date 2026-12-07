@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-lh-abs-synchro-hit-01",
+  "purpose": "Read-only Synchro battle control before dawn. Use the retained early Wild Zone 1 party and route, leave the wild Pokémon in battle, and try native moves under continuous lock-on. Compare move palette and target HP with partner, damage and camera publisher entries.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/LH_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/Synchro_wild_attack.json"
+  ],
+  "qa_save_seed": "stock-wild-target-01",
+  "hidden": true,
+  "muted": true
+}

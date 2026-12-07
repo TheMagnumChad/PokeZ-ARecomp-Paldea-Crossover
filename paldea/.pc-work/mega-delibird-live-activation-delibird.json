@@ -1,0 +1,16 @@
+{
+  "label": "paldea-delibird-live-activation-146",
+  "purpose": "Start the trainer battle with Delibird already active and test its own Mega Evolution",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 155,
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\replay_delibird_gameplay.py",
+    "live-10",
+    "900:A:10,1230:LEFT:10,1310:UP:10,1495:STICK_UP:70,1590:A:10,1740:STICK_65:360,2650:ZL:2100,2725:Y:10,2830:X:10,2950:A:10,3070:RSTICK:8,3130:Y:10,3230:RSTICK:8,3340:X:10,3460:RSTICK:8,3550:A:10,3700:RSTICK:8,3900:Y:10,4150:RSTICK:8,4350:A:10,4500:RSTICK:8",
+    "1420,2140,2685,2750,2890,3030,3080,3180,3250,3330,3475,3590,3730,3930,4180,4530",
+    "--royale-seed",
+    "--royale-aftermath",
+    "--portrait-path-probe"
+  ]
+}

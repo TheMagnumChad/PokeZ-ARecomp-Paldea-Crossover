@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-compass-paldea-point-compare-01",
+  "purpose": "Compare only the authenticated original and Compass Paldea point members and check preservation of the reserved Poco point",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 55,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_paldea_point_compare.py"]
+}

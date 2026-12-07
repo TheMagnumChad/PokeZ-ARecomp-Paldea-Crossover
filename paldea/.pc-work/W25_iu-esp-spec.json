@@ -1,0 +1,24 @@
+{
+  "label": "paldea-unified-za-iu-esp",
+  "purpose": "IU -tf21 copy of IO esp (W25 Alfornada ESP part 1, first workout battle as a talk battle with the stock pre-battle call). The per-attempt W25E sequences are a separate W25b stage (menu-walk-host-iu-a4) that needs an attempt-aware W25T2 judge first (IM_gyms.md, IU). W25 Alfornada ESP part 1 on the qa-esper ring: receptionist, Dendra (rules + first call), Joy, Anger, Surprise supporters, first workout battle (Lv43 pair: needs a party that can win), save..",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25_run.py",
+    "--stock",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--tf21",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25_iu-esp.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1",
+    "W6_TALK": "tf21"
+  }
+}

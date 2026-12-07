@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-academy-driver-part-shape-01",
+  "purpose": "Compare the original Driver model-row fields using the exact catalogue and part witnessed in closed native replays",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_driver_part_shape.py"
+  ]
+}

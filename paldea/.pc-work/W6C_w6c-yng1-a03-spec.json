@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a03",
+  "purpose": "Fresh rerun on the fixed stage (stock spawner GluePlugin glue type c9a177e9...; the a01/a02/a03 stage gave each clone a new GUID, so no spawner bound and no NPC appeared). W6: first route Youngster (Z-A boy_m stand-in) on 05_01; talk -> btl_pld_w6_a01_tanpan (Lv5 Tarountula) in court bae_pld_w6_a01_tr01 -> win -> talk again (control: no 2nd battle). Run after npc-proof-01 shows NPCs.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a03.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

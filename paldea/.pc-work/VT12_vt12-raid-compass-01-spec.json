@@ -1,0 +1,15 @@
+{
+ "label": "vt12-raid-compass-01",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "purpose": "Compass raid layer in sidecar form for the unchanged za-mh-16 host: CV_raids build --sidecar --profile compass (not edited) with the stock FG fixture switches; aliases rebound to the 62 stock FG aliases by rotation slot (3 cap drops in terarium), stage under private/vt12-raid-compass/. Static, no game, no compiler (world grounding + cfg copies, ~150 MB). Then: VT12_raid_compass.py check.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT12_raid_compass.py",
+  "build"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

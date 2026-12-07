@@ -1,0 +1,16 @@
+{
+  "label": "dx-artazon-companions-a01",
+  "purpose": "After W4Town p1_wrlv is staged, walk Artazon on the combined DT and DX layers. The landing is beside the Skiddo and adult at No002/No001. Check both in the same capture, use A, turn and move away and back, and check for continued field control without a wild battle or capture prompt. Inspect the nearby pair of stationary ride props and DT riders if the walk reaches them. Record scene and model reads separately from visible actors. This walk uses the ambient layer. Compass town candidates have a separate static W5 fixture.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DX_town_pokemon.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-dx-artazon-companions-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

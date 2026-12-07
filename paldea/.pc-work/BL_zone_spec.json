@@ -1,0 +1,12 @@
+{
+  "label": "bl-zone-v2a",
+  "purpose": "Observe BA Psyduck and Sentret and the Raikou flee control on a stock Wild Zone 1 repop with W16 v2",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BL_zone_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BL_zone_plan.json"
+  ]
+}

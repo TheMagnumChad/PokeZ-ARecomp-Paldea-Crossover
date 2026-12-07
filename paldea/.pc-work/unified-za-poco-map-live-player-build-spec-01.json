@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-map-live-player-build-01",
+  "purpose": "Relink the private Poco observer for the original Player and SceneRoot objects",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_map_live_player.py",
+    "--build"
+  ]
+}

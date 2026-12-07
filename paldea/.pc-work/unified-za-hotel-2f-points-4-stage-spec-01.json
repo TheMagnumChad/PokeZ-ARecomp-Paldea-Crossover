@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-za-hotel-2f-points-4-stage-01",
+  "purpose": "Stage only display point 4 after marking the other four in two runs preserved the stock elevator interaction",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_2f_display_point.py",
+    "stage",
+    "--doors",
+    "4"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-fj204",
+  "purpose": "W9T stage 5 + W22 rev 3 on mh-10: Palafin control. Out at f6720 (R, ZR) and back at f7600 (L, ZR): [w22] leave ... species=934, form ... to=1 zero-to-hero ... held-no-model (934-1 model not ported), the Hero Atk stat line wrote, and no [w9t] refresh written. After the W12 -03 Hero port the same plan expects [w22] model queued ... form=1 why=entry on the resend and refresh done|already (Hero model visible). W9T runs in tera mode (stage 5 refresh is tera-only) with a late QA Tera at f9650 (Water) so it cannot touch the Hero checks. Route: W22_palafin-a02. Runner W9T_run5.py.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W9T_run5.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj204.json"
+  ]
+}

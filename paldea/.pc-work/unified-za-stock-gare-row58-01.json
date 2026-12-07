@@ -1,0 +1,10 @@
+{
+  "label": "stock-gare-row58-01",
+  "stop_frame": 4390,
+  "capture_frames": [1790, 2190, 2340, 2590, 2770, 3090, 3350, 3750, 4220],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2680:A:10,3010:A:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "fs_read_ordinal": 13,
+  "stock_gare_row58_diagnostic": true
+}

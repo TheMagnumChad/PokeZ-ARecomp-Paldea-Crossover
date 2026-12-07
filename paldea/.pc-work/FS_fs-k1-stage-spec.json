@@ -1,0 +1,21 @@
+{
+  "label": "paldea-unified-za-fs-k1-stage",
+  "purpose": "W4D static staging (no game, no compiler; HEAVY D: writes, resumable): Kitakami as one streamed area p1_dk1b. Stages any missing terrain colliders for the 16 tiles (W4_area_import), the region's 31 Violet ground layers (terrain_splat_tex_1) as Z-A ground textures, 16 tile parts (blend ground + LOD + plants + the cell's s/m AQ donors), the place parts (Mossui Town, Kitakami Hall; za colliders, animation clips) and the always-loaded far set (resident + l/xl bands), then the blocks, root, registry row and the run specs. One watched child per step (2 GB cap, W4D_RAM_CAP_GB). If the slot ends first or a part fails, rerun this same spec: finished parts are skipped. VERSIONED STAGE of p1_dlc1 (sealed base untouched) with the W4V review fixes (W4D_fixes.py): SV camera-fade helper volumes dropped/invisible, BGLayerDepthFade/DepthFade fade distance 0.02 (no dither), SV water colliders as attr_mizu_* swim surfaces (Violet water component) plus the wmat water material patch, starts clear of SV rock skins.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4D_dlc_world.py",
+    "--stage",
+    "p1_dk1b",
+    "--lod",
+    "combine",
+    "--col",
+    "za"
+  ],
+  "env": {
+    "FS_STAGE_ROOT": "D:/Games/Paldea/pc-agent-20261114/private/fs",
+    "W4T_IDX": "keep"
+  }
+}

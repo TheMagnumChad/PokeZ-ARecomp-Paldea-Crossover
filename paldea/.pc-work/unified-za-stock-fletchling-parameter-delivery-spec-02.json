@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-stock-fletchling-parameter-delivery-02",
+  "purpose": "Verify the exact four-request model group in both stock Fletchling traces and test only two candidate parameter pack names",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 26,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_fletchling_parameter_delivery.py", "--group"]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-hotel-2f-carrier-catalogue-02",
+  "purpose": "Join the one verified live operand to the local catalogues using the native key seed",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_hotel_2f_carrier_catalogue.py"
+  ]
+}

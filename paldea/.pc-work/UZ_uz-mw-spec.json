@@ -1,0 +1,12 @@
+{
+  "label": "uz-mw",
+  "purpose": "Town load smoke for Mesagoza west. Spawn at SP PC_04, walk toward the plaza or local landmark, and require field position telemetry plus a target scene read.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UZ_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UZ_uz-mw.json"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w5r-lottery-host-01-build",
+  "purpose": "W5R step 4: relink the private default-off Z-A 2.0.2 host with W5R_lottery.c (entry hook 0x7313a0 runs the stock wild-zone lottery 0x48d614 for area keys other than t1). Compiler job only; no game launch.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 420,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5R_lottery_build.py",
+    "build"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-miraidon-subrange-join-01",
+  "purpose": "Identify exact mounted-only partial reads inside typed indexed actor packs in the sealed matched Academy recordings",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_miraidon_subrange_join.py"
+  ]
+}

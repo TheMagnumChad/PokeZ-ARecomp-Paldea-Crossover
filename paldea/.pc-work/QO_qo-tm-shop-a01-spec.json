@@ -1,0 +1,27 @@
+{
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QO_tm_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QO_qo-tm-shop-a01.json"
+  ],
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "FT_BC": "on",
+    "PYTHONIOENCODING": "utf-8",
+    "W4C_COL_BANDS": "m,l,xl,xxl",
+    "W4TOWN_COL": "sv",
+    "W4T_CLIFF_FADE": "min",
+    "W4T_CLIFF_LOD": "pin",
+    "W4T_CLOD_SHADOW": "off",
+    "W4T_IDX": "keep",
+    "W4V_CLOD_LEVEL": "streamed",
+    "W4V_DETAIL_COL": "none",
+    "W4V_WATER_LOD": "resident",
+    "W4_SRT_VERSION": "2"
+  },
+  "label": "qo-tm-shop-a01",
+  "purpose": "Current host mh-22 plus shop-price with price-05. Direct arrival at Mesagoza south gate TM counter. Capture TM005 Mud-Slap in stock, buy it once, close and reopen the same counter, and capture the full lineup with TM005 absent. A visible Owned or greyed row fails the disappearance requirement. The runner checks one purchase, matching wallet debit and exactly one TM005 in the authenticated Save. If the open or reopen did not occur, the captures are inconclusive.",
+  "timeout_seconds": 2400
+}

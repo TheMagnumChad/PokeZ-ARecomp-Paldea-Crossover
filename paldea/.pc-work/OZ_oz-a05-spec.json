@@ -1,0 +1,26 @@
+{
+  "label": "paldea-unified-za-oz-a05",
+  "purpose": "OZ: PG badge-battle Nemona at the Bug gym (npc_pld_w6t_pg_nemona_mushi, rival 4) with her W24 REV 04 SV model and her tf22 name key. ET-combined tf22 stack (lf2-062 value) + W25_run route: four facing taps, battle 3400, re-talk, save. Seed = the lf2-061 save (Katy badge leg, CROSSOVER_PG_BADGES_2 set): run lf2-06 leg 1 first. Win or loss sets CROSSOVER_PG_NEMONA_04_DONE. Check the SV model and the intro name \"Nemona\".",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OZ_run.py",
+    "--stock",
+    "--tf22",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--mode",
+    "pg",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OZ_oz-a05.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1",
+    "W6_TALK": "tf22"
+  }
+}

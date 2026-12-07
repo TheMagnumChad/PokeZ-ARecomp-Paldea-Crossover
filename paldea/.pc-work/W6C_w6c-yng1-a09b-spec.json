@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a09b",
+  "purpose": "W6C Fix 6 (a08 review: court bae_pld_w6_a01_tr01 loaded, then no Pokemon requested). Stage w6c-08 = w6c-07 with TrainerData re-encoded in case-insensitive trid order (stock binary-search order; the paldea_w6_* rows were appended after za_rank_z_strong_01 and could not be found). Same route as a08. Expect pm1022 (Tarountula) base.trmdt read right after cross_fade, VS/send-out, win, field return, then a second talk without a battle. Stop 16200.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a09b.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-blua-inventory-01",
+  "purpose": "Join only the four known Z-A blua archive owners to matched stock Hotel exterior and room read coverage",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_blua_inventory.py"
+  ]
+}

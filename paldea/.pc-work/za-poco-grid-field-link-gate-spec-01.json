@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-grid-field-link-gate-01",
+  "purpose": "Check only the owned stock field parent for its nearest verified local discriminator of the exact selected indirect link",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_field_link_gate.py"
+  ]
+}

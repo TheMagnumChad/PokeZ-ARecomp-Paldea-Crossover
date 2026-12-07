@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-p1-home-camera-optics-02",
+  "purpose": "Measure the same frame 2980 geometry and lighting camera on their original depth mip chain",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 220,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_home_camera_optics_mips.py",
+    "--run"
+  ]
+}

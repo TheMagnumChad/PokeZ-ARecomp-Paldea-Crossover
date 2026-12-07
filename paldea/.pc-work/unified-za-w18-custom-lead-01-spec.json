@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w18-custom-lead-01",
+  "purpose": "TR-W18-1: six custom Pokemon on the Fletchling rows (spawn, Alpha, battle, catch); repop as TR-W12-2. Fill MANIFEST_SHA in run_w18_custom_lead_qa.py first.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 520,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w18_custom_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w18-custom-lead-01.json"
+  ]
+}

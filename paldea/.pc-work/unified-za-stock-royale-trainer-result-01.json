@@ -1,0 +1,9 @@
+{
+  "label": "stock-royale-trainer-result-01",
+  "stop_frame": 8100,
+  "capture_frames": [5320, 5880, 5945, 6010, 6220, 6310, 6380, 6530, 6680, 6840, 7010, 7100, 7290, 7380, 7530, 7690, 7900, 8050],
+  "input": "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2450:X:10,2740:B:10,3000:PLUS:10,3340:STICK_140:27,3450:A:10,3850:A:10,4380:STICK_UP:100,4570:A:10,4780:STICK_65:360,5800:ZL:700,5900:Y:10,6260:X:10,6460:Y:10,6770:ZL:1290,6950:Y:10,7240:X:10,7450:Y:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "render_at_1x": true
+}

@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-stock-royale-boundary-main-body-01",
+  "purpose": "Report structural roles in the nine authenticated main words at the first observed EventBattle entry",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_royale_boundary_main_body.py", "--probe"]
+}

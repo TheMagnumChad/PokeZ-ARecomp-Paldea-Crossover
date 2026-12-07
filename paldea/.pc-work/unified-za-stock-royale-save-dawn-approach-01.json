@@ -1,0 +1,9 @@
+{
+  "label": "stock-royale-dawn-approach-01",
+  "stop_frame": 2490,
+  "capture_frames": [1700, 1880, 2060, 2180, 2250, 2340, 2450],
+  "input": "900:A:10,1720:STICK_65:360",
+  "trace_reads": true,
+  "qa_save_seed": "stock-royale-save-01",
+  "render_at_1x": true
+}

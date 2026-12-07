@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4-ztowns-st01",
+  "purpose": "W4 static restage of every Paldea town/city with the za collider fix as p1_z* areas, then writes their run specs (no game; about 1 GB of D: writes). Run only the variant whose tt08 test (w4-zt08-a01) reached field control.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 5400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4_batch_towns.py",
+    "--za-col"
+  ]
+}

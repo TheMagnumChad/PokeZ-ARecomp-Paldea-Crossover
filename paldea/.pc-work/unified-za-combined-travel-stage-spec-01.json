@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-combined-travel-stage-01",
+  "purpose": "Stage the private shared Academy and Poco travel tables, English labels, and verified area registry",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_combined_travel_stage.py",
+    "--stage"
+  ]
+}

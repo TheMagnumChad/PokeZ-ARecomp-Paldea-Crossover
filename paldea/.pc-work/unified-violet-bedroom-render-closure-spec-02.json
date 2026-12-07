@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-bedroom-render-closure-02",
+  "purpose": "Complete the exact previously identified bedroom texture reads within bounded private staging memory",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_render_closure.py"
+  ]
+}

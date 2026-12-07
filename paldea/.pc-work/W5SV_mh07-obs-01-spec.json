@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w5sv-m7-obs-01",
+  "purpose": "W5SV v4 observe mode on the merged host za-mh-07 (LARECOMP_W5SV=observe, no runtime table: compiled w5sv-03 default). Same route, captures and gates as t1-obs-06 (host-06, superseded). Log: [mh-gate] 1 switch, \"[w5sv] installed 1 ... v4 ... compiled -\", no other module install line. Run after the mh-07 build and the all-off smoke pair. No compiler may run during it.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_mh07_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_mh07-obs-01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

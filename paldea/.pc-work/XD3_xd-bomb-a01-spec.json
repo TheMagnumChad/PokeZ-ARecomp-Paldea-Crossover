@@ -1,0 +1,21 @@
+{
+ "label": "xd-bomb-a01",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "XD Bombirdier step a on za-mh-75 + pc6gc, VX shared build + candidate_layers ['un-titans-06', 'un-titans-06-w12', 'w9-bosses-cr02', 'xd-event-compose-01'] + XD overlay (arrival (519.0, 385.26, -2313.0)). Hidden, muted, private save copy. xd-bomb-a01: 3400/4200 player on the Open Sky slope (tile 01_04) beside the W24 Arven spot; 9350/9450 camera up: is there a perch at +38 m and is Bombirdier on it or on the ground; 9850-10700 lock-on reticle + Bombirdier boss HP bar, moves hitting it. Fail = no Bombirdier, or it floats with no ground/perch under it.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD3_bombirdier.py",
+  "run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD3_xd-bomb-a01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "VP_TEST_HOST": "za-mh-75",
+  "LARECOMP_APP_MEMORY_MB": "6336"
+ }
+}

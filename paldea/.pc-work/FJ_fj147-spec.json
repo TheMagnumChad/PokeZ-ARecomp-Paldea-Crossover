@@ -1,0 +1,12 @@
+{
+  "label": "paldea-fj147",
+  "purpose": "Embody Aspect on mh-09 (W22 rev 2 + W20H stage 3 on, W9T stage 4 tera from f6500 with QA type Water; fresh label for w22-ogerpon-a01): Hearthflame Ogerpon. W22's lock overrides the QA type: \"[w9t] tera ... on ... type=Honoo source=lock\", then \"tera ... species=832 on\", \"form ... to=6 why=embody-aspect\" (held-no-model: stats only) and \"boost ... stat=atk x3/2 source=embody applied\"; Attack stat lines wrote. W20H Ivy Cudgel resolves Fire and Tera Blast Fire physical (why=tera). No crash. Route: Wild Zone 1 fight (W9T_trace-wz1-01 input, W9 paldea-wz1-fight-qa overlay via the \"+wz1\" ingredient), which waits out the f4000 dawn cutscene that ended the a01 runs; the subject is in party slot 2, the seed's active partner slot (a01 edited slot 1, which never took the field). ",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W22_run2.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj147.json"
+  ]
+}

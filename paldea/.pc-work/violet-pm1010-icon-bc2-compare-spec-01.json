@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-pm1010-icon-bc2-compare-01",
+  "purpose": "Compare the one digest-verified original BC2 icon with the same two labeled party portraits without writing images",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_pm1010_icon_compare.py",
+    "--verified-bc2"
+  ]
+}

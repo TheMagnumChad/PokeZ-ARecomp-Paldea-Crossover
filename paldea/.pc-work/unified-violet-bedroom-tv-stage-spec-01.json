@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-violet-bedroom-tv-stage-01",
+  "purpose": "Stage only the original placed upstairs TV and its exact renderer closure",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 75,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_tv.py", "stage"]
+}

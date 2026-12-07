@@ -1,0 +1,18 @@
+{
+  "label": "paldea-unified-za-station-gimmick-stage-01",
+  "purpose": "Stage one exact native station SubScene from its verified pack as a byte-identical private identity control",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_scene_delivery.py",
+    "stage",
+    "--ingredient", "station-gimmick-identity",
+    "--arrival", "D:\\Games\\Paldea\\pc-agent-20261114\\private\\unified-za-qa\\field-reload-01\\romfs-reads.log",
+    "--control", "D:\\Games\\Paldea\\pc-agent-20261114\\private\\unified-za-qa\\field-hold-01\\romfs-reads.log",
+    "--pack", "arc/worldik_scenefieldareat1_ev001sub_scenet1_ev001_3sub_scenet1_ev001_3_gimmick_t1_ev001_3_gimmick_0.trscn.trpak",
+    "--member", "world/ik_scene/field/area/t1_ev001/sub_scene/t1_ev001_3/sub_scene/t1_ev001_3_gimmick_/t1_ev001_3_gimmick_0.trscn",
+    "--expected-sha256", "8c396f44ea1e0793da09c2e22d69b6d9feeae7cab856128340d933cac77e6101"
+  ]
+}

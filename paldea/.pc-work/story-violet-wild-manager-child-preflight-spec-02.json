@@ -1,0 +1,10 @@
+{
+  "label": "paldea-violet-wild-manager-child-preflight-02",
+  "purpose": "Resolve the eight exact original wild manager closure headers and scope their typed owner accesses",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 60,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_wild_manager_child_preflight.py"
+  ]
+}

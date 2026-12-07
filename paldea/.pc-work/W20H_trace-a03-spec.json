@@ -1,0 +1,12 @@
+{
+  "label": "w20h-trace-a03",
+  "purpose": "W20H stage 3 trace on mh-09 with moves-03c (fresh label for w20h-trace-a02): Wellspring Ogerpon in slot 2, Teal in slot 3, W22 off. Install \"[w20h] installed 1 mode=trace hooks=6 aliases=3 w9t=1 w22=1 field=1 serial=1 stage=3\"; Ivy Cudgel prelude \"move=904 ... type=10 ... would-write\" (Water mask), damage lines at the phase-94 rate with no field state (rate=1), factory lines. Stock damage. No crash. Route: Wild Zone 1 fight (W9T_trace-wz1-01 input, W9 paldea-wz1-fight-qa overlay via the \"+wz1\" ingredient), which waits out the f4000 dawn cutscene that ended the a01 runs; the Ogerpon under test is in party slot 2, the seed's active partner slot (a01 edited slot 1, which never took the field). ",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20H_run3o.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20H_trace-a03.json"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-p1-home-camera-entity-active-01",
+  "purpose": "Test one exact private native CameraEntity in the centered bedroom with the already verified OFF replay inputs",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 150,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-p1-home-camera-entity-active-01.json"
+  ]
+}

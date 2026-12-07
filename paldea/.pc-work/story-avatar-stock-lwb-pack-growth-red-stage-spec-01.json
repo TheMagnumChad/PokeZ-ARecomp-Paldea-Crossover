@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-stock-lwb-pack-growth-red-stage-01",
+  "purpose": "Stage the exact one-field Wide garment BaseColor red diagnostic using the verified private archive growth path",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_stock_lwb_pack_growth_stage.py",
+    "--stage-red"
+  ]
+}

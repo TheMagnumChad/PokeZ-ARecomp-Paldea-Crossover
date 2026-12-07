@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-dependencies-01",
+  "purpose": "Measure the exact main Violet Academy model, collider, and bounded first-hop dependency metadata.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 23,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_academy_dependencies.py"
+  ]
+}

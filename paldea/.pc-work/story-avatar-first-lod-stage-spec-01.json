@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-first-lod-stage-01",
+  "purpose": "Stage and read back only the verified Violet first footwear mesh and buffer with remapped joint identifiers",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\story_avatar_first_lod_stage.py"
+  ]
+}

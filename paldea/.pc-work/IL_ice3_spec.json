@@ -1,0 +1,23 @@
+{
+  "label": "paldea-unified-za-il-ice3-a01",
+  "purpose": "Baseline sealed tf7 course. Start and pass three gates. Compare timer captures at frames 9836 and 9896 for elapsed time and verify three checkpoint flags on the private save.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25_glaseado.py",
+    "--stock",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--tf7",
+    "--run",
+    "D:/Games/Paldea/temp/il-ice3-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1"
+  }
+}

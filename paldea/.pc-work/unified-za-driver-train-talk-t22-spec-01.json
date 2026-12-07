@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-driver-train-talk-t22",
+  "purpose": "Driver t22: category-object census on clerk-unpause-11",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 330,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_driver_t22.py"
+  ]
+}

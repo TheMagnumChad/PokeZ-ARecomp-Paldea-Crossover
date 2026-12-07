@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-paldea-launcher-acad-reception-driver-01",
+  "purpose": "Verify that the native Z-A character controller renders and loads at the exact Violet reception desk position",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 285,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_launcher_qa.py",
+    "--academy-driver-reception"
+  ]
+}

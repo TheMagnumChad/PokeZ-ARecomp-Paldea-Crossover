@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-lower-uv-blocks-01",
+  "purpose": "Measure occupied texture blocks for the exact staged shorts, belt and cuffs without opening source archives or writing assets",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_lower_uv_blocks.py",
+    "--audit"
+  ]
+}

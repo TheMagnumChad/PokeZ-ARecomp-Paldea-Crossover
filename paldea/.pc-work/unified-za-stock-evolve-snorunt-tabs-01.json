@@ -1,0 +1,9 @@
+{
+  "label": "stock-evolve-snorunt-tabs-01",
+  "stop_frame": 5920,
+  "capture_frames": [3900, 4250, 4480, 4710, 4940, 5170, 5400, 5630, 5860],
+  "input": "900:A:10,2890:X:10,3190:DOWN:10,3450:A:10,4140:R:10,4370:R:10,4600:R:10,4830:R:10,5060:R:10,5290:R:10,5520:R:10,5750:R:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-evolve-snorunt-save-01",
+  "render_at_1x": true
+}

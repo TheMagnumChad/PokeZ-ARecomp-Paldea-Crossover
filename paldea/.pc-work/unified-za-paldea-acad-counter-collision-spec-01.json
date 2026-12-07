@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-paldea-acad-counter-collision-01",
+  "purpose": "Count floor and possible upright intersections between the sealed counter bind box and the mounted primary Academy collider",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_reception_counter_collision.py"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-fj013",
+  "purpose": "Replay private/w17-habitat-host-02. Open the Paldea Habitat pages for Fletchling, Fletchinder and Houndour and verify Compass location labels and -03 ROMFS reads.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 480,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CT_habitat_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj013.json"
+  ]
+}

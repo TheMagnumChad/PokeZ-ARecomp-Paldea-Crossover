@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-hotel-npc-prefix-03",
+  "purpose": "Bracket the stock Hotel placements required for the same Naveen Talk interaction",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-stock-hotel-npc-prefix-03.json"
+  ]
+}

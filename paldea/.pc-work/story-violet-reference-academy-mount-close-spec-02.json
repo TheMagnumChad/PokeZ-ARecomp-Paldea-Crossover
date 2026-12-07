@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-reference-academy-mount-close-02",
+  "purpose": "Verify the stock mount sampler flushes after closing the owned game window on its private desktop",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 215,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_mount_close.py"
+  ]
+}

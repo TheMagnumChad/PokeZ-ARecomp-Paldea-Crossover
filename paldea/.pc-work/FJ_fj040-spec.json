@@ -1,0 +1,16 @@
+{
+  "label": "paldea-fj040",
+  "purpose": "Requires completed W4Z st01 and EA doors-04. Walk from the crater into Research Station 1, return by its door, then move outside. Require exterior, interior, exterior control in order with matching scene reads. Inspect the SV floor, materials, lighting and animation in the station.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/EA_area_zero_rooms.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj040.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

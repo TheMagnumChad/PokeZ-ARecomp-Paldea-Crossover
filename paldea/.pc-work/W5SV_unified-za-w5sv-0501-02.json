@@ -1,0 +1,13 @@
+{
+  "label": "w5sv-0501-02",
+  "stop_frame": 7800,
+  "capture_frames": [3040, 4220, 4490, 4700, 4890, 5100, 5300, 5420, 5600, 5900, 6100, 6450, 6700, 6950, 7150, 7400, 7650, 7790],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,4520:STICK_UP:90,4890:STICK_RIGHT:90,5300:ZL:240,5360:ZR:24,5700:RSTICK_LEFT:60,5800:ZL:240,5860:ZR:24,6200:RSTICK_RIGHT:120,6350:ZL:240,6410:ZR:24,6900:STICK_UP:60,7050:ZL:240,7110:ZR:24",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "w5r_0501_ingredient": "p1_0501",
+  "function_profile": {
+    "frames": [4420, 5800],
+    "entries": ["70008ab490", "70008a197c", "700036b3d8", "70029c7df0", "70006ad118", "7000424e7c", "70002de390", "70000c5dbc"]
+  }
+}

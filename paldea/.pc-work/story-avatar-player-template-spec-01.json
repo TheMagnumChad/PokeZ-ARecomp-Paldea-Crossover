@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-player-template-01",
+  "purpose": "Inspect the single exact Z-A Player template read in the native opening and survey model, rig and attachment witnesses",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\story_avatar_player_template.py"
+  ]
+}

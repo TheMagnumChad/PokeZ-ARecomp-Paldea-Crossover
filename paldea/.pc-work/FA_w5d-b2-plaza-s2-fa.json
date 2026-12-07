@@ -1,0 +1,54 @@
+{
+  "label": "w5d-b2-plaza-s2-fa",
+  "stop_frame": 11200,
+  "capture_frames": [
+    2780,
+    3100,
+    3400,
+    3700,
+    4300,
+    4660,
+    5020,
+    5380,
+    5780,
+    5950,
+    7400,
+    9300,
+    9660,
+    10020,
+    10380,
+    10780,
+    10950
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,4000:RSTICK_RIGHT:90,4120:RSTICK_RIGHT:90,4360:RSTICK_RIGHT:90,4480:RSTICK_RIGHT:90,4720:RSTICK_RIGHT:90,4840:RSTICK_RIGHT:90,5080:RSTICK_RIGHT:90,5200:RSTICK_RIGHT:90,5500:STICK_UP:240,5800:ZL:240,9000:RSTICK_RIGHT:90,9120:RSTICK_RIGHT:90,9360:RSTICK_RIGHT:90,9480:RSTICK_RIGHT:90,9720:RSTICK_RIGHT:90,9840:RSTICK_RIGHT:90,10080:RSTICK_RIGHT:90,10200:RSTICK_RIGHT:90,10500:STICK_UP:240,10800:ZL:240",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "function_profile": {
+    "frames": [
+      3030,
+      4430
+    ],
+    "entries": [
+      "70002de390",
+      "700036b3d8",
+      "700048da28",
+      "70005e5a38",
+      "70006ad118",
+      "7000731f38",
+      "70008a197c",
+      "70008ab490"
+    ]
+  },
+  "w5d_ingredient": {
+    "region": "blueberry",
+    "stage": "w5d-spawn-02",
+    "variant": "stock",
+    "layer": "arrival",
+    "travel_position": [
+      1136.61,
+      177.269,
+      -909.77
+    ],
+    "link_readonly_w4_assets": true
+  }
+}

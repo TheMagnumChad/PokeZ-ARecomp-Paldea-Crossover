@@ -1,0 +1,10 @@
+{
+  "label": "hotel-acad-native-roundtrip-02",
+  "stop_frame": 10780,
+  "capture_frames": [2180, 2340, 4050, 4800, 5090, 6480, 6700, 7220, 7710, 8510, 8910, 9270, 9480, 9750, 10010, 10330, 10610],
+  "input": "900:A:10,2240:X:10,2470:B:10,2710:PLUS:10,3000:Y:10,3240:DOWN:10,3910:A:10,4250:A:10,4920:X:10,5200:B:10,5550:PLUS:10,5850:Y:10,6100:DOWN:10,6210:DOWN:10,6320:DOWN:10,6550:A:10,6870:A:10,7400:STICK_UP:120,7600:A:10,8260:STICK_RIGHT:20,8720:STICK_LEFT:26,9020:STICK_UP:54,9370:A:10,10120:STICK_RIGHT:16,10440:X:10",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-acad-full-save-01",
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "violet-acad-full-npc-01"
+}

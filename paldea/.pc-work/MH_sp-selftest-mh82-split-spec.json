@@ -1,0 +1,16 @@
+{
+ "label": "sp-selftest-mh82",
+ "purpose": "Static self-test of mh-82, its base from the shared memo; writes MH_mh-82-manifest.json.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_split_build.py",
+  "self-test",
+  "mh-82"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

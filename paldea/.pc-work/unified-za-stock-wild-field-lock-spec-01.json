@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-wild-field-lock-01",
+  "purpose": "Enter from the verified native Wild Zone 1 gate save and run a bounded live wild-targeting check",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-stock-wild-field-lock-01.json"
+  ]
+}

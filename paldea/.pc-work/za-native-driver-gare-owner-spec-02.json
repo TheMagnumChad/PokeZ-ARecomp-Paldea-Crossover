@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-native-driver-gare-owner-02",
+  "purpose": "Inspect the two exact Gare spawner members for original Driver placement rows",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_driver_gare_owner.py"
+  ]
+}

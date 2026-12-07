@@ -1,0 +1,15 @@
+{
+  "label": "paldea-mh16-cvp-01-save",
+  "purpose": "CV sidecar persistence, save leg (MH16_cv_persist.py): MH smoke play route on lumiose-open-01 (stop 14490, 18 captures) on za-mh-16 with LARECOMP_CV_SIDECAR=clear only. From frame 4500 the first system-manager flag read issues the native setter 0x9d0114 with CV alias 0 (setter-routed clear; no raid-win route exists yet), then the scripted manual Save. Pass: [cv-sidecar] installed 1 mode=clear hooks=4/4 aliases=62 bytes=16; clear alias=0 ... returned=1 routed=1; staged; save bound save=<FNV of output main> ... set=1; main.cvx newest generation holds only alias 0; no other module line. Run after mh-smk-play-17/cont-17 pass.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1050,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH16_cv_persist.py",
+    "save"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

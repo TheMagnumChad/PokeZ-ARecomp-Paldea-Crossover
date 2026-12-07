@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w9-absol-t1cfg-09",
+  "purpose": "Fix: full T1 conversion (converted Garchomp, formNo 0) + Garchomp _bousou cfg + QA aid. Expect the arena by f8500, the intro, a Garchomp fight (Outrage/Earthquake/Flamethrower/Rock Slide), Rogue title text",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 908,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w9-absol-t1cfg-09.json"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-academy-fieldnpc-template-numbered-01",
+  "purpose": "Select at most one fully observed original Academy NPC descriptor from the two exact numbered template paths",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_academy_fieldnpc_template.py",
+    "--numbered"
+  ]
+}

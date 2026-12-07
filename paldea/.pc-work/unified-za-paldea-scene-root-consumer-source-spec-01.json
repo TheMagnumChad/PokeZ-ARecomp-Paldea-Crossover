@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-paldea-scene-root-consumer-source-01",
+  "purpose": "Verify one witnessed original scene root consumer site and the bounded argument and receiver uses. Emit structural metadata only.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_scene_root_consumer_source.py"
+  ]
+}

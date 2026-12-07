@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w10d-uva-05",
+  "purpose": "Re-check the four Uva Academy uniforms (W10H). Winter: the crest must sit at Violet's height TUCKED UNDER the left lapel's outer edge, partly hidden, the visible part an undistorted shield on the front panel (in -04 it sat low by the side seam, nearly whole, a fuzzy hexagon). Spring/Summer/Autumn as in -04. New: f04880 back-left three-quarter of Summer to show the LEFT-sleeve crest (f04800 shows the right side). Route = -04 route + a 135 deg camera turn after f04800 and back; later rows shifted +100 frames; the Autumn fallback shot (old f06640) is dropped.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W10H_uniforms.py",
+    "--replay",
+    "uva"
+  ]
+}

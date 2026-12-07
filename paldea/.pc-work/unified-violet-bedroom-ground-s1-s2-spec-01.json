@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-bedroom-ground-s1-s2-01",
+  "purpose": "Repeat the original ground seam approach after the exact second collision section is added",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 230,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-violet-bedroom-ground-s1-s2-01.json"
+  ]
+}

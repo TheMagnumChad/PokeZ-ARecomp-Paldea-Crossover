@@ -1,0 +1,10 @@
+{
+  "label": "paldea-violet-wild-manager-class-bindings-02",
+  "purpose": "Bind the exact encounter-manager methods with the verified shared root scanner",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 60,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_wild_manager_child_preflight.py", "--bindings"
+  ]
+}

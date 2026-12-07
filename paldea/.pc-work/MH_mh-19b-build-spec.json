@@ -1,0 +1,17 @@
+{
+  "label": "mh-19b",
+  "purpose": "Relink the merged za-mh-19b candidate: mh-18 plus one module (MH_build.py mh-19b block), fol-follow rev 2 (FOL2_follow.c via FOL2_build.py, LARECOMP_FOL=trace|follow|face|anim; HR_followers.md section 8): MH-FOL trail followers with Z-A's own locomotion animation. A drop-in replacement of mh-19 (same key, switch, gate line, data defines and outermost claims on 0x3784a4 PlayerSystem update and 0x89eb8c named factory) plus one new exclusive entry, 0x73fe0 (the property float read the Pokemon locomotion feed 0x29a1644 calls before setting CHARA_VELOCITY). main.c only. MH_chain_selftest.py MH_build --build-label mh-19b proves mh-19b = mh-18 + exactly the FOL2 text, its install call and the gate switch, and that it differs from mh-19's plan in the feed entry only. Every module defaults to off. Compiler job only, no game start.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_build.py",
+    "build",
+    "--build-label",
+    "mh-19b"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

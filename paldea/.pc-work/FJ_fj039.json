@@ -1,0 +1,30 @@
+{
+  "label": "fj039",
+  "stop_frame": 16180,
+  "capture_frames": [
+    4220,
+    9000,
+    9240,
+    9400,
+    9950,
+    10500,
+    11180,
+    11600,
+    12000,
+    12500,
+    13000,
+    13500,
+    14000,
+    14500,
+    15000,
+    15500,
+    15970,
+    16100
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9200:STICK_UP:65,9250:A:12,9280:A:12,11000:STICK_UP:1200,12202:STICK_UP:1200,13404:STICK_UP:1200,14606:STICK_UP:1200,15808:STICK_UP:245",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "dy_ingredient": {
+    "release": "city-02"
+  }
+}

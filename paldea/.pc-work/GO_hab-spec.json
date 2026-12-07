@@ -1,0 +1,15 @@
+{
+  "label": "paldea-go-hab-01",
+  "purpose": "GO2 CT habitat pages in the Paldea view on the current stack (after habitat host-02 build)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 600,
+  "env": {
+    "W16_OVERLAY": "D:/Games/Paldea/pc-agent-20261114/private/w16/EZ-v6-01"
+  },
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/GO_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/GO_hab.json"
+  ]
+}

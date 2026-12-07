@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w9-absol-probe-04",
+  "purpose": "W9 story probe 4 (done 2026-11-30): stock, no overlay; replay probe-03 to the view of Zygarde, walk to it, follow it with ZL held, sweep, follow again, open the X menu",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 405,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w9-absol-probe-04.json"
+  ]
+}

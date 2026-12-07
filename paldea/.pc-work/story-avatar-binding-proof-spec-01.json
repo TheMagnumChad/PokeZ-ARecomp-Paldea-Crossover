@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-binding-proof-01",
+  "purpose": "Check the exact native player skeleton, two bounded Violet counterpart paths, and the exact first footwear mesh in each title",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\story_avatar_binding_probe.py"
+  ]
+}

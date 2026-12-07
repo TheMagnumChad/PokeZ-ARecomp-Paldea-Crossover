@@ -1,0 +1,15 @@
+{
+  "label": "paldea-violet-reference-bedroom-stairs-03",
+  "purpose": "Follow the verified first stair landing toward the original lower floor using a private Violet checkpoint",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 270,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--bedroom-stairs",
+    "--attempt",
+    "03",
+    "--archive-trace"
+  ]
+}

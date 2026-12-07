@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-reference-academy-foot-flush-build-01",
+  "purpose": "Privately relink the matched on-foot sampler with its own profile output guard",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 215,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/build_violet_academy_mount_flush.py",
+    "--foot"
+  ]
+}

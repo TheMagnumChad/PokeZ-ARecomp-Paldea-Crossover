@@ -1,0 +1,12 @@
+{
+  "label": "qd-ogerpon-c01",
+  "purpose": "Run the existing Hearthflame Ogerpon route on built and smoked mh-35 with W12 -02 and its pinned moves-03b personal composition. Require the Fire lock and Embody Aspect Attack increase. Form 832-6 must log held-no-model with no W22 model queue or W9T refresh request for Embody Aspect.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QA_w22_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QD_ogerpon-c01.json"
+  ]
+}

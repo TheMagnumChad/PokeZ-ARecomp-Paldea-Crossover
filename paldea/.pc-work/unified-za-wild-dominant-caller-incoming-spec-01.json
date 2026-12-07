@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-wild-dominant-caller-incoming-01",
+  "purpose": "Find one exact upstream branch candidate for the dominant stock scheduler caller and compare prior Poco entry evidence",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 23,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_dominant_caller_incoming.py"
+  ]
+}

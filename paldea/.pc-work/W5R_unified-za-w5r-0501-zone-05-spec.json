@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w5r-0501-zone-05",
+  "purpose": "W5R reg-03 step 2, after the host-03 build releases: hidden muted p1_0501 run (private save copy of lumiose-open-01, zone-02 map route) on w5r-lottery-host-03 with LARECOMP_W5R_ZONE_LOTTERY=1 and LARECOMP_W5R_GATE_TRACE=1, data reg-03 (first stock Fletchling control spn_p0501_w01_v01_001 moved to (2745, 2.857266, -760), 11.18 m from the arrival; manifest 33621cdf). Idle near the carrier f3200-3900, then leave/return twice (STICK_UP 700, STICK_DOWN 700, STICK_LEFT 700, STICK_RIGHT 700). 18 captures, stop f7600, x0 profile f3030-4430. Read W5R_summary.json 'gate': carrier_first_stop / carrier_stop_counts name the first failing slot-22 check (handle, owner, owner_busy, pending_54, owner_f0, skip_object, outer, eligibility, inner_kind9, provider_sum_zero) or slot53; player_dxz_min_max / left_outer_range / reentered_after_leaving show the departure; trigger_lines show outer set/clear; provider nodes/recs/nonzero tell null backing vs zero record bytes. Pass: carrier_slot53 true and a wild Fletchling in frames. No compiler or other competing work may run during it.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 480,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5R_native.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5R_unified-za-w5r-0501-zone-05.json"
+  ]
+}

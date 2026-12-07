@@ -1,0 +1,20 @@
+{
+ "label": "firstplay-time-new",
+ "purpose": "XW first-play timing on a fresh D: folder (D:/Games/Paldea/temp/xw-firstplay, deleted after; result JSON in D:/Games/Paldea/temp/xw). new sequence: exefs copy + build with --jobs/--bounds at player rule - 2 (prepare split) + tier 1, layer indexes for the six QA layers; boot from a QA run on a label with XW_layer_index.patch. No game launch, no install, never the player data root. Set --host (today: any passed label; new: a label with XW_gamebuild_fast + XW_gamebuild_tier + XW_gen_jobs) and --boot-from. Not queued.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XW_firstplay_timing.py",
+  "--sequence",
+  "new",
+  "--host",
+  "za-mh-HOSTWITHCA",
+  "--boot-from",
+  "vhn-90g"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

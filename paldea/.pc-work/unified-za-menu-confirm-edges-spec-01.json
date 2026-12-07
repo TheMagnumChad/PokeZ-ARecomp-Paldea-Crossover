@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-menu-confirm-edges-01",
+  "purpose": "Read exact original functions from the matched Academy and Station menu confirmation windows",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_menu_confirm_edges.py"
+  ]
+}

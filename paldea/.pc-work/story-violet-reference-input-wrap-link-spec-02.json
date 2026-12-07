@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-reference-input-wrap-link-02",
+  "purpose": "Confirm observed MinGW wrapping of both direct synthetic calls and bypass of the inlined provider body",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 75,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_input_wrap_link_preflight.py",
+    "--expect-direct-same-tu-wrap"
+  ]
+}

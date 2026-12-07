@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-lh-abs-mega-01",
+  "purpose": "TASK LH: stock Mega route by save seed. Private copy of stock-wild-target-01 with party slot 2 (the active partner) replaced by Absol Lv100 holding Absolite (677). Stock Wild Zone 1 route to the first ZL lock (f3340), baseline gauge captures before the dawn cutscene, then re-locks after dawn every 300 frames with one RSTICK (right-stick click = Mega) at +225 under ZL; captures every 150 frames. Pass: gauge full with lit R glyph, then visible Mega Absol after a click; see AS_w18_mega.md LH.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/LH_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/LH_absol_mega_01.json"
+  ]
+}

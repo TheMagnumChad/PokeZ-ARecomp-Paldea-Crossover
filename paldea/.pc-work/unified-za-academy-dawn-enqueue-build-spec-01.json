@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-dawn-enqueue-build-01",
+  "purpose": "Build the private read-only observer for the Academy dawn presentation’s native readiness check",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 285,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_dawn_enqueue_host.py",
+    "--build"
+  ]
+}

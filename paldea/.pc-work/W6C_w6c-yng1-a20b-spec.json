@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a20b",
+  "purpose": "W6C Fix 18 variant a20b (a19 review). a19b (our long trid, Distan whole row, s14 Distan lose label) battles; a19/a18/a18b/a18c (s14 TRID_TRAINER_0001_LOSE) do not. Raw slot layout equals stock; the a18c Spinarak slot is stock-valid; party and s14 are confounded. This run: MINIMAL SPECIES DELTA: a19b (battles) with ONLY poke1 devId Binacle -> Spinarak (Distan moves Water Gun/Bubble Beam, L16, s14 TRID_EV_SUB_004_010_LOSE kept). Same boot, taps and captures as a19. Readout (W6C_trainer_battles.md Fix 18): a20b battles + a20c stalls: s14; a20b stalls + a20c battles: party slot; a20 battles: Fix 18 slots suffice.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_t1_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a20b.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

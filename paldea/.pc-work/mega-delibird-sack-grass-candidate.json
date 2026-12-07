@@ -1,0 +1,15 @@
+{
+  "label": "paldea-delibird-sack-grass-candidate-162",
+  "purpose": "Check the Mega sack on grass before the dawn reset and across turns",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 120,
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\replay_delibird_gameplay.py",
+    "baseline-08",
+    "900:A:10,1750:UP:10,1885:A:10,2110:UP:10,2200:STICK_UP:30,2290:RSTICK_RIGHT:19,2350:STICK_LEFT:22",
+    "1930,2060,2125,2170,2225,2290,2320,2360,2420,2490",
+    "--form-fixture",
+    "--sack-candidate"
+  ]
+}

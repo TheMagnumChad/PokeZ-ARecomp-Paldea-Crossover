@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-t1-activation-scene-01",
+  "purpose": "Identify direct typed activation and subscene edges of only the exactly declared outdoor t1 scene and numbered peer",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_t1_activation_scene.py"
+  ]
+}

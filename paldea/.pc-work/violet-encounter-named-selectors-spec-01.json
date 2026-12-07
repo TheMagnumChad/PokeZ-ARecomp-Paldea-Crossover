@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-encounter-named-selectors-01",
+  "purpose": "Identify original Violet area and biome selection fields using bounded same-owner BFBS reflection and three exact fingerprinted species members",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_encounter_named_selectors.py"
+  ]
+}

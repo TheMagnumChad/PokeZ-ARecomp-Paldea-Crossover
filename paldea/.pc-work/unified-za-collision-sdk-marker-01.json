@@ -1,0 +1,13 @@
+{
+  "label": "za-collision-sdk-marker-01",
+  "stop_frame": 2660,
+  "capture_frames": [1660, 2100, 2600],
+  "input": "900:A:10,1500:A:10,2100:A:10,2400:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "opening-05",
+  "violet_scene_ingredient": "za-collision-older-marker-01",
+  "function_profile": {
+    "frames": [780, 2040],
+    "entries": ["7002e7d720", "7002e8c5d4", "700019d9cc", "7000877a18"]
+  }
+}

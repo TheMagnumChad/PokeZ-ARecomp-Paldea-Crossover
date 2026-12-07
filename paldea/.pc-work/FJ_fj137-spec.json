@@ -1,0 +1,12 @@
+{
+  "label": "paldea-fj137",
+  "purpose": "Optional third bisect control, run only if both w20b-tables-a01 and w20b-timelines-a01 reach frame 1050: all 128 moves-02b files over the unmodified stock seed party. A pass here places the trigger on the party referencing the staged moves.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20B_bisect.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj137.json"
+  ]
+}

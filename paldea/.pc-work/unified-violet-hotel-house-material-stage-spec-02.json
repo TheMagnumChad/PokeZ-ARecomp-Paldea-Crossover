@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-hotel-house-material-stage-02",
+  "purpose": "Stage the same two-field House material diagnostic using a valid private ingredient label.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 15,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_house_material_stage.py"
+  ]
+}

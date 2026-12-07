@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-reference-compass-restored-read-build-01",
+  "purpose": "Relink the verified private Violet host with a bounded SHA-256 witness for restored roster reads",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 225,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/build_violet_compass_restored_read.py"
+  ]
+}

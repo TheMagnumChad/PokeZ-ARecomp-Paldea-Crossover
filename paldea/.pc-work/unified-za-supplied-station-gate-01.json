@@ -1,0 +1,17 @@
+{
+  "label": "supplied-station-gate-01",
+  "stop_frame": 5090,
+  "capture_frames": [
+    3960,
+    4100,
+    4210,
+    4335,
+    4395,
+    4460,
+    4570,
+    4910
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2680:A:10,3010:A:10,3980:RSTICK_RIGHT:88,4120:RSTICK_LEFT:17,4290:STICK_UP:102,4510:A:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01"
+}

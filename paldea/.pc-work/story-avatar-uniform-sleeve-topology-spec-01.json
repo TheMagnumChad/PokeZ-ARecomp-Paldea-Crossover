@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-uniform-sleeve-topology-01",
+  "purpose": "Localize exact bilateral welded cloth transition regions and measure overlap with the existing held right-arm veto without changing the fit",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 19,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_sleeve_topology.py"
+  ]
+}

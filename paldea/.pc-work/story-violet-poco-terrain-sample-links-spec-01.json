@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-terrain-sample-links-01",
+  "purpose": "Check typed texture or geometry names in the exact original Poco terrain descriptor vectors and its own owner metadata",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_terrain_sample_links.py"
+  ]
+}

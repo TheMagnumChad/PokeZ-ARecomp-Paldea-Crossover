@@ -1,0 +1,32 @@
+{
+  "label": "w4c-cave-0102-a01",
+  "stop_frame": 14100,
+  "capture_frames": [
+    2780,
+    4220,
+    5200,
+    8800,
+    9400,
+    9900,
+    10470,
+    10970,
+    11470,
+    11970,
+    12470,
+    12970,
+    13470,
+    13970
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9000:RSTICK_RIGHT:360,9500:RSTICK_RIGHT:360,10000:STICK_UP:480,10500:STICK_DOWN:480,11000:STICK_RIGHT:480,11500:STICK_LEFT:480,12000:STICK_DOWN:480,12500:STICK_UP:480,13000:STICK_LEFT:480,13500:STICK_RIGHT:480",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "w4_area_ingredient": {
+    "area": "p1_wrlv",
+    "travel_position": [
+      645.51,
+      162.971,
+      -1153.32
+    ],
+    "link_readonly_w4_assets": true
+  }
+}

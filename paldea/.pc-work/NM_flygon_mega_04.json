@@ -1,0 +1,41 @@
+{
+  "label": "lh-fly-mega-nm-04",
+  "stop_frame": 9800,
+  "capture_frames": [
+    6100,
+    7230,
+    7360,
+    7470,
+    7660,
+    7770,
+    7960,
+    8070,
+    8260,
+    8370,
+    8560,
+    8670,
+    8860,
+    8970,
+    9160,
+    9270,
+    9460,
+    9570
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:650,3478:ZR:24,5340:UP:10,5600:STICK_UP:120,5730:STICK_45:24,5760:ZL:270,5800:STICK_UP:150,6060:ZL:270,6080:STICK_UP:60,6100:X:10,6210:A:10,6360:ZL:270,6400:X:10,6510:A:10,6660:ZL:270,6700:X:10,6810:A:10,6960:ZL:270,7000:X:10,7110:A:10,7260:ZL:270,7320:RSTICK:6,7430:R:8,7490:X:10,7560:ZL:270,7620:RSTICK:6,7730:R:8,7790:X:10,7860:ZL:270,7920:RSTICK:6,8030:R:8,8090:X:10,8160:ZL:270,8220:RSTICK:6,8330:R:8,8390:X:10,8460:ZL:270,8520:RSTICK:6,8630:R:8,8690:X:10,8760:ZL:270,8820:RSTICK:6,8930:R:8,8990:X:10,9060:ZL:270,9120:RSTICK:6,9230:R:8,9290:X:10,9360:ZL:270,9420:RSTICK:6,9530:R:8,9590:X:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "lh_variant": "flygon",
+  "render_at_1x": true,
+  "hidden": true,
+  "muted": true,
+  "function_profile": {
+    "frames": [
+      7200,
+      8600
+    ],
+    "entries": [
+      "70003aa940"
+    ]
+  },
+  "w18_custom_ingredient_ar": "six-custom-on-fletchling"
+}

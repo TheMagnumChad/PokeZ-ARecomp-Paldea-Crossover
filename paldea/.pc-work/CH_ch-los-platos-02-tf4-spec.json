@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CH_services.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CH_ch-los-platos-02-tf4.json"
+  ],
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "label": "paldea-unified-za-ch-los-platos-02-tf4",
+  "purpose": "Hold until w6c-yng1-a07 shows a battle. After w6c-npc-proof-03 confirms transform registration, arrive at Los Platos with a private Lumiose seed copy with one half-health party member. Require the nurse and clerk to appear, save after Z-A recovery while remaining in Paldea, then open the native Poké Mart and check its zero-badge stock. Require restored HP in the saved party and inspect the Mart frames for the actual menu.",
+  "timeout_seconds": 2400
+}

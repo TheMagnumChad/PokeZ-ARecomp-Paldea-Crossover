@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4-regions-st01",
+  "purpose": "W4 static staging (no game, HEAVY D: writes, roughly 8 x 150-250 MiB): the 8 connected Paldea regions p1_rg01..p1_rg08 (terrain + LOD-1 ground + plants + their Violet towns with the swap collider fix and animation companions), the combined registry, then the region run specs. Memory watchdog kills any child above 4 GB. Switch from the tt08 results: st08 pass -> as is; only zt08 -> append --col za; neither -> append --no-places (exactly reg1's recipe).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 7200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4_regions.py",
+    "--stage"
+  ]
+}

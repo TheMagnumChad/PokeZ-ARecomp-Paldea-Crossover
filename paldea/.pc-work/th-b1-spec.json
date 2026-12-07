@@ -1,0 +1,17 @@
+{
+  "label": "paldea-th-b1",
+  "purpose": "TH on mh-25: Miraidon rider attachment and real idle/move/dash input transitions, with dash open.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/LV_run.py",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\th-b1.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500"
+  }
+}

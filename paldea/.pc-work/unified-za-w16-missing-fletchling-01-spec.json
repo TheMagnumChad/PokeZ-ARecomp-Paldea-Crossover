@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w16-missing-fletchling-01",
+  "purpose": "TR-W16 one hidden stock-zone WildSingle missing-stem comparison",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 360,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w16_fallback_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w16-missing-fletchling-01.json"
+  ]
+}

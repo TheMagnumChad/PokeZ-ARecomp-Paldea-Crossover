@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-stock-royale-trainer-trace-01",
+  "purpose": "Attribute only four exact late requests from the retained stock trainer challenge to archive directory names",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_trainer_challenge_trace.py"
+  ]
+}

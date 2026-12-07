@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-lighthouse-map-tile-owners-01",
+  "purpose": "Match three exact map tile paths and separate DLC1 table candidates to stock directory spans and the signed Lighthouse trace",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_lighthouse_map_tile_owners.py"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "label": "poco-grid-pair-inline-01",
+  "stop_frame": 4290,
+  "capture_frames": [2180, 2600, 3400, 4230],
+  "input": "900:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "poco-gare-arrival-01",
+  "render_at_1x": true,
+  "poco_terrain_ingredient": "poco-registry-outdoor-terrain",
+  "poco_gare_continue": true,
+  "fs_read_ordinal": 833,
+  "function_profile": {"frames": [2181, 4150], "entries": []},
+  "poco_spawner_leaf_registry": true
+}

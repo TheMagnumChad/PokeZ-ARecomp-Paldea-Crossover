@@ -1,0 +1,12 @@
+{
+  "label": "uc-terapagos-a01",
+  "purpose": "Visual QA on za-mh-39 (sealed W12 -03b + QB + UC textures): Terapagos Normal, Tera Shift (Terastal), Teraform Zero (Stellar). Review the captured frames for the three models.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UC_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UC_terapagos-a01.json"
+  ]
+}

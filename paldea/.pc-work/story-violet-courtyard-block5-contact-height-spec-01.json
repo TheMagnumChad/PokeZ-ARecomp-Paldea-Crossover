@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-courtyard-block5-contact-height-01",
+  "purpose": "Clip competing faces in the two exact sealed courtyard support footprints and measure relative height",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_courtyard_block5_contact_height.py"
+  ]
+}

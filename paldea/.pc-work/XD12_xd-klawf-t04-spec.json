@@ -1,0 +1,21 @@
+{
+ "label": "xd-klawf-t04",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "Twin of xd-klawf-t01 (same plan, host, layers, inputs) with the XD overlay key stock_shape: every Titan trigger row rewritten to stock condition shape. xd-klawf-t04 = xd-klawf-t01 with every Titan trigger row in stock condition shape (one condition per group, groups AND-ed, as stock trigger_map_t2 rows 32/36). Use it ONLY if t01 shows a Titan condition misfiring (phase 2 never appears, Arven never appears or appears early, or a result row fires twice). Expect exactly t01's frames and flags; the log line stock_shape gives the reshaped row counts.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD12_shape.py",
+  "run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD12_xd-klawf-t04.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "VP_TEST_HOST": "za-mh-75",
+  "LARECOMP_APP_MEMORY_MB": "6336"
+ }
+}

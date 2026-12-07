@@ -1,0 +1,39 @@
+{
+  "label": "lv-ride-a01b",
+  "stop_frame": 13000,
+  "capture_frames": [
+    11400,
+    12100,
+    12500,
+    12700
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9200:STICK_LEFT:6,9224:A:8,9260:A:8,9320:STICK_UP:6,9344:A:8,9380:A:8,9440:STICK_RIGHT:6,9464:A:8,9500:A:8,9560:STICK_DOWN:6,9584:A:8,9620:A:8,9720:A:10,9780:A:10,9840:A:10,9900:A:10,9960:A:10,11500:R:10,12000:STICK_UP:150,12400:STICK_UP:200,12400:ZR:200,12800:R:10",
+  "trace_reads": true,
+  "qa_save_seed": "mh-smk-play-09",
+  "render_at_1x": true,
+  "ja_ride": {
+    "revision": 1,
+    "travel_position": [
+      2662.0,
+      11.27,
+      -753.0
+    ]
+  },
+  "w8_ride_env": {
+    "LARECOMP_QA_RIDE": "1",
+    "LARECOMP_QA_RIDE_DASH_BUTTON": "zr"
+  },
+  "ja_ride_host": {
+    "module": "ja-ride",
+    "env": {
+      "LARECOMP_JA_RIDE": "b"
+    },
+    "log_prefix": "[ja]",
+    "expect": "[ja] installed 1 mode=b hooks=3/3; [ja] unlock 00 -> 00 on the first field tick (no Titan flag set: all five locked). R at 11500 mounts (Miraidon). 12000-12150 STICK_UP at ride speed (baseline, ZR up). 12400-12600 STICK_UP with ZR held: NO \"[qa-ride] dash 1\" line and the same ground speed as the 12000 baseline: dash is blocked before Titan 1. R at 12800 dismounts. Jump (B) is not part of this plan."
+  },
+  "lv_expect": {
+    "gate": "locked",
+    "ability": "dash",
+    "flag": "FSYS_RIDE_DASH_ENABLE"
+  }
+}

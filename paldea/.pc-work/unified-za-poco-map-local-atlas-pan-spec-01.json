@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-map-local-atlas-pan-01",
+  "purpose": "Measure the signed Poco atlas before and after one native map stick stroke",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_map_local_atlas_pan_qa.py",
+    "--run"
+  ]
+}

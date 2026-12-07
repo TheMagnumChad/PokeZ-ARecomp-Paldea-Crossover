@@ -1,0 +1,17 @@
+{
+  "label": "paldea-lv-ride-a02b",
+  "purpose": "LV ride gate, dash open: ja-ride (b) + w8-ride on mh-25; ZR dash held while mounted, LARECOMP_QA_RIDE_UNLOCK=dash stands in for the Klawf flag in a private QA save: dash must engage. Starts with the Poco travel and tutorial input sequence before the riding inputs.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/LV_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/lv-ride-a02b.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500"
+  }
+}

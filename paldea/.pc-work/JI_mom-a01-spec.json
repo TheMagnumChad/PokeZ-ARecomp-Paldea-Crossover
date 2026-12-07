@@ -1,0 +1,16 @@
+{
+  "label": "paldea-ji-mom-a01",
+  "purpose": "JI: Mom's first recipe gift (ek5-mom-tf21). Taxi boot into p1_ekhm 1 u from downstairs Mom. Talk 1 (QA profile qa3) says her ordinary line and sets 3 badges (MIZU, MUSHI, NORMAL). f10700 talk 2: SV's gift (f10845-11370), including 'You learned how to make Vegetable Sandwiches'. f12060 talk 3: ordinary line only. Menu save. Pass: saved FEVT_MOTHER_NORMAL_RECIPE_ADD_END and the 3 badges set, MASTER clear (JI-outcome.json), and the gift lines on screen. Hidden, muted, private save copy; stock host.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/JI_mom_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/JI_mom-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W6_TALK": "tf21"
+  }
+}

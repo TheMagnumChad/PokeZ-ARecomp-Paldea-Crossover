@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-station-live-handle-source-01",
+  "purpose": "Find where the confirmed native scene lookup gets its incoming handle",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+              "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_scene_carrier_source.py", "--live-handle"]
+}

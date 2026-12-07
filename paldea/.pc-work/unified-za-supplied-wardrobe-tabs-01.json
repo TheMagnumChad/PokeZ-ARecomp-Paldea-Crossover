@@ -1,0 +1,8 @@
+{
+  "label": "supplied-wardrobe-tabs-01",
+  "stop_frame": 4250,
+  "capture_frames": [1770, 1960, 2140, 2300, 2580, 2840, 3200, 3500, 3780, 4150],
+  "input": "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2450:X:10,2740:MINUS:10,3660:L:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01"
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-menu-return-consumer-01",
+  "purpose": "Classify the first use of the observed native menu-opening return in its exact original caller",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_menu_presenter_return_consumer.py"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-academy-ride-draw-foot-01",
+  "purpose": "Capture bounded original Academy draw classes on foot before and after the exact matched mount window",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 245,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_ride_draw_class.py",
+    "foot"
+  ]
+}

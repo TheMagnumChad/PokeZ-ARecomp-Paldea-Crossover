@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-bedroom-collision-preflight-01",
+  "purpose": "Classify all 245 admitted bedroom source faces on the verified 128-slot Z-A grid and write only a bounded private geometry receipt",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_collision_preflight.py"
+  ]
+}

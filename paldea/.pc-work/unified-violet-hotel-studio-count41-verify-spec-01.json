@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-violet-studio-count41-verify-01",
+  "purpose": "Verify the exact full-range native read and digest of the 41-record Studio collider",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/verify_violet_runtime_layer.py",
+    "violet-studio-col-41-01",
+    "hotel-violet-studio-count41-01",
+    "collision"
+  ]
+}

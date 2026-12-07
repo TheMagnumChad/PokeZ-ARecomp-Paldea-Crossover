@@ -1,0 +1,12 @@
+{
+  "label": "paldea-fj237",
+  "purpose": "Kitakami composed p1_dk1v (p1_dk1b + W4V grass; p1_dk1b untouched): W4D clear Mossui start (1052.58, 114.905, -426.87), dense field 19 units NW. Pass = tall Kitakami grass verges along the dirt road (stopping at the road edge), rice paddies, amapola, no grass on the road; same checks as w4v-grass-poco-a01; preview private/claude2/w4v/grass/prev_p1_dk1b_1045_420_300.png",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj237.json"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+    "label":  "fc-poco-shiny-a01",
+    "purpose":  "Private copied Poco save, completed Fletchling and incomplete control. Requires instrumented FC trace harness.",
+    "cwd":  "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+    "timeout_seconds":  900,
+    "command":  [
+                    "D:/Paldea/FC/fc-private-trace.exe",
+                    "--plan",
+                    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work/FC_poco_control.json"
+                ],
+    "env":  {
+                "LARECOMP_FC_RESEARCH_SHINY":  "1"
+            }
+}

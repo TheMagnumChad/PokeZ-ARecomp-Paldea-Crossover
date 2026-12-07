@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-academy-plus-holder-lr-01",
+  "purpose": "Record the incoming x30 return site at the verified Violet owner during the exact Academy Plus replay",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 215,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_plus_holder_lr.py",
+    "replay"
+  ]
+}

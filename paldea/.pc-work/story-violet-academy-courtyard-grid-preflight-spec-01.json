@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-academy-courtyard-grid-preflight-01",
+  "purpose": "Measure native grid normals and shared endpoints for all 242 original courtyard faces without writing geometry",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_courtyard_grid_preflight.py",
+    "--face-audit-sha256", "241b3f7d4f28ba7e048b323707366db527b78590c24af524465a6c3f854f4851"
+  ]
+}

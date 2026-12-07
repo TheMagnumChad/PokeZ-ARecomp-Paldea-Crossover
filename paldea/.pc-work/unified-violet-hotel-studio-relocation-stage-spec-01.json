@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-studio-relocation-stage-02",
+  "purpose": "Validate and stage one relocated primitive allocation on the exact private Studio collider",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_studio_primitive_relocation.py"
+  ]
+}

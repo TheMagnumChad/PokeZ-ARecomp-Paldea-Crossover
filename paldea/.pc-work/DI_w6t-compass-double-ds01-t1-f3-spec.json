@@ -1,0 +1,24 @@
+{
+  "label": "paldea-unified-za-w6t-compass-double-ds01-t1-f3",
+  "purpose": "Hold until W12 -03b is sealed and its Wild Zone replay passes. Mount W12 -03b and W16 v6. Replay the existing Compass doubles-as-singles anchor. Verify the full party in an ordinary single battle.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6T_trainers.py",
+    "--compass",
+    "--doubles",
+    "singles",
+    "--w12",
+    "03b",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DI_w6t-compass-double-ds01-t1-f3.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W6T_DOUBLES": "singles",
+    "W6T_PROFILE": "compass",
+    "BX_SV_FIXTURE": "1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-packed-split-probe-01",
+  "purpose": "Verify the exact Wide packed mesh, buffer and independent material replacements without staging a full archive",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_packed_split_probe.py",
+    "--audit"
+  ]
+}

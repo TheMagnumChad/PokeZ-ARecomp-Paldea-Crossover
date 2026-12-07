@@ -1,0 +1,13 @@
+{
+  "label": "paldea-story-avatar-uniform-violet-collar-fit-readback-01",
+  "purpose": "Verify the exact collar position stream, three unchanged peers and all four complete native reads against the weighted-cuff control",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_violet_collar_fit_qa.py",
+    "--verify"
+  ]
+}

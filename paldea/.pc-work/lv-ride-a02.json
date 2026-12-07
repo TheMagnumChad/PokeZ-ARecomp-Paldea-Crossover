@@ -1,0 +1,33 @@
+{
+  "label": "lv-ride-a02",
+  "stop_frame": 3000,
+  "capture_frames": [
+    1400,
+    2100,
+    2500,
+    2700
+  ],
+  "input": "900:A:10,1500:R:10,2000:STICK_UP:150,2400:STICK_UP:200,2400:ZR:200,2800:R:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "ja_ride": 1,
+  "w8_ride_env": {
+    "LARECOMP_QA_RIDE": "1",
+    "LARECOMP_QA_RIDE_DASH_BUTTON": "zr",
+    "LARECOMP_QA_RIDE_UNLOCK": "dash"
+  },
+  "ja_ride_host": {
+    "module": "ja-ride",
+    "env": {
+      "LARECOMP_JA_RIDE": "b"
+    },
+    "log_prefix": "[ja]",
+    "expect": "[ja] installed 1 mode=b hooks=3/3; [ja] unlock 00 -> 01 on the first field tick (QA override = the Klawf flag, as a save with FSYS_RIDE_DASH_ENABLE set would read). R at 1500 mounts (Miraidon). 2000-2150 STICK_UP at ride speed (baseline, ZR up). 2400-2600 STICK_UP with ZR held: \"[qa-ride] dash 1 ... written N>0\" and the ground speed rises above the 2000 baseline (captures 2100 vs 2500). R at 2800 dismounts. Jump (B) is not part of this plan."
+  },
+  "lv_expect": {
+    "gate": "open",
+    "ability": "dash",
+    "flag": "FSYS_RIDE_DASH_ENABLE"
+  }
+}

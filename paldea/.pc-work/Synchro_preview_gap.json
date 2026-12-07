@@ -1,0 +1,13 @@
+{
+  "label": "synchro-canal-flight-03",
+  "stop_frame": 2430,
+  "capture_frames": [1400, 1570, 1610, 1735, 1820, 1890, 1970, 2060, 2190, 2290],
+  "input": "900:A:10,1350:LEFT:10,1380:LEFT:10,1430:UP:10,1550:UP:65,1630:R:120,1755:STICK_UP:265,2100:L:70,2250:DOWN:10",
+  "trace_reads": true,
+  "supplied_save_seed": "absol-pre-01",
+  "render_at_1x": true,
+  "function_profile": {
+    "frames": [1560, 1750],
+    "entries": ["7000e0fa80", "7003014970"]
+  }
+}

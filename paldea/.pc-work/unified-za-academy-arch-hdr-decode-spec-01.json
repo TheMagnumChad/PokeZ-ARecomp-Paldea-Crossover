@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-academy-arch-hdr-decode-01",
+  "purpose": "Decode both exact source HDR lightmap layers without loss and stage a private reduced RGB gain candidate",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 125,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_arch_hdr_qa.py"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-lh-fly-mega-nm-06",
+  "purpose": "W18 Flygon holding Flygonite (2686), layer w18_custom_ingredient_ar. nm-04 recipe (UP send-out f5340, walk in, Lv100 Skarmory, per-hold ZL with X/A fill in holds 2-5) but ZL released only 8 frames between holds so the re-lock stays on Skarmory (nm-04 jumped to the save-resident Lv3 Fletchling at the cafe). No R; right-stick click at hold+60 in holds 6-13 (7320..9420), X top-up at +230. Dense captures around 7620/7920/8220/8520. Pass when Mega Flygon is visible on screen (panel HP 285 -> 325 corroborates); fnprof f7500-8900.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NM_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NM_flygon_mega_06.json"
+  ],
+  "qa_save_seed": "stock-wild-target-01",
+  "hidden": true,
+  "muted": true
+}

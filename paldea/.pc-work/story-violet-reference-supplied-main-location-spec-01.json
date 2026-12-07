@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-supplied-main-location-01",
+  "purpose": "Select the current center on the zoomed original Paldea map and observe its native location or travel card",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 245,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-supplied-main-location-01.json",
+    "--archive-trace"
+  ]
+}

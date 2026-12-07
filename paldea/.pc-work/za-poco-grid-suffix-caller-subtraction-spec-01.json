@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-grid-suffix-caller-subtraction-01",
+  "purpose": "Trace the two exact original subtraction and comparison operands before the sealed provider CSEL",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_suffix_caller_subtraction.py"
+  ]
+}

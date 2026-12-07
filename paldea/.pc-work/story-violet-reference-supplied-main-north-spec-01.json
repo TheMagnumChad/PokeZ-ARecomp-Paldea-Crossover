@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-supplied-main-north-01",
+  "purpose": "Identify the nearest northern city and native flight choices on the original Paldea map",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 245,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-supplied-main-north-01.json",
+    "--archive-trace"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-paldea-world-gare-acad-01",
+  "purpose": "Continue the sealed Lumiose save, take the temporary stock Gare map action into Uva Academy, and save with all three Paldea areas mounted",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 355,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-paldea-world-gare-acad-01.json"
+  ]
+}

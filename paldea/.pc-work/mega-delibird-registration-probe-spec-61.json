@@ -1,0 +1,11 @@
+{
+  "label": "paldea-delibird-registration-probe-61",
+  "purpose": "Read native Mega registration and English stone messages from cached local inputs",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 120,
+  "env": {"PYTHONDONTWRITEBYTECODE": "1"},
+  "command": [
+    "C:\\Games\\Paldea\\KarPur\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\probe_delibird_registration.py"
+  ]
+}

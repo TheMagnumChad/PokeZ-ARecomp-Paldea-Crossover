@@ -1,0 +1,8 @@
+{
+  "label": "paldea-story-avatar-za-wardrobe-wide-violet-readback-01",
+  "purpose": "Verify full shorts pair reads and exact barefeet and thighhigh owner intervals in the matched Wide preview",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 26,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_za_wardrobe_wide_contrast.py", "verify"]
+}

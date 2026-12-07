@@ -1,0 +1,21 @@
+{
+ "label": "paldea-unified-za-nb-in-edges-a01b",
+ "purpose": "Input edge cases of the R+Minus rule on mh-23 (R deferred, Minus swallowed only inside an R hold, ZR+DOWN removed). Order: f10100 hold R 40 frames without Minus; f10500 R 20 frames then Minus 20 frames after release; f11200 Minus alone; f11900 ZR+DOWN; f12300 Minus first then R. Pass: no [hj1] open anywhere and no table ever; f10125 (R held) no Pokemon sent out yet and f10260 one send-out/recall happened after the release (deferred R, one tap); f10620 Pokedex open (Minus after R release is not swallowed), f11300 Pokedex open (lone Minus is stock); f12050 nothing happens (ZR+DOWN no longer opens a picnic); f12420 Minus-first: record what shows, fail only if a picnic opens; B closes each Pokedex and the final field is normal.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_run.py",
+  "picnic",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_nb-in-edges-a01b.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "LARECOMP_QA_WALL_S": "1500",
+  "LARECOMP_HJ_PICNIC": "1",
+  "HJ_MH_HOST": "mh-23"
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w5r-0501-zone-04",
+  "purpose": "W5R step 5, after the lottery host build releases: zone-02 route and reg-02 data unchanged, on the w5r-lottery-host-01 host with LARECOMP_W5R_ZONE_LOTTERY=1. Pass gates in order: lottery_drawn (a '[w5r-lottery] draw ... p1_0501 1' line), area_zone_polls small, records_built (0x731f38 > 0), zone_names_built, leaf_read, spawner_setup_seen, spawn_attempt_seen, a wild Pokemon in frames.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 420,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5R_native.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w5r-0501-zone-04.json"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-za-hotel-2f-points-4-verify-01",
+  "purpose": "Verify the exact fifth display-point marker reached the completed matched native replay",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 26,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_2f_display_point.py",
+    "verify",
+    "--doors",
+    "4"
+  ]
+}

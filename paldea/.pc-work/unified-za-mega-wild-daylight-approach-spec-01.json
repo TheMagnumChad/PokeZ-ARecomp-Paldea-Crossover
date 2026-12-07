@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-mega-wild-daylight-approach-01",
+  "purpose": "Step forward once toward the reviewed daylight wild target before the same stock ZL hold",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_mega_wild_daylight_approach.py",
+    "--run"
+  ]
+}

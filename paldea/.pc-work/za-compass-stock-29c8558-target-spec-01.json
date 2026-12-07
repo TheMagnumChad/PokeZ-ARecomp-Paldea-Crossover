@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-compass-stock-29c8558-target-01",
+  "purpose": "Project the exact original second-parent link target load and its reaching address definitions in the authenticated owner",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_29c8558_target.py"
+  ]
+}

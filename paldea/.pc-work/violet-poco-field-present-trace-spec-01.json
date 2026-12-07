@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-poco-field-present-trace-01",
+  "purpose": "Bracket both signed Poco Path field pose cohorts with exact KarPur post-flip counters",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_field_present_trace.py", "--run"]
+}

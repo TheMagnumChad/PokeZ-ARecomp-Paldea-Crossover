@@ -1,0 +1,17 @@
+{
+  "label": "mh-16",
+  "purpose": "Relink the merged za-mh-16 candidate: mh-15 (W7 final 1,958-row table; W25T2/W25O2 scan with the FH 1,958-row gym defines) plus the cv-sidecar module (MH16_cv_sidecar.c, LARECOMP_CV_SIDECAR=1|clear; MH16_cv.md). cv-sidecar claims four previously unowned entries, all exclusive: flag getter 0x393b8, system setter 0x9d0114, save serializer 0xaa13c4, save loader 0xbd2268 (206 entries, 23 private symbols, no hook chain change). It routes the 62 FG CV aliases (stock-violet-f63169dd71-02-tf4-fg01 cv-sidecar.json, pinned) to a packed per-save bitset in save_0/main.cvx bound to the save's FNV-1a 64. MH_build self-test --build-label mh-16 (through MH_chain_selftest.py) proves mh-16 = mh-15 + exactly that text, install call and gate switch. Every module defaults to off. Needs za-mh-15 built first only for ordering; compiler job only, no game start.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_build.py",
+    "build",
+    "--build-label",
+    "mh-16"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

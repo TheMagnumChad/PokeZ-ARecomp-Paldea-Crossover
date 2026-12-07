@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-stock-wild-zone-gate-02",
+  "purpose": "Replay the authenticated stock Wild Zone gate host under a fresh private label",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_stock_zone_gate_authority.py",
+    "--run-retry"
+  ]
+}

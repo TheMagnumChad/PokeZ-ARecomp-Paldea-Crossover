@@ -1,0 +1,21 @@
+{
+ "label": "vx-evc-arven-01",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "VX proof of the composed event script (vx-event-compose-02, graft mode) on the Titan side: twin of XD13 xd-arven-l02 (Arven + Mabosstiff finale, lighthouse; its W25C_uw talk menu comes from the Titan talk provider) with candidate_layers [un-titans-06, un-titans-06-w12, w9-bosses-cr02, vx-event-compose-02, xc2-centers-02-data] instead of xd-event-compose-01. Pass = xd-arven-l02's own checks (the uw menu branches reached) on za-mh-75 + pc6gc. Needs gap-runbook step 2b ingested first.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD13_legends.py",
+  "run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VX_vx-evc-arven-01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "VP_TEST_HOST": "za-mh-75",
+  "LARECOMP_APP_MEMORY_MB": "6336"
+ }
+}

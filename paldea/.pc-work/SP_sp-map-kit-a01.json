@@ -1,0 +1,37 @@
+{
+  "label": "sp-map-kit-a01",
+  "stop_frame": 9300,
+  "supplied_save_seed": "lumiose-open-01",
+  "trace_reads": true,
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,6200:PLUS:10,6700:L:10,7200:L:10,7700:L:10,8200:L:10,8700:B:10",
+  "capture_frames": [
+    3300,
+    5600,
+    6500,
+    7000,
+    7500,
+    8000,
+    8500,
+    9000
+  ],
+  "w4_area_ingredient": {
+    "area": "p1_dlc1",
+    "travel_position": [
+      1016.15,
+      100.226,
+      -340.82
+    ],
+    "link_readonly_w4_assets": true
+  },
+  "sp_map": {
+    "host_label": "za-mh-52",
+    "region": 2,
+    "pages": [
+      2,
+      3,
+      0,
+      1,
+      2
+    ]
+  }
+}

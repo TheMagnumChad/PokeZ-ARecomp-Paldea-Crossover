@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-estate-quaxly-no-nickname-01",
+  "purpose": "Decline the original starter nickname on the disposable Violet profile and check the regular story outcome",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 285,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-estate-quaxly-no-nickname-01.json",
+    "--archive-trace"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "label": "paldea-wk3-881-a",
+ "purpose": "WK3 glass isolation on VJ revision 01 with the original close walk-around camera.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1100,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WK3_run.py",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/wk3-881-a.json"
+ ],
+ "qa_save_seed": "stock-wild-target-01",
+ "hidden": true,
+ "muted": true,
+ "env": {
+  "W16_OVERLAY": "D:/Games/Paldea/pc-agent-20261114/private/w16/overlay-v7-mn",
+  "WK3_MOD": "w18-wk3-glass"
+ }
+}

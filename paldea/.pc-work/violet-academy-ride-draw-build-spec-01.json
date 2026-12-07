@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-academy-ride-draw-build-01",
+  "purpose": "Relink one private Violet observation object for two same-submit original Academy draw intervals",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_ride_draw_class.py",
+    "build"
+  ]
+}

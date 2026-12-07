@@ -1,0 +1,19 @@
+{
+  "label": "supplied-station-concourse-02",
+  "stop_frame": 6230,
+  "capture_frames": [
+    4210,
+    4460,
+    4650,
+    4780,
+    4845,
+    4920,
+    5180,
+    5530,
+    5830,
+    6180
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2680:A:10,3010:A:10,3980:RSTICK_RIGHT:88,4120:RSTICK_LEFT:17,4290:STICK_UP:102,4530:STICK_RIGHT:26,4720:STICK_UP:115,5040:A:10,5360:X:10,5670:R:10,5990:A:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01"
+}

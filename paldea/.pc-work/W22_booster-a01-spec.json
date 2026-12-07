@@ -1,0 +1,12 @@
+{
+  "label": "w22-booster-a01",
+  "purpose": "Protosynthesis/Quark Drive on mh-08 (W22 on, W19 item table): Great Tusk holding Booster Energy consumes it on its first sighting (\"booster ... consumed\"), boosts Attack x1.3 (Atk=Def tie -> Atk) and its damage stat lines read wrote. After the swap Iron Bundle consumes its own and boosts Speed x1.5 (speed lines wrote; their LRs name the Speed consumers). Compare Great Tusk damage numbers with w22-trace-a01. No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W22_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W22_booster-a01.json"
+  ]
+}

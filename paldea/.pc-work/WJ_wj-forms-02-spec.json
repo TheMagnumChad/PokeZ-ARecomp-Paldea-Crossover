@@ -1,0 +1,17 @@
+{
+  "label": "wj-forms-02",
+  "purpose": "WJ r26: wj-forms-01 + Mosslax (r28: habitat wj-habitat-time-09, forms bank B-06), on host za-mh-83 (gpx-build; first host with the dex form-count module, LARECOMP_WJ_FORM_COUNT=1) via WJ_run_forms83.py. Same frames to 10650 (Voltorb row 9360, normal page 9790, Hisuian page 10220, Hisuian habitat 10650), then B B to the grid, 3 DOWN (2 rows each: row 17), 1 UP (row 16), 1 LEFT = index 114: 11720 cursor on the single No.143 Snorlax cell; 12150 Snorlax page; 12580 after MINUS = Mosslax page with the owner-written entry (4 English lines: \"This Snorlax was found hibernating in a cave. It seems / to have slept long enough for the moss to develop a / sort of symbiotic relationship with it. It’s been seen / staring at Ditto...\"): check the 4th line is not clipped; 13010 PLUS = Mosslax habitat: Kitakami map pins on the Timeless Woods cells, two lines \"Near Timeless Woods, Kitakami Wilds\" / \"Very rarely seen.\" (SV's own rarity comment; habitat time-09). Runs after mh-83 is built. Not queued.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_run_forms83.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_wj-forms-02.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "SR_FAST_STAGE": "1",
+    "LARECOMP_QA_WALL_S": "600"
+  }
+}

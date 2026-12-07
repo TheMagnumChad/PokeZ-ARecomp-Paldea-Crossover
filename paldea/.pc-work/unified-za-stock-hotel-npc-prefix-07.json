@@ -1,0 +1,16 @@
+{
+  "label": "hotel-stock-npc-prefix-07",
+  "stop_frame": 3520,
+  "capture_frames": [
+    2820,
+    2900,
+    3040,
+    3280,
+    3480
+  ],
+  "input": "900:A:10,2230:STICK_UP:36,2530:RSTICK_RIGHT:78,2860:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-hotel-save-01",
+  "render_at_1x": true,
+  "scene_identity_ingredient": "npc-pre-46"
+}

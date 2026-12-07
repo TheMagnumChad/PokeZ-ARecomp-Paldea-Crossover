@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-encounter-setting-member-01",
+  "purpose": "Verify one exact encounter-setting member of the retained Violet outdoor pack and report bounded schema metadata",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_violet_encounter_setting_member.py"
+  ]
+}

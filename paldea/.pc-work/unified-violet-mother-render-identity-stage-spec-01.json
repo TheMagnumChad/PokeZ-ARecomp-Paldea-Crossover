@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-mother-render-identity-stage-01",
+  "purpose": "Stage the exact 42-file Mother render identity in a fresh private ingredient with complete readback",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 46,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_mother_render_stage.py"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "bs-w20-moves02-battle-a01",
+  "purpose": "Wild Zone 1. Record Dragon Dance on the user, the two impacts of Double Kick, Flower Trick's critical hit and Accelerock's quick contact on a locked target. Capture the names, cooldowns, target HP and buff indicators. A timeline read alone is insufficient.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BS_check.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BS_battle_plan.json"
+  ]
+}

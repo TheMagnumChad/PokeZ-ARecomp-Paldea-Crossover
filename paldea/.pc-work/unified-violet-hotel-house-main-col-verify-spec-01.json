@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-violet-hotel-house-main-col-verify-01",
+  "purpose": "Verify the native main collider now reads the translated Violet House payload",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\verify_violet_runtime_layer.py",
+    "violet-hotel-house-main-col-01",
+    "hotel-house-main-col-01",
+    "collision"
+  ]
+}

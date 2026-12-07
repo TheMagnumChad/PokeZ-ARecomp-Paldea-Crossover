@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w9-absol-cvdrop-09",
+  "purpose": "Bisect if H-cfg is refuted: T1z base + converted drop table (drop_item_table_oyabun_61 x6) only. White = drops",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 640,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w9-absol-cvdrop-09.json"
+  ]
+}

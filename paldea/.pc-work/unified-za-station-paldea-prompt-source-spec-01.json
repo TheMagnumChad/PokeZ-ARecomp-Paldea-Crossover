@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-station-paldea-prompt-source-01",
+  "purpose": "Find and verify the single original English station prompt record and the exact Paldea wording",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 22,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_paldea_prompt.py"
+  ]
+}

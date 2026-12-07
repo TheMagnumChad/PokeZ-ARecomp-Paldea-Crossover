@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-gare-continue-01",
+  "purpose": "Continue the committed native Gare-to-Poco arrival in a separate process using the exact same field fixture and untouched private save copy",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-poco-gare-continue-01.json"
+  ]
+}

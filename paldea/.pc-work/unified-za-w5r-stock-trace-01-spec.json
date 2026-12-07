@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w5r-stock-trace-01",
+  "purpose": "W5R step 1, observe-only: stock Wild Zone 1 (seed stock-wild-target-01), no mods. Logs x0+caller for the zone-name builder, child lookup, spawner component setup (slot 21), update (slot 22), spawn attempt (slot 53), scheduler, picker and provider ctor over the Continue load window f905-2295. Establishes the stock publish order and counts for the p1_0501 comparison.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 420,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5R_native.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w5r-stock-trace-01.json"
+  ]
+}

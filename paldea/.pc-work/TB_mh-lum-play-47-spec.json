@@ -1,0 +1,17 @@
+{
+  "label": "mh-lum-play-47",
+  "purpose": "TB Lumiose regression gate (play leg) for host za-mh-47: fresh Continue on lumiose-open-01 (post-game private copy), Hotel Z exit, street walk, menu/Boxes/Pokedex/map, stock Wild Zone encounter + catch, manual Save, then provisional bag + stock NPC talk. Modules OFF like the MH smoke; boot gate must report 0 switches. Captures <= 1400 frames apart; success writes runs/mh-lum-play-47/TB_result.json, which W21 promotion requires. Hidden, muted, private save copy.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1050,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TB_lumiose_regress.py",
+    "mh-47",
+    "--mode",
+    "play"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

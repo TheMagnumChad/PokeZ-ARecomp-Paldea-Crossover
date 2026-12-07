@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-poco-stock-spawner-root33-01",
+  "purpose": "Read the exact stock spawner template and three direct records for typed local point declarations",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 55,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_stock_spawner_root33.py"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-native-driver-gare-owner-01",
+  "purpose": "Join only the typed placement candidates in one exact retained Gare scene owner to the original reflected placement table",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 36,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_driver_gare_owner.py"
+  ]
+}

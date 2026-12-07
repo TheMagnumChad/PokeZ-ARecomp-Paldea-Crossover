@@ -1,0 +1,45 @@
+{
+  "label": "rw-kitakami-a01",
+  "stop_frame": 17000,
+  "supplied_save_seed": "lumiose-open-01",
+  "trace_reads": true,
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10",
+  "capture_frames": [
+    3300,
+    4700,
+    5900,
+    7100,
+    8300,
+    9500,
+    10700,
+    11900,
+    13000,
+    14400,
+    15800,
+    16800
+  ],
+  "function_profile": {
+    "frames": [
+      13000,
+      14400
+    ],
+    "entries": [
+      "7000362438",
+      "700031867c",
+      "7000319068"
+    ]
+  },
+  "w4_area_ingredient": {
+    "area": "p1_dlc1",
+    "travel_position": [
+      1016.15,
+      100.226,
+      -340.82
+    ],
+    "link_readonly_w4_assets": true
+  },
+  "rw_weather": {
+    "host_label": "za-mh-46",
+    "climate": 3
+  }
+}

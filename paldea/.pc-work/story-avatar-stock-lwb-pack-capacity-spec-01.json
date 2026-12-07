@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-stock-lwb-pack-capacity-01",
+  "purpose": "Measure exact layout and conservative unused vector capacity in the one live-admitted stock lower-body owner",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_stock_lwb_pack_capacity.py"
+  ]
+}

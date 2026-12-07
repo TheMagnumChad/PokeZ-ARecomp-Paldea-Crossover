@@ -1,0 +1,21 @@
+{
+ "label": "zc4-boot",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "VP shared-build boot check of td2-ek5-yng-face on za-mh-75 (switches off): mh-75 gate line, no [zerocbuf]/[shortcbuf] line.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_mh75_checks.py",
+  "--boot",
+  "td2-ek5-yng-face",
+  "zc4-boot",
+  "--build-run",
+  "zc4-build"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "VP_TEST_HOST": "za-mh-75"
+ }
+}

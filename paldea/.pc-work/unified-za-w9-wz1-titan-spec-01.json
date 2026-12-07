@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w9-wz1-titan-01",
+  "purpose": "Focused Titan: alpha Dondozo (HP x4) on the 3 Fletchling spawners + QA aid; size next to the trainer, lock-on HP bar",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 721,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w9-wz1-titan-01.json"
+  ]
+}

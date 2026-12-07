@@ -1,0 +1,18 @@
+{
+  "label": "tj-dr-yes-01-ty01",
+  "stop_frame": 11000,
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9160:STICK_LEFT:6,9190:A:10,9810:A:10,10250:X:10,10450:R:10,10650:A:10",
+  "trace_reads": true,
+  "capture_frames": [
+    4220,
+    9060,
+    9510,
+    9890,
+    10720,
+    10960
+  ],
+  "supplied_save_seed": "lumiose-open-01",
+  "tj_ingredient": {
+    "label": "tj-dr-yes-01-ty01"
+  }
+}

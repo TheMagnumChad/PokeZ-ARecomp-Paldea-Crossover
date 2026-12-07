@@ -1,0 +1,15 @@
+{
+  "label": "paldea-fj012",
+  "purpose": "CJ: hidden muted Wild Zone 1 replay with Lechonk, Pawmi and remapped Ogerpon. Compare the candidate PM_VOICE bank reads and in-engine cry requests.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 520,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CJ_cry_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj012.json"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  }
+}

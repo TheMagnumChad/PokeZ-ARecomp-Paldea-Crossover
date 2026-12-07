@@ -1,0 +1,18 @@
+{
+  "label": "w4z-az-st02",
+  "purpose": "Heavy resumable static staging of outdoor p1_az0b. Run through lead_slot_runner.py for the 32 GiB D: growth budget. Uses the existing W4 long-path mount for followers. Station interiors use separate KN/room jobs. Retry with the same spec if interrupted.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4Z_area_zero.py",
+    "--stage",
+    "--col",
+    "za"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4T_IDX": "keep"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "label": "mh-30",
+  "purpose": "Relink the merged za-mh-30 candidate: mh-29 (mh-28 + kd-moves) plus one module (MH_build.py LINEAR mh-30 block), kp-tera (KP_tera.c via KP_build.py, LARECOMP_KP_TERA=1|qa; KP_tera.md LK): SV Medali chef Tera Type change engine - stock Bag get/sub (0x2bc8ec, 0xa5a070; set 0xa5a268 for the qa top-up), W9T companion rewrite bound to the saved main with a save_0/main.kpx pending record, load recovery, qa_kp_request/qa_kp_result/qa_kp_fill. main.c only; no new entry; outermost on 0x3784a4 (after sv-camera) and the save pair 0xaa13c4/0xbd2268 (after meal-power); +3 private symbols qa_kp_*. Data: LARECOMP_KP_TERA_FILE/MAIN/QA at run time. Natives not pinned (party enumeration, PokemonCenterEvent dispatch, text splice) are TR-KP-1..3. MH_chain_selftest.py MH_build --build-label mh-30 proves mh-30 = mh-29 + exactly that text, the install call and the gate switch; the qa_ link rename (LINK_RENAME_LABELS) applies at build time. Needs za-mh-29 (kd-moves) built and smoked first. Every module defaults to off. Compiler job only, no game start.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_build.py",
+    "build",
+    "--build-label",
+    "mh-30"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

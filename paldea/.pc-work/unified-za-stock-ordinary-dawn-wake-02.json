@@ -1,0 +1,10 @@
+{
+  "label": "stock-ordinary-dawn-wake-02",
+  "stop_frame": 2550,
+  "capture_frames": [1940, 2180, 2480],
+  "input": "900:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-gate-forward-save-01",
+  "render_at_1x": true,
+  "dawn_directed_wake_retry": true
+}

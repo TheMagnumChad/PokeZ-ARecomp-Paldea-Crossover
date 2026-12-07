@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-evolve-snorunt-ready-01",
+  "purpose": "Use the native Candy quantity prompt on the exact private Snorunt and inspect the stock party evolution action",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 285,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-stock-evolve-snorunt-ready-01.json"
+  ]
+}

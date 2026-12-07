@@ -1,0 +1,41 @@
+{
+  "label": "lh-fly-mega-nm-05",
+  "stop_frame": 9800,
+  "capture_frames": [
+    6100,
+    7230,
+    7650,
+    7720,
+    7760,
+    7820,
+    7900,
+    7960,
+    8000,
+    8060,
+    8120,
+    8200,
+    8260,
+    8330,
+    8400,
+    8760,
+    9260,
+    9600
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:650,3478:ZR:24,5340:UP:10,5600:STICK_UP:120,5730:STICK_45:24,5760:ZL:3900,5800:STICK_UP:150,6080:STICK_UP:60,6100:X:10,6210:A:10,6400:X:10,6510:A:10,6700:X:10,6810:A:10,7000:X:10,7110:A:10,7300:X:10,7410:A:10,7600:X:10,7700:RSTICK:6,7920:RSTICK:6,8150:RSTICK:6,8400:X:10,8700:RSTICK:6,8950:X:10,9200:RSTICK:6,9450:X:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "lh_variant": "flygon",
+  "render_at_1x": true,
+  "hidden": true,
+  "muted": true,
+  "function_profile": {
+    "frames": [
+      7600,
+      9000
+    ],
+    "entries": [
+      "70003aa940"
+    ]
+  },
+  "w18_custom_ingredient_ar": "six-custom-on-fletchling"
+}

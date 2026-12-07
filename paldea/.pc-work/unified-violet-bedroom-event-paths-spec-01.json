@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-bedroom-event-paths-01",
+  "purpose": "Resolve the exact original bedroom chair template and its two nested event-scene references",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_event_paths.py"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-mother-model-root-01",
+  "purpose": "Decode only the verified Mother TRMDL root and resolve direct model dependency owners",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 22,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_mother_model_root.py"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "label": "stock-royale-reward-menu-01",
+  "stop_frame": 4000,
+  "capture_frames": [3160, 3380, 3580, 3750, 3940],
+  "input": "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2450:X:10,2690:DOWN:10,2810:DOWN:10,2930:DOWN:10,3050:DOWN:10,3220:A:10,3490:R:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "render_at_1x": true
+}

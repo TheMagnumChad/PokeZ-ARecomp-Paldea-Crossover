@@ -1,0 +1,10 @@
+{
+  "label": "paldea-delibird-portrait-resolver-144",
+  "purpose": "Identify the descriptor code used for custom Mega portraits",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 40,
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\inspect_delibird_portrait_route.py"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-station-blua-saved-position-01",
+  "purpose": "Compare the three sealed station call constants to the same ordered saved-position words in the two stock station checkpoints",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 34,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_station_blua_saved_position.py"
+  ]
+}

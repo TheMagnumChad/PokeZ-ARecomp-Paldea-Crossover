@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-academy-window-animation-01",
+  "purpose": "Check the one original Academy window controller and rooted dependencies against the sealed first-render trace",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 26,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_window_animation.py"
+  ]
+}

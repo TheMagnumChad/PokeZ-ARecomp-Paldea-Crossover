@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w9-absol-t1rt-08",
+  "purpose": "W9 Paldea set, variant P: 6-star Garchomp raid as Rogue Tera (Steel) on boss_pld_tera_08 (plain intro cloned with Violet Steel Tera burst), own pattern, Tera shield at 50 %, aura + sparkle + type tag, QA aid",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 908,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w9-absol-t1rt-08.json"
+  ]
+}

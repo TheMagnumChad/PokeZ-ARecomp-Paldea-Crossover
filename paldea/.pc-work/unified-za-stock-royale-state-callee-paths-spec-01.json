@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-royale-state-callee-paths-01",
+  "purpose": "Resolve supported receiver-preserving branches and exact StateMgr forwarding in three released callees",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_royale_state_callee_paths.py",
+    "--probe"
+  ]
+}

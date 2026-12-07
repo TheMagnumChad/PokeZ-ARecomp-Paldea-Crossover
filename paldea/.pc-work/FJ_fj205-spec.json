@@ -1,0 +1,12 @@
+{
+  "label": "paldea-fj205",
+  "purpose": "W9T stage 5 + W22 rev 3 on mh-10: Terapagos on-field model refresh. Install: [w9t] installed 1 mode=tera ... stage=5 hooks=15, [w9t] stage5 refresh=1 ... visual=0, [w22] ... exit=serial rev=2 and [w22] rev3 model_refresh=1. Entry: [w22] form ... to=1 tera-shift model=ready applied, [w22] model queued ... form=1, then [w9t] refresh ... done form=1 (or drop reason=already when the send-out already loaded the Terastal model). Tera from f6500 (QA type Normal, W22 lock gives Stellar): [w9t] tera ... on ... type=Stellar source=lock, [w22] form ... to=2 teraform-zero, [w22] model queued ... form=2, [w9t] refresh ... written ... form=2 and refresh ... done form=2; no stuck/timeout. Visual: Terastal model at entry, Stellar model within about 3 s of the Tera (stock countdown), no Mega cut-in, no crash. Route: W22_terapagos-a02 (Wild Zone 1 fight, party slot 2, +wz1). Runner W9T_run5.py.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W9T_run5.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj205.json"
+  ]
+}

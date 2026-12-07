@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w17-flags-e-02",
+  "purpose": "TR-W17-5 E on W12 -02 + shared W7 table: Continue from flags-d-02, unlocks from saved flags",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 480,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w17_flags_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w17-flags-e-02.json",
+    "--w12-02"
+  ]
+}

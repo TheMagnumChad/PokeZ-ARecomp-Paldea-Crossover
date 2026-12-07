@@ -1,0 +1,24 @@
+{
+  "label": "paldea-unified-za-iu-ghost",
+  "purpose": "IU Montenevera: MC first talk (mc_01), SV menu order (ready / explain again / not yet): pick 1 explains (mc_05, mc_19) and reopens, pick 0 starts the show: mc_07, mc_21, mc_30, boy_01, Tas; crowd beat 1 (system_01, mc_22..25, musician_01), Lani; beat 2 chains the MC battle (captured, not saved). IU: SV rule decoded from Violet main.blua / main_dynamic.blua (IM_gyms.md, IU). -tf21: talk battles make the stock pre-battle call (IE_tf21.md). Hold until w6c-yng1-a10 (Fix 7) shows a trainer battle with party and field return, and the W4Town/DU stages are sealed. Every tap is followed by a capture; if the wrong NPC answers, rerun W25b_run.py --specs --offset K with fresh labels.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25b_run.py",
+    "--stock",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--tf21",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25b_iu-ghost.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1",
+    "W6_TALK": "tf21"
+  }
+}

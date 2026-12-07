@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-courtyard-block6-preflight-01",
+  "purpose": "Verify exact courtyard block 6 native tail retirement and a calibrated block 5/6 seam without writing assets",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_courtyard_block6_preflight.py"
+  ]
+}

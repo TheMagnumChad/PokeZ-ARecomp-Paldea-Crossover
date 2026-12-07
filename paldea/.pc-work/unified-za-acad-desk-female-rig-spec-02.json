@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-acad-desk-female-rig-02",
+  "purpose": "Verify the separate desk actor’s exact face and hair rig against the fitted Violet head",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_receptionist_female_rig.py",
+    "--probe"
+  ]
+}

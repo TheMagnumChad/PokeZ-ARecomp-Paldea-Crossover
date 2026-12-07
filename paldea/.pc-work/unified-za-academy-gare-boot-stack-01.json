@@ -1,0 +1,11 @@
+{
+  "label": "academy-gare-boot-stack-01",
+  "stop_frame": 1000,
+  "capture_frames": [
+    850
+  ],
+  "input": "",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "gare_jump_boot_stack": true
+}

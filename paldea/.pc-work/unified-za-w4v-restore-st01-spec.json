@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w4v-restore-st01",
+  "purpose": "W4V repair (static, no game/compiler; D: writes <= ~40 MB): undo the 2026-11-30 w4v-wrld-st01 in-place apply on the sealed p1_wrld stage. Puts back the 448 overlay files whose bytes no longer match the unchanged overlay manifest (300 LOD files + 74 block/root scenes x2) from the pristine snapshot w4-staging/p1_wrld/w4v/_base (matched by SHA-256), deletes the stray layer files the apply added, and verifies all 89,236 manifest rows. Run FIRST, before any p1_wrld mount (W6C, BD, BJ, W4). Hashes ~all p1_wrld files: allow ~10-20 min.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4V_layers.py",
+    "--restore",
+    "p1_wrld"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-stock-wild-startup-factory-pose-01",
+  "purpose": "Check the exact original startup factory edge for positional operand provenance and direct selected-callee consumption",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 12,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_startup_factory_pose_source.py"
+  ]
+}

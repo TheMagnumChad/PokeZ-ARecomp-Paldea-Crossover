@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-opening-room-pack-attribution-01",
+  "purpose": "Identify named room and event packs read after the verified Violet opening narration",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_enrollment_attribution.py",
+    "--phase",
+    "opening-room"
+  ]
+}

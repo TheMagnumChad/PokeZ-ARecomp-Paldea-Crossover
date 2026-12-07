@@ -1,0 +1,15 @@
+{
+  "label": "paldea-w12-03b-tables-01",
+  "purpose": "After the CS -03 seal: freeze the -03b plan from sealed W12 -03, write the five tables (SV personal rows for the Walking Wake/Iron Leaves placeholders, Ogerpon Tera forms 832-4..7 on their mask models, CS form national numbers) and three private a0102 probes (Palafin Hero, Walking Wake, Iron Leaves). Resumes from finished directories.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W12_build_03b.py",
+    "tables"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "label": "za-ftw-pilot-02",
+  "stop_frame": 4090,
+  "capture_frames": [
+    2800,
+    3110,
+    3410,
+    3510,
+    3780,
+    4020
+  ],
+  "input": "900:A:10,1500:A:10,2100:A:10,2400:A:10,2880:RSTICK_RIGHT:94,3250:RSTICK_DOWN:50,3590:STICK_RIGHT:44",
+  "trace_reads": true,
+  "qa_save_seed": "opening-05",
+  "render_at_1x": true,
+  "violet_footwear_pilot_ingredient": "violet-ftw0004-pilot-01",
+  "fs_read_ordinal": 972
+}

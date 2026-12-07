@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-sy-repeat-a01",
+  "purpose": "On the sealed SY revision, verify one stock-default opening request, save W7 from a progressed Gare route, then fresh Continue and take the Driver again under the fresh override. Verify the persisted gate refuses a second opening.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SY_trip.py",
+    "repeat"
+  ]
+}

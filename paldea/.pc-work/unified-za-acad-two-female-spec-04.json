@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-acad-two-female-04",
+  "purpose": "Check an original female Driver placement at the Academy desk with both stock tables untouched",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 285,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_launcher_qa.py",
+    "--academy-reception-two",
+    "female"
+  ]
+}

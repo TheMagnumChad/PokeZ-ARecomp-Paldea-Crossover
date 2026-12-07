@@ -1,0 +1,10 @@
+{
+  "label": "p1-home-camera-center-on-01",
+  "stop_frame": 3030,
+  "capture_frames": [2180, 2390, 2740, 2980],
+  "input": "900:A:10,2240:STICK_UP:13,2490:RSTICK_LEFT:22",
+  "trace_reads": true,
+  "qa_save_seed": "p1-home-center-commit-01",
+  "render_at_1x": true,
+  "violet_opening_bedroom_ingredient": "violet-opening-bedroom"
+}

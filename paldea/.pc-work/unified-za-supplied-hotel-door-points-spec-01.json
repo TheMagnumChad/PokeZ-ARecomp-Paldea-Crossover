@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-door-points-01",
+  "purpose": "Read the exact Hotel Z map-change child for named entrance and return point pose candidates",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_hotel_door_points.py"
+  ]
+}

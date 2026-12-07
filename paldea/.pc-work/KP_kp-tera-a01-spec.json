@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-kp-tera-a01",
+  "purpose": "KP Tera Type change service (SV 1:1 Medali chef) QA: private copy of the Lumiose save, give 50 Fire shards, change slot 0 to Fire through the module-driven transaction, Save, reload and verify the kept Tera Type. Needs za-mh-30 (MH_label_order.md) built and passed; module-driven input, hidden, muted.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/KP_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/KP_kp-tera-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

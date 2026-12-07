@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-adieu-stock-gare-gate-01",
+  "purpose": "Check whether the original Station opens its Paldea prompt when the combined profile preserves the stock Gare table",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 155,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+              "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_adieu_travel.py", "--gate-check"]
+}

@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-open-world-trainer-view-01",
+  "purpose": "Bring the original standing NPC beside the eastern Los Platos Pokémon Center into view and check for a trainer cue",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 190,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-open-world-trainer-view-01.json",
+    "--archive-trace"
+  ]
+}

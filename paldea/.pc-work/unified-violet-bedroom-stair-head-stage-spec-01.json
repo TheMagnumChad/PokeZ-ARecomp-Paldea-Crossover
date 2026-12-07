@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-bedroom-stair-head-stage-01",
+  "purpose": "Stage an exact private Hotel doorway control just inside the original Violet upper stair seam",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_bedroom_door_stage.py",
+    "--stair-head"
+  ]
+}

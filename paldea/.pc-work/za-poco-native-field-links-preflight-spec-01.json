@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-native-field-links-preflight-01",
+  "purpose": "Prove two exact original native field dependencies can be appended to the installed independent Poco area without changing its collider or registry",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 165,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_native_field_links.py"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-blua-companion-wide-key-01",
+  "purpose": "Filter exact wide-key loads in the sealed companion root and examine only bounded adjacent syntax",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_blua_companion_binding.py",
+    "--exact-wide-key-references"
+  ]
+}

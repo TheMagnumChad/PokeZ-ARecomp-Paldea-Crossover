@@ -1,0 +1,10 @@
+{
+  "label": "p1-home-reload-01",
+  "stop_frame": 3070,
+  "capture_frames": [2040, 2430, 2880],
+  "input": "900:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "p1-home-commit-01",
+  "render_at_1x": true,
+  "violet_opening_bedroom_ingredient": "violet-opening-bedroom"
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-estate-reminder-message-02",
+  "purpose": "Check the exact stopper table accounting after the strict section layout was refused",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_estate_reminder_message.py"
+  ]
+}

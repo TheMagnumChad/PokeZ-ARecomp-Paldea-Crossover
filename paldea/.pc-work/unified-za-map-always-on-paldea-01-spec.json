@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-map-always-on-paldea-01",
+  "purpose": "W3 hidden early/reopened native map and L switching on a signed Paldea field",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 370,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/B_map_region_lead_qa.py",
+    "run",
+    "paldea"
+  ]
+}

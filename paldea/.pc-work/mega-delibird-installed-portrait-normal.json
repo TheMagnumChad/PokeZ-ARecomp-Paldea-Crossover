@@ -1,0 +1,15 @@
+{
+  "label": "paldea-delibird-installed-portrait-normal-154",
+  "purpose": "Verify the installed normal Mega portrait and model using the unchanged stock host",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 120,
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\replay_delibird_gameplay.py",
+    "baseline-04",
+    "900:A:10,1750:UP:10,2020:RSTICK_RIGHT:25",
+    "1930,2060,2180",
+    "--form-fixture",
+    "--normal-palette"
+  ]
+}

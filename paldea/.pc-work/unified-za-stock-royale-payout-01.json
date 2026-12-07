@@ -1,0 +1,9 @@
+{
+  "label": "stock-royale-payout-01",
+  "stop_frame": 11160,
+  "capture_frames": [5320, 6840, 8320, 9400, 10240, 10450, 10740, 11120],
+  "input": "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2450:X:10,2740:B:10,3000:PLUS:10,3340:STICK_140:27,3450:A:10,3850:A:10,4380:STICK_UP:100,4570:A:10,4780:STICK_65:360,5800:ZL:700,5900:Y:10,6260:X:10,6460:Y:10,7040:ZL:760,7130:X:10,7430:Y:10,8250:ZL:720,8340:X:10,8640:Y:10,9340:ZL:660,9430:X:10,9720:Y:10,10320:A:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "render_at_1x": true
+}

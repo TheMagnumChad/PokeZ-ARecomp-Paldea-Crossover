@@ -1,0 +1,8 @@
+{
+  "label": "field-reload-01",
+  "stop_frame": 3550,
+  "capture_frames": [880, 1440, 1880, 2360, 2660, 2880, 3220, 3510],
+  "input": "900:A:10,1500:A:10,2100:A:10,2400:A:10,2700:STICK_UP:120,3090:STICK_RIGHT:60",
+  "trace_reads": true,
+  "qa_save_seed": "opening-05"
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-hotel-npc-profile-talk-01",
+  "purpose": "Collect the matching native Z-A function-entry window with only the confirmed NPC Talk press added",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-stock-hotel-npc-profile-talk-01.json"
+  ]
+}

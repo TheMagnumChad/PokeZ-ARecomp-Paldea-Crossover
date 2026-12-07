@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w5sv-build-03",
+  "purpose": "W5SV v2: relink one private host za-w5sv-host-03 from W5SV_v2_spawner.c (6 hooks: v1's five + observe job vt+0x88 0x49f2d0; Violet SettingData spawn_time cadence, request-count density cap, pool/medium ring, stale-despawn evidence) via build_za_hotel_host_clock.relink (runtime/main.c only, all-static, stock import set). Stages private/w5/w5sv-02 first if missing (reads the AO p1_0501 layer, the W5R reg-02 manifest and the player's Violet encount tables). No game start. Run only after w5sv-t1-obs-02 and w5r-0501-zone-04 have finished; no other compiler may run meanwhile.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_v2_build.py",
+    "build"
+  ]
+}

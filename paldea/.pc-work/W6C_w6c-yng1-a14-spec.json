@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a14",
+  "purpose": "W6C Fix 11 (a13 review). Fix 10 works natively: talk -> \"Let's battle!/I'd rather not\" menu (f9490) -> pick -> kind-10 -> 23 -> ee140/141, court, board, ee130 trail, then the same stall as a08-a12 (no partner base.trmdt, no cmn_pokeball_dummy, no btl_app_trainer_ball; the Spinarak partner is never visible). p1_wrld loads no navmesh or ai_influence pack. Site A/B: stage w6c-13 = w6c-12 with the same schoolkid (trid, event, btl row, court) moved to stock Lumiose beside the t1_a2_blue landing (loose stock t1_0.trscn + W6 container link; court also under t1_event_battle_area). The taxi route is the usual boot; its private jump row is retargeted to t1. Same talk taps as a13 with a capture after every tap. Expect a speech bubble with text (t1 bank resident), Spinarak beside the kid, prompt + menu, then court, pm0167 base.trmdt, ball effect, btl_app_trainer_ball, VS/send-out. Readout: battle -> imported p1_wrld site is the blocker (navmesh/influence); same stall -> our trainer/partner data; not at the blue plaza at f4220/f8900 -> the t1 retarget failed (read nothing else).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_t1_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a14.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

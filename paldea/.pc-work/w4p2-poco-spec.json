@@ -1,0 +1,15 @@
+{
+  "label": "w4p2-poco",
+  "purpose": "W4P2 Poco cliffs, er-poco-cliffs-a04 route, fixture p1_vga1-w4t2cxp (lod pin + min depth fade). Pass: SV rock cliffs show full-detail rock with no green grass lines or dithered seams where rock meets ground; compare with er-poco-cliffs-a04 frames.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4P2_poco.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/w4p2-poco.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

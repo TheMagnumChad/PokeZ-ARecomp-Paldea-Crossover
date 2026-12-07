@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w5r-0501-zone-01",
+  "purpose": "W5R step 2, fix: W4 p1_0501 plus layer w5r-0501-zone (zone p1_0501_wild_w501: WildZoneData + FieldWildZone rows, 5 convention-path zone scenes, 18 spawner objects near the arrival, 9 stock-Fletchling control + 9 AO Violet spawners, force conditions, 20 s cool time). Same AO hidden map-travel route, then walk and ZL lock-on. Pass: romfs reads of the zone leaf, slot 21/53 + picker entries, and a visible wild Pokemon in frames.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 420,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5R_native.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w5r-0501-zone-01.json"
+  ]
+}

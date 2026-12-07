@@ -1,0 +1,11 @@
+﻿{
+    "label":  "hg-sf",
+    "timeout_seconds":  120,
+    "command":  [
+                    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+                    "-B",
+                    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25S_sunflora.py"
+                ],
+    "purpose":  "Static Violet placement and first-find counter fixture",
+    "cwd":  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work"
+}

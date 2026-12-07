@@ -1,0 +1,12 @@
+{
+  "label": "qz-qa-steps-01",
+  "stop_frame": 5212,
+  "capture_frames": [
+    2250,
+    4092,
+    5192
+  ],
+  "input": "900:A:10,2350:STICK_UP:210,2750:STICK_LEFT:10,2920:STICK_UP:120,3130:STICK_RIGHT:21,3370:STICK_UP:130,3660:STICK_LEFT:10,3860:STICK_UP:132",
+  "qa_save_seed": "supplied-station-aligned-save-01",
+  "render_at_1x": true
+}

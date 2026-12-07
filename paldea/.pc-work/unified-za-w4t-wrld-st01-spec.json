@@ -1,0 +1,18 @@
+{
+  "label": "paldea-unified-za-w4t-wrld-st01",
+  "purpose": "W4T static staging (no game, no compiler; HEAVY D: writes ~1.9 GB, resumable per tile: rerun the same spec if it times out). Stages W4V detail visual-only and the new w4t layer (ground sub-meshes with SV normals, steep-face world projection and the SV hole cut, written in pure Python; SV cliff/rock materials with the W4D depth-fade fix), then composes p1_wrlv from lod,water,clod,detail,wmat,w4t,w4c (w4t before w4c so its ground buffers win). p1_wrld is only read and SHA-checked. Then run unified-za-w4t-terrain-a01.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4V_layers.py",
+    "--stage-apply",
+    "p1_wrld",
+    "lod,water,clod,detail,wmat,w4t,w4c"
+  ],
+  "env": {
+    "W4V_DETAIL_COL": "none",
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

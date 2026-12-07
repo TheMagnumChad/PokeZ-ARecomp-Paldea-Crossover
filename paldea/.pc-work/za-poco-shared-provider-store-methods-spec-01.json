@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-shared-provider-store-methods-01",
+  "purpose": "Qualify the exact provider store and a bounded contiguous initialized method prefix for protected-range writes",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_shared_provider_store_methods.py"
+  ]
+}

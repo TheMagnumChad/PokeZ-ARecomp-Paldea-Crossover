@@ -1,0 +1,9 @@
+{
+  "label": "stock-wild-catch-reload-01",
+  "stop_frame": 3250,
+  "capture_frames": [1820, 2200, 2550, 2810, 3200],
+  "input": "900:A:10,2010:X:10,2330:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-throw-01",
+  "render_at_1x": true
+}

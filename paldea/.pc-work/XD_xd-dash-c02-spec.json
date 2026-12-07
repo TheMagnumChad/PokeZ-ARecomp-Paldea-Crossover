@@ -1,0 +1,19 @@
+{
+ "label": "xd-dash-c02",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "XD Klawf chain step c02 on za-mh-69 (wi4-build), VX shared build + candidate_layers ['un-titans-06', 'un-titans-06-w12', 'w9-bosses-cr02', 'xd-event-compose-01', 'ja-ride'] + XD overlay {'arrival': False, 'event': True}. Hidden, muted, private save copy. c02 (after): same frames; 3950/4050 ZR held -> visibly faster than 3550/3640, log [ja] unlock .. -> 01 (bit 0) with NO QA unlock env, and \"[qa-ride] dash 1\"",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD_klawf.py",
+  "run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD_xd-dash-c02.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "FT_BC": "on",
+  "W4T_IDX": "keep"
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "w22-trace-a02",
+  "purpose": "W22 rev 2 trace on mh-09 (fresh label for w22-trace-a01): Palafin in slot 2, Great Tusk holding Booster Energy in slot 3. Decisions only, nothing written: install \"mode=trace ... exit=serial rev=2\", bind lines for 934 and 978 with live stats, stat lines at LR 85a318/8592fc, \"booster ... active held\" and \"boost ... would-apply\" for Great Tusk after the R/ZR swap, speed lines with their LRs, leave lines, and \"sum ... calls=stat/raw/speed\" (non-zero calls with no bind line means the fighter decode, not the route, is the problem). Stock damage. No crash. Route: Wild Zone 1 fight (W9T_trace-wz1-01 input, W9 paldea-wz1-fight-qa overlay via the \"+wz1\" ingredient), which waits out the f4000 dawn cutscene that ended the a01 runs; the subject is in party slot 2, the seed's active partner slot (a01 edited slot 1, which never took the field). ",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W22_run2.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W22_trace-a02.json"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "w20b-tables-a01",
+  "purpose": "Bisect the W20 startup abort: mount ONLY the moves-02b main move table and four real-time tables (5 archived members replaced, no timelines) over the unmodified stock seed party, stock encounters. An abort near frame 1016 (exit 3, 2002-6065) means the table replacement alone triggers it; a clean frame 1050 and battle captures mean it does not.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20B_bisect.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20B_tables_plan.json"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "label": "paldea-unified-za-w25-medali-a01-tf6-sv",
+  "purpose": "W25 Medali secret-menu test end to end on the qa-normal ring (production gate; QA-only: Larry's prior-badge count dropped). Talk receptionist, Squawkabilly driver, dark-spot note, ice cream vendor, Larry (lemon clue; no battle before the test), waiter (order -> PASSED), then Larry battles; win and save. Every tap is followed by a capture: if the wrong NPC answers, re-run --specs --offset K. Hold until w6c-yng1-a09 shows a battle and the W4Town stage is sealed. W24 -sv (W6F): the same -tf6 stage and control with its authored NPCs drawn by the converted SV characters (delta w25-production-qa-normal-tf6-stock-sv: 316 NPCs converted, 0 unchanged). Compare with the -tf6 frames if a plain run exists.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25_run.py",
+    "--stock",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6F_w25-medali-a01-tf6-sv.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1"
+  }
+}

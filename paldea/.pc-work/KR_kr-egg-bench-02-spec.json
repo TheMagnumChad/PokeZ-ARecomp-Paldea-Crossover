@@ -1,0 +1,15 @@
+{
+  "label": "kr-egg-bench-02",
+  "purpose": "TR-KE-2 on za-mh-24. Continue from the retained Vert Street save after the arrival cutscene. Turn back toward the Pokemon Center bench, approach in two steps and attempt the native Yes/No interaction after each step. Select No to observe the close. Pass requires the visible prompt and [hj3] bench, bind and watch traces. Hidden, muted, private save copy.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/KR_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/KR_kr-egg-bench-02.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

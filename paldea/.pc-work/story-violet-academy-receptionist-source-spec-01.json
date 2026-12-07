@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-receptionist-source-01",
+  "purpose": "Resolve the original Violet Academy receptionist's exact placement and appearance cues from the two sealed descriptors and retained stock lobby reads",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 36,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_receptionist_source.py"
+  ]
+}

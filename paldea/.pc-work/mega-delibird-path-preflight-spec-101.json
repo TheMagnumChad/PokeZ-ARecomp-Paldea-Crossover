@@ -1,0 +1,11 @@
+{
+  "label": "paldea-delibird-path-preflight-101",
+  "purpose": "Preflight two native format controls and exact retained shared-resource filename candidates",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 30,
+  "env": {"PYTHONDONTWRITEBYTECODE": "1"},
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\prepare_delibird_path_controls.py"
+  ]
+}

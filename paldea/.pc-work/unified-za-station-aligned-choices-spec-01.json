@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-aligned-choices-01",
+  "purpose": "Reuse the verified short station approach, repeat the two approved stock Leave selections, and inspect the next warning choice",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 255,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-station-aligned-choices-01.json"
+  ]
+}

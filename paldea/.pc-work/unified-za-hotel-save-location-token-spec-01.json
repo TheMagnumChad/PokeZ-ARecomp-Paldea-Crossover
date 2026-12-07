@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-hotel-save-location-token-01",
+  "purpose": "Compare one exact area token in matched small records of the verified stock Hotel exterior and two independent interior manual saves",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_save_location_token.py"
+  ]
+}

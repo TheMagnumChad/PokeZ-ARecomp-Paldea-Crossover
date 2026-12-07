@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-violet-courtyard-b5-pair-verify-01",
+  "purpose": "Verify a complete native read and digest for both same-surface courtyard collision files",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_courtyard_block5_native.py",
+    "courtyard-b5-128",
+    "courtyard-b5-127"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-w25m-esp-a01",
+  "purpose": "W25M Alfornada ESP leg 1 on the combined ET stage (za-mh-14, LARECOMP_W25T_ESP=1): talk to the receptionist (sets ESPER_TALKED), save. Seeds w25m-esp-a02.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25M_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25M_w25m-esp-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1"
+  }
+}

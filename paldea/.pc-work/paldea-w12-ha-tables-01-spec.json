@@ -1,0 +1,15 @@
+{
+  "label": "paldea-w12-ha-tables-01",
+  "purpose": "Build the five HA form tables on the sealed -03b.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/HA_build.py",
+    "tables"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  }
+}

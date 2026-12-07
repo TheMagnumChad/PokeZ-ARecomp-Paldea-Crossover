@@ -1,0 +1,16 @@
+{
+ "label": "fsx-prep80",
+ "purpose": "mh-82 split 1/6: compose mh-75..mh-80 into the prepare memo (static).",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_split_build.py",
+  "prepare",
+  "mh-80"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

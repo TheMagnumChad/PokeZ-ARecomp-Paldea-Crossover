@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-rotom-estate-objective-02",
+  "purpose": "Use the measured cursor speed to mark the original Violet starter objective, then walk the initial field leg",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 340,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-rotom-estate-objective-02.json",
+    "--archive-trace"
+  ]
+}

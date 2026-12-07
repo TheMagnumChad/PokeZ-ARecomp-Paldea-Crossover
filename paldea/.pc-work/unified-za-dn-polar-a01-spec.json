@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-dn-polar-a01",
+  "purpose": "After dn-dlc-st01, hidden muted replay with a fresh private save copy and hard-linked world assets. Polar high ground. Inspect snow, ice cliffs, ground sheen and the ceiling toward increasing X. Look for abrupt horizon bands, missing sky or missing centrepiece. Require the numbered dome scene, its geometry and env_dn_su2 profile in the read trace, and assess the captures.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DN_terarium.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-dn-polar-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

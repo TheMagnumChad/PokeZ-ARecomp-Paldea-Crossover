@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-hem-contour-span-01",
+  "purpose": "Compare native skin to original donor shorts contours on both legs before their first sampled midline crossing",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 22,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_calf_sections.py",
+    "--hem-contour-span"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "w22-palafin-a02",
+  "purpose": "Zero to Hero on mh-09 (W22 rev 2 on; fresh label for w22-palafin-a01): Palafin fights, is swapped out for Great Tusk (R, ZR at f6720) and sent back (L, ZR at f7600). Read \"[w22] leave ... species=934 hp>0\", \"form ... species=934 to=1 why=zero-to-hero\", then \"bind ... species=934 logical=1\" and Hero Attack on stat lines (wrote). W12 -02 has no Hero model (model=held-no-model). Captures show the swap timing. No crash. Route: Wild Zone 1 fight (W9T_trace-wz1-01 input, W9 paldea-wz1-fight-qa overlay via the \"+wz1\" ingredient), which waits out the f4000 dawn cutscene that ended the a01 runs; the subject is in party slot 2, the seed's active partner slot (a01 edited slot 1, which never took the field). ",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W22_run2.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W22_palafin-a02.json"
+  ]
+}

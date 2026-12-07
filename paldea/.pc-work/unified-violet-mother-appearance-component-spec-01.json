@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-mother-appearance-component-01",
+  "purpose": "Inspect the exact original Mother character-creation component and its validated immediate fields",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 22,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_mother_appearance.py"
+  ]
+}

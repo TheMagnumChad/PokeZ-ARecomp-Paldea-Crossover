@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-receptionist-parts-01",
+  "purpose": "Read the exact native receptionist .ccdata and resolve only its rooted model and part references",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 32,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_receptionist_parts.py"
+  ]
+}

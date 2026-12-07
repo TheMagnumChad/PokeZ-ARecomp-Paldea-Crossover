@@ -1,0 +1,19 @@
+{
+ "label": "vt4-q-raid-sites-compass-01",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1800,
+ "purpose": "Q_raid_sites on Compass raid tables (w9/violet/decoded-compass, VT3_decoded_compass.py). PRECONDITION: D:/Games/Paldea/temp/vt/patches/Q_raid_sites-repin.patch then Q_raid_sites-compass-02.patch applied (stacked; DECODED global, -compass output name). Writes private/chatgpt/Q/raid_sites_02-compass.json (write_private 'xb': refuses overwrite). Expect Paldea 510 records (plain 454), Kitakami 133, Blueberry 113. Static, seconds; no game launch.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT3_compass_run.py",
+  "Q_raid_sites.py",
+  "--guarded",
+  "--in",
+  "DECODED=D:/Games/Paldea/pc-agent-20261114/private/w9/violet/decoded-compass"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "Q_DECODED": "compass"
+ }
+}

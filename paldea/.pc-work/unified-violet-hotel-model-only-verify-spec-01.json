@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-violet-hotel-model-only-verify-01",
+  "purpose": "Confirm model-only runtime reads without any donor collision request in the matched door trial",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\verify_violet_runtime_layer.py",
+    "violet-hotel-model-only-01",
+    "hotel-violet-model-only-01"
+  ]
+}

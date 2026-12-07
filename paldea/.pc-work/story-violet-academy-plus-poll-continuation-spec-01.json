@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-academy-plus-poll-continuation-01",
+  "purpose": "Classify the exact original continuation after the verified Violet controller virtual call",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/verify_violet_academy_plus_poll_continuation.py"
+  ]
+}

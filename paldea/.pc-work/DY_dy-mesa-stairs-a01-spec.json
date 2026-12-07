@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-dy-mesa-stairs-a01",
+  "purpose": "After CI w4-mesa-anim-01 shows field control and CE south-a01 shows both gate crossings and control on each side, walk from the south entrance through the central plaza to the Academy stairs. Inspect street, stall, stair and townsfolk captures alongside ordered scene reads.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DY_mesagoza.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DY_dy-mesa-stairs-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

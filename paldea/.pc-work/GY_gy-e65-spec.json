@@ -1,0 +1,26 @@
+{
+  "label": "gy-e65",
+  "purpose": "After gr-st, with BC5 lighting. GY seamless audit, open-field block edge 06_05/06_06 (z=-3000, BZ height delta 14.39 > 12-unit skirt). Arrive in p1_wrlv at [3250, 144.26, -2920], 80 units north of the edge; no SV transition exists anywhere near (SV field_outside streams here). 4 dash out-and-back legs (~12 s each way) so one leg crosses z=-3000 and returns. Pass = no loading tip, fade, area change, stall or fall-through while crossing (PLACENAME stays p1_wrlv), 06_06 block parts read before the edge, no visible gap or sky at the seam, colliders present on both sides.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/GR_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/GY_gy-e65.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4V_DETAIL_COL": "none",
+    "W4V_WATER_LOD": "resident",
+    "W4V_CLOD_LEVEL": "streamed",
+    "W4C_COL_BANDS": "m,l,xl,xxl",
+    "W4TOWN_COL": "sv",
+    "W4_SRT_VERSION": "2",
+    "W4T_IDX": "keep",
+    "W4T_CLIFF_LOD": "pin",
+    "W4T_CLIFF_FADE": "min",
+    "W4T_CLOD_SHADOW": "off",
+    "FT_BC": "on"
+  }
+}

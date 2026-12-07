@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-map-confirm-ordered-01",
+  "purpose": "Trace one native map confirmation with the original guest, hidden with a private save",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 210,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_map_confirm_ordered.py",
+    "--run"
+  ]
+}

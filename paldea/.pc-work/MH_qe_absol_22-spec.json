@@ -1,0 +1,19 @@
+{
+  "label": "paldea-unified-za-lh-abs-mega-nm-22",
+  "purpose": "Replay the stock Absol with Absolite nm-04 control route on za-mh-40. Require the six-hook QE marker and the species-specific load and swap records. Keep the private seed, internal input, captures, resource-read log and function profile for comparison.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_qe_trace_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_qe_absol_22.json"
+  ],
+  "qa_save_seed": "stock-wild-target-01",
+  "hidden": true,
+  "muted": true,
+  "env": {
+    "LARECOMP_QE_MEGA_TRACE": "1"
+  }
+}

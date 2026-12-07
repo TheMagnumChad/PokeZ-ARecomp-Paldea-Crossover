@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-mother-message-companion-decode-01",
+  "purpose": "Check the exact native-covered common_0030.dat member against two reviewed dialogue predicates",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 22,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_mother_message_companion_decode.py"
+  ]
+}

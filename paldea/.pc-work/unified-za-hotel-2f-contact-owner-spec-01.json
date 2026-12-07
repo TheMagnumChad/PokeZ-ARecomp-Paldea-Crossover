@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-hotel-2f-contact-owner-01",
+  "purpose": "Attribute the two exact independent 2F arrival reads needed to choose a stock support and coordinate witness",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_2f_contact_owner.py"]
+}

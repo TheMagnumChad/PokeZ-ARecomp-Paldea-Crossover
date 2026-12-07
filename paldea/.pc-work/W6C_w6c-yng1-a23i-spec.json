@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a23i",
+  "purpose": "HZ variant a23i (CORRECTION 2026-12-01: only a16c ever battled; every W25C-menu run talks, warps the player onto the court and stops, with no prebattle transition read and no ee300 intro). This run: DISTAN ROW + SPINARAK: a21b (-20b: Distan's whole row, poke1 Spinarak L16 with legal moves; it stalled) with ONLY the same pre-battle call added (IE_tf21.md). Same boot, taps and captures as a17. Readout (HZ_battle_start.md): a fade to black after the pick, then the NPC on the court and a send-out = the missing pre-battle call is the blocker; the same court warp with no battle = not this call alone.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_t1_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a23i.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

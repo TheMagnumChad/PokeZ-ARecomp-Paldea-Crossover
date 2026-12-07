@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-ymap-skipped-member-source-01",
+  "purpose": "Classify the exact previously skipped original Y-map root member without inspecting other members",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_ymap_skipped_member_source.py",
+    "--probe"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-owner-02",
+  "purpose": "Match exact main Academy entrance room-role and map member keys inside the witnessed catalogue owners.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_academy_owner_probe.py"
+  ]
+}

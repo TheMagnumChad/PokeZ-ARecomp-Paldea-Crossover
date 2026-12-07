@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-compass-resident-battle-positions-01",
+  "purpose": "Project only the two sealed Compass resident battle-position scenes for typed local transforms and direct trainer or trigger roles",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_resident_battle_positions.py"]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "qa-ogerpon-a01",
+  "purpose": "QA passives on mh-35 (W22 rev 3 + W9T tera + W20H on; needs mh-35 built and smoked): Hearthflame Ogerpon (slot 2) with its mask gets Embody Aspect on Terastallizing: \"tera ... species=832 on\", \"form ... to=6 why=embody-aspect\", \"boost ... stat=atk x3/2 source=embody applied\", Atk \"wrote\"; W9T Tera type = mask type (Honoo) over the QA type Water, source=lock. Same plan, party and route as w22-ogerpon-a02, fresh label. Install exit=serial rev=3. No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QA_w22_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QA_ogerpon-a01.json"
+  ]
+}

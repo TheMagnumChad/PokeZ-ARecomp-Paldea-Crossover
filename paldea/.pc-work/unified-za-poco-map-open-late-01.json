@@ -1,0 +1,12 @@
+{
+  "label": "poco-map-open-late-01",
+  "stop_frame": 4290,
+  "capture_frames": [2180, 2600, 3400, 3540, 3750, 4050, 4230],
+  "input": "900:A:10,3600:PLUS:10",
+  "trace_reads": true,
+  "qa_save_seed": "poco-gare-arrival-01",
+  "render_at_1x": true,
+  "poco_terrain_ingredient": "poco-registry-outdoor-terrain",
+  "poco_gare_continue": true,
+  "function_profile": {"frames": [3560, 4100], "entries": []}
+}

@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-p1-home-camera-optics-build-01",
+  "purpose": "Add one read-only renderer observation to the exact private bedroom pitch-calibration host",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_home_camera_optics.py",
+    "--build"
+  ]
+}

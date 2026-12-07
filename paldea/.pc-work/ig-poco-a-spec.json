@@ -1,0 +1,15 @@
+{
+  "label": "ig-poco-a",
+  "purpose": "IG Poco: fixture p1_vga1-w4t2cxg (cxn + technique BGLayerDepthFade -> BGLayer, opaque GBuffer) with env_bc_wrld6. Same views as id-poco-a. Pass: rock opaque including against sky, no stipple or green bands, detail sharp; note the rock/ground seam (hard edge expected, as on Z-A cliffs).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/IG_poco.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/ig-poco-a.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

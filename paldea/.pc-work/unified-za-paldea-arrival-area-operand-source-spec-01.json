@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-paldea-arrival-area-operand-source-01",
+  "purpose": "Classify the exact original phase-4 producer and consumer operand widths and roots in the playable Station arrival.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_arrival_area_operand_source.py"
+  ]
+}

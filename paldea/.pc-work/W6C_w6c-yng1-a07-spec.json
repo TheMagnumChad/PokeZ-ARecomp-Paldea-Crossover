@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a07",
+  "purpose": "W6C Fix 4 (a06/nemo-a07 review). Stage w6c-06: talk rows moved to the resident trigger_map_t2 (home of stock t1_place_npc_object talk triggers; trigger_global stock), speech-only npc_talk_data row per NPC (Driver shape), schoolkid Youngster. Same route as a06: arrive 1 unit +x, four facing taps with two A each. Expect: NPC stays put with a speech bubble, Talk prompt at T0+50..410, then btl_pld_w6_a01_tanpan in bae_pld_w6_a01_tr01 -> win -> second talk without a battle. Stop 16200.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a07.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

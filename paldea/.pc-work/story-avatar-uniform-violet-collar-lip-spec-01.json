@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-uniform-violet-collar-lip-01",
+  "purpose": "Test matching exact open garment and skin boundaries at the six native collar crossing faces",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 65,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_violet_collar_lip.py"
+  ]
+}

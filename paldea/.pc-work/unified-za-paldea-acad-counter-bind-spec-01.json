@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-paldea-acad-counter-bind-01",
+  "purpose": "Check the exact mounted Academy counter material part's typed bind-position bounds",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_reception_counter_bind.py"
+  ]
+}

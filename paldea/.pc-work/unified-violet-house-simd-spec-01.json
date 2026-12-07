@@ -1,0 +1,11 @@
+{
+  "timeout_seconds": 16,
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "purpose": "Compare the same Violet house collider's twelve palette layouts against its typed SIMD bounds and face geometry.",
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_house_simd_probe.py"
+  ],
+  "label": "paldea-unified-violet-house-simd-01"
+}

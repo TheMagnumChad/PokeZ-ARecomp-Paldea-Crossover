@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4-ws-edge-a01",
+  "purpose": "Streamed p1_wrld: Poco start (05_01 centre), dash 60 s straight on, Save (kept for reference)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w4-ws-edge-a01.json"
+  ]
+}

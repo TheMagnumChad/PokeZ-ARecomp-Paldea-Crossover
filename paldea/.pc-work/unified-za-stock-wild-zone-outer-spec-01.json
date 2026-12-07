@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-stock-wild-zone-outer-01",
+  "purpose": "Join the three exact stock flag calls to balanced original wrapper activations",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_stock_zone_outer_authority.py",
+    "--run"
+  ]
+}

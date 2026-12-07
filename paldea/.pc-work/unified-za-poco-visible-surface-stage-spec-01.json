@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-visible-surface-stage-01",
+  "purpose": "Stage the exact original sampled Poco surface in a compatible private render closure",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 135,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_visible_surface.py"
+  ]
+}

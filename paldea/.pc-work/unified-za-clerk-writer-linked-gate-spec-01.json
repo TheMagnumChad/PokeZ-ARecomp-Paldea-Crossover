@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-clerk-writer-linked-gate-01",
+  "purpose": "Read the original linked actor check inside receptionist setup",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.55,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_clerk_writer_frontier.py",
+    "--linked-gate"
+  ]
+}

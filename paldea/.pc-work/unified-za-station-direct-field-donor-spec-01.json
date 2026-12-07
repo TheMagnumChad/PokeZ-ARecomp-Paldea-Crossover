@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-stock-door-field-donor-01",
+  "purpose": "Capture the stock doorway’s native room submission with the existing hidden host and signed save",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 115,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_direct_field_donor.py"
+  ]
+}

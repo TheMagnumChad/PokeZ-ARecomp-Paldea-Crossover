@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-heightmap-draw-descriptor-build-01",
+  "purpose": "Link the private descriptor observer for the native terrain shader's two exact inputs",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 225,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/build_violet_poco_heightmap_draw.py",
+    "--descriptor"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6-ap-build-01",
+  "purpose": "Relink a private Z-A 2.0.2 host with the AD read-only request classifier and original StateMgr reader.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 420,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AP_build.py",
+    "build"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

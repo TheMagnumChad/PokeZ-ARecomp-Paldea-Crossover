@@ -1,0 +1,13 @@
+{
+  "label": "bi-items-check-01",
+  "purpose": "Rebuild the private Violet reference item data in memory and verify the crosswalk, native rows, bag IDs and manifest.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 120,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BI_items.py",
+    "check",
+    "--reference"
+  ]
+}

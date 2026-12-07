@@ -1,0 +1,11 @@
+{
+  "timeout_seconds": 12,
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "purpose": "Compare the already staged Hotel Studio and House render core, dependency paths, and material string witnesses.",
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_render_compare.py"
+  ],
+  "label": "paldea-unified-violet-hotel-render-compare-01"
+}

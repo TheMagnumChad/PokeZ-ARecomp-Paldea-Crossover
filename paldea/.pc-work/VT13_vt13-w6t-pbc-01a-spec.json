@@ -1,0 +1,22 @@
+{
+ "label": "vt13-w6t-pbc-01a",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "depends_on": "temp/vt/patches/W6C_build-tf22-prebattle.patch applied (build refuses otherwise)",
+ "purpose": "DATA JOB (static, no game). Regenerate these 5 of the 10 W6T -tf22 stages WITH the stock pre-battle call as new labels private/<stage>-pbc1 (W6T_trainers unchanged, only its output folder rebound). Ends with VT13_w6t_pbc.py check: every file equal to the old -tf22 stage except trigger_map_t2, whose sha256 must equal temp/vt/vt13/pbc-expect.json (w6t-ds01-t1-r2-tf22-pbc1 and w6t-03-t1-r2-tf22-pbc1: 4e40362f..., = the shared-build store). Exit 1 on any mismatch. Part a of 2.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT13_w6t_pbc.py",
+  "build",
+  "w6t-03-t1-r2-tf22",
+  "w6t-03-t1-f3-r2-tf22",
+  "w6t-ds01-t1-r2-tf22",
+  "w6t-ds01-t1-f3-r2-tf22",
+  "w6t-c02-t1-r2-tf22"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "W6_TALK": "tf22"
+ }
+}

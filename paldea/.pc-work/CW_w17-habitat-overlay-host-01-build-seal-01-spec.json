@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-w17-habitat-overlay-host-01-build-seal-01",
+  "purpose": "Lead only after CT Habitat A02 qualifies w17-habitat-host-02. Build private/w17-habitat-overlay-host-01-seal-01 with the CT hook and the pinned Violet fixture w17-sv-pokedex-03b-seal-01 manifest.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 350,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CW_habitat_render_build.py",
+    "build"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "CW_SEAL_01_MANIFEST_SHA256": "adc17f6a8f098888d105f5cd228bf011b1274448880256011267ca083f41fb2a"
+  }
+}

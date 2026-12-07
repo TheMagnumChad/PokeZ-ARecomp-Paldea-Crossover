@@ -1,0 +1,9 @@
+{
+  "label": "stock-wild-gate-forward-save-01",
+  "stop_frame": 4020,
+  "capture_frames": [2090, 2440, 2630, 2900, 3260, 3620, 3900],
+  "input": "900:A:10,2200:STICK_UP:100,2710:X:10,3060:R:10,3450:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true
+}

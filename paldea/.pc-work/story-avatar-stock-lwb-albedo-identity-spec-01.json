@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-lwb-albedo-identity-01",
+  "purpose": "Repeat the exact stock hidden trousers replay with only one byte-identical BNTX exposed loose",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 335,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-avatar-za-lwb-albedo-identity-01.json"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-heightmap-draw-shape-build-02",
+  "purpose": "Link a private observer for the original sampled terrain draw topology and paired shaders",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 225,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/build_violet_poco_heightmap_draw.py",
+    "--shape"
+  ]
+}

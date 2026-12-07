@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a20r",
+  "purpose": "Control rerun of a20c (Binacle [Water Gun, Bubble Beam], which battled). a22c/a22e/a22f all stall with different move sets; checks whether the a20c battle still reproduces now (determinism/environment).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_t1_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a20r.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

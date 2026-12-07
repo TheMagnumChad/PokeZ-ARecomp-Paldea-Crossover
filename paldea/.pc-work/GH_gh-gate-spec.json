@@ -1,0 +1,17 @@
+{
+  "label": "gh-gate",
+  "purpose": "Walk to the south gate of Mesagoza from streamed p1_wrld, take the native door into p1_msc1, then walk back to its return door. Require ordered field, city, and field reads and resumed player control on each side. Terrain control with a local collision apron at the source landing.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2700,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/GH_mesagoza.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/GH_gh-gate.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4T_IDX": "keep",
+    "FT_BC": "on"
+  }
+}

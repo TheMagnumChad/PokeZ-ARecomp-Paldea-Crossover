@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-stock-wild-focus-owner-check-05",
+  "purpose": "Check the one observed target-holder argument and prior local slot in its exact caller",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_focus_owner.py",
+    "--before-sha256", "c6d5246b78dd6a8252c93978594299eab27251a516ad5f5b9f2a033548e6ebf7",
+    "--lock-sha256", "fa01dd806c0a898fba053fb52ad368f40ace5e428b5cbb728e7b30c34d0747a4"
+  ]
+}

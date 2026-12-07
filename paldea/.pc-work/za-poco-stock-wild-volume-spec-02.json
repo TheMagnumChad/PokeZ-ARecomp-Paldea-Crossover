@@ -1,0 +1,8 @@
+{
+  "label": "paldea-za-poco-stock-wild-volume-02",
+  "purpose": "Read the bounded data table in the confirmed stock wild collider and resolve any exact collision path",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_stock_wild_volume.py"]
+}

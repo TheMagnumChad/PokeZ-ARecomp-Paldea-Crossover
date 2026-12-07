@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-gare-jump-mirror-build-03",
+  "purpose": "Relink one private read-only observer for authenticated full jump-table copies on the original HLE path",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 230,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_gare_jump_mirror.py"
+  ]
+}

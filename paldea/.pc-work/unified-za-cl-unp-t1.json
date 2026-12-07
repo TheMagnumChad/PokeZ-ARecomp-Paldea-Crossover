@@ -1,0 +1,15 @@
+{
+  "label": "cl-unp-t1",
+  "stop_frame": 3100,
+  "capture_frames": [
+    2180,
+    2300,
+    2450,
+    2750,
+    2950
+  ],
+  "input": "900:A:10,2250:STICK_UP:20,2350:A:10,2650:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "cl-unp-w1",
+  "academy_area_registry_ingredient": "academy-registry-own-scene"
+}

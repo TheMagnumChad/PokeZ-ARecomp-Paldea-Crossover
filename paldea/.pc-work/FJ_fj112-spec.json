@@ -1,0 +1,20 @@
+{
+  "label": "paldea-fj112",
+  "purpose": "Hold until w6c-yng1-a09 shows a battle and unified-za-w4d-b2b-st01 passes. stock W6T with sealed W4D assets hard-linked into private hidden QA. Arrive at the Central Plaza view and check field control and scenery. All 60 placed League Club trainers are skipped doubles in this profile. Check the empty trainer container and absence of W6T battles. W24 -sv (W6F): the same -tf6 stage and control with its authored NPCs drawn by the converted SV characters (delta w6t-dlc-02-t1-tf6-sv: 287 NPCs converted, 0 unchanged). Compare with the -tf6 frames if a plain run exists.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24_sv_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj112.json",
+    "--dlc",
+    "--stock",
+    "--doubles",
+    "skip",
+    "--tf6"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

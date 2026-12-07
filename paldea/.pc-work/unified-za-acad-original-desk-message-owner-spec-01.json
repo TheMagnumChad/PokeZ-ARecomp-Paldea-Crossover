@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-acad-original-desk-message-owner-01",
+  "purpose": "Identify the original Violet receptionist conversation resource through its verified native read",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_desk_message_owner.py"
+  ]
+}

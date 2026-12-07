@@ -1,0 +1,16 @@
+{
+ "label": "xw-time-cast",
+ "purpose": "XW first-play measurement (cast): W24_convert3 all --only <the first-play cast regex>, output W24_C3_OUT=chars3g-xw-timing (deleted after). Writes only D:/Games/Paldea/temp/xw/timing/cast.json plus a scratch folder deleted at the end; never a sealed stage, part, layer or receipt; no game launch. Needs neither XH_root nor XW_region_first.patch. Not queued.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2100,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XW_timing.py",
+  "cast"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "XW_TIMING_JOBS": "4"
+ }
+}

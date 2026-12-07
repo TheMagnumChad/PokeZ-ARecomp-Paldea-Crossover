@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-gate-building-geometry-01",
+  "purpose": "Verify the staged gate-building original vertex coordinates and each face and parent tree bound",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 12,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_gate_building_geometry.py"
+  ]
+}

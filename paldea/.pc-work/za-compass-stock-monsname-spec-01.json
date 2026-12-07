@@ -1,0 +1,8 @@
+{
+  "label": "paldea-za-compass-stock-monsname-01",
+  "purpose": "Check only approved native species name equalities in the exact original English monsname owner",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_monsname.py", "--probe"]
+}

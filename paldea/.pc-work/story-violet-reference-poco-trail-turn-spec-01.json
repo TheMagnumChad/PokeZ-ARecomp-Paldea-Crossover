@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-poco-trail-turn-01",
+  "purpose": "Follow the visible left bend of the native Poco Path trail from the private checkpoint and survey nearby encounters",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 225,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-poco-trail-turn-01.json",
+    "--archive-trace"
+  ]
+}

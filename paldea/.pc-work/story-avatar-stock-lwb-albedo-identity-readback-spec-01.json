@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-lwb-albedo-identity-readback-01",
+  "purpose": "Measure exact loose stock BNTX delivery and the original packed span independently in the matched stock replay",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_stock_lwb_albedo_identity.py",
+    "verify"
+  ]
+}

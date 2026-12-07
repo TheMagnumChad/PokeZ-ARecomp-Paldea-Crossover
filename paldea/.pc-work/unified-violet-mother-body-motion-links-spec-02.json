@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-mother-body-motion-links-02",
+  "purpose": "Inspect four exact Mother body-motion members after normalizing the prior JSON route representation",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_mother_body_motion_links.py"
+  ]
+}

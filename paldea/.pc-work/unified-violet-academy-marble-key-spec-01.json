@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-marble-key-01",
+  "purpose": "Read exact stock Hotel shape-key and reflected palette witnesses for the six shared Academy marble floor primitives.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_academy_marble_key_probe.py"
+  ]
+}

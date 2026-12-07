@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-stock-lwb-pack-growth-stage-01",
+  "purpose": "Stage a private full stock archive with only the proven Wide material vector relocated and one guarded TRPFD size record",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_stock_lwb_pack_growth_stage.py",
+    "--stage"
+  ]
+}

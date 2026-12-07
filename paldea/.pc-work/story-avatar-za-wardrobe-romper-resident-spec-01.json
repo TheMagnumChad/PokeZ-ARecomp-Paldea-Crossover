@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-za-wardrobe-romper-resident-01",
+  "purpose": "Join exact whole full-outfit owners shared by stock Continue and the early wardrobe trace without opening any pack payload",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_za_wardrobe_romper_attribution.py",
+    "--resident"
+  ]
+}

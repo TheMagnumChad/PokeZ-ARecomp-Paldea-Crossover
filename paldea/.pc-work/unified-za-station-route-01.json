@@ -1,0 +1,8 @@
+{
+  "label": "station-route-01",
+  "stop_frame": 5170,
+  "capture_frames": [2660, 2850, 3120, 3210, 3570, 3930, 4370, 4720, 5120],
+  "input": "900:A:10,1500:A:10,2100:A:10,2400:A:10,2700:STICK_UP:455,3250:A:10,3450:STICK_UP:220,3800:A:10,4050:STICK_UP:260,4450:A:10,4660:A:10,4870:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "opening-05"
+}

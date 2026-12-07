@@ -1,0 +1,11 @@
+{
+  "label": "hotel-acad-walk-s1-01",
+  "stop_frame": 3260,
+  "capture_frames": [2220, 2390, 2530, 2710, 2950, 3220],
+  "input": "900:A:10,1960:A:10,2490:STICK_LEFT:18",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-hotel-door-save-01",
+  "fs_read_ordinal": 1737,
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "violet-academy-walk-support-01"
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4v-gnd-st02",
+  "purpose": "W4V static staging (no game, no compiler; D: writes ~2 x 60 MB): ground-colour bisect round 2. Stages tile 05_01 as one-tile areas p1_vgb1 (all ground albedos neutral grey, size bug fixed) and p1_vge1 (every layer albedo = Z-A stock ground albedo), then writes run specs w4v-gnd-grey-b01 / w4v-gnd-zaalb-b01 (1200 s each) for the variants that staged.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4V_ground.py",
+    "--stage"
+  ]
+}

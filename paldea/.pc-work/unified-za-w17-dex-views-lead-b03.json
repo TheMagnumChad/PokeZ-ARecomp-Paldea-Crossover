@@ -1,0 +1,17 @@
+{
+  "label": "w17-dex-views-lead-b03",
+  "stop_frame": 5400,
+  "capture_frames": [
+    3950,
+    4180,
+    4460,
+    4740,
+    5020,
+    5360
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,3000:X:10,3200:DOWN:8,3320:DOWN:8,3450:A:10,3800:A:10,4050:X:10,4330:X:10,4610:X:10,4890:X:10",
+  "trace_reads": true,
+  "w17_pokedex_ingredient": "lumiose",
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true
+}

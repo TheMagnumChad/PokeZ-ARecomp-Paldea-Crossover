@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-mesagoza-spewpa-straight-01",
+  "purpose": "Measure a brief turn, native camera reset input and straight walk from the signed Spewpa landmark",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_mesagoza_move_calib.py",
+    "--straight-approach"
+  ]
+}

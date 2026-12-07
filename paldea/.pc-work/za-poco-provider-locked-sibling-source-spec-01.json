@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-provider-locked-sibling-source-01",
+  "purpose": "Resolve the exact original sibling store and qualified protected observation sites without launching the game",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_provider_locked_sibling_source.py"
+  ]
+}

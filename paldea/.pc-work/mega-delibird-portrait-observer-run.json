@@ -1,0 +1,16 @@
+{
+  "label": "paldea-delibird-portrait-observer-run-151",
+  "purpose": "Capture the exact native form portrait lookup on a hidden save copy",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 120,
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\replay_delibird_gameplay.py",
+    "live-12",
+    "900:A:10,1750:UP:10",
+    "1930,2040",
+    "--form-fixture",
+    "--portrait-path-probe",
+    "--observe-portrait"
+  ]
+}

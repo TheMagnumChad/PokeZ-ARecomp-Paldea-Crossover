@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-hotel-elevator-2f-marker-01",
+  "purpose": "Count and classify the one exact verified stock 2F token in the two already sealed Lua resources",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 34,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_elevator_2f_marker.py"
+  ]
+}

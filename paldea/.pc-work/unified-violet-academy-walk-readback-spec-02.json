@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-violet-academy-walk-readback-02",
+  "purpose": "Compare the same exact Academy payload reads in the two completed longer-input runs",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/verify_violet_academy_walk_runtime.py",
+    "--revision",
+    "02"
+  ]
+}

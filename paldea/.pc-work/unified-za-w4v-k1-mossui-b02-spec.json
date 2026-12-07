@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4v-k1-mossui-b02",
+  "purpose": "p1_dlv1 (composed p1_dlc1 + W4V clod/wmat; p1_dlc1 untouched): same spot as w4d-k1-mossui-a01 (opaque brown-red river at f9870): river/paddy water now Z-A Water category (wmat): clear and reflective, not brown; also report the dark striped cliff faces; 8 x 45 deg yaw after dawn, then a short walk out and back",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w4v-k1-mossui-b02.json"
+  ]
+}

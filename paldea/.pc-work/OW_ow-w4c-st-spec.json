@@ -1,0 +1,27 @@
+{
+  "label": "ow-w4c-st",
+  "purpose": "Slot job (static, heavy: rebuilds only W4C tiles 06_05,06_06,07_05,07_06,08_06 without the s band; ~19k other W4C files hard-linked from the current layer) then composes p1_wrlv into the FRESH root ow01 (w4-staging untouched). Resumable: rerun the same spec. Window must report <= 18,000 (17,774 expected).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OW_run.py"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FS_STAGE_ROOT": "D:/Games/Paldea/pc-agent-20261114/private/ow01",
+    "W4V_DETAIL_COL": "none",
+    "W4V_WATER_LOD": "resident",
+    "W4V_CLOD_LEVEL": "streamed",
+    "W4C_COL_BANDS": "s,m,l,xl,xxl",
+    "W4C_S_DROP_TILES": "06_05,06_06,07_05,07_06,08_06",
+    "W4TOWN_COL": "sv",
+    "W4_SRT_VERSION": "2",
+    "W4T_IDX": "keep",
+    "W4T_CLIFF_LOD": "pin",
+    "W4T_CLIFF_FADE": "min",
+    "W4T_CLOD_SHADOW": "off",
+    "W4TOWN_COL_BANDS": "resident,m,l,xl"
+  }
+}

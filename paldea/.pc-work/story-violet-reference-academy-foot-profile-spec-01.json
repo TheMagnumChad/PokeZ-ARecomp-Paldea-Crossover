@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-reference-academy-foot-profile-01",
+  "purpose": "Capture the paired stock runtime profile while idle on foot in the original Academy courtyard",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 215,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_mount_profile.py",
+    "foot"
+  ]
+}

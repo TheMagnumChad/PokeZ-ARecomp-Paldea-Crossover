@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-violet-collar-roundtrip-math-01",
+  "purpose": "Measure the frame and float32 contributions to the exact first collar weld refusal",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 100,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_violet_collar_roundtrip_math.py"
+  ]
+}

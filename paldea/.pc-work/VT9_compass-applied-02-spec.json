@@ -1,0 +1,16 @@
+{
+ "label": "vt9-compass-applied-02",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1800,
+ "purpose": "VT9: apply compass-delta-02 (compass-delta-01 + per-file base hashes) to the Violet QA image -> NEW private/w13/compass-applied-02/violet-fixture (sealed; refuses if present). Hash status strict (303/303 files match), so apply is strict and must equal compass-applied/violet-fixture member for member. Static, no game launch, ~10 min. Consumers switch to it only after sv_source-compass-hashes.patch is applied.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "VT9_compass_hashes.py",
+  "stage"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "BX_SV_FIXTURE": "1"
+ }
+}

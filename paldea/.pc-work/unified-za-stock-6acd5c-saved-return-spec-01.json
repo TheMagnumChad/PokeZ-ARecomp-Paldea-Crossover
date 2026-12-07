@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-stock-6acd5c-saved-return-01",
+  "purpose": "Count saved return offsets on the signed hidden stock profile and reconcile its complete original entries",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_6acd5c_saved_return.py",
+    "--run"
+  ]
+}

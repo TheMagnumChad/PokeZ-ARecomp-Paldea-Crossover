@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-violet-hotel-house-main-z55-stage-01",
+  "purpose": "Translate the verified House render and collider together by 5.5 local Z units and stage both at the exact native Hotel aliases",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_hotel_house_swap.py",
+    "--ingredient",
+    "violet-hotel-house-main-z55-01",
+    "--compatible-materials",
+    "--translated-collision",
+    "--shift-house-z"
+  ]
+}

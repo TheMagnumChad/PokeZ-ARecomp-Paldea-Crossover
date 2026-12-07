@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-reference-resume-after-director-01",
+  "purpose": "Confirm a fresh Continue after the original Violet Director introduction and its committed native autosave",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 230,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--resume-after-director",
+    "--archive-trace"
+  ]
+}

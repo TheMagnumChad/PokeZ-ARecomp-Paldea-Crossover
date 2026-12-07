@@ -1,0 +1,16 @@
+{
+  "label": "paldea-fj160",
+  "purpose": "W25M Cortondo Olive Roll push from w25m-olive-a01's save (za-mh-14, LARECOMP_W25O_OLIVE=push): start 2.5 m behind the olive and walk STICK_104 for 900 frames towards gate 1 (closed: the Smoliv wall stops it). W25M_run needs a push line and > 3 m of olive travel; OLIVE_GOAL stays clear. Check the captures for the olive rolling, not floating or sinking.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25M_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj160.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1"
+  }
+}

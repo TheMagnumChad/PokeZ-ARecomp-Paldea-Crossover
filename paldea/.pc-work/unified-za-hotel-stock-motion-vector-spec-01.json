@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-hotel-stock-motion-vector-01",
+  "purpose": "Compare the verified stationary Hotel save difference with the independently saved stock movement",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_saved_pose_compare.py",
+    "--stock-motion-delta"
+  ]
+}

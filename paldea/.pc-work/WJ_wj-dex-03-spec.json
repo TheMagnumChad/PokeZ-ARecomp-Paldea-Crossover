@@ -1,0 +1,17 @@
+{
+  "label": "wj-dex-03",
+  "purpose": "WJ Pokedex order native check (round 3 nav) on za-mh-69 (wi4-build), VX shared build + test overlay (W17 dex text + private/w17-dex-order-01), private seed wj-dex-seen-01. Menu guard 6050, title 6600, Paldea/Lumiose/Kitakami/Blueberry/Hyperspace/National grids, then from a fresh National view: slow 60-frame taps to 143 Snorlax, A, MINUS x2 (Mosslax form), B; to 235 Smeargle, A, MINUS x2 (Decorator), B; hold DOWN to the clamped last row (1024-1028); R to Mega Evolution tab, hold DOWN to the last row, RIGHT x2 to #94 Mega Flygon, A. 18 full-res captures, exit 60 frames after the last. Prep <60 s (run WJ_run.py <plan> check first to warm the SR_stage_cache memo); boot ~290 s; game ~350 s.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1000,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_wj-dex-03.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "SR_FAST_STAGE": "1",
+    "LARECOMP_QA_WALL_S": "800"
+  }
+}

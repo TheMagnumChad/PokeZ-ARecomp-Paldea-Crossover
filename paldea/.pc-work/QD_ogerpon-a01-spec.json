@@ -1,0 +1,12 @@
+{
+  "label": "qd-ogerpon-a01",
+  "purpose": "Run Hearthflame Ogerpon on built and smoked za-mh-39 with sealed W12 -03b and its recomposed moves-03b. Require the Fire lock, Embody Aspect Attack x3/2, personal ability 302, readiness and model queue for 832-6, and W9T refresh done or already.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QA_w22_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QD_ogerpon-a01.json"
+  ]
+}

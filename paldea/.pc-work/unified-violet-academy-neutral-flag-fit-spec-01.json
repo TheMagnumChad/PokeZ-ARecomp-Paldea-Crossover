@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-neutral-flag-fit-01",
+  "purpose": "Dry-run exact ordered geometry with only stock flag-derived reservations lifted while preserving every shape key",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_academy_flag_fit.py"
+  ]
+}

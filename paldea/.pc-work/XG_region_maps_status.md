@@ -1,0 +1,25 @@
+# Region map status
+
+Static audit, 2026-12-04. The four reference atlas blobs pass TC size/hash checks. These are local QA fixtures derived from stock Z-A and the retained Violet 4.0.0 input. Player install uses their validated local copy via TC_map_atlas.py/W21; a missing or mismatched region blob is omitted. Owned-copy builds and the current four-page native cycle remain unproven.
+
+| Page | Image and transform | Marker and destination pins | Player-visible gaps, most noticeable first |
+|---|---|---|---|
+| Lumiose 0 | TC uses stock Z-A map_field_01 ARC; BB can retain the stock texture when the view and field are Lumiose. Stock UI owns its map coordinate system. | Stock cursor, player and native icons on the ordinary map. BB's additional Player pin is for SV pages. | Check that switching back restores the original city image and matching UI. From a foreign world, replacing the atlas alone cannot establish a valid Lumiose player position. Stock Lumiose Travel Spots are visible in vhn-71d f02330/f02440, which is older than the four-page cycle. |
+| Paldea 1 | TC/BB composes 10x10 native Violet tiles into a 4096 single-mip BC1 atlas. SP uses x in [0,5000], z in [-5000,0], u=x/5000, v=1+z/5000. | BB live pose pin only on the current SV field page. XG fly-03 supplies destination rows, labels and positions; no verified world-to-UV destination-pin drawing exists. | First confirm full extent and distinct image. Then fix missing or wrong destination pins and existing stock icon contamination if seen. Pan/zoom registration is unverified; local affine/rectangle behavior does not prove a general map transform. Current xg-map-vx70 proof was not found. |
+| Kitakami 2 | TC/SP composes 4x4 Violet ymap_ter_dlc1_normal BC7 source tiles into the same BC1 layout. Local x in [0,2000], z in [-2000,0], same normalized formula with denominator 2000. | SP root aliases p1_dk1b/p1_dlc1. BB pose pin on matched field/view page only; catalogue has 11 withheld DLC destinations and no mounted pin renderer. | Atlas and page cycle first. Then absent destination pins and unproved on-site marker registration. Shared candidate does not mount the DLC root for this test. No retained SP Kitakami page capture found. |
+| Blueberry 3 | Same as Kitakami but ymap_ter_dlc2_normal source and p1_db2b/p1_dlc2 roots. | Same SP/BB rule. Catalogue has 17 withheld points; Blueberry vertical and room map distinctions have no verified UI treatment. | Atlas and page cycle first, then destination pins and on-site marker/room cues. No retained SP Blueberry page capture found. |
+
+## Shared renderer behavior
+
+- qa_region_map.selection.viewed_region maps 0/1/2/3; none is 32. BB region pad sends L to SP selection. The cycle walks available atlas slots and wraps; absent assets are skipped. Field classification follows root reads with last-world fallback; a prefetch can therefore be mistaken for an active region. SP/BB gate the custom marker on a matching field and page. Lumiose's original UI marker on a foreign atlas is a visual audit item.
+- Textures are static atlases. No SV visited/fog mask, region zoom ladder, or regional overview/minimap state is implemented in BB/SP. The host can still expose Z-A's native map input/UI. Preserving stock inputs does not establish correct SV zoom, pan, or overlays on the custom atlas.
+- Destination rows supply travel data. Neither their presence nor the W7 execution gate proves visible pins or per-page Travel Spots. Deliver those after page binding, registration and L behavior are witnessed. Keep region-aware list work queued behind the separate enumerator trace.
+- Earlier BB prototypes exercised individual Player/atlas paths; poco-map-live-player-02 f04050 is field footage, not a proof of the new four-region map. Treat the current test matrix as the evidence gap.
+
+## Area Zero
+
+W4Z_area_zero.md verifies a separate SV streamed room (field/room/a_w23_field, port p1_az0b), sharing Paldea XYZ with large vertical range. No fifth SP atlas, page enum, or Fly list exists. Normal SV map/Fly access is understood to be restricted inside the crater, but a native SV map UI capture was not available to confirm that behavior in this audit. Port proposal: keep Zero Gate exterior on Paldea, preserve explicit gate/mission and station travel, and disable ordinary map travel inside Area Zero until stock behavior is witnessed. Avoid inventing a fifth atlas page. The last-world fallback is not an Area Zero check.
+
+## One capture per spec
+
+All four use the same known map-opening Lumiose seed and the four reference blobs on the released mh-70 host. This isolates viewed-page switching from world travel. L count from Lumiose is 4/1/2/3 for Lumiose/Paldea/Kitakami/Blueberry; only the target page is captured. Verify image, useful extent, icon placement and no false player position on foreign pages. A later on-site capture is needed to prove the foreign page's live pose transform. These specs use the a05 seed/copy preflight and verify the atlas hashes. They are linted, unqueued and unrunnable as proof until lead runs them.

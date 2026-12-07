@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-adieu-choice-return-03",
+  "purpose": "Verify a later first Adieu reaches the separate Academy from the native choice",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 245,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_choice_route.py",
+    "run"
+  ]
+}

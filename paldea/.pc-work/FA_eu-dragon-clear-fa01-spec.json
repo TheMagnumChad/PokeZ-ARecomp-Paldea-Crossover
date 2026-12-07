@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-eu-dragon-clear-fa01",
+  "purpose": "Win the converted Dragon Titan arena chain, save, and verify the Herba, ride, completion and clear work.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 908,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FA_w16_run.py",
+    "EU_dragon_clear_a01",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FA_eu-dragon-clear-fa01.json"
+  ]
+}

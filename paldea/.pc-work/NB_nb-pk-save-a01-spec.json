@@ -1,0 +1,25 @@
+{
+ "label": "paldea-unified-za-nb-pk-save-a01",
+ "purpose": "Learned recipes persist (save leg). Seed ne-pk-bag-pb-01: Peanut Butter set. Open the picnic, pick Peanut Butter (consumes the set, so the bag no longer holds it), pack up, manual Save (X, R, A: unverified menu position, check the capture). Pass: [if] pick recipe=15 result=ok, [if] staged and [if] save bound, save confirmation visible at f12400, <qa>/save/save_0/main.ifx exists with a newest generation whose learned bit for Peanut Butter is set (and main.mpx holds the active meal).",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_run.py",
+  "picnic",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_nb-pk-save-a01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "LARECOMP_QA_WALL_S": "1500",
+  "LARECOMP_HJ_PICNIC": "1",
+  "HJ_MH_HOST": "mh-34",
+  "LARECOMP_MP_MEAL": "1",
+  "LARECOMP_IF_PICKER": "1",
+  "LARECOMP_IF_PICKER_TABLE": "D:/Games/Paldea/pc-agent-20261114/private/IF/picker-02/host/recipes.bin",
+  "LARECOMP_IF_PICKER_HASH": "e6ec696bbd5f148d"
+ }
+}

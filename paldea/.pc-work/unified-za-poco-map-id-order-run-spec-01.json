@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-map-id-order-01",
+  "purpose": "Compare the sealed stock PLUS order to one matched donor PLUS on the existing host with the native caller profiler.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_map_id_ordered_qa.py",
+    "--run"
+  ]
+}

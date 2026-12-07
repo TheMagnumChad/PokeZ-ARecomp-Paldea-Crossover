@@ -1,0 +1,15 @@
+{
+ "label": "xn-slot-patches",
+ "purpose": "XN step 0: apply helper XU patch XU_patches/DT_town_npcs.patch first (heights: walkable surface nearest the SV height, seated keep theirs; no env, needs temp/xu/col-index-v2.json), then XN_patches (W24_pieces, W24_twopart_races, DT_town_npcs_v3, DT_idles) to .pc-work once; skips a patch already applied; first-time backups to temp/xn/slot/backup/<patch>/; compiles. All XN hooks are opt-in by env. ~1 min. Static slot job (no game). Fails (exit 1) on its own check; log D:/Games/Paldea/temp/xn/slot/. Safe to re-queue after a kill.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 600,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XN_slot.py",
+  "patches"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

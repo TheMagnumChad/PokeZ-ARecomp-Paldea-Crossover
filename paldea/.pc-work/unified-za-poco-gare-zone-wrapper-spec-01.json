@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-gare-zone-wrapper-01",
+  "purpose": "Continue the authenticated native Poco arrival with the exact original numbered zone wrapper and measure the stock field scheduler",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-poco-gare-zone-wrapper-01.json"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-opening-yard-owners-01",
+  "purpose": "Resolve only five exact original Violet outdoor replay ranges to their native archive owners",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_opening_yard_owners.py"
+  ]
+}

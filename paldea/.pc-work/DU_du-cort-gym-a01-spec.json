@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-du-cort-gym-a01",
+  "purpose": "After W4Town and DU doors-03 stage, use the private Lumiose Open copy to walk through the Cortondo gym door, then walk back outside. Require ordered p1_wrlv, p1_dg01, p1_wrlv loads and exterior, lobby and returned control in the captures, including movement after returning. Check the interior floor, materials, light and animation against the imported lobby.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DU_interiors.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DU_du-cort-gym-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-w24-nemona-v3-fa01",
+  "purpose": "W24b v3 SV NPCs in game. Stage paldea-w24-sv-npcs-v3-01 (W24_stage3) = W6C -05 + v3 Nemona (4003: hair spring chains, joint eye look-at, retimed ballthrow01) 4 units north of the Poco-arrival Youngster drawn as SV Youngster race02 (4339); Youngster race03 (4340) and Student race01 (4485) moved 4+ units from the arrival so three skin tones share the frame. Arrive 1 unit +x of Nemona, talk (4 taps x 2 A), W6C battle script (send-out throw), win, second talk (hair swing on her turn), then a short walk + camera yaw (eye look-at follows the player). Stop 15780 (freeze near f16017). Pass criteria: W24_sv_npcs.md \"v3 in-game check\". Eye fallback = v2 .tralk.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FA_w16_run.py",
+    "W24_w24-nemona-v3-a01",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FA_w24-nemona-v3-fa01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

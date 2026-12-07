@@ -1,0 +1,17 @@
+{
+ "label": "paldea-unified-za-nb-mp-save-a01",
+ "purpose": "Meal Power persists through Save (play leg; the Continue leg is nb-mp-cont-a01). qa meal 900 s, wait about 25 s, manual Save (X, R, A, A: menu position unverified, check the capture). Pass: save confirmation visible at f5600, <qa>/save/save_0/main.mpx written with a new generation, HUD about 14:3x at f5400.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_run.py",
+  "mp",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_nb-mp-save-a01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "NB_HOST": "mh-21"
+ }
+}

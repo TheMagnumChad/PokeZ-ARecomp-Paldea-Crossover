@@ -1,0 +1,18 @@
+{
+  "label": "paldea-unified-za-sj-hotel-donuts-a01",
+  "purpose": "Stock Hotel Z-A donut counter control using the authenticated private post-game lumiose-open-01 copy. Retained lobby entry through f03660 and visible lobby at f03920. Check counter approach and interaction at f04280?f04360, stock options at f04420?f04740, and native list at f04770?f04800. Compare DOWN, UP, A and B at f04875, f04985, f05110 and f05300. The approach/dialogue timings are estimates. If the route does not open the menu, mark the control inconclusive and use the frames to calibrate. Profile f04280?f05300 and match the DonutSelect and DonutShop entry/LR/x0 samples to list activity. A visible native list is the control pass even if the candidate entries are silent.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SJ_hotel-donuts-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500"
+  }
+}

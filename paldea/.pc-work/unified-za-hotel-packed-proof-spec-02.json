@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-hotel-packed-proof-02",
+  "purpose": "Build and reopen the exact packed Hotel child with its byte-preserved catalogue owner record",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_hotel_packed_image.py",
+    "--proof-only",
+    "--named"
+  ]
+}

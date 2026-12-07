@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-supplied-station-byebye-catalogue-01",
+  "purpose": "Verify the exact English station dialogue member and check exact byebye script or scene names in the existing directory",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 18,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_station_threshold_trace.py",
+    "--byebye-catalogue"
+  ]
+}

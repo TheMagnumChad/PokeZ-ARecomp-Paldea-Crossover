@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-geometry-fit-01",
+  "purpose": "Dry-run every verified Academy primitive against exact stock Hotel section, vertex and shape-key slot constraints",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_academy_geometry_fit.py"
+  ]
+}

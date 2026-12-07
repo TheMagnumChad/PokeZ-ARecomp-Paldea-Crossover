@@ -1,0 +1,23 @@
+{
+ "label": "paldea-unified-za-dz-glaseado-run-a03-tf7",
+ "purpose": "W6H -tf7 (Fix 7: placed trainers carry placementNpcInfo {trainerId, battleAreaId}; W6T base on W6C -09). Hold until w6c-yng1-a10 shows a trainer battle with party. W6F -tf7 replacement for dz-glaseado-run-a03: the same course on W25 production-field-tf7 (Fix 4: the mid-race give-up is a branch of the instructor's map_t2 talk row, not a talk row in the athletic table). Was held on a09 and the W4Town stage is sealed. On a fresh private Lumiose copy, talk to the instructor, run the 17-flag Glaseado story course before the 90-second expiry, save and verify both the Glaseado and W25 Grusha unlock flags. Review the timer and alternating flag poles in captures.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25_glaseado.py",
+  "--stock",
+  "--doubles",
+  "skip",
+  "--w12",
+  "03b",
+  "--tf7",
+  "--run",
+  "D:/Games/Paldea/pc-agent-20261114/private/w25/dz-controls/dz-glaseado-run-a03-tf7.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "BX_SV_FIXTURE": "1"
+ }
+}

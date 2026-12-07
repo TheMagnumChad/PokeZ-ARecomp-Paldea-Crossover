@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-wild-holder-method-01",
+  "purpose": "Check the original virtual function observed on the selected live Fletchling reference",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_focus_holder_source.py",
+    "--virtual-method"
+  ]
+}

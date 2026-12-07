@@ -1,0 +1,9 @@
+{
+  "label": "w10-ax3-look-01",
+  "stop_frame": 6700,
+  "capture_frames": [1960, 2580, 2840, 3200, 3500, 3710, 3820, 3920, 4070, 4230, 4660, 4840, 5170, 5850, 6210, 6580],
+  "input": "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2450:X:10,2740:MINUS:10,3600:Y:10,3770:RSTICK_RIGHT:28,3860:RSTICK_RIGHT:28,3990:RSTICK_LEFT:56,4140:RSTICK_LEFT:42,4360:UP:10,4490:UP:10,4730:RSTICK_RIGHT:28,4960:DOWN:10,5070:DOWN:10,5250:B:10,5600:B:10,6000:STICK_UP:70,6330:RSTICK_RIGHT:45",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "ax3_native_look_ingredient": "spring-control"
+}

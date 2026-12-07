@@ -1,0 +1,17 @@
+{
+  "label": "mh-28",
+  "purpose": "Relink the merged za-mh-28 candidate: mh-27 plus one module (MH_build.py LINEAR mh-28 block), sv-camera (KL_sv_camera.c via KL_camera_build.py, LARECOMP_SV_CAMERA=1|trace; MH28_sv_camera.md KL): SV interior follow camera (p1_ekhm) and HS Levincia fixed views as data profiles, activated by area or work flag. main.c + runtime/hle/input.c (one qa_svc_input_filter right-stick filter at fill_state); new exclusive entry 0x7a5f9c (camera manager ctor), sv-camera outermost on 0x89eb8c and 0x3784a4; +1 private symbol qa_svc_input_filter. Data: private KL/sv-camera-01 svc_defines.h (4 profiles, 7 stops, 3 flag keys). Pose writes stay off (SVC_POSE_PINNED 0). MH_chain_selftest.py MH_build --build-label mh-28 proves mh-28 = mh-27 + exactly that text, the install call(s) and the gate switch; the qa_ link rename (LINK_RENAME_LABELS) and the compile fixes apply at build time. Needs za-mh-27 built and smoked first. Every module defaults to off. Compiler job only, no game start.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_build.py",
+    "build",
+    "--build-label",
+    "mh-28"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

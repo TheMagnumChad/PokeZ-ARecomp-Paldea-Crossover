@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w7-flag-resume-01",
+  "purpose": "W7 fresh read-only Continue from the exact released private Save",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 365,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W7_persistence.py",
+    "continue"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+ "label": "xn-slot-dt-city",
+ "purpose": "XN step 7b: Mesagoza residents -> chatgpt/DT/dt-mesagoza-city-xp1 (a01 took ~10 min). Static slot job (no game). Fails (exit 1) on its own check; log D:/Games/Paldea/temp/xn/slot/. Safe to re-queue after a kill.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XN_slot.py",
+  "city"
+ ],
+ "env": {
+  "DT_SV_IDLE": "1",
+  "DT_SV_HALFSIT": "1",
+  "DT_W24_SET": "chars3g-xnpc-01",
+  "XN_DT_SFX": "xp1",
+  "W24_C3_REV": "04",
+  "W24_C3_EXTRA": "1",
+  "W24_C3_PIECES": "1",
+  "W24_C3_HATS": "1",
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

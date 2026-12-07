@@ -1,0 +1,10 @@
+{
+  "label": "hotel-bedroom-stock-npc-01",
+  "stop_frame": 3320,
+  "capture_frames": [1790, 2140, 2360, 2580, 2960, 3280],
+  "input": "900:A:10,2380:RSTICK_LEFT:15,2790:X:10",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-bedroom-full-quiet-01",
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "vb-house-stock-npc-01"
+}

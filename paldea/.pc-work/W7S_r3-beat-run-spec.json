@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w7s-tk-r3",
+  "purpose": "W7S R3: B2 host, d7 route, talker row overlaid with Violet school_reception_00 (converted), W7 table mounted, W7 arrival + W7S beat on; pass = SV line on screen and [w7s-beat1] set FSYS_UI_SCHOOL_MAP_ENTRANCE once",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W7S_beat1.py",
+    "run"
+  ]
+}

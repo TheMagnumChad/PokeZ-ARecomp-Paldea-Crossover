@@ -1,0 +1,15 @@
+{
+  "label": "paldea-w12-cs-seal-01",
+  "purpose": "Verify W12 -02 file hashes and file set, assemble the sealed W12 -03, and write the source-bound receipt. Rerun if repeat is true or assembly was interrupted.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W12_build_03.py",
+    "seal"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  }
+}

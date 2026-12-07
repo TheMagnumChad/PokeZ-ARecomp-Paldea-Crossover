@@ -108,6 +108,7 @@ done
 cp third_party/ffx_api/LICENSE.md "$D/AMD-FSR-LICENSE.md"
 du -sh "$D"
 if [ "${ZIP:-0}" = 1 ]; then
+    python3 -B tools/verify_release.py --tree "$D" --recipe za-windows
     (cd build/dist-za && /c/Windows/System32/tar.exe -a -cf ZA-Recomp-windows.zip "ZA Recomp")
     ls -la build/dist-za/ZA-Recomp-windows.zip
 fi

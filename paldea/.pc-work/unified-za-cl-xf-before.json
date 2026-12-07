@@ -1,0 +1,26 @@
+{
+  "label": "cl-xf-before",
+  "stop_frame": 3150,
+  "capture_frames": [
+    2200,
+    2260,
+    2300,
+    2340,
+    2380,
+    2400,
+    2420,
+    2440,
+    2460,
+    2490,
+    2520,
+    2600,
+    2690,
+    2780,
+    2850,
+    2950
+  ],
+  "input": "900:A:10,2300:STICK_UP:8,2360:STICK_RIGHT:10,2420:STICK_DOWN:6,2480:A:10,2680:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "cl-drv-tr",
+  "academy_area_registry_ingredient": "academy-registry-own-scene"
+}

@@ -1,0 +1,45 @@
+{
+  "label": "w9t5-palafin-a01",
+  "qa_save_seed": "stock-wild-target-01",
+  "w22_ingredient": "lead2-palafin-tusk+wz1",
+  "w22_host": {
+    "module": "w22",
+    "env": {
+      "LARECOMP_W22_PASSIVES": "on"
+    },
+    "log_prefix": "[w22]"
+  },
+  "trace_reads": true,
+  "render_at_1x": true,
+  "stop_frame": 9700,
+  "capture_frames": [
+    5620,
+    5990,
+    6200,
+    6400,
+    6700,
+    6740,
+    6790,
+    6900,
+    7250,
+    7620,
+    7680,
+    7800,
+    8100,
+    8500,
+    8900,
+    9250,
+    9500,
+    9680
+  ],
+  "w9t_companion": {
+    "module": "w9t",
+    "env": {
+      "LARECOMP_W9T_TERA": "tera",
+      "LARECOMP_W9T_TERA_TYPE": "Mizu",
+      "LARECOMP_W9T_TERA_QA_FRAME": "9650"
+    },
+    "log_prefix": "[w9t]"
+  },
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:650,3478:ZR:24,5600:STICK_UP:120,5800:RSTICK_LEFT:60,5950:ZL:290,5980:Y:10,6050:X:10,6120:A:10,6190:Y:10,6250:STICK_DOWN:45,6260:B:10,6330:ZL:290,6360:Y:10,6430:X:10,6500:A:10,6570:Y:10,6630:STICK_DOWN:45,6640:B:10,6720:R:10,6760:ZR:24,6830:ZL:290,6860:Y:10,6930:X:10,7000:A:10,7070:Y:10,7130:STICK_DOWN:45,7140:B:10,7210:ZL:290,7240:Y:10,7310:X:10,7380:A:10,7450:Y:10,7510:STICK_DOWN:45,7520:B:10,7600:L:10,7640:ZR:24,7710:ZL:290,7740:Y:10,7810:X:10,7880:A:10,7950:Y:10,8010:STICK_DOWN:45,8020:B:10,8090:ZL:290,8120:Y:10,8190:X:10,8260:A:10,8330:Y:10,8390:STICK_DOWN:45,8400:B:10,8470:ZL:290,8500:Y:10,8570:X:10,8640:A:10,8710:Y:10,8770:STICK_DOWN:45,8780:B:10,8850:ZL:290,8880:Y:10,8950:X:10,9020:A:10,9090:Y:10,9150:STICK_DOWN:45,9160:B:10,9230:ZL:290,9260:Y:10,9330:X:10,9400:A:10,9470:Y:10,9530:STICK_DOWN:45,9540:B:10"
+}

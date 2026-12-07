@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-lighthouse-map-tile-placement-01",
+  "purpose": "Check one authenticated Violet map tile for a held-out axis-aligned placement in the closed Lighthouse wide map and its verified pan, emitting placement metadata only",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_lighthouse_map_tile_placement.py",
+    "--probe"
+  ]
+}

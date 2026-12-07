@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-clerk-helper-terms-20-warm-short",
+  "purpose": "Short probe-only train replay (stops at f5300) for the clerk entity spawn bracket probe (v20: which scheduler holds the spawn-job node)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_clerk_helper_terms.py",
+    "warm-short"
+  ]
+}

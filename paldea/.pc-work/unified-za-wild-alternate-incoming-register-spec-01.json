@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-wild-alternate-incoming-register-01",
+  "purpose": "Project the exact 64-word source prefix for the verified original alternate indirect site and two captured argument origins",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_alternate_incoming_register.py"
+  ]
+}

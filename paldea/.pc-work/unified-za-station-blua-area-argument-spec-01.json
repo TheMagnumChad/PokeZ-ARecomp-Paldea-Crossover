@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-station-blua-area-argument-01",
+  "purpose": "Check the exact station area token for the already verified four-argument shape in the two sealed Lua members",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 31,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_station_blua_area_argument.py"
+  ]
+}

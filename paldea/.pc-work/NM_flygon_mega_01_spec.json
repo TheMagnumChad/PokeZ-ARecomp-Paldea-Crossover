@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-lh-fly-mega-nm-01",
+  "purpose": "W18 Flygon holding Flygonite (2686), layer w18_custom_ingredient_ar. ND route/timing to the flower stall, NJ fixed Lv12 non-Alpha Fletchling (no Whirlwind). Send-out is the ZL lock-on (no R/ZR). 13 ZL holds from f5760, one right-stick click each (no attacks). Captures: f5800/5870/5955 confirm the partner on the field with move palette; +50 after each click. Pass when the active partner visibly Mega Evolves; corroborate with 70003aa940 in fnprof (f7100-8500).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NM_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NM_flygon_mega_01.json"
+  ],
+  "qa_save_seed": "stock-wild-target-01",
+  "hidden": true,
+  "muted": true
+}

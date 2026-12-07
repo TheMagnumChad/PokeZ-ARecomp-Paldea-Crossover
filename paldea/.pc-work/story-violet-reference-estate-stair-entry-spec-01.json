@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-estate-stair-entry-01",
+  "purpose": "Use the reviewed original Violet stair approach to test the entrance to the Cabo Poco estate",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 326,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-estate-stair-entry-01.json",
+    "--archive-trace"
+  ]
+}

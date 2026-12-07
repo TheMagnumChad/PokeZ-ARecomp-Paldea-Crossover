@@ -1,0 +1,9 @@
+{
+  "label": "paldea-unified-za-acad-2f-sv-resume-hold-01",
+  "purpose": "Distinguish recovery during the original Academy save load from recovery during the attempted exit walk",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 220,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-acad-2f-sv-resume-hold-01.json"]
+}

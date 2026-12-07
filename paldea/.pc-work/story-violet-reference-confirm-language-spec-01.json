@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-reference-confirm-language-01",
+  "purpose": "Confirm the observed English selection with one internal native Violet A press and capture the resulting screen",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 225,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--confirm-language"
+  ]
+}

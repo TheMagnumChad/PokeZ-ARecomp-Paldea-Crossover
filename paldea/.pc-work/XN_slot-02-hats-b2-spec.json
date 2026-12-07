@@ -1,0 +1,23 @@
+{
+ "label": "xn-slot-hats-b2",
+ "purpose": "XN step 1 batch 2/3: hats converter rebuild of 175 keys: the 168 hat-class keys (tr0620-tr0692) + 7 half-sit bases (SV halfsit01 in sit02_loop, W24_C3_HALFSIT) -> private/w24/chars3g-xnh-01, bases first, 28-min budget then stops; built keys skipped. Static slot job (no game). Fails (exit 1) on its own check; log D:/Games/Paldea/temp/xn/slot/. Safe to re-queue after a kill.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XN_slot.py",
+  "convert",
+  "hats"
+ ],
+ "env": {
+  "W24_C3_REV": "04",
+  "W24_C3_EXTRA": "1",
+  "W24_OS_SVFILL": "1",
+  "W24_C3_PIECES": "1",
+  "W24_C3_HATS": "1",
+  "W24_C3_HALFSIT": "1",
+  "PYTHONIOENCODING": "utf-8",
+  "W24_C3_OUT": "chars3g-xnh-01"
+ }
+}

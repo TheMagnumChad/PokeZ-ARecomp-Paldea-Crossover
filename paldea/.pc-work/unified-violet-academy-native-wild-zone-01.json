@@ -1,0 +1,10 @@
+{
+  "label": "hotel-acad-native-zone1-01",
+  "stop_frame": 7240,
+  "capture_frames": [2180, 3440, 3720, 4030, 4490, 4770, 4990, 5480, 5720, 5820, 6070, 6280, 6490, 6670, 6980],
+  "input": "900:A:10,2310:PLUS:10,2600:Y:10,2790:MINUS:10,2940:DOWN:10,3060:DOWN:10,3180:DOWN:10,3300:DOWN:10,3540:A:10,3850:A:10,4150:A:10,5200:STICK_UP:100,5520:A:10,5860:STICK_UP:38,6180:RSTICK_LEFT:15,6360:ZL:650",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-acad-full-save-01",
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "violet-acad-full-npc-01"
+}

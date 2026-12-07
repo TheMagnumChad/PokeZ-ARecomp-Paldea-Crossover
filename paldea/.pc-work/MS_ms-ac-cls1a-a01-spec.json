@@ -1,0 +1,18 @@
+{
+  "label": "paldea-unified-za-ms-ac-cls1a-a01",
+  "purpose": "MS room view, Academy Class 1A (a_sch_class1a) with KN-03 recursive SubScenes (blackboard 0, curtain 0): private save copy, player placed at the stored spawn in p1_eh01; default pitch, 8 x 45 deg yaw after dawn, then a short walk. Pass: floor, walls, props and lighting render with materials, no void or fall, no missing-model fallback, no loading screen. Door traversal and story state are NOT covered.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MS_room_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MS_ms-ac-cls1a-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4_SRT_VERSION": "2",
+    "W4_ANIM_COMPANIONS": "1",
+    "W4_ANIM_CLIPS": "1"
+  }
+}

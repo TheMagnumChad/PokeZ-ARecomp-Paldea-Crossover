@@ -1,0 +1,15 @@
+{
+  "label": "paldea-mh15-w7r-01-continue",
+  "purpose": "TR-W7-3 continue: hidden fresh Continue (900:A:10, stop 3150, 3 captures) on the mh15-w7r-01-save Save with the 1,958-row table. Pass: [qa-w7-sv] restored 2900 1958 0 1 0 0 (row 1949 restored true; rows 2/1888/1957 false), Save byte-identical, same party.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 365,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH15_w7_persist.py",
+    "continue"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

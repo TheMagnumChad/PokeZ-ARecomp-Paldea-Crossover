@@ -1,0 +1,26 @@
+{
+  "label": "w4-strip-seam-01",
+  "stop_frame": 9800,
+  "capture_frames": [
+    2780,
+    4860,
+    5160,
+    5530,
+    6510,
+    8470,
+    8860,
+    9200,
+    9640
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,5200:STICK_DOWN:300,8580:X:10,8950:R:10,9310:A:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "w4_area_ingredient": {
+    "area": "p1_s1a1",
+    "travel_position": [
+      2790,
+      52.131,
+      -990
+    ]
+  }
+}

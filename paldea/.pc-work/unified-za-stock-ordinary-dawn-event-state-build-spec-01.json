@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-ordinary-dawn-event-state-01-build-01",
+  "purpose": "Relink the exact dawn archive observer with bounded native state and name categories",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_dawn_event_state.py",
+    "--build"
+  ]
+}

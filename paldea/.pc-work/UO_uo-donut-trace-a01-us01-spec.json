@@ -1,0 +1,20 @@
+{
+  "label": "paldea-unified-za-uo-donut-trace-a01-us01",
+  "purpose": "TR-UO-1 (trace only). Replays SJ_hotel-donuts-a01 unchanged (private post-game lumiose-open-01 copy, Hotel Z lobby f03920, counter f04280-f04740, list f04770-f04800, DOWN/UP/A/B f04875-f05300) on the uo-trace host with LARECOMP_UO_TRACE=1. Pass: [uo] installed 1 mode=trace hooks=12/12 and, while the list is visible, ui_open/request name, page_new, on_open+views, count, row (index+pane path), cursor, decide and cancel/close lines with tid and lr chains matching UO_list_ui.h. A visible list with silent DonutSelect hooks means the counter opened DonutShop's page: record the ui_open name and keep the UO pins [S]-only.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UO_run.py",
+    "--host",
+    "mh-63",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UO_uo-donut-trace-a01-us01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500"
+  }
+}

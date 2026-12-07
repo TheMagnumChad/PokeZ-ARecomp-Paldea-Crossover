@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a12",
+  "purpose": "W6C Fix 9 (a11 review: W16 mounted, wild_single/0918 and loose pm1022 trpokecfg read at spawn, then no pm1022 trmdl/trmdt; court loads, no party/ball/btl_app read; no partner, no battle). Stage w6c-11 = w6c-10 + an A/B on the schoolkid only: lead = stock Spinarak (DEV_ITOMARU 0167, packed stock model), Tarountula slot 2. Same route as a11 (talk f9200), A presses through f15700, stop 15800 (runner wall cap now scales: 240 + stop/30 s). Expect at NPC spawn: packed wild_single0167 + pm0167 base.trmdt; Spinarak beside the schoolkid at f8900/f9100. After the talk: ee140/ee141, court, pm0167 base.trmdt, ee130 trail, Poke Ball effect, btl_app trainer ball, VS/send-out; on the faint, loose pm1022 trpokecfg -> trmdl (Tarountula send-out). Readout: Spinarak + battle = loose SV models are not built by the trainer field-partner path; no Spinarak either = partner creation fails in imported p1_wrld, not species data.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a12.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

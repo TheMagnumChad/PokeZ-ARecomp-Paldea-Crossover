@@ -1,0 +1,18 @@
+{
+  "label": "ik-syn-13b",
+  "purpose": "Syntax-only check (IK_syntax.py, clang -fsyntax-only on the compile-time bodies; no object, no link) of the mh-26 merged units before its build (JJ).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/IK_syntax.py",
+    "--build-label",
+    "mh-24",
+    "--label",
+    "ik-syn-13b"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

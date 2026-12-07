@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-mega-request-grade-y-01",
+  "purpose": "Observe scoped RequestState descriptor bands across the stock single Y cast",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_mega_request_grade_qa.py",
+    "--run",
+    "y"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "label": "paldea-story-avatar-catalog-02",
+  "purpose": "Inventory SV PC wardrobe prefixes, intersect named Z-A rigs and lookups with the native opening, and inspect contextual mount candidate names",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\story_avatar_catalog.py",
+    "--report-index",
+    "02"
+  ]
+}

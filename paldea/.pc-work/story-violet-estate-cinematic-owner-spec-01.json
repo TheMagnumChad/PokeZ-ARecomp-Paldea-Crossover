@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-estate-cinematic-owner-01",
+  "purpose": "Join the one fresh original Violet starter cinematic read against the sealed source index",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_estate_cinematic_owner.py"
+  ]
+}

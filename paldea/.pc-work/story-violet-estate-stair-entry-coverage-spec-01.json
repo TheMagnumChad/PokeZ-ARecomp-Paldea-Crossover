@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-estate-stair-entry-coverage-01",
+  "purpose": "Count exact archive request coverage and other named extensions within the same sealed 25 stair-entry reads",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_estate_stair_entry_owners.py",
+    "--coverage"
+  ]
+}

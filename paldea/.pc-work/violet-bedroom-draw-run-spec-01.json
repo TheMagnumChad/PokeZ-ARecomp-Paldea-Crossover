@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-bedroom-draw-01",
+  "purpose": "Run the exact hidden source bedroom route and record tagged renderer descriptors only through present 5280",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 245,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_bedroom_draw_capture.py",
+    "--run"
+  ]
+}

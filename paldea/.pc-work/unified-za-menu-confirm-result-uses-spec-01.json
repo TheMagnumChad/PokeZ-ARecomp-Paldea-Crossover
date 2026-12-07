@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-menu-confirm-result-uses-01",
+  "purpose": "Find original uses of the exact forwarded Academy result within the verified receiving function",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_menu_confirm_callers.py",
+    "--result-uses"
+  ]
+}

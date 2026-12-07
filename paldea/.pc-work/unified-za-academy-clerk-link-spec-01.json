@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-clerk-03",
+  "purpose": "Verify the corrected Academy-only receptionist placement in the hidden launcher test",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 285,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_receptionist_link_qa.py"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-bedroom-draw-05",
+  "purpose": "Compare the existing fragment lookup backing address for changed-generation carpet IDs at the original bedroom present",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 245,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_bedroom_draw_backing.py",
+    "--run"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "label": "scene-identity-03",
+  "stop_frame": 3620,
+  "capture_frames": [2200, 2780, 2980, 3220, 3570],
+  "input": "900:A:10,1220:A:10,1490:A:10,1680:STICK_LEFT:10,1750:A:10,1930:STICK_DOWN:10,2060:STICK_DOWN:10,2190:A:10,2370:A:10,2620:A:10,2900:A:10,3250:A:10",
+  "trace_reads": true,
+  "scene_identity_ingredient": "opening-scene-identity",
+  "fs_read_ordinal": 874
+}

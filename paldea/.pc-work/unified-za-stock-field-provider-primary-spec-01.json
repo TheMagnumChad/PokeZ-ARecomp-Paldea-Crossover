@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-za-stock-field-provider-primary-01",
+  "purpose": "Observe the exact protected native provider in the signed hidden original field window",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_provider_primary_qa.py",
+    "--run",
+    "stock-field-provider-primary-01"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-mother-preview-scene-01",
+  "purpose": "Compose one private display-only original Mother model into the verified bedroom wrapper",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_mother_preview_scene.py"
+  ]
+}

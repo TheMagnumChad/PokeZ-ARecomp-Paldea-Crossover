@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-poco-terrain-bounds-01",
+  "purpose": "Compare exact adjacent terrain bounds against same-owner typed heightfield items",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_terrain_bounds.py"
+  ]
+}

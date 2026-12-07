@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-opening-bedroom-camera-01",
+  "purpose": "Resolve the original Violet opening bedroom camera and its exact script, trigger and parameter component roles",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_opening_bedroom_camera.py"
+  ]
+}

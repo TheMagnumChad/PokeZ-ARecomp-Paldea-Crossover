@@ -1,0 +1,21 @@
+{
+ "label": "vt15-pbc-chain-08",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "depends_on": "vt15-pbc-chain-04",
+ "purpose": "DATA JOB (static, no game, ~9 min). VT17 (XS families): inside VT15_pbc_world, after chain-04: et-prod = ET r1-tf22 stock-production (W25_combined + PG + ET_stage, gate production; HH and HS build on it), then hh and hs = HH_sunflora / HS_levincia build under chatgpt/HH-pbc1/r1-tf22 and HS-pbc1/r1-tf22 (old ones: 493 talk battles, 0 calls; their PG subprocess is started through VT15_pbc_run so it sees the pbc1 stages too). Each step refuses if its output exists or an input is not pbc1; checks: every kind-1 battle in every trigger table has the call; hh/hs diffed against the old r1-tf22 (only trigger tables, manifests and logs may differ; rows minus the call == old rows). Stops at the first failure.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT15_pbc_chain.py",
+  "step",
+  "et-prod",
+  "hh",
+  "hs"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "W6_TALK": "tf22",
+  "BX_SV_FIXTURE": "1"
+ }
+}

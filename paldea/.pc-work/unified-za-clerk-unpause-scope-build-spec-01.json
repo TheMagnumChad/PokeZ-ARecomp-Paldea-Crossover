@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-clerk-unpause-07-build",
+  "purpose": "clerk-unpause-05 with the Driver ride offer scoped to Paldea scenes",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 120,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_clerk_unpause_scope.py",
+    "build"
+  ]
+}

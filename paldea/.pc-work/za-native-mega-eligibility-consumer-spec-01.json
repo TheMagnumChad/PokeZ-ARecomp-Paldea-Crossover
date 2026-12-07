@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-native-mega-eligibility-consumer-01",
+  "purpose": "Classify the first use of the sole sealed Mega eligibility marker within its exact original unwind owner",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_mega_eligibility_consumer.py"
+  ]
+}

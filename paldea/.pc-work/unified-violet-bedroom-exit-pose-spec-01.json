@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-bedroom-exit-pose-01",
+  "purpose": "Bind the original Violet entrance and map-change template to a typed ScenePoint without launching or staging either game",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_exit_pose.py"
+  ]
+}

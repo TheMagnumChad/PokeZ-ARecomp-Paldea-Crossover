@@ -1,0 +1,12 @@
+{
+  "label": "w22-booster-a02",
+  "purpose": "W22 rev 2 Booster Energy on mh-09 (W22_passives2.c, W22 on, W19 item table): Great Tusk (slot 2) and Iron Bundle (slot 3) both hold Booster Energy. Great Tusk is boosted on entry (\"booster ... active held\", \"boost ... stat=atk x13/10 source=booster applied\", Atk stat lines wrote), is swapped out (R, ZR at f6720; \"leave\", \"booster ... used-up held\") and back in (L, ZR at f7600; \"booster ... spent-this-battle\", no new Booster boost, Atk lines boost=-/none), then fights on until the battle result (\"end ... reason=battle-result item=2850\": the item is still held). Iron Bundle's own Booster boosts Speed while it is out. Install: w9t=1 tera_lock=1 exit=serial rev=2. If the target survives to f9700 the end line is missing: rerun with a longer route under a fresh label. No crash. Route: Wild Zone 1 fight (W9T_trace-wz1-01 input, W9 paldea-wz1-fight-qa overlay via the \"+wz1\" ingredient), which waits out the f4000 dawn cutscene that ended the a01 runs; the subject is in party slot 2, the seed's active partner slot (a01 edited slot 1, which never took the field). ",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W22_run2.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W22_booster-a02.json"
+  ]
+}

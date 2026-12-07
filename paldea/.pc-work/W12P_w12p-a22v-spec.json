@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w12p-a22v",
+  "purpose": "W12P a22v: a22t (same boot, taps, captures, Distan row with poke1 = W12 Tarountula L16) against the full sealed revision w12p-trainer-packs-02 (483 packs, 5.12 GB tail) instead of the one-species -01. Mounts are hard links (HK_mount_links.md). Readout as a22t: \"[w12p-packs] merged\" with the large directory, a pm1022 pack read at the preloads, a Pokemon at the opponent spot by f10200 and a send-out = the full revision is usable. \"withheld\" = guard failed. If a22t passed and a22v does not, the cause is the size of the merged revision.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W12P_t1_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W12P_w12p-a22v.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

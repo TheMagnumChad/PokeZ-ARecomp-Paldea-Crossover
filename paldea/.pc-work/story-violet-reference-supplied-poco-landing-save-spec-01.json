@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-supplied-poco-landing-save-01",
+  "purpose": "Replay the original Poco Path Lighthouse Fly and save at the landing with zero movement or camera inputs after confirmation",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-supplied-poco-landing-save-01.json",
+    "--archive-trace"
+  ]
+}

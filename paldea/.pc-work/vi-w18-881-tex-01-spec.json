@@ -1,0 +1,18 @@
+{
+  "label": "paldea-vi-w18-881-tex-01",
+  "purpose": "VI: observe 881 Rushing Currents with the sharpened 2048 albedo overlay w18-vi-textures-01; closer framing (extra approach at f6600) for texture/line comparison against ni-w16-881-0-02.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1000,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VI_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/vi-w18-881-tex-01.json"
+  ],
+  "qa_save_seed": "stock-wild-target-01",
+  "hidden": true,
+  "muted": true,
+  "env": {
+    "W16_OVERLAY": "D:/Games/Paldea/pc-agent-20261114/private/w16/overlay-v7-mn"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-poco-path-owner-delta-01",
+  "purpose": "Attribute exact Poco Path replay archive owners against the interior control and nominate one physical tile owner",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_path_owner_delta.py"
+  ]
+}

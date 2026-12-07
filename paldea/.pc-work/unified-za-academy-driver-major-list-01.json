@@ -1,0 +1,11 @@
+{
+  "label": "academy-driver-major-list-01",
+  "stop_frame": 5550,
+  "capture_frames": [4880, 5050, 5290, 5500],
+  "input": "900:A:10,2530:RSTICK_RIGHT:78,2730:STICK_LEFT:20,2960:STICK_UP:26,3250:A:10,3660:A:10,4280:A:10,4900:A:10",
+  "trace_reads": true,
+  "fs_read_ordinal": 821,
+  "qa_save_seed": "academy-registry-entry-01",
+  "render_at_1x": true,
+  "academy_area_registry_ingredient": "academy-registry-own-scene"
+}

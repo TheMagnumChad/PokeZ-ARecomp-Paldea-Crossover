@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-bedroom-mother-owner-catalogue-01",
+  "purpose": "Join the two exact Mother identifiers to complete original Violet archive owner reads",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_mother_owner_catalogue.py"
+  ]
+}

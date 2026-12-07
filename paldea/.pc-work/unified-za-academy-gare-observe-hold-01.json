@@ -1,0 +1,20 @@
+{
+  "label": "academy-gare-observe-hold-01",
+  "stop_frame": 3820,
+  "capture_frames": [
+    3000,
+    3090,
+    3750
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2680:A:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "academy_area_registry_ingredient": "academy-registry-own-scene",
+  "gare_jump_observer": "hold",
+  "function_profile": {
+    "frames": [
+      2990,
+      3095
+    ]
+  }
+}

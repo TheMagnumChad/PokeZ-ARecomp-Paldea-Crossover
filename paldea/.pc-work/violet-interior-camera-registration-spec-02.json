@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-interior-camera-registration-02",
+  "purpose": "Filter the exact eleven original Violet room camera registrations by prototype headers before bounded method reading",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 60,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_interior_camera_registration.py",
+    "--instance-headers"
+  ]
+}

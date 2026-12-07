@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-driver-decline-closure-receiver-01",
+  "purpose": "Find the lexical receiver of the exact Taxi call taking the first local child",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 60,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_driver_decline_operand.py",
+    "--trace-closure-receiver"
+  ]
+}

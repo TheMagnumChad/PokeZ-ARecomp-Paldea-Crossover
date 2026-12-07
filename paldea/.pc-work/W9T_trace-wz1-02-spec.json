@@ -1,0 +1,15 @@
+{
+  "label": "w9t-trace-wz1-02",
+  "purpose": "Trace the Wild Zone 1 Garchomp fight on za-mh-06 with W9T stage 3. Require all 21 trace hooks to install, then review the fight and log correlation.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W9T_run3.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W9T_trace-wz1-02.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-poco-t1-zone-activation-edge-01",
+  "purpose": "Project only the declared stock t1_zone subscene with complete retained native member coverage",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_t1_field_activation_edges.py",
+    "--zone"
+  ]
+}

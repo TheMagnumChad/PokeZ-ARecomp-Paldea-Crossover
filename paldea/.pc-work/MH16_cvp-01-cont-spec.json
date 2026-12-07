@@ -1,0 +1,15 @@
+{
+  "label": "paldea-mh16-cvp-01-cont",
+  "purpose": "CV sidecar persistence, continue leg: fresh Continue on the mh16-cvp-01-save Save (stop 9280, 14 captures) on za-mh-16 with LARECOMP_CV_SIDECAR=1. Pass: [cv-sidecar] load bound save=<FNV of the seed main> ... record=own other=0 imported=0 set=1 bits=0300...; installed 1 mode=1; no other module line. Run only after the save leg passes.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1050,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH16_cv_persist.py",
+    "continue"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-poco-terrain-world-frame-01",
+  "purpose": "Check only the native Pico trail position and the proposed terrain tile plus two adjacent controls",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_terrain_world_frame.py"
+  ]
+}

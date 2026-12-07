@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-sx-fare-01",
+  "purpose": "Take the t29 Yes route to Gare and save. Assert the authenticated seed and new Gare save have identical MONEY_KEY values. Review dialogue frames for no fare prompt.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 420,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SX_trip.py",
+    "fare"
+  ]
+}

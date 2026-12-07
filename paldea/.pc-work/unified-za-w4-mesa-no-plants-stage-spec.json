@@ -1,0 +1,18 @@
+{
+  "label": "paldea-unified-za-w4-mesa-no-plants-stage",
+  "purpose": "TR-W4-3 keep six terrain tiles and exact city roots, exclude plant layer",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1050,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4_area_scene.py",
+    "--tiles",
+    "04_02,04_03,04_04,05_02,05_03,05_04",
+    "--area",
+    "p1_msc1",
+    "--visible",
+    "--places",
+    "c01_both_01"
+  ]
+}

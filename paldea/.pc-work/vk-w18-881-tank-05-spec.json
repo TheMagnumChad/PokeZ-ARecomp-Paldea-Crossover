@@ -1,0 +1,19 @@
+{
+ "label": "paldea-vk-w18-881-tank-05",
+ "purpose": "Close walk-around of Rushing Currents using w18-vk-881-04 with spring slosh. Lock-on, two approaches, front/side/rear/side/front strafes, roaming and walking-alongside captures.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1100,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VK_run.py",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/vk-w18-881-tank-05.json"
+ ],
+ "qa_save_seed": "stock-wild-target-01",
+ "hidden": true,
+ "muted": true,
+ "env": {
+  "W16_OVERLAY": "D:/Games/Paldea/pc-agent-20261114/private/w16/overlay-v7-mn",
+  "VK_MOD": "w18-vk-881-04"
+ }
+}

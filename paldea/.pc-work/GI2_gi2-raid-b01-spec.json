@@ -1,0 +1,18 @@
+{
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/GI2_raid_run.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/GI2_gi2-raid-b01.json"
+  ],
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "FT_BC": "on",
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "label": "paldea-unified-za-gi2-raid-b01",
+  "purpose": "GI2 (GI_raids.md): 5-star DEV_ONONOKUSU raid at paldea:RaidPoint_1_1_6 (rotation row 25 of the FG sidecar stage), p1_wrlv st02 + BC5, mh-17 with LARECOMP_CV_SIDECAR, LARECOMP_W12P_PACKS. Hold for mh-17 (build, smokes) and the sealed w12p-trainer-packs-03 revision. Pass: crystal and attendant visible, talk admits the boss arena (intro, boss model, attacks), [cv-sidecar] \"get alias=\" at the talk. The replay does not win, so it checks no result write, latch, Save or Continue.",
+  "timeout_seconds": 3600
+}

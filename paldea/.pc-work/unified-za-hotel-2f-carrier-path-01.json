@@ -1,0 +1,10 @@
+{
+  "label": "hotel-2f-carrier-path-01",
+  "stop_frame": 6540,
+  "capture_frames": [5590, 5850, 5995, 6040, 6180, 6470],
+  "input": "900:A:10,2910:RSTICK_RIGHT:40,3240:RSTICK_RIGHT:40,3570:STICK_LEFT:14,3880:STICK_UP:30,4250:STICK_UP:10,4680:A:10,5290:A:10,5960:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-elevator-2f-save-01",
+  "hotel_2f_storage_request": true,
+  "hotel_2f_destination_live": true
+}

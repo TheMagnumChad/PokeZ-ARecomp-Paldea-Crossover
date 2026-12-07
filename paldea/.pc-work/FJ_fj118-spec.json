@@ -1,0 +1,22 @@
+{
+  "label": "paldea-fj118",
+  "purpose": "W25 Tulip unlocks after the test: from w25-esp-b01-tf6's save, approach Tulip at the Alfornada gym door (Katy route), battle, talk again (no rematch), save; badge and win must be set. W24 -sv (W6F): the same -tf6 stage and control with its authored NPCs drawn by the converted SV characters (delta w25-production-qa-esper-tf6-stock-sv: 316 NPCs converted, 0 unchanged). Compare with the -tf6 frames if a plain run exists.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25_run.py",
+    "--stock",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj118.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1"
+  }
+}

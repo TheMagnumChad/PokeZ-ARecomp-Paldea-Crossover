@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-hotel-2f-producer-links-01",
+  "purpose": "Verify the call instruction at each of three exact proven floor-choice return sites",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_hotel_2f_producer_links.py"
+  ]
+}

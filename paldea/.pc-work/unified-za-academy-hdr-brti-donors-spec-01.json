@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-academy-hdr-brti-donors-01",
+  "purpose": "Check only the authenticated native point-light texture siblings and original arch LightMap BRTI and relocation layouts before any HDR publication",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 38,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_hdr_brti_donors.py"
+  ]
+}

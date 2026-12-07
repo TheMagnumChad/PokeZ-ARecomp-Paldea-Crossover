@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-violet-hotel-roundtrip-verify-01",
+  "purpose": "Verify the composed scene, model and translated collider bytes in the hidden Hotel Z doorway trial",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\verify_violet_runtime_layer.py",
+    "violet-hotel-studio-01",
+    "hotel-violet-roundtrip-01"
+  ]
+}

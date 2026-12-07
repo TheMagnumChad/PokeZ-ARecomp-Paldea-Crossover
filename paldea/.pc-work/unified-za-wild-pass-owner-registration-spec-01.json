@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-wild-pass-owner-registration-01",
+  "purpose": "Resolve exact metadata references and local guards of the stock native wild scheduler caller",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 23,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_pass_owner_registration.py"
+  ]
+}

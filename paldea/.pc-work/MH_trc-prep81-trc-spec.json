@@ -1,0 +1,16 @@
+{
+ "label": "trc-prep81",
+ "purpose": "mh-81 split 3/4: compose mh-81 (its two module compositions) into the memo (static).",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_split_build.py",
+  "prepare",
+  "mh-81"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

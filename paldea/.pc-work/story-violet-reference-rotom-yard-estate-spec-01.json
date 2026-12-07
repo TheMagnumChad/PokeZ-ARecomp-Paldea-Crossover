@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-rotom-yard-estate-01",
+  "purpose": "Follow the original yard path from the validated post-Rotom save toward the Director’s estate and capture the next source story cue",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 265,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-rotom-yard-estate-01.json",
+    "--archive-trace"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-receptionist-model-01",
+  "purpose": "Resolve the original Academy receptionist's exact character model through four sealed FNV queries and two original Violet lobby traces",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_receptionist_model.py"
+  ]
+}

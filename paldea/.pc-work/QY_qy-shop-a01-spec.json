@@ -1,0 +1,18 @@
+{
+  "label": "qy-shop-a01",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QY_qa.py",
+    "D:/Games/Paldea/temp/QY_qy-shop-a01.json"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "FT_BC": "on",
+    "PYTHONIOENCODING": "utf-8",
+    "W4T_IDX": "keep"
+  },
+  "purpose": "Hidden muted QA using a private save copy. Walk up to the in-place Mesagoza contact and press A. Require the Delibird shop shows its stock menu, continuous scene rendering around A without a fade, no service-room scene read, and resumed movement after B. Review the captured frames."
+}

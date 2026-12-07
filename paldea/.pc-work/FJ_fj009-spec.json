@@ -1,0 +1,16 @@
+{
+  "label": "paldea-fj009",
+  "purpose": "Walk to the south gate of Mesagoza from streamed p1_wrld, take the native door into p1_msc1, then walk back to its return door. Require ordered field, city, and field reads and resumed player control on each side. Full prior np city geometry. Run after the terrain control to separate door and city admission.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2700,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CE_transitions.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj009.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

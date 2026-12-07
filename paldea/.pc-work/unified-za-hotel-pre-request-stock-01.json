@@ -1,0 +1,10 @@
+{
+  "label": "hotel-pre-request-stock-01",
+  "stop_frame": 8250,
+  "capture_frames": [5850, 6040, 6100, 6180, 6260, 6360, 6470, 6540, 6700, 6900, 7150, 7500, 7850, 8170],
+  "input": "900:A:10,2910:RSTICK_RIGHT:40,3240:RSTICK_RIGHT:40,3570:STICK_LEFT:14,3880:STICK_UP:30,4250:STICK_UP:10,4680:A:10,5290:A:10,5960:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-elevator-2f-save-01",
+  "hotel_2f_storage_request": true,
+  "hotel_pre_request_gate_probe": "stock"
+}

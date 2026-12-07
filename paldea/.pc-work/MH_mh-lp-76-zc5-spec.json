@@ -1,0 +1,19 @@
+{
+ "label": "mh-lp-76",
+ "purpose": "mh-76 = mh-78 + WJ wj-dex-fix (LARECOMP_WJ_DEX_FIX, default off): no [wj-dex-fix] line. Base: mh-78 = mh-75 + XW HFR stage 0 (LARECOMP_HFR / LARECOMP_INPUT_KEY / LARECOMP_CLOCK_GET_LOG, all default off): no [hfr] or [clockget] summary line. Base: Stock mh-75 play --lumiose smoke after zc5-build: stock memory, no override, no [zerocbuf]/[shortcbuf]/[cas]/[cas2]/[xfbsess]/[xfbread] line, mirror lines +256 MB, mh-75 gate.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1050,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_mh76_checks.py",
+  "--smoke",
+  "play",
+  "--lumiose",
+  "--build-run",
+  "zc5-build"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

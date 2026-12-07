@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-map-registry-handoff-01",
+  "purpose": "Project the exact map-side registry scalar, three entry arguments and the witnessed call's return shape",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_map_registry_handoff.py",
+    "--probe"
+  ]
+}

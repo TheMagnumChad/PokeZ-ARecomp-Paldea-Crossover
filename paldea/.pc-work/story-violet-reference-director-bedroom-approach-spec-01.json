@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-director-bedroom-approach-01",
+  "purpose": "Return to the original Violet bedroom interior after the Director scene and verify the starter equipment prompt",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 250,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-director-bedroom-approach-01.json",
+    "--archive-trace"
+  ]
+}

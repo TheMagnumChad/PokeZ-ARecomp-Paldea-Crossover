@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-nx-az-underdepths-a01",
+  "purpose": "Area Zero Underdepths, first chamber in p1_ed10. Placement source a_w23_d10_event_0.trscn. Capture the ground, surroundings and materials during a panorama and walk. Check for field control, visible geometry, stable footing and continuous loading. This view covers the location; interactions and battles require their own replay.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NX_story_views.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NX_nx-az-underdepths-a01.json"
+  ],
+  "env": {
+    "W4T_IDX": "keep",
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

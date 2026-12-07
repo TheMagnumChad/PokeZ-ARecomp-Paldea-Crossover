@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-terrain-material-roles-01",
+  "purpose": "Determine named shader, detail-map and height roles from only the exact 05_01 original terrain material",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_terrain_material_roles.py"
+  ]
+}

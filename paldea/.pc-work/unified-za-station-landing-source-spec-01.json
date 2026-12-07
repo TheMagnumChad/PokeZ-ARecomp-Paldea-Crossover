@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-station-landing-source-01",
+  "purpose": "Locate the original field destination calls in the verified Station departure sequence",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+              "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_first_adieu_source.py", "--landing"]
+}

@@ -1,0 +1,28 @@
+{
+  "label": "w4-poco-a01",
+  "stop_frame": 7400,
+  "capture_frames": [
+    2550,
+    2780,
+    4220,
+    4840,
+    5200,
+    5560,
+    5920,
+    6250,
+    6610,
+    6990,
+    7300
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,4520:STICK_UP:240,4880:STICK_RIGHT:240,5240:STICK_DOWN:240,5600:STICK_LEFT:240,6030:X:10,6360:R:10,6710:A:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "w4_area_ingredient": {
+    "area": "p1_0501",
+    "travel_position": [
+      2750,
+      2.862,
+      -750
+    ]
+  }
+}

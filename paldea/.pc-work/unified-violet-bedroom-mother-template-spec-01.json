@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-bedroom-mother-template-01",
+  "purpose": "Select one exact Mother template using the original Violet bedroom read trace",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_mother_template.py"
+  ]
+}

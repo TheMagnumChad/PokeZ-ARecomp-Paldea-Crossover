@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-aligned-save-01",
+  "purpose": "Establish a stable native private checkpoint in front of the centered station threshold before advancing any departure choices",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 220,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-supplied-station-aligned-save-01.json"
+  ]
+}

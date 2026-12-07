@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-lh-abs-mega-nd-01",
+  "purpose": "Stock Absol with Absolite in Wild Zone 1. Clear the retained resident before dawn, force an exact-form Alpha Fletchling on refresh, then fight with repeated fresh locks and right-stick clicks. Pass when the active partner visibly becomes Mega Absol in battle. Review the native success profile alongside the captures.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/ND_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/ND_absol_mega_01.json"
+  ],
+  "qa_save_seed": "stock-wild-target-01",
+  "hidden": true,
+  "muted": true
+}

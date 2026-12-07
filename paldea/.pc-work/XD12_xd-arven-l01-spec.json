@@ -1,0 +1,21 @@
+{
+ "label": "xd-arven-l01",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "XD12 Path of Legends finale proof (Arven, lighthouse) on za-mh-75 + pc6gc, VX shared build + candidate_layers [\"un-titans-06\", \"un-titans-06-w12\", \"w9-bosses-cr02\", \"xd-event-compose-01\"] + XD overlay (arrival [2566.424, 80.054, -920.029], legends stage private/xd/legends-arven-01 composed into the test overlay, titan-scale-03d). Hidden, muted, private save copy. xd-arven-l01: Path of Legends finale proof. Arrive 1 m from Arven outside the Poco Path lighthouse (SV legend_0120 spot). Talk 1 (f9300) must NOT start a battle: QA branch sets the five Titan EVENT_END flags and Arven says \"All right then, <name>! Outside!\". Talk 2 (f9900) plays legend_0120 lines, the VS screen, then \"You are challenged by Arven\" and a SINGLES battle vs his Compass pepper_01 team (Arboliva first). Win sets CROSSOVER_XD_ARVEN_LH_WON; talk 3 plays \"Dang... This is the strength of someone who could take down those Titan Pokemon\". Fail: battle on talk 1 (gate), no Arven (W24 tr0070/template 4008), \"N/A\" text (bank).",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD12_legends.py",
+  "run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD12_xd-arven-l01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "VP_TEST_HOST": "za-mh-75",
+  "LARECOMP_APP_MEMORY_MB": "6336"
+ }
+}

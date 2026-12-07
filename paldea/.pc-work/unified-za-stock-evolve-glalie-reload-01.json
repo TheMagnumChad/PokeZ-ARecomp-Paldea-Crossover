@@ -1,0 +1,9 @@
+{
+  "label": "stock-evolve-glalie-reload-01",
+  "stop_frame": 3750,
+  "capture_frames": [2810, 3100, 3400, 3650],
+  "input": "900:A:10,2890:X:10,3150:RIGHT:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-evolve-snorunt-commit-01",
+  "render_at_1x": true
+}

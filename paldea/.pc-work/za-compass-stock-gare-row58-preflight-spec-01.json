@@ -1,0 +1,13 @@
+{
+  "label": "paldea-za-compass-stock-gare-row58-preflight-01",
+  "purpose": "Verify an in-memory exact stock Gare destination mirror with original jump row 58 placement",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_gare_row58.py",
+    "--preflight"
+  ]
+}

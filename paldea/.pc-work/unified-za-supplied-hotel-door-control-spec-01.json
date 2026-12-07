@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-door-control-01",
+  "purpose": "Read the exact staged Hotel doorway control components for native event and path pointer witnesses",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 12,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_hotel_door_control.py"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "label": "paldea-unified-za-w4d2-b2-stack-st01",
+  "purpose": "W4D2 static staging (no game, no compiler; HEAVY D: writes, resumable: rerun the same spec if it times out). p1_db2b: runs W4D's versioned stage first if it is not staged (same command as unified-za-w4d-b2b-st01, SRT v2), then stages the W4V layers lod,clod,w4c,grass,wmat (CC world-space LOD tiers + seam walls on SV's DLC bands, SV clods streamed, SV hole maps cut into W4D's terrain colliders and ground, SV procedural grass, wmat) and composes p1_db2v; then verifies tiers, seams <= skirt, cuts and the collider window. p1_db2b and p1_dlc2 are only read. Supersedes unified-za-w4v-grass-dlc-st01 for this region.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4D2_dlc_parity.py",
+    "--stack",
+    "p1_db2b"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4_SRT_VERSION": "2",
+    "W4V_CLOD_LEVEL": "streamed",
+    "W4D2_WORLDEND": "tile"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-wall-stage-01",
+  "purpose": "Stage the exact Academy support/wall colliders with two matched private scene mounts and an interior entry candidate",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_academy_wall_stage.py"
+  ]
+}

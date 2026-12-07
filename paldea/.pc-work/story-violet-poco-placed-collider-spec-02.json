@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-poco-placed-collider-02",
+  "purpose": "Verify the exact preloaded Poco environment collider members and stored geometry bounds",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_placed_collider.py",
+    "--preloaded"
+  ]
+}

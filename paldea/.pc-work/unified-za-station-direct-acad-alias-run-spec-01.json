@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-native-acad-07",
+  "purpose": "Test the one-choice Academy trip with an explicit destination alias",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 210,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_direct_academy.py",
+    "run-alias"
+  ]
+}

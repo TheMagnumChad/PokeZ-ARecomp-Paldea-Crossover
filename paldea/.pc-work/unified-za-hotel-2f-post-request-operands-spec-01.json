@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-hotel-2f-post-request-operands-01",
+  "purpose": "Check the already witnessed call immediately after the Hotel scene request for a separate landing input",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_hotel_2f_destination_operands.py",
+    "--post-request"
+  ]
+}

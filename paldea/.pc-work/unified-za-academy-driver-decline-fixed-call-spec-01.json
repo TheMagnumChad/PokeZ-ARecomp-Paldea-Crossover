@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-driver-decline-fixed-call-01",
+  "purpose": "Follow the exact Driver reply beyond the former fixed call only if its original register is outside the callee frame",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_driver_decline_operand.py",
+    "--follow-fixed-call"
+  ]
+}

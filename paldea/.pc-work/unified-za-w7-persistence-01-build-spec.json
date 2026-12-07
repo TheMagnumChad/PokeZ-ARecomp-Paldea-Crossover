@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w7-persistence-build-01",
+  "purpose": "W7 private host relink for the exact Station updater and read-only Continue",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W7_persistence.py",
+    "build"
+  ]
+}

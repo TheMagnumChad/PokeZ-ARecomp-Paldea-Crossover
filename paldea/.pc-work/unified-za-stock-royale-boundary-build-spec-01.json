@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-stock-royale-boundary-build-01",
+  "purpose": "Relink the isolated stock reader host with one default-off game-thread StateMgr entry bracket",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_royale_state_boundary.py", "--build"]
+}

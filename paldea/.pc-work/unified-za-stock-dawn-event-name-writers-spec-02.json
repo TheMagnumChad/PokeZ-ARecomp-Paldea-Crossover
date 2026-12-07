@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-dawn-event-name-writers-02",
+  "purpose": "Review the reproduced 612 exact event-manager page anchors with unchanged bounded store checks",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 65,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_dawn_event_name_writers.py",
+    "--retry-exact-anchors"
+  ]
+}

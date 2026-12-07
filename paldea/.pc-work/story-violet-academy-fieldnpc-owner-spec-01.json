@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-fieldnpc-owner-01",
+  "purpose": "Project one exact original Academy FieldNpc script ancestor and its validated direct object-template path",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_academy_fieldnpc_owner.py"
+  ]
+}

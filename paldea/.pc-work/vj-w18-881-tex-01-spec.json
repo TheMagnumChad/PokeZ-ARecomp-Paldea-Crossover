@@ -1,0 +1,18 @@
+{
+  "label": "paldea-vj-w18-881-tex-01",
+  "purpose": "VJ: observe 881 Rushing Currents with the re-unwrapped mesh + rebuilt SV-style textures (stage w18-vj-881-01; model/skeleton/motions unchanged, LOD1/2 now his own mesh); same closer framing as vi-w18-881-tex-01 for comparison against ni-w16-881-0-02 and VI.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1000,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VJ_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/vj-w18-881-tex-01.json"
+  ],
+  "qa_save_seed": "stock-wild-target-01",
+  "hidden": true,
+  "muted": true,
+  "env": {
+    "W16_OVERLAY": "D:/Games/Paldea/pc-agent-20261114/private/w16/overlay-v7-mn"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-za-stock-wild-spawner-lookup-02",
+  "purpose": "Retry the exact stock Wild Zone 1 lookup once after the released startup timing abort",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_spawner_lookup.py",
+    "--run",
+    "--retry"
+  ]
+}

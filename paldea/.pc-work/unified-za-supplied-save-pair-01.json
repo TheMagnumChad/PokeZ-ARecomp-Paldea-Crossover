@@ -1,0 +1,10 @@
+{
+  "label": "supplied-lumiose-pair-01",
+  "stop_frame": 3560,
+  "capture_frames": [1770, 1960, 2140, 2300, 2580, 2840, 3200, 3490],
+  "input": "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2450:X:10,2740:B:10,3000:PLUS:10,3250:Y:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "fs_read_ordinal": 1140,
+  "violet_station_asset_ingredient": "violet-exterior-pair-01"
+}

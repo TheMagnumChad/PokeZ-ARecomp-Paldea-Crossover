@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-compass-spewpa-source-points-02",
+  "purpose": "Compare candidate original and Compass point placement coverage for the restored form while verifying both reflected biome labels",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_spewpa_source_points.py"]
+}

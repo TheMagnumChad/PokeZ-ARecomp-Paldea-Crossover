@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-gare-data-audit-01",
+  "purpose": "Check two exact Gare jump-point identifiers in the authenticated original Z-A initialized data",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 19,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_station_marker_audit.py",
+    "--gare-jump-data"
+  ]
+}

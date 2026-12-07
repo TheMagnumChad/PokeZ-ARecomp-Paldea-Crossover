@@ -1,0 +1,8 @@
+{
+  "label": "supplied-station-leave-01",
+  "stop_frame": 6060,
+  "capture_frames": [3240, 3520, 3780, 4020, 4150, 4320, 4640, 4950, 5390, 5720, 5950],
+  "input": "900:A:10,2800:STICK_LEFT:12,3070:STICK_UP:118,3440:A:10,3900:DOWN:10,4050:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-station-concourse-03"
+}

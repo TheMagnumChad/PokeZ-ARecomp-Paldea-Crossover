@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-uniform-cloth-color-binding-01",
+  "purpose": "Find an independent donor and stock base-color slot for the two exact verified top materials without opening texture data or staging",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 22,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_cloth_color_binding.py"
+  ]
+}

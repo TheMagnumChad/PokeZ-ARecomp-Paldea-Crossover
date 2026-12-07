@@ -1,0 +1,10 @@
+{
+  "label": "hotel-bedroom-stair-head-01",
+  "stop_frame": 3320,
+  "capture_frames": [1730, 2220, 2370, 2630, 2850, 3030, 3280],
+  "input": "900:A:10,1960:A:10,2490:STICK_LEFT:29,2890:STICK_LEFT:22",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-hotel-door-save-01",
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "hotel-bedroom-stair-head-01"
+}

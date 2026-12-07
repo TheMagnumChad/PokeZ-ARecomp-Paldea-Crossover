@@ -1,0 +1,20 @@
+{
+ "label": "vt15-pbc-chain-07",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "depends_on": "vt15-pbc-chain-02",
+ "purpose": "DATA JOB (static, no game, ~4 min). VT17 (XS families): rebuild on the -pbc1 stages inside VT15_pbc_world: pg = the standalone PG release pg-progress-01-tf22-qa-open (old one: 491 talk battles, 0 calls) under chatgpt/FR/PG-pbc1; kz = the KZ Tera-chef release on DW league-02-tf22 under chatgpt/KZ-pbc1 (KZ was only built on tf7 before, 411 battles, 0 calls; first tf22 build, so it may stop on a KZ/KP input check). Each step refuses if its output exists or an input is not pbc1, then checks every kind-1 battle has the call and the manifest pins the pbc1 inputs; pg is also diffed against the old tf22 release. No queued spec mounts either today: this keeps the families complete for the install.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT15_pbc_chain.py",
+  "step",
+  "pg",
+  "kz"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "W6_TALK": "tf22",
+  "BX_SV_FIXTURE": "1"
+ }
+}

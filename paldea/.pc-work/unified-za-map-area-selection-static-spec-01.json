@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-map-area-selection-static-01",
+  "purpose": "Static read of the 4096 map area selector owner from the closed saved-LR run",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 120,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_map_area_selection_static.py"
+  ]
+}

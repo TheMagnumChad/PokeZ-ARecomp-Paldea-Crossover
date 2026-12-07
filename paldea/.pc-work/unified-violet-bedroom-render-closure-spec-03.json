@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-bedroom-render-closure-03",
+  "purpose": "Recheck the exact refused bedroom material slots and resolve the 36 previously named owner-bound textures",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_render_closure.py"
+  ]
+}

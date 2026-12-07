@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-field-levels-01",
+  "purpose": "Resume the unchanged private Poco Path checkpoint and observe live Fletchling levels without saving or acting in the field",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_poco_field_sample.py",
+    "--levels"
+  ]
+}

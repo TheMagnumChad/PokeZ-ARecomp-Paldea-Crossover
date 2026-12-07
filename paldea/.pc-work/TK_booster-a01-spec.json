@@ -1,0 +1,12 @@
+{
+  "label": "tk-booster-a01",
+  "purpose": "TK (W22 rev 3, Booster Energy not consumed): Great Tusk + Iron Bundle. Tusk boosted on first entry (active held, atk x13/10 source=booster); switched out once (R f6720: used-up held) and back once (L f7600): NO second activation (spent-this-battle, no boost source=booster after), item still held at battle-result (item=2850), no consumed line. Same plan/party/input as ti-booster-a01 with fresh label; gate: only W22. No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TK_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TK_booster-a01.json"
+  ]
+}

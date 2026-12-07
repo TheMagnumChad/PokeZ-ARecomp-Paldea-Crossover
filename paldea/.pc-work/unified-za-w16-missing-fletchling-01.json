@@ -1,0 +1,10 @@
+{
+  "label": "w16-missing-fletchling-01",
+  "stop_frame": 3950,
+  "capture_frames": [3000, 3150, 3300, 3450, 3600, 3750, 3900],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3000:STICK_UP:360",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "w16_catalogue_fallback_ingredient": "wild-single-only"
+}

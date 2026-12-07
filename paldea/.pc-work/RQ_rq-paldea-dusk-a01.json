@@ -1,0 +1,51 @@
+{
+  "label": "rq-paldea-dusk-a01",
+  "stop_frame": 20920,
+  "capture_frames": [
+    3200,
+    17250,
+    17720,
+    17840,
+    17960,
+    18080,
+    18200,
+    18320,
+    18440,
+    18560,
+    18680,
+    18800,
+    18920,
+    19040,
+    19350,
+    19550,
+    20750
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,19400:STICK_UP:95,19800:X:10,20100:R:10,20400:A:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "function_profile": {
+    "frames": [
+      17720,
+      19120
+    ],
+    "entries": [
+      "70004e9e14"
+    ]
+  },
+  "rq_presentation": {
+    "root": "p1_wrlv",
+    "transition": "dusk",
+    "start_seconds": 55800,
+    "walk_frame": 19400,
+    "save_frame": 19800
+  },
+  "w4_area_ingredient": {
+    "area": "p1_wrlv",
+    "travel_position": [
+      2554.7,
+      67.511,
+      -1023.4
+    ],
+    "link_readonly_w4_assets": true
+  }
+}

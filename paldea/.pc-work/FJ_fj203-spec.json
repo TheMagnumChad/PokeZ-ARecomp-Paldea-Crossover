@@ -1,0 +1,12 @@
+{
+  "label": "paldea-fj203",
+  "purpose": "W9T stage 5 + W22 rev 3 on mh-10: Hearthflame Ogerpon control. Tera from f6500 (lock: Fire): [w9t] tera ... on ... type=Honoo source=lock, [w22] form ... to=6 embody-aspect model=held-no-model (832-4..7 rows not mounted yet), Embody Attack boost applied, and NO [w22] model line and NO [w9t] refresh written: stage 5 never asks for an unmounted form. The crown/crystal Tera visual is not implemented (visual=0); captures record the pre-Tera mask model. Route: W22_ogerpon-a02. Runner W9T_run5.py.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W9T_run5.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj203.json"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-poco-map-id-donor-owners-01",
+  "purpose": "Resolve the two closed donor-only archive spans to the exact sewer map and HUD candidate member keys using directory metadata only.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_map_id_donor_owners.py"
+  ]
+}

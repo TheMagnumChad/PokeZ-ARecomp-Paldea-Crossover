@@ -1,0 +1,9 @@
+{
+  "label": "stock-royale-step-load-01",
+  "stop_frame": 3050,
+  "capture_frames": [1700, 1940, 2090, 2420, 2870],
+  "input": "900:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-royale-step-save-01",
+  "render_at_1x": true
+}

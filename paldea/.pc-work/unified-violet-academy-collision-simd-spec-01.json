@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-collision-simd-01",
+  "purpose": "Compare the four mixed Academy collider sections against SIMD bounds and survey upward shared-only floor faces.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 17,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_academy_collision_simd.py"
+  ]
+}

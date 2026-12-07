@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-shorts-refit-readback-01",
+  "purpose": "Verify complete native read ranges for the exact refit buffer and five preserved files, and seal six matched pose pairs",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 54,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_shorts_refit_pilot.py",
+    "verify"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "label": "paldea-unified-za-ut-segin-a01",
+  "purpose": "Segin base (West Province Area One, Violet coordinates): arrive at the gate with the gate grunt already beaten in the private seed, talk to the barrage grunt, accept \"Start the Star Barrage?\", and fight the first yard Pokemon. Pass = authenticated FEVT_UT_SEGIN_RUSH_ACTIVE after the run plus captured yard spawns and at least one knockout.",
+  "qa_checks": [
+    "Arrival: the two W24 Team Star grunts stand at the Segin gate (SV models, not Z-A stand-ins).",
+    "Talk to the barrage grunt opens the three-line menu; the first option starts the barrage.",
+    "Yard Pokemon from the Segin story roster (Murkrow, Pawniard, Zorua, Sneasel, Stunky, Nymble, Sandile, Sableye) appear only after the menu, at Lv 10-15.",
+    "At least one yard Pokemon is knocked out by the partner; with LARECOMP_UT_STAR=1 and a UT host, the log shows [ut] rush start and (once the wild-result observer exists) [ut] ko lines.",
+    "Unverified inputs: the walk direction (STICK_UP 240 frames) assumes the arrival camera faces the yard."
+  ],
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UT_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UT_ut-segin-a01.json"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "W6T_PROFILE": "stock",
+    "LARECOMP_UT_STAR": "1",
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

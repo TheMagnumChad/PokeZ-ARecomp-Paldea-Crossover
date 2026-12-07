@@ -1,0 +1,16 @@
+{
+  "label": "dt-levincia-south-a01",
+  "purpose": "Walk the southern streets of Levincia on W4Town p1_wrlv. Arrive beside No001 and use A to attempt c03_south_01. Look for the separate popup_c03_south_npc001, then walk toward the nearby No007 and inspect popup_c03_south_npc007. Check street-level grounding, return to player control, and the area identifier. Record an obscured actor or missed interaction as unverified.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DT_town_npcs.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-dt-levincia-south-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\HC_shop_menus.py",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\HC_hc-shop.json"
+  ],
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "FT_BC": "on",
+    "PYTHONIOENCODING": "utf-8",
+    "W4T_IDX": "keep"
+  },
+  "label": "hc-shop",
+  "purpose": "After gq-city-st, gq-gate and gq-ci pass: arrive in p1_msc1 one unit in front of the clerk at an SV Delibird Presents storefront and talk. Require no area load, the Z-A mart UI with the zero-badge SV Delibird items, and field control after B. Capture the clerk placement and confirm no stub room scene (p1_dm*, p1_ce0*) is read.",
+  "timeout_seconds": 3600
+}

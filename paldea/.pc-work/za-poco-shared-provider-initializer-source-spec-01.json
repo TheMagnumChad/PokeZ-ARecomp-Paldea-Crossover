@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-shared-provider-initializer-source-01",
+  "purpose": "Trace the exact original provider initializer and original stores or calls tied to its protected range",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_shared_provider_initializer_source.py"
+  ]
+}

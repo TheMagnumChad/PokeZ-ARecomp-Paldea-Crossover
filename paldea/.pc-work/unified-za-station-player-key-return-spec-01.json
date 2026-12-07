@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-player-key-return-01",
+  "purpose": "Check one exact Player-key return for a preserved output alias and first bounded result write. Emit structural metadata only.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_player_key_return.py"
+  ]
+}

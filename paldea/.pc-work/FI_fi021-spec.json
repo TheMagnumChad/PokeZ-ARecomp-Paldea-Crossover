@@ -1,0 +1,23 @@
+{
+  "label": "paldea-fi021",
+  "purpose": "Hold until W12 -03b is sealed and its Wild Zone replay passes. Mount W12 -03b and W16 v6. Replay the pinned k1b-mossui trainer after its W4D world is sealed. Verify placement, interaction and battle.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6T_trainers.py",
+    "--dlc",
+    "--compass",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FI_fi021.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1"
+  }
+}

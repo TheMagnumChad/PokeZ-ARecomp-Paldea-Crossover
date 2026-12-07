@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-ed-poco-wild-a02f",
+  "purpose": "Check wild target engagement, HP loss and faint or capture in imported Poco Path.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FA_w16_run.py",
+    "ED_ed-poco-wild-a01c",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FA_ed-poco-wild-a02f.json"
+  ]
+}

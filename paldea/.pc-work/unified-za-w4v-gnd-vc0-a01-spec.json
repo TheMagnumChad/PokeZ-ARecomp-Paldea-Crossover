@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4v-gnd-vc0-a01",
+  "purpose": "W4V ground-colour bisect at the Poco junction (2545.0, 80.908, -925.0): vertex colour (weight,1,1,1). Report the lit grass RGB of f9060 (texture mean 45/123/59) and whether sand paths show.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w4v-gnd-vc0-a01.json"
+  ]
+}

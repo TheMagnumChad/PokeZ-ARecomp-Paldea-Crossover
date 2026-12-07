@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-npc-control-01",
+  "purpose": "Select typed stock Hotel Z NPC bindings from the single spawner member fully read during native room entry",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 32,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_npc_control.py"
+  ]
+}

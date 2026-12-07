@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-hotel-stock-forward-vector-01",
+  "purpose": "Measure the forward movement candidate magnitudes and changed spans in the one verified Hotel save record",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_ciphertext_movement.py",
+    "--forward-vector"
+  ]
+}

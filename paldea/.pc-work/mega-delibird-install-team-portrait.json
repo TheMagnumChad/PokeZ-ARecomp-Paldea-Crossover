@@ -1,0 +1,11 @@
+{
+  "label": "paldea-delibird-install-team-portrait-153",
+  "purpose": "Install the verified native team portrait paths for both palettes and preserve the private save",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 90,
+  "command": [
+    "C:\\Games\\Paldea\\KarPur\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\install_delibird_live_revision.py",
+    "live-12"
+  ]
+}

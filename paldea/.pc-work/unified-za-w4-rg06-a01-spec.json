@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4-rg06-a01",
+  "purpose": "W4 region p1_rg06 (central south, 14 tiles, towns town_t06): load to field control, walk north 60 s, Save",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w4-rg06-a01.json"
+  ]
+}

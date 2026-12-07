@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-ride-mount-08-build",
+  "purpose": "W8 host ride-mount-08: rebind after respawn, R always dismounts, scan layout pass, vertical-speed probe, runaway guard, climb caps + wall-top nudge, jump lift, QA teleport",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 350,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_ride_mount_08_build.py",
+    "build"
+  ]
+}

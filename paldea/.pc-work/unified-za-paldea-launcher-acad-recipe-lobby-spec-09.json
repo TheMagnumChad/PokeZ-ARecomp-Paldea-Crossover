@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-za-paldea-launcher-acad-recipe-lobby-09",
+  "purpose": "Verify whether the fitted original Violet head allows the Academy to load with its native character carrier",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 285,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_launcher_qa.py",
+    "--academy-recipe-lobby",
+    "--recipe-trial",
+    "09"
+  ]
+}

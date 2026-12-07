@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-lighthouse-map-tile-coverage-01",
+  "purpose": "Count exact Compass numbered map tile literals and matching keys in the previously witnessed original Violet owner",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_lighthouse_map_tile_coverage.py"
+  ]
+}

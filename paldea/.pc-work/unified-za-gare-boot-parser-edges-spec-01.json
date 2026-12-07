@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-gare-boot-parser-edges-01",
+  "purpose": "Verify the two exact boot table caller edges and their immediate post-read result roles",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 23,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_gare_boot_parser_edges.py"
+  ]
+}

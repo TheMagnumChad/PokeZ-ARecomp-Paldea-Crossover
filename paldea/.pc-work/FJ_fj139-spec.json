@@ -1,0 +1,12 @@
+{
+  "label": "paldea-fj139",
+  "purpose": "W20H stage 2 on, no Tera, on mh-08: Teal Mask Ogerpon in slot 1. Ivy Cudgel 11/1 (Grass, same) and Tera Blast no-tera (Normal, stock class). Install line w22=1 field=1. No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20H_run2.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj139.json"
+  ]
+}

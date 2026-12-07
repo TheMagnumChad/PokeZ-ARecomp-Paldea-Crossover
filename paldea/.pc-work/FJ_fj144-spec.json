@@ -1,0 +1,12 @@
+{
+  "label": "paldea-fj144",
+  "purpose": "W20H stage 3 on mh-09 with moves-03c and W9T stage 4 tera from f6500 (fresh label for w20h-wellspring-tera-a02): Wellspring Ogerpon in slot 2. Ivy Cudgel resolves Water (\"prelude move=904 ... type=10 ... wrote\"); after the Tera, Tera Blast is Fire and physical with logged atk > spa (\"prelude move=851 ... type=9 ... why=tera\"). Install stage=3 hooks=6 serial=1 and \"[w9t] installed 1 mode=tera ... stage=4\". No crash. Route: Wild Zone 1 fight (W9T_trace-wz1-01 input, W9 paldea-wz1-fight-qa overlay via the \"+wz1\" ingredient), which waits out the f4000 dawn cutscene that ended the a01 runs; the Ogerpon under test is in party slot 2, the seed's active partner slot (a01 edited slot 1, which never took the field). ",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20H_run3o.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj144.json"
+  ]
+}

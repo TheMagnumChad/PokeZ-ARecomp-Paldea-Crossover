@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a06",
+  "purpose": "W6C Fix 3 (yng1-a05 review). Stage w6c-05: talk rows listed ahead of the stock trigger_global wildcard kind-1 row; Youngster drawn as the stock schoolkid boy (template 124), not the lavender-suit boy_m. Arrive 1 unit +x of the NPC, four facing taps each with two A presses -> btl_pld_w6_a01_tanpan (Lv5 Tarountula) in court bae_pld_w6_a01_tr01 -> win -> talk again (control: no 2nd battle). Stop 16200 (a05 froze at f16660).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a06.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

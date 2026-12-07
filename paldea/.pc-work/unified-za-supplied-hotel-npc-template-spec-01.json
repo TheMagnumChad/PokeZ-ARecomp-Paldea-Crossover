@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-npc-template-01",
+  "purpose": "Check the shared stock Hotel spawner template using its exact typed slot reference",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 32,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_npc_template.py"
+  ]
+}

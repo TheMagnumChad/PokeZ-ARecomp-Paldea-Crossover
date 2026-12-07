@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-estate-stair-entry-owners-01",
+  "purpose": "Resolve only complete entry-only event, scene and camera archive names from the sealed original Violet stair replays",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_estate_stair_entry_owners.py"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "label": "paldea-violet-mesagoza-south-arrival-owner-01",
+  "purpose": "Join the verified South Province outdoor Fly arrival against its Yes-menu hold using only archive index metadata",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_mesagoza_arrival_owners.py",
+    "--hold-receipt-sha256", "acfdb993c44ab1a934a63515a51460bf662b2df1f61d7dbff9e740be08666f08",
+    "--reviewed-fly-menu-sha256", "dd21268e2bce4f87ea891e5d278430bf62b592fe347ecc8038b71bcc599077c1",
+    "--arrival-receipt-sha256", "4f923d3356dbdb86ac33ba8f13a4547fea4ab3afeabc04e18f2d3147c09fe507",
+    "--reviewed-arrival-frame", "7780",
+    "--reviewed-arrival-sha256", "89d86ff52cfa9a68c52c431d17586018ea493db752b7598f5dc610fb7daf4585"
+  ]
+}

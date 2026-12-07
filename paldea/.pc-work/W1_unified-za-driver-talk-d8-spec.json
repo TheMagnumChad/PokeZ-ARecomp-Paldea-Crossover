@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-driver-talk-d8",
+  "purpose": "Driver after fresh Continue on clerk-unpause-16 with the taxi bank in the lobby scene; pass = bubble Need a ride? before the talk + prompt + Yes/No",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W1_d8.py"
+  ]
+}

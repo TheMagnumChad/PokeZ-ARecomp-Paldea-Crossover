@@ -1,0 +1,20 @@
+{
+  "label": "supplied-station-final-prompt-03",
+  "stop_frame": 6570,
+  "capture_frames": [
+    4200,
+    4450,
+    4620,
+    4900,
+    5110,
+    5310,
+    5570,
+    5820,
+    6140,
+    6420
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2680:A:10,3010:A:10,3980:RSTICK_RIGHT:88,4120:RSTICK_LEFT:17,4290:STICK_UP:102,4530:STICK_RIGHT:14,4720:STICK_UP:173,5100:A:10,5320:DOWN:10,5510:A:10,6060:A:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "render_at_1x": true
+}

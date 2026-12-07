@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-native-world-clock-weather-build-02",
+  "purpose": "Relink the default-off native world state observer after verifying the source pins",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_world_clock_weather.py",
+    "--build"
+  ]
+}

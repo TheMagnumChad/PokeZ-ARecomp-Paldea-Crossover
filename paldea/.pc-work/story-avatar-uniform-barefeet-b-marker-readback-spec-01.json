@@ -1,0 +1,8 @@
+{
+  "label": "paldea-story-avatar-uniform-barefeet-b-marker-readback-01",
+  "purpose": "Verify all seven exact native file reads and seal the original and marked rear and side pose pairs",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_barefeet_b_marker.py", "verify"]
+}

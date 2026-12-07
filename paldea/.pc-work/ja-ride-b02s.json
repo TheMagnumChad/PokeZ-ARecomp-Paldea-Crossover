@@ -1,0 +1,32 @@
+{
+  "label": "ja-ride-b02s",
+  "stop_frame": 3600,
+  "capture_frames": [
+    1400,
+    2050,
+    2150,
+    2290,
+    2390,
+    2490,
+    2590,
+    3000,
+    3150,
+    3450
+  ],
+  "input": "900:A:10,1500:R:10,2200:RSTICK_LEFT:20,2300:RSTICK_LEFT:20,2400:RSTICK_LEFT:20,2500:RSTICK_LEFT:20,2700:STICK_UP:150,3300:R:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "ja_ride": 2,
+  "w8_ride_env": {
+    "LARECOMP_QA_RIDE": "1"
+  },
+  "ja_ride_host": {
+    "module": "ja-ride",
+    "env": {
+      "LARECOMP_JA_RIDE": "b"
+    },
+    "log_prefix": "[ja]",
+    "expect": "[ja] installed 1 mode=b hooks=3/3; named ja_ride_b + bound (parked home); owner player + setter player before 1500; R at 1500: mount category=2, set category_int 0 -> 2, owner/setter ride; 2050-3150 ride form pm1103_12_00 (not _11_00) under the player at its root with its yaw, own walk/run blend while moving (3000/3150); R at 3300: dismount, set category_int 2 -> 0, park ride=1; 1400 and 3450 on foot with the stock set and the save's own look. Layer 2 mounts the JG graph (mods/jg): 2050-3150 the rider plays the p0_02_* set (wait seated, run/dash while moving at 3000/3150) with hands on the handlebars and no on-foot upper-body overlay (lean, bag, nod); 3450 back on the stock on-foot set including its overlays. A T-pose or on-foot pose while mounted means the graph or category_int did not take; dash/run follows the stock `move` threshold, fed by the unchanged player locomotion."
+  }
+}

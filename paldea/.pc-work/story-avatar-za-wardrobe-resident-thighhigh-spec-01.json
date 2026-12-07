@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-za-wardrobe-resident-thighhigh-01",
+  "purpose": "Read the single exact resident thighhigh model and primary pair to compare its named rows at the sealed thigh heights",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 34,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_za_wardrobe_skinny_descriptors.py",
+    "--resident-thighhigh"
+  ]
+}

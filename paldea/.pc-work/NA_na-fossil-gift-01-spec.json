@@ -1,0 +1,15 @@
+{
+  "label": "na-fossil-gift-01",
+  "purpose": "TR-KE-1 stock gift comparison on za-mh-24. Hold for the signed na-fossil-counter-01 checkpoint facing npc_sub030_001 with fossil restoration unlocked and a free destination slot. Continue, talk, select the highlighted fossil, and advance the receive dialogue with internal A inputs. Hidden and muted. Require exactly one visibly received fossil Pokemon and its matched gift_add entry and exit. Menu and timing misses are inconclusive. See JP_eggs.md.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/KR_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NA_na-fossil-gift-01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

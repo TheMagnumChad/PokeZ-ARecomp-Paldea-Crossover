@@ -1,0 +1,10 @@
+{
+  "label": "violet-converted-reload-01",
+  "stop_frame": 2350,
+  "capture_frames": [1450, 1900, 2290],
+  "input": "900:A:10,1500:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "violet-converted-room-01",
+  "violet_scene_ingredient": "violet-room-za-full-02",
+  "fs_read_ordinal": 806
+}

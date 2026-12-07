@@ -1,0 +1,16 @@
+{
+  "label": "w4-strip-seam-con01",
+  "stop_frame": 3980,
+  "capture_frames": [
+    2320,
+    2720,
+    3450,
+    3880
+  ],
+  "input": "900:A:10,2750:RSTICK_RIGHT:55",
+  "trace_reads": true,
+  "qa_save_seed": "w4-strip-seam-01",
+  "w4_area_ingredient": {
+    "area": "p1_s1a1"
+  }
+}

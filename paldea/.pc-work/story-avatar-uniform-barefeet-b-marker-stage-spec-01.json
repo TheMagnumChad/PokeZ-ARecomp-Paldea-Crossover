@@ -1,0 +1,8 @@
+{
+  "label": "paldea-story-avatar-uniform-barefeet-b-marker-stage-01",
+  "purpose": "Stage one independent barefeet B X marker only if the original calf geometry and byte alias gates pass",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 36,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_barefeet_b_marker.py", "stage"]
+}

@@ -1,0 +1,18 @@
+{
+  "label": "supplied-station-aligned-save-01",
+  "stop_frame": 5100,
+  "capture_frames": [
+    2890,
+    3220,
+    3400,
+    3700,
+    3990,
+    4310,
+    4600,
+    4930
+  ],
+  "input": "900:A:10,3000:STICK_LEFT:33,3290:STICK_UP:80,3850:X:10,4150:R:10,4460:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-station-concourse-03",
+  "render_at_1x": true
+}

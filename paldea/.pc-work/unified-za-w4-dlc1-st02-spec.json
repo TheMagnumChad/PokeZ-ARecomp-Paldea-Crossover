@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4-dlc1-st02",
+  "purpose": "W4 static staging of Kitakami p1_dlc1: terrain + AQ place donors with swapped Z-A place colliders (--col swap; use --col za if only w4-zt08-a01 passes) and animation companions (no game); writes unified-za-w4-dlc1-a01 run spec at the end",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 5400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4_dlc_stage.py",
+    "p1_dlc1"
+  ]
+}

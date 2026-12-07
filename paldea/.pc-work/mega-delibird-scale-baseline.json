@@ -1,0 +1,13 @@
+{
+  "label": "paldea-delibird-scale-baseline-136",
+  "purpose": "Capture the regular model at the identical camera positions and frames",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 120,
+  "command": [
+    "C:\\Games\\Paldea\\KarPur\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\replay_delibird_gameplay.py",
+    "baseline-03",
+    "900:A:10,1750:UP:10,2020:RSTICK_RIGHT:41,2300:RSTICK_RIGHT:47",
+    "1930,2230,2420,2560"
+  ]
+}

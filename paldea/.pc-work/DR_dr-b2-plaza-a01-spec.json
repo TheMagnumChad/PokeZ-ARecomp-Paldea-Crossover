@@ -1,0 +1,20 @@
+{
+  "label": "paldea-unified-za-dr-b2-plaza-a01",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "purpose": "After dr-b2-towns-st01. Hidden muted QA with a verified private save copy and hard-linked sealed world assets. Walk two four-leg circuits on the Central Plaza apron beside the court. Require displacement around the plaza, the fountain and court in the field, and contact with the plaza surface and props. Check camera response, depth fade and LOD at the approaches. After the initial travel and dawn reload, passing requires continuous in-field movement without a loading screen, warp, camera stall or terrain fall. Inspect captures as well as the automated field/asset readback.",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DR_dlc_towns.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DR_dr-b2-plaza-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4_SRT_VERSION": "2",
+    "W4_ANIM_COMPANIONS": "1",
+    "W4_ANIM_CLIPS": "1",
+    "W4D_DEPTHFADE": "dist"
+  }
+}

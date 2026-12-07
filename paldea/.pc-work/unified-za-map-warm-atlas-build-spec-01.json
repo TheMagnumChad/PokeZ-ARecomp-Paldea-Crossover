@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-map-warm-atlas-build-01",
+  "purpose": "Relink the original passive two-atlas and unforced destination observers for the exact warm-travel windows",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_map_warm_atlas.py",
+    "--build"
+  ]
+}

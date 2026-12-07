@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-p1-home-camera-bind-build-01",
+  "purpose": "Relink the privately observed exact bedroom shader buffer bindings and their recording origins",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 260,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_home_camera_bind_provenance.py",
+    "--build"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-clerk-spawn-job-owners-direct-01",
+  "purpose": "Static read: constructors and callers of the spawn-job node class 0x3bdee78",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 120,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_clerk_spawn_job_owners_direct.py"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-violet-hotel-house-collider-verify-01",
+  "purpose": "Verify the translated house collider’s full runtime bytes with the controlled Studio renderer",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\verify_violet_runtime_layer.py",
+    "violet-hotel-house-studio-col-01",
+    "hotel-house-studio-col-run-01",
+    "collision"
+  ]
+}

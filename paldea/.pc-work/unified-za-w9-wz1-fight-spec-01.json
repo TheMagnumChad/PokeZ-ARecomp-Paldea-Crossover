@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w9-wz1-fight-01",
+  "purpose": "Focused WZ fight: converted Garchomp on the 3 Fletchling spawners only (not all 18), no trainer damage, boss atk/spAtk at QA power; lock-on HUD, HP drop, half-HP shield",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 721,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w9-wz1-fight-01.json"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-poco-area-config-01",
+  "purpose": "Project typed placement and layer declarations from the two exact stock area config members",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 50,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_area_config.py"
+  ]
+}

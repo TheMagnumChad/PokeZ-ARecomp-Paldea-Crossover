@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w5sv-t1-obs-03",
+  "purpose": "W5SV v2 observe on host-03, the stock Wild Zone 1 route and input of t1-obs-02 (seed stock-wild-target-01, stop f2900, 5 captures). Run after build-03, and only if obs-02 passed. Pass: W5SV_summary reached_end and gates installed, passes_seen, job_pass_seen, commit_seen, need_seen (pass lines carry the request count from x3), life_seen (0x49f2d0 list sizes for the wild job). Read pass_need_values against the stock spawner maxCount and the life lines around the f2200 walk: they tell which job list is removals (despawn evidence). Visual: stock Fletchling still in the f2290 frame. Nothing is written in observe mode. No compiler may run during it.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 360,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_v2_build.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_unified-za-w5sv-t1-obs-03.json"
+  ]
+}

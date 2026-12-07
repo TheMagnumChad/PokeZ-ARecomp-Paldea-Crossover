@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-poco-dest-label-01",
+  "purpose": "Verify the native Poco Path Travel Spots label and dedicated route together with stock Gare intact",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 315,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_private_destination_qa.py",
+    "--run",
+    "--english-label"
+  ]
+}

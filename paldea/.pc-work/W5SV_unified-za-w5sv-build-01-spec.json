@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w5sv-build-01",
+  "purpose": "W5SV: stage the Violet p1_0501 point table (AO points, W4 collider height, AO encounter pools; reads W5R reg-02 carrier manifest) under private/w5/w5sv-01, then relink one private host za-w5sv-host-01 via build_za_hotel_host_clock.relink (runtime/main.c only, all-static module, stock import set). No game start.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 420,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_build.py",
+    "build"
+  ]
+}

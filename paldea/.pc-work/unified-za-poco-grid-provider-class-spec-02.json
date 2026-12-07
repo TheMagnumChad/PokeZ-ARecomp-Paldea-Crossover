@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-poco-grid-provider-class-02",
+  "purpose": "Replay the exact signed Poco arrival with the existing sealed provider class build and complete private route aliases",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_provider_class_retry.py",
+    "--run"
+  ]
+}

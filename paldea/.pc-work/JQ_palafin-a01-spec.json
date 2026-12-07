@@ -1,0 +1,12 @@
+{
+  "label": "jq-palafin-a01",
+  "purpose": "MH-ABIL (JQ) Zero to Hero on mh-26 (W22 rev 3, W22 on only): Palafin (slot 2) is swapped out to Great Tusk (slot 3, Booster Energy) and back in. Same plan, party and input as w22-palafin-a02, fresh label. Pass: \"leave ... species=934\", \"form ... species=934 to=1 zero-to-hero ... applied\", \"bind ... species=934 logical=1\", Atk stat logical=1 wrote, and Great Tusk \"booster ... active held\". Hero model is held-no-model until a Palafin Hero model is mounted (stats only). Optional run. No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/JQ_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/JQ_palafin-a01.json"
+  ]
+}

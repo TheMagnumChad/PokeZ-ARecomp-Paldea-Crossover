@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-uniform-paired-pilot-stage-01",
+  "purpose": "Stage the four-file waist diagnostic from the exact live shorts and the remapped original Violet tops",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 42,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_tops_pilot.py"
+  ]
+}

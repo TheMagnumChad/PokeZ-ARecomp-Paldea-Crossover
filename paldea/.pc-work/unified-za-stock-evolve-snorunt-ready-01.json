@@ -1,0 +1,9 @@
+{
+  "label": "stock-evolve-snorunt-ready-01",
+  "stop_frame": 8600,
+  "capture_frames": [4710, 5660, 6300, 6750, 7110, 7520, 7980, 8310, 8550],
+  "input": "900:A:10,2890:X:10,3190:DOWN:10,3450:A:10,4140:R:10,4370:R:10,4600:R:10,4790:A:10,5130:A:10,5510:A:10,5700:UP:10,5790:UP:10,5880:UP:10,5970:UP:10,6060:UP:10,6150:UP:10,6240:UP:10,6460:A:10,6900:A:10,7280:B:10,7630:B:10,7890:X:10,8170:RIGHT:10,8440:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-evolve-snorunt-save-01",
+  "render_at_1x": true
+}

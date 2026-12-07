@@ -1,0 +1,7 @@
+# Task U — decoded Fly landings and target area coverage
+
+The original resident Fly scene decodes to 66 distinct landings. The private export under `D:/Games/Paldea/pc-agent-20261114/private/chatgpt/U/fly_row_plan_02.json` retains 39 Paldea, 11 Kitakami and 16 Blueberry points. Every Paldea point has its own inactive Travel Spots row plan and the verified terrain grid calculation. Twelve have a tile in at least one currently staged W4 footprint. A matching tile can have several covering areas and does not establish collision, scene residency or a native destination ID. The DLC points retain source coordinates in their own frames.
+
+The exact Lighthouse scene point agrees with the independently signed field anchor within 0.005 horizontal world units in the rounded census. It is on `05_01`, which is present in the staged Poco tile, opening strip and Cabo Poco town footprint. The signed Los Platos East and Mesagoza South center anchors do not match a point in the resident scene. Keep their earlier Task P candidates separate.
+
+All twelve original town large streaming members decoded with zero ScenePoints. The event census contains six center-related template names, including the three separate Mesagoza center props. Those templates do not supply authored Fly landings. The match from the center markers to their actual landing points remains open. Fifteen DLC points have a same-spelling W7 Fly flag candidate. No verified runtime point-to-flag consumer ties those flags to a row. The private file preserves original flag spellings and keeps every row inactive.

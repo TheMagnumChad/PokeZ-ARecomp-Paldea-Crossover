@@ -1,0 +1,21 @@
+{
+ "label": "xd-bomb-b01",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "XD Bombirdier step b01 on za-mh-75 + pc6gc, VX shared build + candidate_layers ['un-titans-06', 'un-titans-06-w12', 'w9-bosses-cr02', 'xd-event-compose-01']. Hidden, muted, private save copy. xd-bomb-b01: 2400-3000 Continue at the Open Sky arrival (ready-frame check); 3400-8800 Bombirdier HP drops, phase-1 KO, phase-2 Bombirdier, KO; log: one true write each FSYS_YMAP_SCENARIO_NUSI_HIKOU then _02; 9950-10450 menu Save. Then: WF_site_save.py --capture-from xd-bomb-b01 --name xd-bomb-won",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD5_bombirdier_win.py",
+  "run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD5_xd-bomb-b01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "VP_TEST_HOST": "za-mh-75",
+  "LARECOMP_APP_MEMORY_MB": "6336"
+ }
+}

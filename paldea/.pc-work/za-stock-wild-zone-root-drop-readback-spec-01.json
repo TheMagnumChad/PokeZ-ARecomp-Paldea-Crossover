@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-stock-wild-zone-root-drop-readback-01",
+  "purpose": "Verify the already finished exact stock root-drop run after the wrapper summary parsing failure",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_stock_wild_zone_root_drop.py",
+    "readback"
+  ]
+}

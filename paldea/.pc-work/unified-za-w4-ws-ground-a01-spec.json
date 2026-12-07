@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4-ws-ground-a01",
+  "purpose": "Streamed p1_wrld, blend ground: close-up at a Poco path junction (Violet grass/dirt/sand layers on Z-A GroundVertexBlend3MT): textures, blends, no flat colour, no stair-steps; slow walk + yaw, daylight after dawn",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w4-ws-ground-a01.json"
+  ]
+}

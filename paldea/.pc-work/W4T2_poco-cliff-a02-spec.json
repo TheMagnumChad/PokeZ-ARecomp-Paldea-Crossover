@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4t2-poco-cliff-a02",
+  "purpose": "W4X rerun of the W4T2 Poco cliff check (fixture p1_vga1-w4t2cx): as W4T2_poco-cliff-a01 but W4T's ground .trmsh store their i32 index fields (a01 faulted at f_7000a3fccc+b9, x0 = streams + 0xFFFFFFFF*0x38). Pass 1: no exit 3, all 15 captures. Pass 2 (cliff): rock cliff models, no dither seam.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4T2_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4T2_poco-cliff-a02.json"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-poco-area-map-id-sources-01",
+  "purpose": "Classify the two assigned stock map IDs and compare their exact names against the known pane and replacement data",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_area_class_compare.py",
+    "--map-id-sources"
+  ]
+}

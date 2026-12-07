@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-evolve-snorunt-items-01",
+  "purpose": "Read the original stock Satchel medicine rows from the verified Snorunt party checkpoint without consuming items",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 220,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-stock-evolve-snorunt-items-01.json"
+  ]
+}

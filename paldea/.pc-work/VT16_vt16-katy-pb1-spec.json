@@ -1,0 +1,18 @@
+{
+ "label": "paldea-vt16-katy-pb1",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "depends_on": "vt15-pbc-chain-02",
+ "purpose": "VT16 GYM LEADER proof on the pbc1 stack (queue right after vt15-pbc-chain-02). Katy (gym_mushi_leader_01, SV model) on private/w25-pbc1 qa-open field: four facing taps -> talk -> battle 3400 frames -> re-talk -> save. PASS = W25_run outcome: CROSSOVER_W6T_DK_GYM_MUSHI_LEADER_01_WON and FSYS_YMAP_SCENARIO_GYM_CLEAR_MUSHI clear before, set after (win + badge, from the saved game), and the captures show the challenge line, the battle HUD and the field again. Fail with no battle HUD = the call does not start a leader battle. Source rdq179 (oo-s01) unchanged except label, pins re-taken from the pbc1 stages, no RD text (text is not under test). Refuses unless W6T/DK-01/W25 stages are pbc1 and VT15 check passes. ~7 min.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT16_gym_proof.py",
+  "run"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "W6_TALK": "tf22",
+  "BX_SV_FIXTURE": "1"
+ }
+}

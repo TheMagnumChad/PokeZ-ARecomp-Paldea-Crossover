@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-ymap-point-name-02",
+  "purpose": "Pair the exact English Y-map point-name table with its released 54,544-byte DAT carrier",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_ymap_point_name.py",
+    "--probe"
+  ]
+}

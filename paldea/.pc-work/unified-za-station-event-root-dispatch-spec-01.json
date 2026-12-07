@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-station-event-root-dispatch-01",
+  "purpose": "Check the exact sealed station closure store for lexical receiver provenance and adjacent fixed-call syntax for the same key",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 34,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_station_event_root_dispatch.py"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-bedroom-exit-collision-01",
+  "purpose": "Read only the original entrance's typed collision child and report a direct path or transform witness",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_exit_pose.py",
+    "--entrance-collision"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "label": "mx-egg-party-01",
+  "stop_frame": 8200,
+  "capture_frames": [
+    4770,
+    5700,
+    6140,
+    6420,
+    6650,
+    6930,
+    7290,
+    7980
+  ],
+  "input": "900:A:10,2890:X:10,3190:A:10,3730:PLUS:10,4030:DOWN:10,4120:LEFT:10,4210:LEFT:10,4500:A:10,5000:DOWN:10,5090:RIGHT:10,5180:RIGHT:10,5270:RIGHT:10,5360:RIGHT:10,5450:RIGHT:10,5850:UP:10,6040:UP:10,6310:Y:10,6510:DOWN:10,6760:DOWN:10,7050:Y:10,7550:B:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "hj3_host": {
+    "module": "hj3-egg",
+    "env": {
+      "LARECOMP_HJ_EGG": "trace",
+      "LARECOMP_HJ_PICNIC": "1"
+    },
+    "log_prefix": "[hj3]"
+  }
+}

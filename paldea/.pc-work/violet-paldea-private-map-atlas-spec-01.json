@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-paldea-private-map-atlas-01",
+  "purpose": "Prepare the exact local-only Paldea atlas in the verified private Poco map slot",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_paldea_private_map_atlas.py",
+    "--stage"
+  ]
+}

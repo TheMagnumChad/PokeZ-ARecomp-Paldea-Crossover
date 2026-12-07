@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-grid-pair-inline-preflight-01",
+  "purpose": "Verify two original acquire-exclusive CBNZ sequences and the selected BLR at exact sites in the sealed stock owner before private observation",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_pair_inline_preflight.py"
+  ]
+}

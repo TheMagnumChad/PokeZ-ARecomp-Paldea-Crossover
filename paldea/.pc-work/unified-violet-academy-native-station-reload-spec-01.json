@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-academy-native-station-reload-01",
+  "purpose": "Reload an independent copy of the verified native round-trip manual save and review the returned lobby and party",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 230,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-violet-academy-native-station-reload-01.json"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-courtyard-small-gate-layout-preflight-01",
+  "purpose": "Check Hotel section 24 in the standalone native gate layout with a dry rooted ITEM and BVH readback",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 18,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_courtyard_small_gate_layout_preflight.py"
+  ]
+}

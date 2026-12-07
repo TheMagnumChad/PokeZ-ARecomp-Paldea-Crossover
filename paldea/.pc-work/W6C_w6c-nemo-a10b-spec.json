@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-nemo-a10b",
+  "purpose": "W6C Fix 6 for Nemona (jogger_f stand-in), stage w6c-08, same route and reading as yng1-a09: btl_pld_w6_nemo_<starter> in bae_pld_w6_nemona (pm1016/pm1010/pm1013 for Quaxly/Sprigatito/Fuecoco). Stop 16200.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-nemo-a10b.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

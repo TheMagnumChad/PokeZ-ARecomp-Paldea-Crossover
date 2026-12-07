@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-supplied-save-stage-01",
+  "purpose": "Stage the single regular save member from the user's supplied archive in private D drive QA storage",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\stage_supplied_za_save.py"
+  ]
+}

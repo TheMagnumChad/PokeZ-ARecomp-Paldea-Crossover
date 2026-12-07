@@ -1,0 +1,9 @@
+{
+  "label": "stock-wild-target-01",
+  "stop_frame": 6060,
+  "capture_frames": [4960, 5200, 5490, 5650, 5740, 5840, 6010],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2270:MINUS:10,2420:DOWN:10,2540:DOWN:10,2660:DOWN:10,2780:DOWN:10,3020:A:10,3330:A:10,3630:A:10,4680:STICK_UP:100,5000:A:10,5350:STICK_UP:38,5580:ZL:200",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "render_at_1x": true
+}

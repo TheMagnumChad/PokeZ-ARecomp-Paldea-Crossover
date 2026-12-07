@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w11-aw-poco-01",
+  "purpose": "After the AW build releases, replay the hidden W4 Poco Continue on a private copy and report natural clock, weather and event observations plus AF fixture results.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 450,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AW_run.py",
+    "run"
+  ],
+  "env": {"PYTHONIOENCODING": "utf-8"}
+}

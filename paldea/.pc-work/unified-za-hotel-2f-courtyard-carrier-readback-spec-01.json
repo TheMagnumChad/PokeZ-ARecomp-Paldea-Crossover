@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-hotel-2f-courtyard-carrier-readback-01",
+  "purpose": "Verify the two exact native reads and available runtime digest coverage alongside the matched door and menu frames",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_2f_collision_carrier.py", "verify"]
+}

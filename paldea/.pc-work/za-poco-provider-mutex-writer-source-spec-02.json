@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-poco-provider-mutex-writer-source-02",
+  "purpose": "Project the measured stock lock-owner worklist and rank exact backed write and transfer evidence",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 105,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_provider_mutex_writer_source.py",
+    "--stock-projection-02"
+  ]
+}

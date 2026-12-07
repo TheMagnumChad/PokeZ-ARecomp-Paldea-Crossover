@@ -1,0 +1,13 @@
+{
+  "label": "paldea-za-compass-stock-29c8548-frame-callees-02",
+  "purpose": "Project only the sealed 158-word second callee and exact first-call x1 address shape",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_frame_address_callees.py",
+    "--exact-owner-followup"
+  ]
+}

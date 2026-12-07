@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-room-chara-task-calls-01",
+  "purpose": "Identify the two native calls reached while the Academy character task is assembled",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_transition_owner.py",
+    "--room-chara-task-calls"
+  ]
+}

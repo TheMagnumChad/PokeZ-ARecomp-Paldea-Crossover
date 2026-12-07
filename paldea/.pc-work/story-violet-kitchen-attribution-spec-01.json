@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-kitchen-pack-attribution-01",
+  "purpose": "Resolve the exact original archive owners before and after the verified first Violet family interaction",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_enrollment_attribution.py",
+    "--phase",
+    "kitchen"
+  ]
+}

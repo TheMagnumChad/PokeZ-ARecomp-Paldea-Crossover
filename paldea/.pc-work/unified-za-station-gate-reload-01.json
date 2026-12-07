@@ -1,0 +1,10 @@
+{
+  "label": "station-gate-reload-01",
+  "stop_frame": 4280,
+  "capture_frames": [1820, 2030, 2210, 2400, 2720, 3240, 3820, 4210],
+  "input": "900:A:10,2100:STICK_RIGHT:150",
+  "trace_reads": true,
+  "qa_save_seed": "station-gate-checkpoint-01",
+  "fs_read_ordinal": 1482,
+  "violet_station_asset_ingredient": "violet-exterior-model-01"
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-mother-motion-slot-01",
+  "purpose": "Inspect only slot zero and one immediate child layer of the sealed 64-byte original Mother motion descriptor",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 22,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_mother_motion_slot.py"
+  ]
+}

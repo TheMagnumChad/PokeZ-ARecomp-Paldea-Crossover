@@ -1,0 +1,26 @@
+{
+  "label": "paldea-unified-za-ri-hatch-full-a01",
+  "purpose": "Fill the party from five to six using the basket egg and hatch it in place. Match the EC and slot 5 across the RB insert and RI commit, verify party count stays six, verify the sixth slot is the hatched species, and check RB reports box+0 with surplus left in the basket until pack-up. Expect one hatch for that EC.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RI_run.py",
+    "picnic",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RI_ri-hatch-full-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500",
+    "LARECOMP_HJ_PICNIC": "1",
+    "HJ_MH_HOST": "mh-45",
+    "LARECOMP_HJ_EGG": "qa",
+    "LARECOMP_HJ3_QA_PAIR": "0",
+    "LARECOMP_RB_EGG_PARTY": "1",
+    "LARECOMP_QZ_EGG_STEPS": "1",
+    "LARECOMP_RI_HATCH": "qa"
+  }
+}

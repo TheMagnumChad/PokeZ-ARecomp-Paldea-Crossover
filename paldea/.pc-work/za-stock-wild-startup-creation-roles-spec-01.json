@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-stock-wild-startup-creation-roles-01",
+  "purpose": "Distinguish only the two observed startup creation targets using declared native control flow and the exact authored character-handle anchor",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_startup_creation_roles.py"
+  ]
+}

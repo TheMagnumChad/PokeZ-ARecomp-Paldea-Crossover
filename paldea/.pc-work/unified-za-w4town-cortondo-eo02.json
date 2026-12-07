@@ -1,0 +1,36 @@
+{
+  "label": "eo-ct02",
+  "stop_frame": 15800,
+  "capture_frames": [
+    2780,
+    4220,
+    5200,
+    8800,
+    9400,
+    9900,
+    10360,
+    10715,
+    11440,
+    11860,
+    12215,
+    12940,
+    13360,
+    13715,
+    14440,
+    14860,
+    15215
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9000:RSTICK_RIGHT:360,9500:RSTICK_RIGHT:360,10000:B:10,10020:STICK_UP:700,10750:STICK_DOWN:700,11520:STICK_RIGHT:700,12250:STICK_LEFT:700,13020:STICK_DOWN:700,13750:STICK_UP:700,14520:STICK_LEFT:700,15250:STICK_RIGHT:700",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "w4_area_ingredient": {
+    "area": "p1_wrlv",
+    "travel_position": [
+      1421.18,
+      110.48,
+      -1840.37
+    ],
+    "link_readonly_w4_assets": true,
+    "el_isolate_w4c_collision": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w24-nemona-a01",
+  "purpose": "W24: SV character models on Z-A NPC animation. Stage paldea-w24-sv-npcs-01 = W6C -05 (talk rows ahead of the stock trigger_global wildcard) + converted SV Nemona (template 2040, Lida tr0007 controller, re-baked clips) 4 units north of the Poco-arrival Youngster, who is the converted SV Youngster (2360, Naveen tr0008 controller). Arrive 1 unit +x of Nemona, four facing taps each with two A presses (captures after each tap), then the W6C battle script (VS/court, fight, win) and a second talk (control: no 2nd battle). Stop 16200 (a whole-process freeze was seen at ~f16657). Read: f8900 both SV models standing (idle breathing, not T-pose, no white eyes); talk captures show Nemona turning to the player / talk pose; read log has tr2040_00/tr2360_00 model and motion reads. Talk dispatch itself is being debugged separately (yng1-a06 showed no talk), so a missing battle here is not a W24 verdict.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24_w24-nemona-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

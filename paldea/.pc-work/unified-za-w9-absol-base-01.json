@@ -1,0 +1,24 @@
+{
+  "label": "w9-absol-base-01",
+  "stop_frame": 4800,
+  "capture_frames": [
+    1300,
+    1600,
+    1900,
+    2200,
+    2500,
+    2800,
+    3100,
+    3350,
+    3500,
+    3650,
+    3800,
+    4100,
+    4400,
+    4750
+  ],
+  "input": "900:A:10,3000:A:10,3300:STICK_UP:150,3700:A:10,4000:A:10,4300:A:10",
+  "trace_reads": true,
+  "supplied_save_seed": "absol-pre-01",
+  "render_at_1x": true
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-house-mesh-position-02",
+  "purpose": "Refine House vertex positions using the verified u16 index layout, two bounded strides, and actual floor triangles.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 15,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_house_mesh_position_probe.py"
+  ]
+}

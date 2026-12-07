@@ -1,0 +1,16 @@
+{
+ "label": "trx-build",
+ "purpose": "mh-84 split 5/5: build za-mh-84 from the prepared memo (compile + relink only).",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_split_build.py",
+  "build",
+  "mh-84"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

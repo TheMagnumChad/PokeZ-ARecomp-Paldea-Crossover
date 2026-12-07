@@ -1,0 +1,18 @@
+{
+  "label": "paldea-ni-w16-881-0-02",
+  "purpose": "Observe Great Tusk (881-0) after the exact-form a0102 resident refresh in Wild Zone 1. Follow the gate entry and stock catch through dawn. From the interior cab approach, advance briefly toward the road spawn, make a small right camera adjustment and use two fresh ZL edges. Verify the same visible actor idling or roaming in at least four consecutive observations 300 frames apart from f5520.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NC_w16_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/ni-w16-881-0-02.json"
+  ],
+  "qa_save_seed": "stock-wild-target-01",
+  "hidden": true,
+  "muted": true,
+  "env": {
+    "W16_OVERLAY": "D:/Games/Paldea/pc-agent-20261114/private/w16/overlay-v7-mn"
+  }
+}

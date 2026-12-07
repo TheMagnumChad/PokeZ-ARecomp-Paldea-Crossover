@@ -1,0 +1,18 @@
+{
+  "label": "cl-drv-d3",
+  "stop_frame": 3500,
+  "capture_frames": [
+    2180,
+    2420,
+    2530,
+    2650,
+    2800,
+    3000,
+    3200,
+    3400
+  ],
+  "input": "900:A:10,2300:RSTICK_RIGHT:78,2450:STICK_LEFT:25,2550:STICK_UP:60,2700:A:10,2900:A:10,3100:A:10,3300:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "cl-unp-f3",
+  "academy_area_registry_ingredient": "academy-registry-own-scene"
+}

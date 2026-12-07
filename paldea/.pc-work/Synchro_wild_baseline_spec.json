@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-lh-abs-mega-nm-06",
+  "purpose": "Read-only baseline for Synchro. Replay the proven stock Absol and Skarmory encounter using a private seed. Profile partner lookup, move creation, damage, and field camera during walk-in and move presses. Compare visible deployment, move palette, and target HP against the profile. The final click satisfies the existing replay contract outside the observation window.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NM_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/Synchro_wild_baseline.json"
+  ],
+  "qa_save_seed": "stock-wild-target-01",
+  "hidden": true,
+  "muted": true
+}

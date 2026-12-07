@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4-wrld-a01",
+  "purpose": "TR-W4-8 whole Paldea: load, walk 60 s, Save (only after TR-W4-7 passes)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3000,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w4-wrld-a01.json"
+  ]
+}

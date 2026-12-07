@@ -1,0 +1,25 @@
+{
+ "label": "paldea-unified-za-nb-pk-unlock-a01",
+ "purpose": "Recipe picker unlock rule: a recipe appears once ALL its ingredients are in the bag. Seed ne-pk-bag-all-01 (private, bag-edited): Peanut Butter (1848+2300) and Marmalade (1856+2299) complete, 1845 x1 completes nothing. Pass: [if] list rows=7 known=7 new=7; rows = the 5 start recipes (have=short) plus recipe=15 meal=35 and recipe=23 meal=43 (have=ok); no other row; nothing is consumed by opening (no [if] consume). UI: IFP_UI_PINNED 0 (DonutSelect not pinned, TR-NE-1), so the list is judged from the [if] lines; frames only show that no minigame window, sandwich or plate appears.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_run.py",
+  "picnic",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_nb-pk-unlock-a01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "LARECOMP_QA_WALL_S": "1500",
+  "LARECOMP_HJ_PICNIC": "1",
+  "HJ_MH_HOST": "mh-34",
+  "LARECOMP_MP_MEAL": "1",
+  "LARECOMP_IF_PICKER": "1",
+  "LARECOMP_IF_PICKER_TABLE": "D:/Games/Paldea/pc-agent-20261114/private/IF/picker-02/host/recipes.bin",
+  "LARECOMP_IF_PICKER_HASH": "e6ec696bbd5f148d"
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "bd-poco-compass-01",
+  "purpose": "W13 Compass profile of the BD Poco probe. Run only after RR bd-poco-v02 passes and the lead has reviewed its captures. Mount the sealed Compass AO poco layer (private/w5/ao-spawn-02-violet-compass, Compass Paldea point/roster tables from the built-in delta on the player's Violet) on streamed p1_wrld with W5R lottery host-02. Check the same draw, record, zone name, container, spawner leaf reads, slot 21, slot 53 and picker as bd-poco-v02, and review the captures for a wild Pokemon from the Compass pool (control W13_bd-poco-compass-01.json).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 480,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W13_bd_compass.py",
+    "run"
+  ]
+}

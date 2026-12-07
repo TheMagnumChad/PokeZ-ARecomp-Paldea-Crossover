@@ -1,0 +1,16 @@
+{
+  "label": "supplied-hotel-save-01",
+  "stop_frame": 5740,
+  "capture_frames": [
+    3920,
+    4170,
+    4540,
+    4800,
+    5060,
+    5380,
+    5680
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2480:DOWN:10,2680:A:10,3010:A:10,3500:STICK_UP:120,3660:A:10,4050:STICK_UP:48,4460:X:10,4870:R:10,5250:A:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01"
+}

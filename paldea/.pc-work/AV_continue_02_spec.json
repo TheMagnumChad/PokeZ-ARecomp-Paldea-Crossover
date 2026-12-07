@@ -1,0 +1,14 @@
+{
+  "label": "av-lum-cont-02",
+  "purpose": "W15 stacked Lumiose regression: fresh Continue from AV play, verify caught Pokémon in Boxes and visit a Lumiose café.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AV_regression.py",
+    "continue",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AV_regression_cases_02.json"
+  ],
+  "env": {"PYTHONIOENCODING": "utf-8"}
+}

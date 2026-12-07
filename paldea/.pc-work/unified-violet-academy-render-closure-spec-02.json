@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-render-closure-02",
+  "purpose": "Count exact school texture bindings and resolve their member metadata under unchanged archive byte limits.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_academy_render_closure.py"
+  ]
+}

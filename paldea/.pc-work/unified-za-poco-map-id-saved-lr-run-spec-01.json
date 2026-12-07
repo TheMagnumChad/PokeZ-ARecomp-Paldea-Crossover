@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-map-id-saved-lr-01",
+  "purpose": "Observe the donor's exact original shared map branch caller and two known donor-side callbacks on the released passive host.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_map_id_saved_lr_qa.py",
+    "--run"
+  ]
+}

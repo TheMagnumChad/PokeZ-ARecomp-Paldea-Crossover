@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-mega-early-hist-plus-x-01",
+  "purpose": "Profile the exact frozen Plus cast in presents 3478 to 3520 on the released host",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_mega_plus_early_profile.py",
+    "--run-early",
+    "plusx"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-staff-wait-replay-01",
+  "purpose": "Test original Academy character loading after the scoped handoff",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_staffed_wait_trial.py",
+    "replay"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "label": "paldea-unified-za-nx-az-rs4-a01",
+  "purpose": "Research Station 4 in p1_az0b. Placement source a_w23_field_xl_0.trscn. Capture the ground, surroundings and materials during a panorama and walk. Check for field control, visible geometry, stable footing and continuous loading. This view covers the location; interactions and battles require their own replay.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4Z_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NX_nx-az-rs4-a01.json"
+  ],
+  "env": {
+    "W4T_IDX": "keep",
+    "PYTHONIOENCODING": "utf-8",
+    "FS_STAGE_ROOT": "D:/Games/Paldea/pc-agent-20261114/private/claude2/w4-staging"
+  }
+}

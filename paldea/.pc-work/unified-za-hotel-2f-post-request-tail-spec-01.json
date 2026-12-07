@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-hotel-2f-post-request-tail-01",
+  "purpose": "Resolve the verified forward branch and exit of the same-receiver Hotel call",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_hotel_2f_destination_operands.py",
+    "--post-request-tail"
+  ]
+}

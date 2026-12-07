@@ -1,0 +1,37 @@
+{
+  "label": "oh-ne01",
+  "stop_frame": 11600,
+  "capture_frames": [
+    4220,
+    6400,
+    8900,
+    9610,
+    9680,
+    9750,
+    9950,
+    10190,
+    10430,
+    10670,
+    10910,
+    11150,
+    11390
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9200:RSTICK_RIGHT:180,9800:RSTICK_RIGHT:90,10040:RSTICK_RIGHT:90,10280:RSTICK_RIGHT:90,10520:RSTICK_RIGHT:90,10760:RSTICK_RIGHT:90,11000:RSTICK_RIGHT:90,11240:RSTICK_RIGHT:90",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "w24_sv_ingredient": {
+    "base_key": "w6t_ingredient",
+    "base_layer": "W6T_trainers",
+    "base": {
+      "area": "p1_wrld",
+      "travel_position": [
+        2448.497,
+        38.244,
+        -729.256
+      ],
+      "w6t": "paldea-w6t-trainers-03-t1-tf6",
+      "link_readonly_w4_assets": true
+    },
+    "sv": "w6t-03-t1-tf6-svg"
+  }
+}

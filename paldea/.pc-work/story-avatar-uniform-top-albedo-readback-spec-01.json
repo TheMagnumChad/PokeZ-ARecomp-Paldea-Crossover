@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-top-albedo-readback-01",
+  "purpose": "Verify full reads and mounted bytes for all five exact files in the matched private albedo replay",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_top_albedo_pilot.py",
+    "--verify"
+  ]
+}

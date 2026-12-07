@@ -1,0 +1,12 @@
+{
+  "label": "paldea-delibird-cloth-hat-29",
+  "purpose": "Sculpt dragged sack folds and compression creases; curl Santa hat backward with crest clearance",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 600,
+  "env": {"BLENDER_USER_CONFIG": "D:\\Games\\Paldea\\pc-agent-20261114\\private\\mega-delibird-native-04\\blender-profile"},
+  "command": [
+    "D:\\Games\\Paldea\\pc-agent-20261114\\private\\tools\\blender-4.5.16-windows-x64\\blender.exe",
+    "--background", "--factory-startup", "--disable-autoexec", "--threads", "2", "--python-exit-code", "1",
+    "--python", "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\fold_delibird_sack_hat.py"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "label": "ni-w16-881-0-02",
+  "stop_frame": 7460,
+  "capture_frames": [
+    3470,
+    5300,
+    5435,
+    5520,
+    5820,
+    6120,
+    6420,
+    6720,
+    7020,
+    7320
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:650,3478:ZR:24,5350:STICK_UP:45,5420:RSTICK_RIGHT:4,5440:ZL:1080,6550:ZL:890",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "hidden": true,
+  "muted": true,
+  "overworld_encounter": {
+    "species_form": "881-0",
+    "display_name": "Great Tusk",
+    "require_visible": true,
+    "require_behavior_frames": 4,
+    "behavior": "idle_or_roam"
+  },
+  "w16_behavior_ingredient": "full",
+  "nc_spawn_ingredient": "881-0"
+}

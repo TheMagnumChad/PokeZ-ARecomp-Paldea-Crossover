@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-grid-successor-ldar-address-01",
+  "purpose": "Verify the original successor LDAR address ADD and exact input provenance without broadening the condition owner",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_successor_ldar_address.py"
+  ]
+}

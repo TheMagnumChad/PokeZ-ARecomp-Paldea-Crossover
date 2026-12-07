@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-reference-resume-bedroom-01",
+  "purpose": "Verify a fresh Violet process continues the copied bedroom autosave and responds to Get Up with internal left stick input",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--resume-bedroom",
+    "--archive-trace"
+  ]
+}

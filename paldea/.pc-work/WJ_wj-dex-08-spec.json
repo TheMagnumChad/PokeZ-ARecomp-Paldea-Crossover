@@ -1,0 +1,17 @@
+{
+  "label": "wj-dex-08",
+  "purpose": "WJ r19: Pokedex on the current default host za-mh-75 (xp2-build; data layers + the host's own w17-dex views module, no wj-dex-fix, no title layer) with shared-build candidate w12-sv-pokemon-03-c and the 03-c dex text in the test overlay; seed wj-dex-seen-03 (lumiose-open-01 + Snorlax/Smeargle/Flygon/Wooper forms 0-1, Pikachu, Sprigatito seen+caught). Menu guard 6050, title 6600 (stock art expected), Paldea grid 6950; A on No.001 Sprigatito (port) 7400, MINUS 7750, B grid 8050; 60-frame taps to No.053 Wooper (row 7 col 3), A 9100, MINUS 9400 (Paldean Form, new 03-c form) and 9700; DOWN x3 to No.074 Pikachu (stock) A 10580, MINUS 10900, B; X through Lumiose 11450, Kitakami 11750, Blueberry 12050, Hyperspace 12350, National 12650. 16 captures, exit 60 frames after the last. Not queued.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_wj-dex-08.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "SR_FAST_STAGE": "1",
+    "LARECOMP_QA_WALL_S": "600"
+  }
+}

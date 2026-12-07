@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w17-flags-d-01",
+  "purpose": "TR-W17-5 D (W12 -01 90fd765b, W17 overlay f4258bc3, shared W7 table 275f191f as the only system_flag.bin): set real dex flags once, no forced unlocks, switch cycle, Save; delivery check of mods/w7-sv-flags system_flag.bin 87,008 bytes",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 480,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w17_flags_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w17-flags-d-01.json",
+    "set"
+  ]
+}

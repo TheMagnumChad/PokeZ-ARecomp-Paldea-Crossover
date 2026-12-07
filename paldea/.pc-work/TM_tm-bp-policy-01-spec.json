@@ -1,0 +1,12 @@
+{
+  "label": "tm-bp-policy-01",
+  "purpose": "TM (W13 Compass BP policy): rebuild the Blueberry mission reward and League Club board cost overlays from the Compass layer over the player's Violet copy and require them byte-equal to the staged w13/bp-policy-01 stage and to the AU (ZIP-built) oracle. Read-only data check: no game launch; the gameplay arms stay gated in AU_mission_native_spec.md / AU_board_native_spec.md until the Z-A host exposes the Blueberry mission and League Club flows.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TM_bp_policy.py",
+    "--check"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "label": "paldea-unified-za-eb-k1-rooms-st01",
+  "purpose": "After W4D2 k1 stack and DR k1 towns, publish private EB rooms and reciprocal contacts on a new release. Verified room checkpoints and hard links resume on retry.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/EB_dlc_rooms.py",
+    "stage",
+    "p1_dk1v"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4_SRT_VERSION": "2",
+    "W4_ANIM_COMPANIONS": "1",
+    "W4_ANIM_CLIPS": "1"
+  }
+}

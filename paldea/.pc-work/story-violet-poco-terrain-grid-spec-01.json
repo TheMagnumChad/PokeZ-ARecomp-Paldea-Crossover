@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-poco-terrain-grid-01",
+  "purpose": "Compare five exact, already observed terrain root members for independently corroborated index fields",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_terrain_grid.py"
+  ]
+}

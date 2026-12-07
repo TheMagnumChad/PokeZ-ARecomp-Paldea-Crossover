@@ -1,0 +1,20 @@
+{
+  "label": "paldea-unified-za-is-k1-stage",
+  "purpose": "Restage p1_dk1b in the default claude2/w4-staging root for EC DLC trainers. Heavy resumable W4D job for the lead slot.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4D_dlc_world.py",
+    "--stage",
+    "p1_dk1b",
+    "--lod",
+    "combine",
+    "--col",
+    "za"
+  ],
+  "env": {
+    "W4T_IDX": "keep"
+  }
+}

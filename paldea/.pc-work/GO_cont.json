@@ -1,0 +1,20 @@
+{
+  "trace_reads": true,
+  "w17_pokedex_ingredient": "lumiose",
+  "qa_save_seed": "go-list-01",
+  "render_at_1x": true,
+  "label": "go-cont-01",
+  "stop_frame": 4700,
+  "capture_frames": [
+    2600,
+    3420,
+    3630,
+    3950,
+    4250
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,3000:X:10,3200:DOWN:8,3320:DOWN:8,3450:A:10,3800:A:10,4100:A:10",
+  "go_dex": {
+    "view": "dex",
+    "unlock": true
+  }
+}

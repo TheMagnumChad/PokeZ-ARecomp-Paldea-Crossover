@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-blua-companion-binding-01",
+  "purpose": "Check the exact preloaded Z-A companion for the two attested event field keys and a bounded rooted closure assignment",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_blua_companion_binding.py"
+  ]
+}

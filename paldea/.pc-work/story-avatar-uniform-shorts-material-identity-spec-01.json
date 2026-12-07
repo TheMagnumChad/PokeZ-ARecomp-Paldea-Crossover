@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-lwb-material-identity-01",
+  "purpose": "Replay the stock full-body view with just the unchanged material archive override and log the native owner digest",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 335,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-avatar-za-lwb-material-identity-01.json"
+  ]
+}

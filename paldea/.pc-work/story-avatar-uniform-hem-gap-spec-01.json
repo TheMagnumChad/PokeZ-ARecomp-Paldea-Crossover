@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-hem-gap-01",
+  "purpose": "Use the same admitted native skin rows to measure cuffed and cuff-free geometry from both stock cuff bands to the first donor shorts slices",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 22,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_calf_sections.py",
+    "--hem-gap"
+  ]
+}

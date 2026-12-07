@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w10-ax4-ref-01",
+  "purpose": "Record stock Z-A collar, chest and field framing and compare the Belted Romper with the stock Suspender Pants Set if the supplied seed allows both previews",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 350,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\run_unified_za_qa.py",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\AX4_native_control.json"
+  ]
+}

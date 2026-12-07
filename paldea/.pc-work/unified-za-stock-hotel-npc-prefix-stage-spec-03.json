@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-stock-hotel-npc-prefix-stage-03",
+  "purpose": "Stage 40 original stock Hotel placements between the reviewed 27-root hold and 54-root Talk controls",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_npc_prefix.py",
+    "--keep",
+    "40"
+  ]
+}

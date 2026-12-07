@@ -1,0 +1,13 @@
+# mh-70 RomFS inventory
+
+The reviewed XM patch applies only to the composed `runtime/services/fs.c` and `runtime/main.c`. It retains the sorted layer dedup and first-frame clock from mh-67. All prior host manifests and the original XM patch are retained. The mh-70 manifest records the revised patch and its source applicator.
+
+- `LARECOMP_FS_INDEX=0` takes the mh-69 portable walker at both call sites and suppresses the XM markers. This corrects XM's original off path, which still used FindData. Equality was checked by source inspection and reconstruction. Native parity is pending.
+- `test-overlay` is excluded case-insensitively and reports live enumeration. An eligible mount must be a genuine directory junction to the expected versioned store path. Its handle denies write/delete sharing during inventory, the resolved target is rechecked before and after index use, and file-table paths still refer to the mount. A retarget rejects the cached results. Index reads also reject reparse files and directories.
+- The merge tightens invalid and lossy wide-character conversion, allocation bounds, formatted path length, archive exclusion and index-read error checks. It uses explicit serialized field widths and does not serialize a Win32 or host struct. The cached MinGW/UCRT headers declare the Win32 FindData, final-path, and reparse-tag APIs. The new code uses no `min`-style macros and no mixed-type loop declarations. Windows format arguments were checked statically.
+
+`D:/Games/Paldea/temp/wi5-chain.txt` builds mh-70, runs the four stock smokes, then runs the same VP replay twice with `VP_TEST_HOST=za-mh-70`. The cold boot requires a fresh `D:/Games/Paldea/temp/wi5-fs-index` directory. The warm boot requires the cold run's passing release and the resulting indexes. No cache or shared stage is removed by the checks.
+
+Read `[fs] layer index built`, `[fs] layer index hit`, and `[fs] test-overlay inventory: live` in the two `game.log` files. Cold can show hits after the pack pass has populated the cache. Warm should show hits and zero rebuilds, and both runs should report identical file and layer counts. Read `[xm] pack pass`, `[fs] new-file scan`, the RomFS table and sort phases, and `[wg] first frame` to separate storage time from the rest of boot.
+
+A warm scan of 3,000 ms or more misses XM's target. No warm hits, any warm rebuild, any cached overlay, or changed file and layer counts fails the cache check. The matched mh-69 VP replay reported 116,650 files from three layers, a 34,794 ms scan, and first frame at 118,147 ms. The separate seven-layer mh-69 run reported 128,567 ms and first frame at 289,017 ms. Compare elapsed times against the matching input set.

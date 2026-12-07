@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-receptionist-recipe-preflight-12",
+  "purpose": "Validate a private receptionist route carrying the unedited Z-A Driver appearance",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_receptionist_recipe_redirect.py",
+    "--native-driver-identity"
+  ]
+}

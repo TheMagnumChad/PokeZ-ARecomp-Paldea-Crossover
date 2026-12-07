@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-acad-choice-bit-decline-01",
+  "purpose": "Observe the Academy choice Boolean on the original decline confirmation",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 210,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_choice_observer.py",
+    "--run",
+    "decline"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4-ab08-st01",
+  "purpose": "W4 static staging (no game, D: writes ~2 x 30-70 MiB, light): animation-clip bisect areas p1_bk08 (one t08 house + its .tracm) and p1_bf08 (whole tt08 town, animation kept, all 24 .tracm + 8 .tranm), clip check, then run specs unified-za-w4-ab08-{hs1c,full}-a01. Memory watchdog kills any child above 4 GB.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4_anim_bisect.py",
+    "--stage"
+  ]
+}

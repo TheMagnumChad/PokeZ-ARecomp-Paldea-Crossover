@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-acad-driver-farewell-gate-05",
+  "purpose": "Check the exact Taxi receiver identity and earlier writes to its tested field",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 50,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_driver_farewell_gate.py"
+  ]
+}

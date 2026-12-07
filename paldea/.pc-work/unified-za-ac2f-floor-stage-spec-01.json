@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-ac2f-floor-stage-01",
+  "purpose": "Publish the exact private translated and disjoint Academy collider pair at the canonical 2F path",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_2f_donor_contact.py", "stage"]
+}

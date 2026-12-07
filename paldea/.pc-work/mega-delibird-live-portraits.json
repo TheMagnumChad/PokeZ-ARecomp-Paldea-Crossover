@@ -1,0 +1,8 @@
+{
+  "label": "paldea-delibird-live-portraits-127",
+  "purpose": "Render the original Mega Delibird model's normal and shiny team portraits using the fitted revision",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 230,
+  "env": {"BLENDER_USER_CONFIG": "D:\\Games\\Paldea\\pc-agent-20261114\\private\\mega-delibird-native-04\\blender-profile"},
+  "command": ["D:\\Games\\Paldea\\pc-agent-20261114\\private\\tools\\blender-4.5.16-windows-x64\\blender.exe", "--background", "--factory-startup", "--disable-autoexec", "--threads", "2", "--python-exit-code", "1", "--python", "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\render_delibird_export.py", "--", "--portrait"]
+}

@@ -1,0 +1,17 @@
+{
+  "label": "wj-dex-06",
+  "purpose": "WJ r8: Paldean Wooper dex page on host za-mh-76 (zc5-build, wj-dex-fix on, title frames 3,4,5,6) with the shared-build candidate w12-sv-pokemon-03-c (36 forms) and the 03-c dex text layer in the test overlay; seed wj-dex-seen-02 (lumiose-open-01 + Wooper forms 0-1 seen/caught). Menu guard, Paldea title (PALDEA subheading), Paldea grid, 60-frame taps to No. 053 Wooper (row 7, col 3), A, MINUS twice. 7 full-res captures, exit 60 frames after the last. Not queued.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_wj-dex-06.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "SR_FAST_STAGE": "1",
+    "LARECOMP_QA_WALL_S": "600"
+  }
+}

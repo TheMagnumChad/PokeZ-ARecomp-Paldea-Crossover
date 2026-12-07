@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-wild-alternate-incoming-register-03",
+  "purpose": "Reproduce the sealed 64-instruction Z-A dispatch prefix and project the indexed base, index and four exact conditional exits",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_alternate_incoming_register.py",
+    "--indexed-origin"
+  ]
+}

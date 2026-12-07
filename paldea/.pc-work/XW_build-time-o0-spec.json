@@ -1,0 +1,18 @@
+{
+ "label": "build-time-o0",
+ "purpose": "XW timed fresh game-library build, policy o0, at the player job rule (needs a host label carrying XW_gamebuild_fast.patch + XW_gamebuild_tier.patch: set --host). Reads timing.json. No game launch. Not queued.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XW_build_timing.py",
+  "--host",
+  "za-mh-HOSTWITHCA",
+  "--policy",
+  "o0"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

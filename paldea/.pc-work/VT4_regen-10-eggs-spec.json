@@ -1,0 +1,16 @@
+{
+ "label": "vt4-regen-10-eggs",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1800,
+ "purpose": "VT4 Compass regeneration step 10/11 (JP): egg moves/groups from Compass personal; JP check pins personal_sha256. Static data job (no game launch); never beside the queue. Writes only new labels ['D:/Games/Paldea/pc-agent-20261114/private/HJ/eggs-compass-01']; refuses if they exist. ~5 min, ~0.01 GB. Run `VT4_regen.py dry eggs` first.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT4_regen.py",
+  "run",
+  "eggs"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

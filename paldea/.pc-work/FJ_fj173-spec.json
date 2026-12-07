@@ -1,0 +1,22 @@
+{
+  "label": "paldea-fj173",
+  "purpose": "W25b Montenevera: SV show order, Tas then Lani chained straight from the victory row (stock btr_rest1 shape) with the MC lines as HUD notices; the MC battle starts by the same chain at the end (captured, not saved). Hold until w6c-yng1-a09 (Fix 6) shows a trainer battle with party and field return, and the W4Town/DU stages are sealed. Every tap is followed by a capture; if the wrong NPC answers, rerun W25b_run.py --specs --offset K with fresh labels.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25b_run.py",
+    "--stock",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj173.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1"
+  }
+}

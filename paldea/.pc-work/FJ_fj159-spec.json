@@ -1,0 +1,16 @@
+{
+  "label": "paldea-fj159",
+  "purpose": "W25M Cortondo Olive Roll bind/trace on the combined ET stage (za-mh-14, LARECOMP_W25O_OLIVE=trace): staff intro (MUSHI_TALKED), then walk STICK_206 into the olive. W25O2 must bind npc_pld_w25_mushi_olive by name at the named factory and log the bound olive; it writes nothing. Seeds w25m-olive-a02.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25M_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj159.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1"
+  }
+}

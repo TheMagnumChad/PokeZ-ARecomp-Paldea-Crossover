@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-royale-live-pose-01",
+  "purpose": "Check whether the stock player position is available during the encounter approach before the Save menu",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_royale_live_pose_observer.py",
+    "--run"
+  ]
+}

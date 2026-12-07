@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-compass-stock-virtual-picker-prefix-01",
+  "purpose": "Classify the exact stock virtual picker caller x1 and x2 setup before the signed Row 58 replay relies on a different entry layout",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_virtual_picker_prefix.py"
+  ]
+}

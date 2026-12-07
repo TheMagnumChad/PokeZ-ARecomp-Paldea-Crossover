@@ -1,0 +1,21 @@
+{
+  "label": "wi5-cold",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "purpose": "VP7 shared-build boot check of td2-ek5-yng-face on wi5-cold, with the stock pinned host override and scan timing.",
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_mh70_checks.py",
+    "--boot",
+    "td2-ek5-yng-face",
+    "wi5-cold",
+    "--build-run",
+    "wi5-build"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "SR_FAST_STAGE": "1",
+    "VP_TEST_HOST": "za-mh-70"
+  }
+}

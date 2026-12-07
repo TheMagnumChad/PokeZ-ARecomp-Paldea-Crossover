@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-opening-bedroom-camera-triggers-01",
+  "purpose": "Project exact Violet bedroom camera stop trigger placements and shared property roles across the original two floor planes",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_opening_bedroom_camera_triggers.py"
+  ]
+}

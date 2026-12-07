@@ -1,0 +1,21 @@
+{
+ "label": "ov-eat-a01",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "purpose": "Requires the mh-36 stock smokes and mounts the pinned w7-ov-eat-01 table (1964 rows) matching the mh-36 manifest. After gq-city-st, gq-gate, gq-ci: arrive in p1_msc1 at Seabreeze Cafe (restaurant 09, hm_shop_04), press A (open), A (greeting), A (dish 0 = meal 15, 1450), B. Pass: [ov] installed 1 mode=1; [ov] baseline go=0; [ov] eat meal=15 shop=3 dish=0 apply=1 ok=1; [mp] activate meal=15 ok=1 ... ms=1800000; [mp] hud ... write=1; the frame at f4700 (>=60 frames after the pick) shows the Meal Power indicator and about 30:00 under the minimap, f4900 about 29:5x, f5600 counting down; money drops by 1450 in the save copy (TR-OV-1: a negative command 58 is unproven; if the wallet is unchanged or wrong, restage with --charge none, if it underflows stop). Frames f3960/f4240 show where the dish menu is; the A timings are provisional until a first run shows the greeting length (the input list may need one more A).",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OV_run.py",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OV_ov-eat-a01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "W4T_IDX": "keep",
+  "FT_BC": "on",
+  "BX_SV_FIXTURE": "1",
+  "LARECOMP_QA_WALL_S": "1500",
+  "OV_RUN_PLAN": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OV_ov-eat-a01.json",
+  "OV_W7_LAYER": "w7-ov-eat-01"
+ }
+}

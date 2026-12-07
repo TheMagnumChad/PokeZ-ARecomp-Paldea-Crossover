@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w7s-tk-p1",
+  "purpose": "W7S P1: clerk-unpause-15 unchanged, d7 fresh Continue + d7 walk/A with the approved Driver placement renamed to the stock talker spawner_npc_talk_A01_r03_0010_010; pass = talk opens and romfs-reads names the talker's script bank (written to private/w7s/p1-result.json)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W7S_beat1.py",
+    "probe"
+  ]
+}

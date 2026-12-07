@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4v-lake-b01",
+  "purpose": "Paldea composed p1_wrlv: shore of the largest Violet lake (tile 02_07, surface y 49.23) at (1362.55, 53.381, -3776.45): lake water with Violet colour/fog, shore blend, river flow; then walk toward it",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w4v-lake-b01.json"
+  ]
+}

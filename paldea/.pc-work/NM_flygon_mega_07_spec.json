@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-lh-fly-mega-nm-07",
+  "purpose": "W18 Flygon holding Flygonite (2686), layer w18_custom_ingredient_ar. lh-fly-mega-nm-04 input verbatim through the trigger click 7920:RSTICK:6 (its ZL hold still ends at 8130); then no ZL/R/attacks: 8140 STICK_DOWN:20 (face the road), L camera reset at 8170 and 8300. Captures 7770/7960 as nm-04, then dense 8000-8650. Pass when Mega Flygon is visible on screen (panel HP 325 corroborates); fnprof f7500-8700.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NM_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NM_flygon_mega_07.json"
+  ],
+  "qa_save_seed": "stock-wild-target-01",
+  "hidden": true,
+  "muted": true
+}

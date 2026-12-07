@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-violet-acad-2f-stage-02",
+  "purpose": "Stage the exact Academy renderer placement using the observed typed ModelComponent shape",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 60,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_academy_2f.py", "stage"]
+}

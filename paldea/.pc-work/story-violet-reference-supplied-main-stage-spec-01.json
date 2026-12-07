@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-reference-supplied-main-stage-01",
+  "purpose": "Seal an independent private copy of the supplied Violet main for a native location check",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 22,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/stage_supplied_violet_main.py",
+    "--source",
+    "C:/Users/sjbel/Downloads/main"
+  ]
+}

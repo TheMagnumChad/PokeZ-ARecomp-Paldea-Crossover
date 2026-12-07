@@ -1,0 +1,16 @@
+{
+  "label": "hotel-violet-studio-reload-01",
+  "stop_frame": 3150,
+  "capture_frames": [
+    1740,
+    1940,
+    2160,
+    2320,
+    2640,
+    3020
+  ],
+  "input": "900:A:10,2050:STICK_LEFT:65,2230:RSTICK_RIGHT:50,2500:X:10,2800:B:10",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-violet-studio-save-01",
+  "violet_scene_ingredient": "violet-hotel-studio-01"
+}

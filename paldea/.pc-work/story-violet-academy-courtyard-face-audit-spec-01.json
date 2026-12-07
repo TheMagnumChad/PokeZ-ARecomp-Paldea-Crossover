@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-courtyard-face-audit-01",
+  "purpose": "Distinguish nominal collapse from conservative area checks across both palettes of the 242 exact original courtyard primitives",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_courtyard_face_audit.py"
+  ]
+}

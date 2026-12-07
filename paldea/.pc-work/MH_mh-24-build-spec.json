@@ -1,0 +1,17 @@
+{
+  "label": "mh-24",
+  "purpose": "Relink the merged za-mh-24 candidate: mh-23 plus one module (MH_build.py LINEAR mh-24 block), hj3-egg (HJ3_egg.c via HJ3_build.py, LARECOMP_HJ_EGG=1|qa|trace; JP_eggs.md): SV picnic eggs (Compass basket 20 s, 10/8/5), A at the basket takes them, carried eggs hatch by walking, save_0/main.hjx sidecar. main.c + runtime/hle/input.c (one qa_hj3_input_observe A filter after HJ1's); hj3-egg is added outermost on 0x3784a4, 0xaa13c4 and 0xbd2268; +2 private symbols qa_hj3_input_observe, qa_hj3_egg_count. Data: private HJ/eggs-01/hj3_defines.h (JP_egg_rules.py build). MH_chain_selftest.py MH_build --build-label mh-24 proves mh-24 = mh-23 + exactly that text, the install call(s) and the gate switch. Every module defaults to off. Compiler job only, no game start.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_build.py",
+    "build",
+    "--build-label",
+    "mh-24"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

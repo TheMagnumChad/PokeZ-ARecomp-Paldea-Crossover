@@ -1,0 +1,25 @@
+{
+  "label": "stock-wild-focus-owner-01",
+  "stop_frame": 3420,
+  "capture_frames": [
+    3330,
+    3360,
+    3400
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:650",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "function_profile": {
+    "frames": [
+      3340,
+      3365
+    ],
+    "entries": [
+      "70004469e0",
+      "700044785c",
+      "7000446db4",
+      "7000447400"
+    ]
+  }
+}

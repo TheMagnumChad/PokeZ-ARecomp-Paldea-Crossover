@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a23h",
+  "purpose": "HZ variant a23h (CORRECTION 2026-12-01: only a16c ever battled; every W25C-menu run talks, warps the player onto the court and stops, with no prebattle transition read and no ee300 intro). This run: PRE-BATTLE CALL: a17b (-16b: stock trid/court/s13/s14/s20, our NPC as s2) built unchanged, with ONLY the stock API.SFF1F87E112A4234D(7) call added to our W25C menu block after the window closes (as stock Ev_sub_004_010 does before its result). Same boot, taps and captures as a17. Readout (HZ_battle_start.md): a fade to black after the pick, then the NPC on the court and a send-out = the missing pre-battle call is the blocker; the same court warp with no battle = not this call alone.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_t1_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a23h.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

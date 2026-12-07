@@ -1,0 +1,16 @@
+{
+  "label": "paldea-fj234",
+  "purpose": "W4Town: p1_wrlv with SV towns streamed in the open world (layer town). Arrive in the open field 90 units outside Levincia (c03) at [3940.32, 43.859, -2397.97]; the town lies toward heading -45.0 deg (arrival facing is not controlled). Stand through the dawn reload, look 180 deg and back, then 4 dash out-and-back legs (up/right/down/left, ~12 s each way) so one leg runs into the town on foot. Pass = no loading tip, fade or area change while entering (PLACENAME stays p1_wrlv; the read log shows the p1_nb/p1_n town parts read before the town edge), buildings and props visible from the field before arrival, walls/fences block, animated objects (lanterns, windows, signs) present and no stall, the player walks the street and back out. Doors stay closed CE stubs; no NPCs yet (W24). Hard-linked sealed assets (BU a03 method).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4Town_towns.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj234.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

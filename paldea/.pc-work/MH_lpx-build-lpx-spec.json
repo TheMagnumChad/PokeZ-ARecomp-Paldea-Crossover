@@ -1,0 +1,16 @@
+{
+ "label": "lpx-build",
+ "purpose": "mh-83b = mh-83 + UR League Points Starfall clears through the CV sidecar (off). Base: mh-83 = mh-82 + WJ form count / XT wild-split / XD lock-on / WJ dex milestones / WJ gift step + XD12 grants + sidecar xg-flags-03 (all off). Base: mh-82 split 6/6: build za-mh-83b from the prepared memo (compile + relink only).",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_split_build.py",
+  "build",
+  "mh-83b"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

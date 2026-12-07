@@ -1,0 +1,15 @@
+{
+  "label": "paldea-w12-ha-seal-01",
+  "purpose": "Link sealed -03b plus the HA files into w12-sv-pokemon-03-c and write build-03c-receipt.json. Rerun if repeat is true.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/HA_build.py",
+    "seal"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  }
+}

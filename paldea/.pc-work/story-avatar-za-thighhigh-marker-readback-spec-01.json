@@ -1,0 +1,8 @@
+{
+  "label": "paldea-story-avatar-za-thighhigh-marker-readback-01",
+  "purpose": "Verify native full marker buffer readback and seal both exact wardrobe frames at 3500",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 36,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_za_thighhigh_marker.py", "verify"]
+}

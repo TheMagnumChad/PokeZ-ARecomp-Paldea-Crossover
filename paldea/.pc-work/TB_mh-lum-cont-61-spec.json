@@ -1,0 +1,17 @@
+{
+  "label": "mh-lum-cont-61",
+  "purpose": "TB Lumiose regression gate (continue leg) for host za-mh-61: fresh Continue on the play Save, Boxes show the catch, cafe travel, then provisional bag. Modules OFF like the MH smoke; boot gate must report 0 switches. Captures <= 1400 frames apart; success writes runs/mh-lum-cont-61/TB_result.json, which W21 promotion requires. Hidden, muted, private save copy.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1050,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TB_lumiose_regress.py",
+    "mh-61",
+    "--mode",
+    "continue"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

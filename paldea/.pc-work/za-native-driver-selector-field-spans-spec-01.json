@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-native-driver-selector-field-spans-01",
+  "purpose": "Account for the 22 residual companion-placement bytes and identify their exact typed or unattributed storage offsets",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_driver_selector_control.py",
+    "--field-spans"
+  ]
+}

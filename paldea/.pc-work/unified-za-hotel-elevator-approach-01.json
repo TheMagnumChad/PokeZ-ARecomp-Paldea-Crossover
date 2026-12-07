@@ -1,0 +1,8 @@
+{
+  "label": "hotel-elevator-approach-01",
+  "stop_frame": 4470,
+  "capture_frames": [2900, 3060, 3280, 3480, 3780, 4020, 4270, 4440],
+  "input": "900:A:10,2980:STICK_RIGHT:22,3150:STICK_UP:100,3370:STICK_LEFT:18,3630:STICK_UP:34,3900:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-z9-arrival-save-01"
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w5-ao-0501-read-01",
+  "purpose": "Verify full reads of the Violet-derived Z-A encounter, spawner and transform tables and the numbered p1_0501 scene through the established hidden W4 arrival route. Provider publication, spawning and capture require separate tests.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 420,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AO_w5_native.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AO_w5_native_control.json"
+  ]
+}

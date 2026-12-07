@@ -1,0 +1,17 @@
+{
+  "label": "mh-32",
+  "purpose": "Relink the merged za-mh-32 candidate: mh-31 (sv-slide; MC rebased mh-32 from mh-30 onto mh-31) plus one module (MH_build.py LINEAR mh-32 block), ct-habitat (LX_ct_habitat.c via LX_ct_build.py, LARECOMP_W17_HABITAT=1): CT's W17 -03 Habitat readers - five stock dispatchers 0x2c8e5a0/5bc/770/798/7c0 remap the species to the -03 distribution alias in the SV Pokedex views, map show 0x2cb1768 routes to clear 0x2cb171c; all six entries exclusive; main.c only; +1 private symbol qa_ct_hab_redirects (qa_ link rename applies via LINK_RENAME_LABELS). Data is the mounted W17 -03 layer (GO_layer.habitat), no env. MH_chain_selftest.py MH_build --build-label mh-32 proves mh-32 = mh-31 + exactly that text, the install call and the gate switch; the qa_ link rename (LINK_RENAME_LABELS) and the compile fixes apply at build time. Needs za-mh-31 (sv-slide) built and smoked first. Every module defaults to off. Compiler job only, no game start.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_build.py",
+    "build",
+    "--build-label",
+    "mh-32"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

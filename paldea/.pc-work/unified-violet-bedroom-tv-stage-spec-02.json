@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-violet-bedroom-tv-stage-02",
+  "purpose": "Verify the selected TV template rest pose, then stage the exact render-only placed object",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 75,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_tv.py", "stage"]
+}

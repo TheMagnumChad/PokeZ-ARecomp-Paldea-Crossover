@@ -1,0 +1,12 @@
+{
+  "label": "paldea-fj236",
+  "purpose": "Terarium composed p1_db2v (p1_db2b + W4V grass): W4D clear Central Plaza start (1136.61, 177.269, -909.77), looking out over the Savanna/Coastal grass (tiles 22_01/23_01, the densest Terarium grass). Pass = Terarium grass and flowers on the biome ground, none on the plaza floor; same checks as w4v-grass-poco-a01",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj236.json"
+  ]
+}

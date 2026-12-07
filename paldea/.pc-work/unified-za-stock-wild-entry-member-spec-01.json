@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-stock-wild-entry-member-01",
+  "purpose": "Identify one bounded member of the exact 272-byte stock Wild Zone archive read without exposing its body",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_wild_entry_member.py"
+  ]
+}

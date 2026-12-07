@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-heightfield-reduction-02",
+  "purpose": "Test exact hierarchical min/max reductions in one sealed original 05_01 collider",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_heightfield_reduction.py"
+  ]
+}

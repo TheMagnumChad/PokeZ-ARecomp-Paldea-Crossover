@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-clerk-unpause-15-build",
+  "purpose": "Driver host clerk-unpause-15: -14 plus Lumiose restore from every area-builder name (timer 600 frames after t1) and a taxi-bank loader trace",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 150,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_clerk_unpause_scope8.py",
+    "build"
+  ]
+}

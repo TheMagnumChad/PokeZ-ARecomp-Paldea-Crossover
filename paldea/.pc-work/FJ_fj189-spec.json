@@ -1,0 +1,15 @@
+{
+  "label": "paldea-fj189",
+  "purpose": "W4Z Area Zero p1_az0b: arrive at the Zero Gate descent landing (SV map_change_field_to_atlantis); default pitch, 8 x 45 deg yaw after dawn, then a walk. Pass: field control on textured crater ground (not void), crater walls, research station 1 and the crystals in view with materials (no flat colour / missing crystals), no stall or fall, no stripes on BGLayer rock, cells read before the walk reaches them",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4Z_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj189.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-academy-p1-time-source-01",
+  "purpose": "Project the exact delivered Academy P1 descriptor's 24 rows for clock-shaped keys without writing data or launching the game",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_p1_time_source.py"
+  ]
+}

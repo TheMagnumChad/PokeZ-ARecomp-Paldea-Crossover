@@ -1,0 +1,27 @@
+{
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QU_tm_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QU_qu-tm-buy-a01.json"
+  ],
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "FT_BC": "on",
+    "PYTHONIOENCODING": "utf-8",
+    "W4C_COL_BANDS": "m,l,xl,xxl",
+    "W4TOWN_COL": "sv",
+    "W4T_CLIFF_FADE": "min",
+    "W4T_CLIFF_LOD": "pin",
+    "W4T_CLOD_SHADOW": "off",
+    "W4T_IDX": "keep",
+    "W4V_CLOD_LEVEL": "streamed",
+    "W4V_DETAIL_COL": "none",
+    "W4V_WATER_LOD": "resident",
+    "W4_SRT_VERSION": "2"
+  },
+  "label": "qu-tm-buy-a01",
+  "purpose": "Requires za-mh-41, QU tm-05 and price-05. Arrive directly at the Cortondo TM counter. The private QA copy has the native Bug Badge flag set and starts without TM001 Take Down. Capture TM001 as the first available row, buy it once, close and reopen the same counter. Capture the reopened lineup without TM001. A visible Owned or greyed row fails. The runner requires available then owned-hide native evaluations, exactly one purchase, matching wallet debit and one TM001 in the authenticated Save.",
+  "timeout_seconds": 2400
+}

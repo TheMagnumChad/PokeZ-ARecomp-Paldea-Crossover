@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-reference-lighthouse-map-declared-01",
+  "purpose": "Compare the stable native draw and declared sampler metadata of the exact signed Lighthouse map pan",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 235,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_map_pan_declared.py",
+    "--run"
+  ]
+}

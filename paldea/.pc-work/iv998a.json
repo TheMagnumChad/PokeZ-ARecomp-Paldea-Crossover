@@ -1,0 +1,24 @@
+{
+  "label": "iv998a",
+  "stop_frame": 6500,
+  "capture_frames": [
+    5300,
+    5800,
+    5950,
+    6100,
+    6400
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:650,3478:ZR:24,5600:STICK_UP:120,5800:RSTICK_LEFT:60",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "gk_species": 998,
+  "w8t_host": {
+    "module": "w8t-spawn-trace",
+    "env": {
+      "LARECOMP_W8T_SPAWN_TRACE": "1"
+    },
+    "log_prefix": "[w8t]",
+    "expect": "installed 1 mode=trace hooks=7/7 writes=0; create/commit lines around the Wild Zone 1 entry; actor lines for candidates; player lines with valid=1"
+  }
+}

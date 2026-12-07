@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-violet-acad-2f-col-stage-01",
+  "purpose": "Stage the exact Academy lobby scene collisions in the native second-floor room at their unshifted renderer coordinates",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 60,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_academy_2f_collision.py", "stage"]
+}

@@ -1,0 +1,69 @@
+{
+  "requested_by_user": "Move all work offline for now because GitHub usage is nearly exhausted",
+  "goal_remains_active": true,
+  "enabled": true,
+  "updated_utc": "2026-11-22T01:32:21.310851+00:00",
+  "cloud_stop_requested": true,
+  "active_native_child_or_waiter": false,
+  "prohibited": [
+    "GitHub tools and API requests",
+    "git fetch/pull/push/clone or lazy fetch",
+    "Remote source searches and downloads",
+    "New cloud work"
+  ],
+  "uncached_cloud_docs_not_fetched": "28fd917",
+  "continue_local": [
+    "Cached authored sources and local Git operations with protocols disabled",
+    "Existing local compiler/runtime/game data",
+    "Private native diagnostics, fixtures and builds through shared slot",
+    "Local peer slot coordination"
+  ],
+  "latest_cached_cloud_source": "15fd201",
+  "source_checkpoint": "D:/Games/Paldea/pc-agent-20261114/offline-checkpoint-20261115/cached-authored-source.bundle",
+  "cloud_stop_confirmed": true,
+  "cloud_retained_revision_not_fetched": "eb8acee",
+  "checkpoint_verified_complete_history_refs": 23,
+  "authored_controls_checkpoint": "D:\\Games\\Paldea\\pc-agent-20261114\\offline-checkpoint-20261115\\authored-controls-01",
+  "one_time_crossover_clone": {
+    "authorized": true,
+    "completed": true,
+    "checkout": "D:\\Games\\Paldea\\PokeZ-ARecomp-Paldea-Crossover",
+    "source_revision": "27470de",
+    "remote_work_resumed": false
+  },
+  "last_authorized_launcher_publication": {
+    "completed": true,
+    "updated_utc": "2026-11-22T01:32:21.310851+00:00",
+    "repository": "https://github.com/TheMagnumChad/PokeZ-ARecomp-Paldea-Crossover",
+    "branch": "pokemon-za",
+    "commit": "76d620c8e927e5b98ef5d34ef16648093f679490",
+    "commit_url": "https://github.com/TheMagnumChad/PokeZ-ARecomp-Paldea-Crossover/commit/76d620c8e927e5b98ef5d34ef16648093f679490",
+    "tree": "70305f5febc1544bad503f9b407a61498a2f7021",
+    "authored_files": [
+      ".gitignore",
+      "README.md",
+      "runtime/main.c",
+      "runtime/ui/launcher.mm",
+      "Open Crossover.cmd",
+      "crossover.example.json",
+      "docs/crossover.md",
+      "tools/crossover.py",
+      "tools/test_crossover.py"
+    ],
+    "validation": "Windows host build, eight synthetic tests, hidden muted launcher smoke; staged whitespace check passed",
+    "remote_tree_matches_reviewed_local_tree": true,
+    "local_branch_aligned": true,
+    "working_tree_clean_with_normalized_line_endings": true,
+    "ci_skipped": true,
+    "workflow_runs_observed": 0,
+    "private_game_data_and_configuration_excluded": true,
+    "authorization": "User: We can push these changes to the new Git for now",
+    "scope": "This launcher publication and verification only; broader remote source work and new cloud jobs remain disabled"
+  },
+  "github_rule_2026_11_29": {
+    "approved_by_user": "Write the GitHub rule update into AGENTS.md and the handoffs (2026-11-29 21:59 UTC)",
+    "applied_utc": "2026-11-29T22:17Z",
+    "text": "GitHub rule (user-approved 2026-11-29, replaces the offline-only GitHub ban): Work and commit locally. Don't push every change, and don't use GitHub cloud workspaces/Codespaces, cloud agent jobs or Actions/CI runs. Batch the authored work into occasional large pushes at major milestones, after confirming with the user. Fetch/pull from GitHub only when actually needed. Other internet use (research, docs, tool downloads into a dedicated D: folder, treated as untrusted) is allowed. Never download game content or keys. Game data, keys and saves stay private on D:, and are never packaged or committed. The shared-lock and hidden-test rules are unchanged.",
+    "supersedes": "the GitHub/remote-Git entries of 'prohibited': pushes are batched at milestones after user confirmation, fetch/pull only when needed; cloud workspaces, cloud agent jobs and Actions/CI stay prohibited"
+  }
+}

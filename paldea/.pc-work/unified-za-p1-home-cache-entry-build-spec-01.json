@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-p1-home-cache-entry-build-01",
+  "purpose": "Relink the bounded read-only bedroom room-entry cache census",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 230,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_home_camera_cache_entry.py",
+    "--build"
+  ]
+}

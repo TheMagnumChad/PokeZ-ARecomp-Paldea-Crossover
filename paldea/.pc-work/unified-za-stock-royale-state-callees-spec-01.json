@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-royale-state-callees-01",
+  "purpose": "Resolve 18 retained StateMgr x0 calls and inspect bounded direct callee field access",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_royale_state_callees.py",
+    "--probe"
+  ]
+}

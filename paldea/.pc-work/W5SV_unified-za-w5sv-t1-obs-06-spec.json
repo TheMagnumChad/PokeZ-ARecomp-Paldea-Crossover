@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w5sv-t1-obs-06",
+  "purpose": "W5SV v4 observe mode on host-06 (same route and gates as t1-obs-05; no runtime table: compiled default). Confirms v4 changed nothing in observe mode: installed line \"v4 ... compiled -\". Run after build-06. No compiler may run during it.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 600,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_v4_build.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_unified-za-w5sv-t1-obs-06.json"
+  ]
+}

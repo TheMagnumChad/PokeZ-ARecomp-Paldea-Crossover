@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-taxi-publish-01-build",
+  "purpose": "Relink a private native fare destination observer",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 60,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_place_use.py",
+    "build"
+  ]
+}

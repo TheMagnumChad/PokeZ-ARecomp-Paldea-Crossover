@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-pose-01",
+  "purpose": "Compare the verified Studio and House scene objects for common bounded pointer and pose-field layouts",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 12,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_hotel_pose.py"
+  ]
+}

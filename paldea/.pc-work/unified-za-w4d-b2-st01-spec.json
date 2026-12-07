@@ -1,0 +1,17 @@
+{
+  "label": "paldea-unified-za-w4d-b2-st01",
+  "purpose": "W4D static staging (no game, no compiler; HEAVY D: writes, resumable): Blueberry's Terarium as one streamed area p1_dlc2. Stages any missing terrain colliders for the 16 tiles (W4_area_import), the region's 40 Violet ground layers (terrain_splat_tex_2) as Z-A ground textures, 16 tile parts (blend ground + LOD + plants + the cell's s/m AQ donors), the place parts (Central Plaza, Chargestone Cavern, Torchlit Labyrinth; za colliders, animation clips) and the always-loaded far set (resident + l/xl bands), then the blocks, root, registry row and the run specs. One watched child per step (2 GB cap, W4D_RAM_CAP_GB). If the slot ends first or a part fails, rerun this same spec: finished parts are skipped.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4D_dlc_world.py",
+    "--stage",
+    "p1_dlc2",
+    "--lod",
+    "combine",
+    "--col",
+    "za"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-instance-owner-inventory-01",
+  "purpose": "Resolve the exact three Z-A .trins owners and their coverage in retained station and Hotel controls using directory metadata only",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_instance_owner_inventory.py"
+  ]
+}

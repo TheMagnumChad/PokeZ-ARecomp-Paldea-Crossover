@@ -1,0 +1,9 @@
+{
+  "label": "stock-wild-travel-01",
+  "stop_frame": 4590,
+  "capture_frames": [2360, 2920, 3200, 3510, 3970, 4250, 4530],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2270:MINUS:10,2420:DOWN:10,2540:DOWN:10,2660:DOWN:10,2780:DOWN:10,3020:A:10,3330:A:10,3630:A:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "render_at_1x": true
+}

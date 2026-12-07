@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-p1-home-camera-pitch-build-01",
+  "purpose": "Relink the private held bedroom camera with one typed post-refresh pitch calibration",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_home_camera_pitch.py",
+    "--build"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-estate-qx-beach-path-01",
+  "purpose": "Close the verified original Private Beach gate dialogue and make one bounded advance along the visible path toward Nemona",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 315,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-estate-qx-beach-path-01.json",
+    "--archive-trace"
+  ]
+}

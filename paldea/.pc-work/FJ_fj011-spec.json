@@ -1,0 +1,15 @@
+{
+  "label": "paldea-fj011",
+  "purpose": "Replay full plant-free Mesagoza with its missing animation companions and clips restored",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 600,
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  },
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CI_run_mesagoza.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj011.json"
+  ]
+}

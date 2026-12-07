@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-w10-ax-neck-02",
+  "purpose": "Check the Z-A neck on Uva Spring in the Outfit preview at Y zoom and from both sides, then check the collar and cuffs during field movement on the private wardrobe seed",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 350,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\AX_neck_qa.py"
+  ]
+}

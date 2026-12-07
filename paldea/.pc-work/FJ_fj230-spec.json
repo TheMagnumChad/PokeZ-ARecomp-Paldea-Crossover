@@ -1,0 +1,16 @@
+{
+  "label": "paldea-fj230",
+  "purpose": "W4D2 native check of p1_db2v (composed by unified-za-w4d2-b2-stack-st01; hidden, muted, private save copy, hard-linked sealed assets). Start [379.63, 396.51, -1031.11]. Terarium Polar Biome high ground (W4D start lifted onto n_cliff51_04): pan then four walk legs. Pass = snow/ice cliffs solid and walkable on top, no stripe dither, dome frame and the other three biomes on the horizon (world-space LOD, no corner stack), the sea holes keep a floor, no sky block under the dome ceiling; note the light/sky (SV uses the dome's own sky; here the stock W4 sky).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4D2_dlc_parity.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj230.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

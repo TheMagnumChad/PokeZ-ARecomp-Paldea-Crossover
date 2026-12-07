@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-lwb-albedo-identity-stage-01",
+  "purpose": "Stage one byte-identical original Z-A stock trousers albedo at its exact private loose path",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_stock_lwb_albedo_identity.py",
+    "stage"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-stock-wild-factory-pan-01",
+  "purpose": "Replay the signed stock Fletchling identity route with one right camera pulse and the released paired-marker host and library",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 355,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_stock_wild_factory_identity.py",
+    "run-pan-private"
+  ]
+}

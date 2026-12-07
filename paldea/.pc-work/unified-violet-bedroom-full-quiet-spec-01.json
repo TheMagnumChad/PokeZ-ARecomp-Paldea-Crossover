@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-bedroom-full-quiet-01",
+  "purpose": "Traverse the original Violet ground floor with all three colliders and the native Z-A avatar and save the clean room test",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 265,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-violet-bedroom-full-quiet-01.json"
+  ]
+}

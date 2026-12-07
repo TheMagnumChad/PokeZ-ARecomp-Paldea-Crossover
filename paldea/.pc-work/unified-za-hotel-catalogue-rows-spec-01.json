@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-hotel-catalogue-rows-01",
+  "purpose": "Check only the exact Hotel pack's file-to-pack row widths and local ordinal relations in the sealed catalogue",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 29,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_hotel_catalogue_alias.py",
+    "--describe-rows"
+  ]
+}

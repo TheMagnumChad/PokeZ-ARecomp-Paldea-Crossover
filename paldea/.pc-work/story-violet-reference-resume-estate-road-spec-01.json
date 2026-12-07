@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-reference-resume-estate-road-01",
+  "purpose": "Confirm the private native road save reopens near the original estate",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 190,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--resume-estate-road",
+    "--archive-trace"
+  ]
+}

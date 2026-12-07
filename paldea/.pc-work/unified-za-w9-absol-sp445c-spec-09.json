@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w9-absol-sp445c-09",
+  "purpose": "H-cfg single variable: sp445 (stock Absol arena rows, devNo 445 formNo 0) + Garchomp pm0445_00_00_bousou.trpokecfg (copy of its plain cfg, as Absol ships). Arena = the missing per-species Rogue cfg caused the white screen",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 640,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w9-absol-sp445c-09.json"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6-ap-royale-terminal-01",
+  "purpose": "Optional continuation using the known stock winning route. Capture the result and FieldMain return after the observed request.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 420,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AP_replay.py",
+    "terminal"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

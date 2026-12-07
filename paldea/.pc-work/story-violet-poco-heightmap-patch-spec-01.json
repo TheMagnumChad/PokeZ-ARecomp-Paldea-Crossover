@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-heightmap-patch-01",
+  "purpose": "Check source-local Poco point support and build an in-memory native collision candidate only after exact source validation",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 55,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_heightmap_patch.py"
+  ]
+}

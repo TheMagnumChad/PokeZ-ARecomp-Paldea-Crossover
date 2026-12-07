@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-violet-uniform-bottoms-fit-probe-01",
+  "purpose": "Measure the exact p2 donor bottoms row against the verified pants target and untouched native belt and pantshole extents",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_bottoms_fit_probe.py"
+  ]
+}

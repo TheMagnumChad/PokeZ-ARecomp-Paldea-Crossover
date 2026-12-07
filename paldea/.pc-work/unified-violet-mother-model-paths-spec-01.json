@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-mother-model-paths-01",
+  "purpose": "Check two grounded Mother model paths and the locator anchor against the authenticated original kitchen trace",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 22,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_mother_model_paths.py"
+  ]
+}

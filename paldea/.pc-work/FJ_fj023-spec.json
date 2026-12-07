@@ -1,0 +1,16 @@
+{
+  "label": "paldea-fj023",
+  "purpose": "Hold until W12 -03b is sealed and its Wild Zone replay passes. Mount W12 -03b and W16 v6. Replay the original AC table read at p1_0501 using the 665/18 fixture. Check table delivery and whether the exact form appears.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 420,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AC_w5_native.py",
+    "--forms",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj023.json"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  }
+}

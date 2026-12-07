@@ -1,0 +1,11 @@
+{
+  "label": "paldea-delibird-sack-walk-install-161",
+  "purpose": "Install the visually verified sack correction without replacing the current save",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 90,
+  "command": [
+    "C:\\Games\\Paldea\\KarPur\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\install_delibird_sack.py",
+    "baseline-07"
+  ]
+}

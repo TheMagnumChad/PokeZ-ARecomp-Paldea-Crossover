@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-hotel-2f-exit-z-marker-pose-01",
+  "purpose": "Verify the private edited member read and compare the matched native Save positions",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_2f_exit_pose.py",
+    "--control-sha256", "8b2fbc078cc79ed2557c6e9ccb0ecc2bf892b2611236927eeab938db9c32d813",
+    "--receipt-sha256", "41cf30b275f458d6fa0aab9d00a359ac98ef463c7df9ae3783fe7cecab16f1fa",
+    "--arrival-frame-sha256", "a2e8986ec53ef976212158f7498c332491797cd3ebdcdabc78bc3d2df37c42fb",
+    "--save-frame-sha256", "1b8f9a5ecc5f370d09c6f3971c1a7bb6ff1c02673e4110992728bdbb8ae21ef0",
+    "--main-sha256", "3351c0f34e6a212e96129b63a9719115e489869e4ff81345fede1f5b19b92f59"
+  ]
+}

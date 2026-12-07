@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-reference-bedroom-stairs-01",
+  "purpose": "Follow the privately replayed Violet player walk from the rug toward the visible first-room staircase",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 260,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--bedroom-stairs",
+    "--archive-trace"
+  ]
+}

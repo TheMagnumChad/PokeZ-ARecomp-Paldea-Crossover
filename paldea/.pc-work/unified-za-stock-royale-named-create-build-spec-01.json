@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-stock-royale-named-create-01-build",
+  "purpose": "Relink only private stock host units for the default-off signed Royale named-create observer",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 200,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_royale_named_create.py", "--build"]
+}

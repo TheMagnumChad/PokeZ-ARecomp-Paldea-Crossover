@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-defer-clerk-02-build",
+  "purpose": "Build the private Academy clerk deferral test",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 120,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_defer_clerk.py",
+    "build"
+  ]
+}

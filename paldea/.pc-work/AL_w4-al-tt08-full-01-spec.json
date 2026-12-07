@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4-al-tt08-full-01",
+  "purpose": "Use the existing tt08 scene at its terrain-supported arrival",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 500,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AL_town_stall_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AL_w4-al-tt08-full-01.json"
+  ]
+}

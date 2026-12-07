@@ -1,0 +1,22 @@
+{
+ "label": "paldea-unified-za-qs2-egg-free-a01",
+ "purpose": "SV picnic on the mh-24 host at Poco (nb-pic-open-a01bc route and input to the open): party Ditto + Lucario + Mewtwo + Xerneas + Zygarde with ONE free slot (qs2-seed-free-a01 seed), real party breeding (LARECOMP_HJ_EGG=1; random rolls, Bad tier 50/100 per 20 s roll). Pass: log [hj3] installed 1 mode=on, [hj3] party source=save ... slots=5 bad=0 and [hj3] roll pair=0,1 (Ditto + Lucario) lines about every 20 s of the picnic; the early A at f10900 takes nothing; after the first [hj3] egg line the next A at the basket shows the basket prompt (f+40 capture; or takes at once on a build without it) and a [hj3] take line with party+1; the party bar/HUD shows a sixth member (an Egg, hidden stats) after the take (f+150 vs f-20); the basket does not duplicate it on the confirm A; pack-up logs [hj3] lost basket=<surplus>. A party that stays at five after party+1, a duplicate, or the stock \"received a Pokemon\" report/dex entry fails.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QS2_run.py",
+  "picnic",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QS2_qs2-egg-free-a01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "LARECOMP_QA_WALL_S": "1500",
+  "LARECOMP_HJ_PICNIC": "1",
+  "HJ_MH_HOST": "mh-24",
+  "LARECOMP_HJ_EGG": "1"
+ }
+}

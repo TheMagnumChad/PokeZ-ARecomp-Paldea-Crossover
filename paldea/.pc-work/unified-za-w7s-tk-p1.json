@@ -1,0 +1,24 @@
+{
+  "label": "w7s-tk-p1",
+  "stop_frame": 3200,
+  "capture_frames": [
+    2380,
+    2440,
+    2490,
+    2520,
+    2560,
+    2600,
+    2650,
+    2690,
+    2720,
+    2780,
+    2850,
+    2900,
+    2950,
+    3050
+  ],
+  "input": "900:A:10,2300:STICK_UP:8,2360:STICK_RIGHT:10,2420:STICK_DOWN:6,2480:A:10,2680:A:10,2880:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "cl-drv-tr",
+  "academy_area_registry_ingredient": "academy-registry-own-scene"
+}

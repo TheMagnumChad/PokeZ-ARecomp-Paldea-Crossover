@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-academy-native-map-01",
+  "purpose": "Check whether the original Z-A map and station travel list are available from the saved, fully converted Violet Academy lobby",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 235,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-violet-academy-native-map-01.json"
+  ]
+}

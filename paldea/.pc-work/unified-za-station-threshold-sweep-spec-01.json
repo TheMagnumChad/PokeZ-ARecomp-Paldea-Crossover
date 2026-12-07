@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-threshold-sweep-01",
+  "purpose": "Approach the automatic station threshold on adjacent alignments before testing the native third Leave choice",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 290,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-station-threshold-sweep-01.json"
+  ]
+}

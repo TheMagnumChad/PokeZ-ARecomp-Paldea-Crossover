@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a22c",
+  "purpose": "W6C Fix 20 variant a22c (a21b review). a21b (Distan row, Spinarak L16 with legal moves) stalls; a20c/a19b (Binacle) battle; reads after cmn_pokeball_dummy_00 differ only in the lead wild_single and move effects. This run: BINACLE, a21b SLOT: Distan row, Binacle L16 with the a21b non-species slot fields and its four legal level moves [Infestation, Rock Throw, Bubble Beam, Rock Blast]. Same boot, taps and captures as a21. Readout (W6C_trainer_battles.md Fix 20): a22a stalls: stock Spinarak trainer cannot battle in our setup; a22b stalls: any non-Binacle lead stalls; a22c stalls: the four-move set, not the species.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_t1_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a22c.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

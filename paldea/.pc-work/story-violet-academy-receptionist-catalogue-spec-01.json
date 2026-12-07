@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-receptionist-catalogue-01",
+  "purpose": "Identify the exact original receptionist .ccdatam selector and its directly linked native part resources with a same-title control",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_receptionist_catalogue.py"
+  ]
+}

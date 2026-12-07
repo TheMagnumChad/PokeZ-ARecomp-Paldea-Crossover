@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CV_raids.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CV_cv-poco-raid-5s-04-f3.json"
+  ],
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "label": "paldea-unified-za-cv-poco-raid-5s-04-f3",
+  "purpose": "Hold for the sealed W12 -03b and passing -03b Wild Zone replay. Mount W12 -03b and W16 v6 before the CV arena. Lead slot after w6c-npc-proof-03 and the CR arena cfg proof. Arrive at a sourced Poco-area crystal, talk to the attendant and verify 5-star solo arena admission, intro, boss and attacks. Watch for the shield if the fight reaches its threshold.",
+  "timeout_seconds": 2400
+}

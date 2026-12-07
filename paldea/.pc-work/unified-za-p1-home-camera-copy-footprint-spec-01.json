@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-p1-home-camera-copy-footprint-01",
+  "purpose": "Prove the common footprint and first local use of the seven sealed bedroom getter stores",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_home_camera_copy_footprint.py"
+  ]
+}

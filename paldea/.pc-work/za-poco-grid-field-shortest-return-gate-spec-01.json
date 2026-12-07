@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-poco-grid-field-shortest-return-gate-01",
+  "purpose": "Resolve the earliest condition on the sealed 12-instruction return and prove its opposite route to the later field fork",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_field_link_gate.py",
+    "--shortest-gate"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-mega-request-grade-plus-only-01",
+  "purpose": "Replay the frozen locked-on Plus pulse with only the subsequent X cast removed",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_mega_request_grade_plus_only.py",
+    "--run"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-native-indoor-camera-contract-01",
+  "purpose": "Resolve the native Z-A FieldCamera controller and two exact parameter members against the matched indoor traces",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_indoor_camera_contract.py"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-compass-fixed-symbol-missing-keys-01",
+  "purpose": "Read the four missing fixed species/form keys and their original tableKey row multiplicities",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_fixed_symbol_missing_keys.py",
+    "--probe"
+  ]
+}

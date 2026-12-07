@@ -1,0 +1,18 @@
+{
+  "label": "ik-syn-02",
+  "purpose": "Syntax-only check of mh-17 merged units after the W8T near fix (lead).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/IK_syntax.py",
+    "--build-label",
+    "mh-17",
+    "--label",
+    "ik-syn-02"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

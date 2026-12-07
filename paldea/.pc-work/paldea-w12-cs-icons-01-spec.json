@@ -1,0 +1,15 @@
+{
+  "label": "paldea-w12-cs-icons-01",
+  "purpose": "Convert local SV form portraits with the W12 AR icon pipeline. Checkpoint every portrait. Rerun this phase if repeat is true.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W12_build_03.py",
+    "icons"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  }
+}

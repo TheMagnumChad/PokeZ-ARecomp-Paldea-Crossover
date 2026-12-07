@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-encounter-policy-02",
+  "purpose": "Use the original same-stem archive data and schema pair to read Fletchling form, levels, biome and lottery weights",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_encounter_policy.py",
+    "--paired-base"
+  ]
+}

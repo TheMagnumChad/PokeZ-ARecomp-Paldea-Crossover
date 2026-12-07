@@ -1,0 +1,15 @@
+{
+  "label": "paldea-violet-reference-bedroom-stairs-02",
+  "purpose": "Follow the visible original staircase opening from the verified private position at the upper railing",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 245,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--bedroom-stairs",
+    "--attempt",
+    "02",
+    "--archive-trace"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-receptionist-recipe-01",
+  "purpose": "Read only the original Violet receptionist and Mother character-creation recipes from their shared owner, then join directly established model paths to the retained lobby metadata",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 26,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_receptionist_recipe.py"
+  ]
+}

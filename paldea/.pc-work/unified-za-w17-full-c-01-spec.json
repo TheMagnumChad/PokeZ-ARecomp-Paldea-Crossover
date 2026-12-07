@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w17-full-c-01",
+  "purpose": "TR-W17-4 C: Continue from B save, reopen the Pok\u00e9dex",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 480,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w17_full_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w17-full-c-01.json",
+    "all"
+  ]
+}

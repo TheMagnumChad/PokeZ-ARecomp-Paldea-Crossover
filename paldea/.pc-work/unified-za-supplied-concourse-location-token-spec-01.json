@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-supplied-concourse-location-token-01",
+  "purpose": "Test the one allowlisted station area token in the exact reviewed private supplied-seed concourse checkpoint",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_station_save_location_token.py",
+    "--supplied-concourse"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+ "label": "xd-klawf-a03",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "XD Klawf chain step a01 on za-mh-75 + pc6gc (6336 MB), VX shared build + candidate_layers ['un-titans-06', 'un-titans-06-w12', 'w9-bosses-cr02', 'xd-event-compose-01'] + XD overlay {'arrival': True, 'event': True, 'memory': 'pc6gc'}. Hidden, muted, private save copy. a01: 3400/4200 player at the Stony Cliff arrival, Klawf visible up-slope; 9550-10700 lock-on reticle + Klawf HP bar, moves hitting it (Titan scale, Z-A boss HUD). Then: WF_site_save.py --capture-from xd-klawf-a03 --name xd-klawf-site --hour 10",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD2_klawf.py",
+  "run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD2_xd-klawf-a03.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "VP_TEST_HOST": "za-mh-75",
+  "LARECOMP_APP_MEMORY_MB": "6336"
+ }
+}

@@ -1,0 +1,22 @@
+{
+  "label": "paldea-unified-za-hotel-elevator-1f-return-token-01",
+  "purpose": "Verify the same native location record across the stock 2F source, returned 1F Save and fresh Continue",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 34,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_elevator_2f_saved_token.py",
+    "--return-1f",
+    "--save-receipt-sha256", "8656663544bb71fa3f84632c8f9d8142b81432e7ab10f56ac4469838e59c1231",
+    "--reload-receipt-sha256", "056d76c17c61b250edf97df62d901e9a83746d1c39c3e4df6afb29177f74ac08",
+    "--main-sha256", "7343ccff88094b60caea549849136a08d9508101a7341e81d717647ad0bcbf2d",
+    "--selection-frame-sha256", "0a2b32c1150927fd81a60a5fbdf7be0daa5e4da27b68e8b97d13098127f351ad",
+    "--arrival-frame", "6820",
+    "--arrival-frame-sha256", "bc6ef4e16c4a5bd7b56307a38c0bb04abd1d69fba898953834bf9235c5928cc8",
+    "--save-frame", "8170",
+    "--save-frame-sha256", "3597a64fad5a12de5baf614897037d47a8da3b681a932226cbdbaa7e63e26f7b",
+    "--reload-frame", "2900",
+    "--reload-frame-sha256", "c0311688620ed166591ddc85542c92cc5b928068c1e3f2107c3ef5df9c927e00"
+  ]
+}

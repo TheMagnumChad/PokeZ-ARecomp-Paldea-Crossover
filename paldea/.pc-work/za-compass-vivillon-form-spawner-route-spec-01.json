@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-compass-vivillon-form-spawner-route-01",
+  "purpose": "Join the two stock Vivillon forms to their original appearance and transform rows and report the stored field conditions",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_vivillon_form_spawner_route.py"
+  ]
+}

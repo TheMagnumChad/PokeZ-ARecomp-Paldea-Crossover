@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-compass-stock-spawner-950-point-census-01",
+  "purpose": "Count only the two exact stock _950 three-digit named descendants in the authenticated original numbered leaf",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_spawner_950_point_census.py"
+  ]
+}

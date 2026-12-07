@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-w5r-lottery-host-03-build",
+  "purpose": "W5R reg-03 step 1: relink the private default-off Z-A 2.0.2 host into the NEW folder private/w5r-lottery-host-03 with W5R_lottery.c (unchanged, host-02 behaviour) plus W5R_slot53_gate.c, the observe-only slot-53 gate trace from BQ_slot53.md (entry hooks on slot 22 0x29c7df0, its checks 0x29ce118/0x29ca6e0/0x2031fc/0x29ce1e8 matched by exact return address, targets 0x6ad118/0xdc621c, outer/inner trigger callbacks 0xdc6514/0xdc660c when the dispatcher knows them; nothing written to guest memory; switch LARECOMP_W5R_GATE_TRACE=1). All symbols static, no exports, stock import set. Compiler job only; no game launch. No other native job may overlap.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 420,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5R_lottery_build.py",
+    "build",
+    "03"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

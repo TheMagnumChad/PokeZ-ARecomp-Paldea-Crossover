@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-stock-royale-event-battle-literal-flow-01",
+  "purpose": "Inspect only exact references to the one sealed EventBattle literal without move-wide search",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_royale_event_battle_literal_flow.py", "--probe"]
+}

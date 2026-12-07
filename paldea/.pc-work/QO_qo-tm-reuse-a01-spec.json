@@ -1,0 +1,12 @@
+{
+  "label": "qo-tm-reuse-a01",
+  "purpose": "Stock Z-A reusable-TM control. Open Bag from the retained W19 route, select TM04 Calm Mind (item 331), replace Hoopa slot 1 move, then use the same TM on Eternal Floette in party slot 2. Capture the TM pocket, both recipients, each teaching result and the remaining TM. The runner requires both moves and exactly one TM in an authenticated new Save. Candidate tab, row and menu timing requires calibration if captures diverge.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QO_tm_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QO_qo-tm-reuse-a01.json"
+  ]
+}

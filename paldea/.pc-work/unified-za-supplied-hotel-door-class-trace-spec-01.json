@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-door-class-trace-01",
+  "purpose": "Check exact doorway class and glue identifiers against the existing archive directory and native entry-versus-hold traces",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_hotel_transition_trace.py",
+    "--door-class-names"
+  ]
+}

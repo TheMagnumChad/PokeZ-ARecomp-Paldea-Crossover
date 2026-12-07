@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-heightmap-upload-01",
+  "purpose": "Fingerprint the exact original GPU upload layout of the already verified Poco height texture",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_heightmap.py"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-destination-conversion-01",
+  "purpose": "Read the native conversion between the Station destination and name lookup",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.65,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_taxi_destination_caller.py",
+    "--input-conversion"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "fz-sp",
+  "purpose": "FZ battle-setup trace on za-mh-18 (MH18_run.py, LARECOMP_FZ_BTL_TRACE=1, FZ_btl_trace.md): replay W6C a21b Spinarak (stalls) unchanged apart from label, host and trace. Readout: <qa fz-sp>/mh-module-run.json readout (topics, species, moves, fighters, partners, polled_tail).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH18_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/fz-sp.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

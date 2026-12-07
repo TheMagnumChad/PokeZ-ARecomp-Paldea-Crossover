@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-station-choice-row-leave-01",
+  "purpose": "Read the native Station Adieu row from the original getter with a hidden private save copy",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 345,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_choice_rows.py",
+    "--run",
+    "leave"
+  ]
+}

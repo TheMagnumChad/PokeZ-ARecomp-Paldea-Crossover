@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-mega-early-candidate-owners-01",
+  "purpose": "Seal exact stock unwind owners and bounded local behavior for the thirteen reviewed early Plus-cast entries",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_mega_early_candidate_owners.py"
+  ]
+}

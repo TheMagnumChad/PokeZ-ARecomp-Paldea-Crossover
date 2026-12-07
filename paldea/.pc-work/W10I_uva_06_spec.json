@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w10d-uva-06",
+  "purpose": "Re-check the four Uva Academy uniforms (W10I). Summer + Autumn tie: the neckband shows between the knot and the collar and runs UNDER the collar (not on top of it, not missing); knot at its normal height, sitting on the shirt; no tie on top of a collar point or the vest V band; Autumn blade fills the V to its tip and goes under the band (not cut short). Autumn vest: Violet's quilted puffer surface (horizontal channels, centre line, pocket welts) instead of a flat knit; no argyle (SV has none). Crests accepted, unchanged. Summer: f04680 front, f04760 front-right 3/4, f04840 right side, f04940 back-left 3/4 (sleeve crest), f05040 front-left 3/4. Autumn: f05480 right side, f05580 front-right 3/4, f05680 front (vest close-up at Y zoom), f05780 front-left 3/4, f05880 left side. Spring f03710/f03820 and Winter f06460/f06640 are regression checks. Field walk dropped; stop 6700.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W10I_uniforms.py",
+    "--replay",
+    "uva"
+  ]
+}

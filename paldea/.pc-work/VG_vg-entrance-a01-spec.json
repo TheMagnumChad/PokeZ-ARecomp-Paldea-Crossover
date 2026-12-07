@@ -1,0 +1,18 @@
+{
+  "label": "paldea-unified-za-vg-entrance-a01",
+  "purpose": "Hidden muted VG QA on a private save, stage bb-open-01, QA field p1_dlc2. Arrive at the entrance apron: Cyrano speaks the sdc02_0040 windows (headbb/fairybb), then talk to Lacey: the sdc02_0050 pre-battle windows and her welcome battle (fairy4_02_01, singles, all six slots), then the post-battle windows from Cyrano/Lacey. SDC02_0040 and SDC02_0050 are set. Pass = authenticated flags FSYS_YMAP_SCENARIO_SDC02_0040, FSYS_YMAP_SCENARIO_SDC02_0050 after the run, SV models with their own SV animation, no Z-A stand-in, battles in singles. Room scenes (club, cafeteria, reception) are not covered: they need the EB room layers on the release. Static author, unverified. See \"## VG\" in JN_house_hang.md.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VG_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VG_vg-entrance-a01.json"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "W6T_PROFILE": "stock",
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

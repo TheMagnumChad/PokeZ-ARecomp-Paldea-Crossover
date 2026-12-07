@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-stock-wild-factory-id-01",
+  "purpose": "Check one exact native Fletchling throw against the same stock actor generation retained from the early factory",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 355,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_stock_wild_factory_identity.py",
+    "run-private"
+  ]
+}

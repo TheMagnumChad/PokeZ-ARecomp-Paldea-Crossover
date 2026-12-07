@@ -1,0 +1,16 @@
+{
+ "label": "vt4-regen-02-materialize",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "purpose": "VT4 Compass regeneration step 2/11 (W12): Compass sv-root (personal, catalogue, model folders, monsname text); needs the player SV copy configured (materialize writes sv only with SOURCE.game); no own dry mode. Static data job (no game launch); never beside the queue. Writes only new labels ['D:/Games/Paldea/pc-agent-20261114/private/w12/sv-root-compass-01', 'D:/Games/Paldea/pc-agent-20261114/private/w12/materialize-compass-01']; refuses if they exist. ~40 min, ~5.2 GB. Run `VT4_regen.py dry materialize` first.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT4_regen.py",
+  "run",
+  "materialize"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

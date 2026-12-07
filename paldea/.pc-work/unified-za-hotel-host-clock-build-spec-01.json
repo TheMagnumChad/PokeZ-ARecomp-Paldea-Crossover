@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-hotel-host-clock-build-01",
+  "purpose": "Compile two authored timing units and relink a private Windows Z-A host with its cached host objects",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 280,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/build_za_hotel_host_clock.py"
+  ]
+}

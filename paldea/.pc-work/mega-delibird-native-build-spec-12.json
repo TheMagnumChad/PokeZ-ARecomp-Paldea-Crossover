@@ -1,0 +1,13 @@
+{
+  "label": "paldea-delibird-native-build-12",
+  "purpose": "Native Z-A Delibird redesign with real layer-mask colors, material UV transforms, original topology and rig; private D comparison renders",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 600,
+  "env": {
+    "BLENDER_USER_CONFIG": "D:\\Games\\Paldea\\pc-agent-20261114\\private\\mega-delibird-native-04\\blender-profile"
+  },
+  "command": [
+    "C:\\Games\\Paldea\\KarPur\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\run_delibird_native_authoring.py"
+  ]
+}

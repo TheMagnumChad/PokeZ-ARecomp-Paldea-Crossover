@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-p1-home-camera-entity-preflight-02",
+  "purpose": "Normalize the previously typed stock seamless template envelope and verify one private centered-bedroom camera object in memory",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 42,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_violet_opening_bedroom_camera_entity.py"
+  ]
+}

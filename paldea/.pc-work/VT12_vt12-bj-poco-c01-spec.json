@@ -1,0 +1,14 @@
+{
+ "label": "vt12-bj-poco-c01",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1800,
+ "depends_on": "vt12-bj-poco-compass-01 (data job above; queue after it lands)",
+ "purpose": "Twin of bj-poco-r06 on the Compass Poco witness stage w13/fixed-gifts-03-allver-cpoco: same route/frames/input; PASS = the witness species at the Compass level (printed by the data job and by --check) appears after field control returns. Stock bj-poco-r06 showed the unchanged Ralts Lv6.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT12_bj_poco_run.py",
+  "--run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT12_bj-poco-c01.json"
+ ]
+}

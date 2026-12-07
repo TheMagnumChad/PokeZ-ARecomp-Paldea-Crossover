@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-hotel-2f-carrier-name-build-01",
+  "purpose": "Relink a private observer for the single verified pathname and its chosen converter branch",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 220,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_hotel_2f_destination_live.py",
+    "--build-name"
+  ]
+}

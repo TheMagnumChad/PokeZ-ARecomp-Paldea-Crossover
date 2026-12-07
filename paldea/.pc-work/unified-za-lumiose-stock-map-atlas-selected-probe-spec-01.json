@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-lumiose-stock-map-atlas-probe-02",
+  "purpose": "Check visible replacement of the exact selected stock Lumiose _01 atlas in the copied save",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_lumiose_stock_map_atlas_probe.py",
+    "--run-selected"
+  ]
+}

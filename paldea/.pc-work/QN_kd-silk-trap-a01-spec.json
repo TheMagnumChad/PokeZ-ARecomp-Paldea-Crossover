@@ -1,0 +1,12 @@
+{
+  "label": "kd-silk-trap-a01",
+  "purpose": "za-mh-29 built and smoked, KD on with W20 moves-07. Private Wild Zone 1 Garchomp fight, Teal Ogerpon in active slot 2 (test move on Y). Require KD on hooks=6/6 and guard move=852 as-protect state=5, then contact in that guard window with rider=ran/5. Review the blocked contact hit with no HP loss to Ogerpon and the Speed fell message or Speed-down indicator on the attacking Garchomp.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QN_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QN_kd-silk-trap-a01.json"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-poco-stock-spawner-sphere-01",
+  "purpose": "Read only the original sphere instance components and one exact declared template",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 60,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_stock_spawner_sphere.py"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-poco-dest-continue-01",
+  "purpose": "Check SceneRoot equality and the exact nine world files on A-only Continue from the authenticated native row 195 save.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_scene_name_destination_continue.py",
+    "--run"
+  ]
+}

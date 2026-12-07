@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w4v-wrld-st01",
+  "purpose": "W4V static staging (no game, no compiler; HEAVY D: writes, resumable): visual layers on the staged streamed Paldea p1_wrld. lod = the 100 LOD tiles rebuilt in world space (Z-A CombineLOD draws world space; staged tiles are anchor-local and draw stacked at the map origin); water = SV sea/lakes/rivers/waterfalls per tile (near part + far CombineLOD + always-on ocean, Z-A Water rows with Violet values, attr_mizu_* swim colliders); clod = SV's 241 distant LOD models baked to world space as CombineLODs in their tile blocks (Mesagoza always on); detail = each tile's own Violet streaming_s/_m/_l scenes (grass sets, flowers, rocks, SV cliff meshes, landmarks) as a second streamed part, za colliders. Then applies the layers to the staged overlay (pristine snapshot kept in w4-staging/p1_wrld/w4v/_base; reapply after any world restage) and writes the run specs. One watched child per tile for detail. If the slot ends first, rerun the same spec (finished detail tiles are skipped).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4V_layers.py",
+    "--stage-apply",
+    "p1_wrld",
+    "lod,water,clod,detail",
+    "wrld"
+  ]
+}

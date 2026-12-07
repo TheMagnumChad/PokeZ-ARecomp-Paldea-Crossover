@@ -1,0 +1,39 @@
+{
+ "label": "lh-fly-mega-02",
+ "stop_frame": 6800,
+ "capture_frames": [
+  3400,
+  3550,
+  3700,
+  3850,
+  4700,
+  4850,
+  5000,
+  5150,
+  5300,
+  5450,
+  5600,
+  5750,
+  5900,
+  6050,
+  6200,
+  6350,
+  6500,
+  6650
+ ],
+ "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:520,4700:ZL:260,4730:Y:10,4800:X:10,4870:A:10,4925:RSTICK:6,5000:ZL:260,5030:Y:10,5100:X:10,5170:A:10,5225:RSTICK:6,5300:ZL:260,5330:Y:10,5400:X:10,5470:A:10,5525:RSTICK:6,5600:ZL:260,5630:Y:10,5700:X:10,5770:A:10,5825:RSTICK:6,5900:ZL:260,5930:Y:10,6000:X:10,6070:A:10,6125:RSTICK:6,6200:ZL:260,6230:Y:10,6300:X:10,6370:A:10,6425:RSTICK:6,6500:ZL:260,6530:Y:10,6600:X:10,6670:A:10,6725:RSTICK:6",
+ "trace_reads": true,
+ "qa_save_seed": "stock-wild-target-01",
+ "lh_variant": "flygon",
+ "w18_custom_ingredient": "six-custom-on-fletchling",
+ "render_at_1x": true,
+ "function_profile": {
+  "frames": [
+   4800,
+   6200
+  ],
+  "entries": [
+   "70003aa940"
+  ]
+ }
+}

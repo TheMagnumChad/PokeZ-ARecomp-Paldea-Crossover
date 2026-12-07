@@ -1,0 +1,18 @@
+{
+  "label": "stock-royale-gate-01",
+  "stop_frame": 5450,
+  "capture_frames": [
+    1770,
+    3420,
+    3740,
+    3980,
+    4310,
+    4650,
+    5010,
+    5370
+  ],
+  "input": "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2450:X:10,2740:B:10,3000:PLUS:10,3340:STICK_140:27,3450:A:10,3850:A:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "render_at_1x": true
+}

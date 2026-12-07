@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-ride-w84r2-lead-02",
+  "purpose": "W8 riding comparison w84r2 with corrected Station diagnostic window",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 260,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_ride_mount_lead_run_v2.py",
+    "w84r2"
+  ]
+}

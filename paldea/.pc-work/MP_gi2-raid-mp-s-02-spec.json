@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MP_den_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MP_gi2-raid-mp-s-02.json"
+  ],
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "FT_BC": "on",
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "label": "paldea-unified-za-gi2-raid-mp-s-02",
+  "purpose": "After MH_mh-33-build-spec.json and the mh-33 smokes (play/continue 34). TR-ML-1b/TR-ML-2/TR-ML-3 on the mh-33 host (DEPENDS ON za-mh-33 BUILT + layer ML/raid-den-trace-01: placement rows for boss cv0014, the stock Noibat site, with its crystal/beam/model removed from the unconditional leaf). Apply mode; MP_den_run.py seeds save_0/main.rdx with boss 14 cleared 30 s before launch (respawn fixed 3600 s) in a copy of lumiose-open-01 whose save has NO raid win. Pass: '[raid-den] load kept=1 of 1', 'read boss=14 kind=gone answer=1 apply=1'; crystal, beam and den model ABSENT in the captures after arrival while the attendant stays; the tjend burst visible in 1-3 consecutive captures (150-frame steps) then gone (one-shot, TR-ML-3), not looping. Gone with an older save = main.rdx is not bound to the save generation (TR-ML-2, expected). Fail: objects still present = rows are not honoured in apply (compare gi2-raid-mp-o-02) or the unconditional objects were not removed.",
+  "timeout_seconds": 3600
+}

@@ -1,0 +1,11 @@
+{
+  "label": "hotel-acad-full-reload-01",
+  "stop_frame": 3180,
+  "capture_frames": [1740, 1940, 2180, 2420, 2660, 3030],
+  "input": "900:A:10,2520:X:10,2800:B:10",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-acad-full-save-01",
+  "fs_read_ordinal": 834,
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "violet-acad-full-col-01"
+}

@@ -1,0 +1,10 @@
+{
+  "label": "hotel-bedroom-full-kitchen-01",
+  "stop_frame": 3750,
+  "capture_frames": [2360, 2580, 2730, 2980, 3270, 3550, 3710],
+  "input": "900:A:10,2380:RSTICK_LEFT:15,2770:STICK_LEFT:38,3070:STICK_UP:34",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-bedroom-full-quiet-01",
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "vb-house-ground-01"
+}

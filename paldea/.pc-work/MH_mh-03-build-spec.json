@@ -1,0 +1,15 @@
+{
+  "label": "mh-03",
+  "purpose": "MH: relink the merged unified host za-mh-03 (Driver -16 + W7S/AK/AJ + W5R + W5SV v2 + W17 dex + W9T Tera observe + W11 BC+BC2 boundary capture + BB map + W8 ride, hook chain shim, boot gate; every module off by default); mh-02 failed on an unrenamed BB qa_live_pose_slot, fixed by the MH_cscan rename/duplicate gate",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_build.py",
+    "build"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

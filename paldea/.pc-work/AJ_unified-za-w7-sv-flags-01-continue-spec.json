@@ -1,0 +1,12 @@
+{
+    "label":  "paldea-unified-za-w7-sv-flags-01-continue",
+    "purpose":  "TR-W7-2 continue using the pinned 1,892-row W7 table",
+    "cwd":  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+    "timeout_seconds":  365,
+    "command":  [
+                    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+                    "-B",
+                    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AJ_W7_sv_persistence.py",
+                    "continue"
+                ]
+}

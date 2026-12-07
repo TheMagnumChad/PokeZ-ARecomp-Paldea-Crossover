@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-private-beach-objective-owner-01",
+  "purpose": "Identify any whole new message or scenario owner in the existing original Private Beach card trace",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_private_beach_objective_owner.py"
+  ]
+}

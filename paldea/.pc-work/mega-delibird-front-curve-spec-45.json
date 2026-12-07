@@ -1,0 +1,12 @@
+{
+  "label": "paldea-delibird-front-curve-45",
+  "purpose": "Shape the pouch front directly from the user's rounded grip-to-floor contour",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 600,
+  "env": {"BLENDER_USER_CONFIG": "D:\\Games\\Paldea\\pc-agent-20261114\\private\\mega-delibird-native-04\\blender-profile"},
+  "command": [
+    "D:\\Games\\Paldea\\pc-agent-20261114\\private\\tools\\blender-4.5.16-windows-x64\\blender.exe",
+    "--background", "--factory-startup", "--disable-autoexec", "--threads", "2", "--python-exit-code", "1",
+    "--python", "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\route_delibird_bell_cord.py"
+  ]
+}

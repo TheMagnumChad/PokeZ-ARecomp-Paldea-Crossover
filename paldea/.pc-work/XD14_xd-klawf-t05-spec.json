@@ -1,0 +1,21 @@
+{
+ "label": "xd-klawf-t05",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "XD14 Klawf entrance proof (twin of xd-klawf-t01 with titan-scale-04) on za-mh-75 + pc6gc, VX shared build + candidate_layers [\"un-titans-06\", \"un-titans-06-w12\", \"w9-bosses-cr02\", \"xd-event-compose-01\"] + XD overlay. xd-klawf-t05 = xd-klawf-t01 with titan-scale-04 (XR entrance clips + intro timeline m_bousou_pm0962). Expect in the Rogue intro (about f9300-9700): Klawf starts high on the cliff face (SV wall point), plays walljumpdown, drops ~4 m and lands with wallland onto the ground (no plain pop-in), then the battle. trace_reads must list ik_demo/ee/m_bousou_cmn/m_bousou_pm0962.trtml (if another m_bousou name is read instead, the per-dev naming is wrong). Fail: the stock appeal/roar plays (int 10 not reached), Klawf floats or sinks after landing (timeline rate or root drop), T-pose (clip/skeleton). .",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD14_titans.py",
+  "run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD14_xd-klawf-t05.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "VP_TEST_HOST": "za-mh-75",
+  "LARECOMP_APP_MEMORY_MB": "6336"
+ }
+}

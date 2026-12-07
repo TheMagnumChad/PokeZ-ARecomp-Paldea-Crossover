@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-royale-pulse-observe-01",
+  "purpose": "Observe the active stock Royale zone and exact named create calls before, during, and after the tested approach",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_royale_pulse_observer.py",
+    "--run"
+  ]
+}

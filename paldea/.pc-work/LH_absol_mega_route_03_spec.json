@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-lh-abs-mega-route-03",
+  "purpose": "Stock Absol holding Absolite on the private Wild Zone 1 save copy. Replay the W20H post-dawn approach and camera pan, redeploy the partner with ZR, then hold ZL with spaced right-stick clicks. Capture reacquisition and the gauge on both sides of the clicks. Require a lit R glyph and visible Mega Absol, corroborated by the native success entry.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/LH_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/LH_absol_mega_route_03.json"
+  ]
+}

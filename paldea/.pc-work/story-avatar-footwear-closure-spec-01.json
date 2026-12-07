@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-footwear-closure-01",
+  "purpose": "Inspect two exact lower Violet footwear mesh declarations and the native and donor material directory links",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\story_avatar_footwear_closure.py"
+  ]
+}

@@ -1,0 +1,11 @@
+﻿# XI round 2 species provenance
+
+Both named Violet rows carry raw numeric dev 829, form 0, level 36, in slot 1. The DevID enum in the same Violet TrainerData schema defines 829 as DEV_HIMENKA (Gossifleur) and 745 as DEV_RUGARUGAN (Lycanroc). The raw Violet catalogue has no model row for dev 829. Its dev 745 rows point to pm0829 form folders. The Compass version of each trainer row carries raw dev 132, form 0, level 1 (Ditto). The two source versions therefore have different parties.
+
+XI2_species.py independently decoded the raw Violet image and the pinned Compass trainer member with numeric enums, resolved DevID using the Violet member's BFBS, and compared ordered ID/ordinal pairs and all six party slots. The ordinal also distinguishes repeated trainer IDs. Violet had 1,740 occupied slots and Compass had 4,714. Across 1,918 rows and 11,508 slots, zero differed by occupancy, species, or form. The header-only private diff is D:/Games/Paldea/temp/xi2-species-diff.tsv.
+
+J_trainer_batch.mapped_row copies the decoded devId and formId from poke1 through poke6. Its Z-A enum check adds a review marker. The Gossifleur issue is an unavailable literal source entry. The correct species the vanilla game actually presents for these rows, if exercised, remains a runtime question. A replacement species cannot be inferred from a filename stem.
+
+W12_spawn_conditions.main reads numeric devid/formno from the three SV encounter rosters (Paldea pokedata, Kitakami pokedata_su1, Blueberry pokedata_su2) and applies the W12 slot remap for spawn-conditions output. AO_build_spawns.roster_index consumes the numeric Paldea encounter roster and applies admission and form rules for the world and Poco layers, including their alpha rows. Neither path uses J_trainer_batch.mapped_row. The raw Violet-enabled rosters contain 5, 2 and 0 dev-745 rows respectively and zero dev-829 rows in each region.
+
+W6T_trainers.read_sv decodes raw source tables independently of J. DK_league.build also uses W6T_trainers.read_sv. K_gym_sources.build and AA_boss_rosters.build consume J for gym and boss planning, as do AD_opening_battles and EG_star_data for their respective fixture inputs. No wrong species/form mapping was demonstrated for this projection. No replacement projection, generator patch, or stage update was created.

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-driver-bubble-owner-04",
+  "purpose": "Check the exact NPC talk-data member for the verified Driver placement and template names",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_driver_bubble_owner.py",
+    "--inspect-exact"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-nemo-a03",
+  "purpose": "W6C p1_wrld Nemona: talk, start native EventBattle in bae_pld_w6_nemona, defeat the Lv5 opponent, return to the field, and talk again to verify the battle does not restart. Use a fresh hidden QA run with sealed W4 assets hard-linked and writable scenes and saves copied.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BU_w6c-nemo-a03.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

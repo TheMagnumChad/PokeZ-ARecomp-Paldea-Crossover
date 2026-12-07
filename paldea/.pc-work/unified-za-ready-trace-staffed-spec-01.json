@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-ready-own",
+  "purpose": "Measure the same readiness during staffed Academy arrival",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_ready_trace.py",
+    "staffed"
+  ]
+}

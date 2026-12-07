@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-driver-talk-d9",
+  "purpose": "d8 route on clerk-unpause-16 with the taxi bank in a LIVE lobby root object (t1_0's TextResource cut to the taxi component, appended as root 23); pass = bubble Need a ride? over the Driver before A 2480 + prompt + Yes/No",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W1_d9.py"
+  ]
+}

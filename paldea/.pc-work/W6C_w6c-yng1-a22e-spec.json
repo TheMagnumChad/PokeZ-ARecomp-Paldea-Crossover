@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a22e",
+  "purpose": "GW move bisect a22e: a22c (Binacle lead, Distan row, stalls) with only poke1 moves changed to [Rock Throw, Bubble Beam, Rock Blast, Water Gun] (no Infestation). Same boot, taps and captures as a22c. Readout (GW_move_stall.md): a22e battles: Rock Throw/Rock Blast are cleared; a22e stalls: Rock Throw or Rock Blast stalls too (Infestation not the only trigger).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_t1_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a22e.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

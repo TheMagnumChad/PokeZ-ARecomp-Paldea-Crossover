@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w17-dex-views-host-01-build",
+  "purpose": "TR-W17-4 Pok\u00e9dex host build (direct builder)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 350,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W17_dex_views.py",
+    "build"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "label": "mh-smk-play-21",
+  "purpose": "Smoke the za-mh-20 host with stock RomFS and all modules off using lumiose-open-01. Check Hotel Z exit, street walk, menu, Boxes, Pokedex, map, Wild Zone 1 catch and manual Save. The boot gate must report zero module switches ([mh-gate] mh-20 merged host, 0 module switches set) and no [w25o3]/[mp]/[shop-price]/[hj1]/[fol]/[fz-btl]/[w12p-packs]/[fo-open]/[cv-sidecar]/[w25t2]/[w25o2]/[w8t]/[ee-meter]/[w9t6]/[w22]/[w20h]/[w9t]/[w5sv] or other module install line (LARECOMP_W25O3_OLIVE unset; \"installed 0\" lines are allowed).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1050,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_smoke.py",
+    "play",
+    "--build-label",
+    "mh-20"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

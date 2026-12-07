@@ -1,0 +1,26 @@
+{
+  "label": "fj152",
+  "stop_frame": 9800,
+  "capture_frames": [
+    8500,
+    8850,
+    8950,
+    9100,
+    9300,
+    9500,
+    9790
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9200:STICK_LEFT:6,9224:A:8,9260:A:8,9320:STICK_UP:6,9344:A:8,9380:A:8,9440:STICK_RIGHT:6,9464:A:8,9500:A:8,9560:STICK_DOWN:6,9584:A:8,9620:A:8,9720:A:10,9780:A:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "w24_ingredient": {
+    "area": "p1_wrld",
+    "travel_position": [
+      2543.064,
+      72.515,
+      -974.433
+    ],
+    "link_readonly_w4_assets": true,
+    "w24": "paldea-w24-sv-npcs-v3-01"
+  }
+}

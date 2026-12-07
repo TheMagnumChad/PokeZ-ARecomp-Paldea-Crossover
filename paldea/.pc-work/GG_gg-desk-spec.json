@@ -1,0 +1,15 @@
+{
+  "label": "gg-desk",
+  "purpose": "Pass requires EH hall arrival, visible tournament desk enrollment prompt and player control. Desk binding and approach calibration TODO.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\GG_desk.py",
+    "D:\\Games\\Paldea\\pc-agent-20261114\\private\\chatgpt\\GG\\desk.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

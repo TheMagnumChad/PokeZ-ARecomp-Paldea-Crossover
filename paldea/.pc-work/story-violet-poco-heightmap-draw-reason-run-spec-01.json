@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-poco-heightmap-draw-reason-run-01",
+  "purpose": "Measure the rejected terrain resource or draw stage for the exact private Poco Path checkpoint",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 170,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--resume-poco-path",
+    "--poco-heightmap-draw-reason"
+  ]
+}

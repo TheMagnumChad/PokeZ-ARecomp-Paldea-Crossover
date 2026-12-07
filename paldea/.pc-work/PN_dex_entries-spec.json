@@ -1,0 +1,15 @@
+{
+  "label": "paldea-pn-dex-entries-01",
+  "purpose": "W17 PN: open Paldea and inspect No. 1 and custom Nos. 401?403 on a private discovery fixture",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 480,
+  "env": {
+    "W16_OVERLAY": "D:/Games/Paldea/pc-agent-20261114/private/w16/EZ-v6-01"
+  },
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/PN_dex_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/PN_dex_entries.json"
+  ]
+}

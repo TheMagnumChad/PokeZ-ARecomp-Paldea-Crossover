@@ -1,0 +1,17 @@
+{
+  "label": "paldea-unified-za-cv-poco-raid-1s-03-tf6-sv",
+  "purpose": "Hold until w6c-yng1-a09 shows a battle, w6c-npc-proof-03 passes and the CR arena cfg is proven. Arrive at a sourced Poco-area crystal, talk to the attendant and verify 1-star solo arena admission, intro, boss and attacks. Check the crystal and the attendant before admission. W24 -sv (W6F): the same -tf6 stage and control with its authored NPCs drawn by the converted SV characters (delta cv-poco-raid-1s-03-tf6-sv: 1 NPCs converted, 0 unchanged). Compare with the -tf6 frames if a plain run exists.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24_sv_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6F_cv-poco-raid-1s-03-tf6-sv.json",
+    "--tf6"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "label": "uz-ar",
+  "stop_frame": 14500,
+  "capture_frames": [
+    9000,
+    9750,
+    10500,
+    11250,
+    12000,
+    12800,
+    13600,
+    14400
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,10020:STICK_RIGHT:700,10800:STICK_UP:280,11500:RSTICK_RIGHT:150,12850:RSTICK_LEFT:240",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "w4_area_ingredient": {
+    "area": "p1_wrlv",
+    "travel_position": [
+      3614.48999,
+      151.19,
+      -1760.15601
+    ],
+    "link_readonly_w4_assets": true,
+    "scene": "/p1_nt04[smx]_/p1_nt04[smx](?:_0)?\\.trscn$"
+  },
+  "fo_host": {
+    "module": "fo-open-trace",
+    "env": {
+      "LARECOMP_FO_OPEN_TRACE": "1"
+    },
+    "log_prefix": "[fo-open]",
+    "layers": {
+      "w4_area_ingredient": "UZ_run"
+    }
+  }
+}

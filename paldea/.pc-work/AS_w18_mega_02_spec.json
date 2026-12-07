@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w18-mega-flygon-02",
+  "purpose": "TR-W18-2. On the authenticated disposable Lumiose fixture, walk to Quasartico, exchange 360 shards for Flygonite, give it to base Flygon, save, travel to Wild Zone 1, and attempt native Mega Evolution under a fresh lock-on. Calibrate the candidate frame timings with AS_w18_mega.md before treating it as a gameplay result.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1100,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AS_run_w18_mega.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AS_w18_mega_02.json"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-bedroom-scene-01",
+  "purpose": "Prove the exact Violet bedroom scene member and its typed direct dependencies from the accepted native Get Up capture",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_owner_probe.py"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "label": "paldea-fj120",
+  "purpose": "W13 Compass profile of W6T: the same placed SV trainers with Compass 2.1.1.1 teams (built-in delta applied to the player's Violet). Hold until stock w6t-trio-a02-t1-tf6 passes. Hold until w6c-yng1-a09 shows a battle. W6T: converted SV overworld trainers in p1_wrld on top of W6C (W6T stage, 209 trainers). Start beside area01_trainer_sch_infant_m; trio within 80 units: area01_trainer_sch_infant_m (student, tr0047_schoolkids_m, Lv7), area01_trainer_cleaning (cleaning, tr0035_operator_m, Lv10), area01_trainer_mountain (mountaingirl, tr0056_backpacker_f, Lv10). Talk -> EventBattle btl_pld_w6t_area01_trainer_sch_infant_m in bae_pld_w6t_0006 -> win -> talk again (no rematch) -> camera pan + walk toward the other two. Fresh hidden QA run; sealed W4 assets hard-linked. W24 -sv (W6F): the same -tf6 stage and control with its authored NPCs drawn by the converted SV characters (delta w6t-c02-t1-tf6-sv: 214 NPCs converted, 0 unchanged). Compare with the -tf6 frames if a plain run exists.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24_sv_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj120.json",
+    "--compass",
+    "--doubles",
+    "skip",
+    "--tf6"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W6T_PROFILE": "compass"
+  }
+}

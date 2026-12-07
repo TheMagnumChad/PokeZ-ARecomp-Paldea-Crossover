@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-house-floor-bounds-01",
+  "purpose": "Read the exact private translated House collider and report only local horizontal face bounds, area, and winding",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 12,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_house_native_bounds.py"
+  ]
+}

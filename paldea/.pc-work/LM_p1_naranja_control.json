@@ -1,0 +1,22 @@
+{
+  "label": "lm-p1-naranja-01",
+  "stop_frame": 7000,
+  "capture_frames": [
+    3500,
+    3660,
+    3850,
+    4500,
+    4660,
+    4850,
+    5500,
+    5660,
+    5850,
+    6500,
+    6660,
+    6850
+  ],
+  "input": "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2450:X:10,2740:MINUS:10,3530:RSTICK_RIGHT:14,3680:RSTICK_RIGHT:42,3890:RSTICK_LEFT:56,4310:UP:10,4530:RSTICK_RIGHT:14,4680:RSTICK_RIGHT:42,4890:RSTICK_LEFT:56,5150:UP:10,5310:UP:3,5530:RSTICK_RIGHT:14,5680:RSTICK_RIGHT:42,5890:RSTICK_LEFT:56,5930:DOWN:3,6050:DOWN:10,6180:DOWN:10,6310:DOWN:10,6530:RSTICK_RIGHT:14,6680:RSTICK_RIGHT:42,6890:RSTICK_LEFT:56",
+  "trace_reads": true,
+  "supplied_save_seed": "lm-lumiose-p1-01",
+  "w10d_uniforms_ingredient": "spring-control"
+}

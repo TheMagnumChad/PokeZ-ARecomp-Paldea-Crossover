@@ -1,0 +1,10 @@
+{
+  "label": "paldea-delibird-native-reference-06",
+  "purpose": "Exact native pm0225 member lookup with pm0915 control, bounded local archive metadata only plus matched model owners",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 120,
+  "command": [
+    "C:\\Games\\Paldea\\KarPur\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\locate_delibird_model.py"
+  ]
+}

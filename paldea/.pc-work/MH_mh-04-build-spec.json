@@ -1,0 +1,15 @@
+{
+  "label": "mh-04",
+  "purpose": "MH: relink the merged unified host za-mh-04 (Driver -16 + W7S/AK/AJ + W5R + W5SV v2 + W17 dex + W9T Tera observe + W11 BC+BC2 boundary capture + BB map + W8 ride, hook chain shim, boot gate; every module off by default); mh-03 failed to compile exec.c on BB use-before-declaration (qa_map_lifecycle_trace called before its static definition; qa_map_watch_on read before its declaration), fixed by MH_resolve SOURCE_FIXES and the MH_cscan.order_errors gate",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_build.py",
+    "build"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

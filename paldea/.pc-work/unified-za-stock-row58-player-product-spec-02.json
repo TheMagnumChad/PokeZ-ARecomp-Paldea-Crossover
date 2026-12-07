@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-stock-row58-player-product-02",
+  "purpose": "Replay the same signed private stock Continue with separate product and window-close count rows",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_row58_player_product_02.py",
+    "--run"
+  ]
+}

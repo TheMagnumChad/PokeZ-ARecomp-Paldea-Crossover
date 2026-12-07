@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-map-region-paldea-01",
+  "purpose": "Verify both map views from the signed paldea control",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 310,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_map_region_preview.py",
+    "--run",
+    "paldea"
+  ]
+}

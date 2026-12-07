@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-gc-a01",
+  "purpose": "GC Area Zero arc, first leg (gc1 stage). NEEDS W4Z_w4z-az-st01 then EA_ea-rooms-st01 first. Boot at the Zero Gate exterior (p1_wrld) -> f9200 door into the p1_cezg stub -> f10300 walk to its door -> p1_az0b landing -> f12300 Zero Gate talk (two SV lines, sets PLD_GC_ENTRY, QA warp to the station 1 approach) -> f13400 station 1 door into p1_ei11 -> f14500 lock terminal: SV prompt and two options -> \"Press it\" sets seal 1 -> \"Three of four locks are still active.\" -> talk again: same line, no menu. BC5 lighting on p1_wrld/p1_az0b. Readout: f11700 Area Zero ground; f12440 first line; f13050 station 1 approach; f14000/14480 station room; f14660 menu; f14800 result line; f15250 repeat line without menu. Stop at the first beat that fails; later frames mean nothing. The DA walk and the post-warp camera have not been run natively.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/GC_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/GC_gc-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "label": "paldea-jy-ek-b01",
+  "purpose": "JY EK bisect rung two: jy-ek-a01 plus the TV and time-transition props and every original AnimationComponent (still no doors link). Run only if jy-ek-a01 renders; a stall here puts the hang in the props or animations, a pass leaves the doors link.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/JY_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/JY_jy-ek-b01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W6_TALK": "tf21"
+  }
+}

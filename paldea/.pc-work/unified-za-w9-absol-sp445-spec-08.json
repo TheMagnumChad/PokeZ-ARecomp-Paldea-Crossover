@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w9-absol-sp445-08",
+  "purpose": "Arena bisect A: stock Absol arena rows with ONLY the species set to Garchomp (devNo 445, formNo 0) + QA aid. Arena by f8500-10120 = species is fine; white = species-keyed hang",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 640,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w9-absol-sp445-08.json"
+  ]
+}

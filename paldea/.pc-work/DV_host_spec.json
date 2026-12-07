@@ -1,0 +1,12 @@
+{
+    "label":  "paldea-w17-dv-forms-host-04",
+    "purpose":  "W17 DV host after the W12 -03b seal",
+    "cwd":  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+    "timeout_seconds":  1800,
+    "command":  [
+                    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+                    "-B",
+                    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DV_dex_qa.py",
+                    "build"
+                ]
+}

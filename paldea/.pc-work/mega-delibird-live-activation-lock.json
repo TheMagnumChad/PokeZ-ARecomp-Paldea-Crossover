@@ -1,0 +1,16 @@
+{
+  "label": "paldea-delibird-live-activation-141",
+  "purpose": "Lock after the trainer deploys, fill the Mega gauge, send Delibird out, and check the raw portrait route",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 155,
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\replay_delibird_gameplay.py",
+    "live-08",
+    "900:A:10,1495:STICK_UP:70,1590:A:10,1740:STICK_65:360,2650:ZL:540,2725:Y:10,3025:X:10,3205:LEFT:10,3260:UP:10,3370:ZL:1230,3410:RSTICK:8,3480:RSTICK:8,3680:RSTICK:8,3860:RSTICK:8",
+    "2580,2670,2760,2960,3070,3180,3250,3330,3380,3405,3416,3428,3440,3460,3500,3530,3610,3770,4010",
+    "--royale-seed",
+    "--royale-aftermath",
+    "--stock-portrait-probe"
+  ]
+}

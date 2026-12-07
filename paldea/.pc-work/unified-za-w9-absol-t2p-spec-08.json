@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w9-absol-t2p-08",
+  "purpose": "W9 Paldea set regression (T2): the full production set appended (413 files: 112 boss rows, 42 battle types, Tera intros/particles, own pattern) while the STOCK Mega Absol fight plays; expect stock intro + arena",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 908,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w9-absol-t2p-08.json"
+  ]
+}

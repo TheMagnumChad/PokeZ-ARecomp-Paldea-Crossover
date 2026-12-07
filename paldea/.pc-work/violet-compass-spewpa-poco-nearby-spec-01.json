@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-compass-spewpa-poco-nearby-01",
+  "purpose": "Count every numerically and level-compatible original Spewpa point within 200 world units of the exact stationary Poco checkpoint sample",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_spewpa_poco_nearby.py", "--probe"]
+}

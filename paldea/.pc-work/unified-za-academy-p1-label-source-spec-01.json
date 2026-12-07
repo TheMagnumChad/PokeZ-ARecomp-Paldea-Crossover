@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-academy-p1-label-source-01",
+  "purpose": "Classify the sealed Academy P1 light row labels and ten candidate child cells without writing assets or launching the game",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_p1_label_source.py"
+  ]
+}

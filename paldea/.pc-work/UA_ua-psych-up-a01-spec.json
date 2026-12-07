@@ -1,0 +1,12 @@
+{
+    "label":  "ua-psych-up-a01",
+    "purpose":  "Hidden muted Wild Zone 1 replay with the stock private save copy, the Skarmory status fixture and moves-08. Engage with Ivy Cudgel, then wait for Skarmory to use Harden or Iron Defense before using Psych Up in slot B. Require an earlier boost commit by the exact target, positive source Defense, and an equal eight-stat user readback that differs from its prior state. Review the Violet cast particle captures. Set UA_HOST_LABEL to the lead-assigned built and smoked UA host before running.",
+    "cwd":  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+    "timeout_seconds":  1800,
+    "command":  [
+                    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+                    "-B",
+                    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UA_run.py",
+                    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UA_plan.json"
+                ]
+}

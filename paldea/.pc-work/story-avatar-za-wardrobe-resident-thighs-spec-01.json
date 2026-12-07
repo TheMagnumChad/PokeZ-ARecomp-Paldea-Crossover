@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-za-wardrobe-resident-thighs-01",
+  "purpose": "Read the exact resident full outfit's primary buffer and assess its two separate row contours at the sealed static thigh heights",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 34,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_za_wardrobe_skinny_descriptors.py",
+    "--resident-thighs"
+  ]
+}

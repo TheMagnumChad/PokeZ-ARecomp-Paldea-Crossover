@@ -1,0 +1,12 @@
+{
+  "label": "qh-highest-a01",
+  "purpose": "MH-26 W22 rev 3 and W20H stage 3 only, private Wild Zone 1 seed copy. W18 Gnawing Vines (slot 882, base HP/Atk/Def/SpA/SpD/Spe 110/121/99/70/85/85) enters with Booster Energy. Require the first live bind to show a unique Attack maximum and the same fighter to apply Attack x13/10 on entry and write the rounded scaled Attack. Review f5620/f5990/f6200/f6400 for deployment and an attack. No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QH_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QH_highest-a01.json"
+  ]
+}

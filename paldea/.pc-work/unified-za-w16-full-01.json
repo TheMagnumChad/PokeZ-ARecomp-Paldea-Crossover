@@ -1,0 +1,10 @@
+{
+  "label": "w16-full-01",
+  "stop_frame": 4900,
+  "capture_frames": [3000, 3150, 3300, 3450, 3600, 3750, 3900, 4200, 4600, 4850],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3000:STICK_UP:360,3960:X:10,4250:R:10,4550:A:10",
+  "trace_reads": true,
+  "w16_behavior_ingredient": "full",
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-academy-native-station-roundtrip-02",
+  "purpose": "Repeat both native map journeys and approach the Academy entrance after the observed dawn sequence on return",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 350,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-violet-academy-native-station-roundtrip-02.json"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-poco-area-map-id-census-01",
+  "purpose": "Count assigned, empty and absent map IDs in the exact original scene registry without modifying any rows",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_area_class_compare.py",
+    "--map-id-census"
+  ]
+}

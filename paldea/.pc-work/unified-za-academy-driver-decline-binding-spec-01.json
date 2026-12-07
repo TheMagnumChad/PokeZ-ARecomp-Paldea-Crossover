@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-academy-driver-decline-binding-01",
+  "purpose": "Inspect the unique visible stock Driver decline reply label in the two exact preloaded script members",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 75,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_driver_decline_binding.py"
+  ]
+}

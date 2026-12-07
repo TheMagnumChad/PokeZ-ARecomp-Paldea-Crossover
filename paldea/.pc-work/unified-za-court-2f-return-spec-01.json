@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-court-2f-return-01",
+  "purpose": "Load the private courtyard collision component on stock 2F, take the normal elevator to 1F, and save the returned party",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 310,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-court-2f-return-01.json"
+  ]
+}

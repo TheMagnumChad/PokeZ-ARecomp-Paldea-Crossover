@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-za-w17-full-b-02",
+  "purpose": "TR-W17-4 B on W12 -02: forced unlocks, per-dex totals, Kitakami entry, Save",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 480,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w17_full_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w17-full-b-02.json",
+    "all",
+    "--w12-02"
+  ]
+}

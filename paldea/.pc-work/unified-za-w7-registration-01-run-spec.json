@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w7-flag-reg-01",
+  "purpose": "TR-W7-1 single hidden stock boot with one additive W7 system flag and no save",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 360,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W7_registration_boot.py",
+    "run"
+  ]
+}

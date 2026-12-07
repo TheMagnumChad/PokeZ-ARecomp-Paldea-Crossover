@@ -1,0 +1,10 @@
+{
+  "label": "acad-2f-room-01",
+  "stop_frame": 3510,
+  "capture_frames": [2180, 3110, 3450],
+  "input": "900:A:10,2910:RSTICK_RIGHT:40,3240:RSTICK_RIGHT:40",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-elevator-2f-save-01",
+  "fs_read_ordinal": 830,
+  "violet_courtyard_additive_ingredient": "acad-2f-shell-01"
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-driver-train-talk-t14",
+  "purpose": "Academy Driver ride offer on clerk-unpause-04: t14",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 330,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_driver_train_talk.py",
+    "t14"
+  ]
+}

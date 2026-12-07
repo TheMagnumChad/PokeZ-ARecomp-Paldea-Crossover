@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-driver-decline-self-lookup-01",
+  "purpose": "Prove the lexical receiver and method key of the one sealed Taxi SELF effect",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 60,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_driver_decline_operand.py",
+    "--prove-self-lookup"
+  ]
+}

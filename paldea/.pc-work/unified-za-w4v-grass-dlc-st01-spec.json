@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w4v-grass-dlc-st01",
+  "purpose": "W4V static staging (no game, no compiler; D: writes ~360 MB): SV procedural ground grass for Kitakami and the Terarium (5.8M tufts), composed into NEW areas p1_dk1v / p1_db2v (W4D versioned stages p1_dk1b / p1_db2b only read; run after unified-za-w4d-k1b-st01 and -b2b-st01). Writes w4v-grass-kk-a01 and w4v-grass-bb-a01 only if compose succeeds.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4V_layers.py",
+    "--stage-apply",
+    "p1_dk1b,p1_db2b",
+    "grass",
+    "grassdlc"
+  ]
+}

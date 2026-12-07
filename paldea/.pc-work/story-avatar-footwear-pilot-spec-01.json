@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-footwear-pilot-01",
+  "purpose": "Stage and read back all three remapped Violet footwear LODs and their unchanged model, material, and six textures for exact private Z-A QA",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\story_avatar_footwear_pilot.py"
+  ]
+}

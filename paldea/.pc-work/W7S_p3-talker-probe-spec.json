@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w7s-tk-p3",
+  "purpose": "W7S P3: use the released clerk host and hidden Academy route with the stock talker placement. Check for the exact t1_A01.dat read and inspect captures for talk activation before R3.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W7S_beat1.py",
+    "probe"
+  ]
+}

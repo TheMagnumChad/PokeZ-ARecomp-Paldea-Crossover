@@ -1,0 +1,15 @@
+{
+  "label": "paldea-mh15-w7r-01-legacy",
+  "purpose": "TR-W7-3 old-save compatibility: hidden fresh Continue (900:A:10, stop 3150, 3 captures) on AJ's released w7-sv-flags-03-save Save, written with the 1,892-row table, now with the 1,958-row final table mounted. Pass: [qa-w7-sv] restored 2900 1958 0 0 1 0 (LUMIOSE still true, new PG/EK rows false), Save byte-identical, same party. Run after build, before save.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 365,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH15_w7_persist.py",
+    "legacy"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-blua-named-call-shape-01",
+  "purpose": "Compare exact rooted field-path fingerprints and fixed area argument positions at sixteen previously proved call sites",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_blua_marker_uses.py",
+    "--named-call-paths"
+  ]
+}

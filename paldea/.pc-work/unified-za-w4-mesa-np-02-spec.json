@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4-mesa-np-02",
+  "purpose": "TR-W4-3 matched hidden plant-free Mesagoza test at the previously playable ground position (rerun: -01 hit MAX_PATH in the mount; mount now long-path safe, shorter label)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w4-mesa-np-02.json"
+  ]
+}

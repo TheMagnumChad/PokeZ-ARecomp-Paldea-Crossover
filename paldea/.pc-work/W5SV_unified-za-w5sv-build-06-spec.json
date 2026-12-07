@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w5sv-build-06",
+  "purpose": "W5SV v4: relink one private host into the NEW folder private/za-w5sv-host-06 from W5SV_v4_spawner.c (v3 hooks unchanged, 8 hooks, all static, stock import set). New: the placement table (generation rules, points, carriers) is read at install time from LARECOMP_W5SV_TABLE (w5sv-04 runtime tables, format W5SVTAB4, checked: size, checksum, bounds incl. ring_max <= 60 m and despawn <= 200 m); without it the compiled default (w5sv-03, stock Violet 25-40 m / 45 m / 15) is used; a bad file disables W5SV. Stock vs Compass becomes a data choice on this one host. Compiler job only, no game start; no other native job may overlap.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_v4_build.py",
+    "build"
+  ]
+}

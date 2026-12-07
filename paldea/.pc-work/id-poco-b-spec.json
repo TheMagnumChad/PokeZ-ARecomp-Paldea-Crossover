@@ -1,0 +1,15 @@
+{
+  "label": "id-poco-b",
+  "purpose": "ID Poco fix B (grade bisect): fixture p1_vga1-w4t2cxn with env_bc_wrld7 (BC3 only: Z-A sky, fog and post). Same views as w4p2-poco3. Compare sky/grass with id-poco-a: lavender only in A = BC5 sky; lavender in neither = BC4 post rows were the cause.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/ID_poco.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/id-poco-b.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "label": "paldea-unified-za-vg-terarium-a01",
+  "purpose": "Hidden muted VG QA on a private save, stage bb-open-01, QA field p1_dlc2. Terarium: Lacey's intro (0060) sets FSYS_DLC2_POKEDEX_ADD, the teacher's class (0070), then Lacey's hand-in and Blueberry Quest / BP introduction (0080) sets FSYS_CLUB_BBMISSION_ENABLE. The BBQ comes before the sibling reunion. Pass = authenticated flags FSYS_YMAP_SCENARIO_SDC02_0060, FSYS_YMAP_SCENARIO_SDC02_0070, FSYS_YMAP_SCENARIO_SDC02_0080, FSYS_DLC2_POKEDEX_ADD, FSYS_CLUB_BBMISSION_ENABLE after the run, SV models with their own SV animation, no Z-A stand-in, battles in singles. Room scenes (club, cafeteria, reception) are not covered: they need the EB room layers on the release. Static author, unverified. See \"## VG\" in JN_house_hang.md.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VG_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VG_vg-terarium-a01.json"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "W6T_PROFILE": "stock",
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

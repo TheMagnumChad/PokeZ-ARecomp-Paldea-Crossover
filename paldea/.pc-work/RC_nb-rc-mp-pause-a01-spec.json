@@ -1,0 +1,17 @@
+{
+  "label": "paldea-unified-za-rc-mp-pause-a01",
+  "purpose": "RC meal-power active-play check on the za-mh-43 host. QA activates meal 0 once. Confirm a decreasing mm:ss under the minimap at f4440/f6100/f6890, the X menu open at f7100 and f10250, and the meal HUD back at f10530/f10650. In game.log, require one [mp] clock state=paused at X and one state=active at B with identical remaining_ms and about 60000 wall_ms elapsed (55?70 s acceptance window, measured in the log). Check the pre-menu and first post-menu HUD values differ by at most one displayed second and that f11250 shows resumed countdown. A missing clock transition, unavailable clock, or missing native frames fails the test.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_run.py",
+    "mp",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RC_nb-rc-mp-pause-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "NB_HOST": "mh-43"
+  }
+}

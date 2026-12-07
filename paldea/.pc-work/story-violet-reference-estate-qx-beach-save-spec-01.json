@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-estate-qx-beach-save-01",
+  "purpose": "After visual approval of free movement and a useful coastal position at f13080, commit an ordinary private Violet Save",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 335,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-estate-qx-beach-save-01.json",
+    "--archive-trace"
+  ]
+}

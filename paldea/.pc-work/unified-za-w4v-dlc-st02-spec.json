@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w4v-dlc-st02",
+  "purpose": "W4V static staging (no game, no compiler; D: writes ~100-250 MB): SV clods for Kitakami and the Terarium + the wmat water-material fix (opaque brown-red DLC water), composed into NEW staged areas p1_dlv1 / p1_dlv2 (p1_dlc1/p1_dlc2 only read). Writes w4v-k1-mossui-b01, w4v-k1-pool-b01, w4v-b2-plaza-b01 only if compose succeeds.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4V_layers.py",
+    "--stage-apply",
+    "p1_dlc1,p1_dlc2",
+    "clod,wmat",
+    "dlc"
+  ]
+}

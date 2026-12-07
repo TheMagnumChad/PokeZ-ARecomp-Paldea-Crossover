@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-station-event-root-registration-03",
+  "purpose": "Check the same station closure for a nearby literal-key or indexed table store",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_station_event_root_registration.py"
+  ]
+}

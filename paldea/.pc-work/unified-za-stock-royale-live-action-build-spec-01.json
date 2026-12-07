@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-royale-live-action-01-build",
+  "purpose": "Relink a private stock host to observe current player movement evidence",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_live_action.py",
+    "--build"
+  ]
+}

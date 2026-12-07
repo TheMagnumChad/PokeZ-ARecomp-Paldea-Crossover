@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4t2-poco-cliff-a01",
+  "purpose": "Hidden W4T2 Poco cliff check on mh-08 with env_bc_wrld4: BW4 grey/violet-on-04 viewpoint (f10400 cliff) and the level ground, on p1_vga1 + W4T ground + SV cliff models (fixture p1_vga1-w4t2c). Pass: rock cliff models instead of stretched grass, no dither seam.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4T2_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4T2_poco-cliff-a01.json"
+  ]
+}

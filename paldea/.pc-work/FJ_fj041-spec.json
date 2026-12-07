@@ -1,0 +1,19 @@
+{
+  "label": "paldea-fj041",
+  "purpose": "After EB b2 rooms, DR b2 towns and W4D2 b2 stack, approach the right Academy door, enter League Club and return. Check the ordered area observations, complete Club scene and model reads, then inspect captures for walking, footing, lighting and returned control.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/EB_dlc_rooms.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj041.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4_SRT_VERSION": "2",
+    "W4_ANIM_COMPANIONS": "1",
+    "W4_ANIM_CLIPS": "1"
+  }
+}

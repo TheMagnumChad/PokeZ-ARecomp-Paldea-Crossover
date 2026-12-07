@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-poco-terrain-render-links-01",
+  "purpose": "Check only the exact 05_01 terrain descriptor and its pack-entry metadata for rooted render paths",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_terrain_render_links.py"
+  ]
+}

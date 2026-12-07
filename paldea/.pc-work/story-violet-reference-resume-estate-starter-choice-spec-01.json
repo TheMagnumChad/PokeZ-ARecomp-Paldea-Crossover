@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-reference-resume-estate-starter-choice-01",
+  "purpose": "Verify a fresh private native Continue from the original starter field autosave",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--resume-estate-starter-choice",
+    "--archive-trace"
+  ]
+}

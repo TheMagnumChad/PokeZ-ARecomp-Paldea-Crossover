@@ -1,0 +1,11 @@
+{
+  "label": "academy-registry-entry-01",
+  "stop_frame": 3910,
+  "capture_frames": [1740, 2180, 2560, 2890, 3220, 3650, 3860],
+  "input": "900:A:10,2650:X:10,3020:R:10,3370:A:10",
+  "trace_reads": true,
+  "fs_read_ordinal": 12,
+  "qa_save_seed": "hotel-acad-full-save-01",
+  "render_at_1x": true,
+  "academy_area_registry_ingredient": "academy-registry-added-area"
+}

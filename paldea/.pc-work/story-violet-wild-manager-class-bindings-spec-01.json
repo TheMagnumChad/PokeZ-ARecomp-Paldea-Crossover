@@ -1,0 +1,10 @@
+{
+  "label": "paldea-violet-wild-manager-class-bindings-01",
+  "purpose": "Bind the exact encounter-manager class and relevant field methods from the original Violet script",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 60,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_wild_manager_child_preflight.py", "--bindings"
+  ]
+}

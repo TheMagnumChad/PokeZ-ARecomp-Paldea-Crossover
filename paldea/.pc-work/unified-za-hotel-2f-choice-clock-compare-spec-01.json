@@ -1,0 +1,20 @@
+{
+  "label": "paldea-unified-za-hotel-2f-choice-clock-compare-01",
+  "purpose": "Verify the paired native floor choices and one known archive-loader timing boundary from reviewed captures and sealed receipts",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 26,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_2f_choice_clock_compare.py",
+    "--clock-host-receipt-sha256", "70d50803e7e85f5f42046dc964397745c5b841ef07cbcb945874674553f085c9",
+    "--lobby-control-sha256", "5d4bd15475a92de42d781bb34da24149fdcab85e23f8acb9c38dba2fbc1d8725",
+    "--lobby-receipt-sha256", "7c279e5c74f13609a6538284fc56f610322f28b96a298fb4cd09a93a8b633bf3",
+    "--lobby-choice-frame-sha256", "73c700b26bc6e699cce1db3f2d3fedc7fc8b11f0828d1ba10bc6809360cdb57a",
+    "--lobby-response-frame-sha256", "6204d6eaa48947cdd391f649da46d6750d2e122a834f52317c98673bdd7b9f41",
+    "--stay-control-sha256", "523b6155e17f796f802104a979b2e4a44c4c9321f8d0f9d3729d73efcd82bf67",
+    "--stay-receipt-sha256", "5af5c19b26467e8edcb056c4685baa4f3ca960ea15b0e33b1690e5d76c1afafe",
+    "--stay-choice-frame-sha256", "998e9765ddf9b289665a72b80ae363ed5f14d8727b734a8d05f5cbf560fc2463",
+    "--stay-response-frame-sha256", "6a46dbddc9dfac45eb11967d26d895170ab5cd277584866db5492b67b95c8535"
+  ]
+}

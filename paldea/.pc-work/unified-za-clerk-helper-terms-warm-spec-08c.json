@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-clerk-helper-terms-08-warm-c",
+  "purpose": "Observe helper terms and ctx lookups on the private train arrival with the entry entry-component method probe",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 220,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_clerk_helper_terms.py",
+    "warm"
+  ]
+}

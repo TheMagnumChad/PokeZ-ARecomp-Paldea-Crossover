@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w24f-ctl",
+  "purpose": "W24f base-pack bisect, stage paldea-w24-sv-npcs-v3-01; v2 restored: nothing (v3-01 control: must reproduce the a01 Student stall or show the field). Short label keeps the W24 mount at 244 characters (the 260+ runs never indexed the spawner transform). Stop 9800, 7 captures 8500-9790. The runner exits 3 (VOID) unless romfs-reads shows the spawner-transform read and all 4 tr4xxx trsot reads; gate in <qa>/w24f-gate.json.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24f_bisect.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24f_w24f-ctl.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

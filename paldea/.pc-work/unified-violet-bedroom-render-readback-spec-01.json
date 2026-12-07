@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-bedroom-render-readback-01",
+  "purpose": "Verify the completed private bedroom replay’s mounted bytes and native range requests",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/verify_violet_bedroom_runtime.py",
+    "hotel-bedroom-render-01"
+  ]
+}

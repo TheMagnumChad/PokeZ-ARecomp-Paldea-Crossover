@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-stock-zone-contact-wire-02",
+  "purpose": "Read the exact original lone crossing and native ModelShape transform with the established scene reader",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_stock_zone_contact_wire.py"
+  ]
+}

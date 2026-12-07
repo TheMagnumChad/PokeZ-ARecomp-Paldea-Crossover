@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-poco-heightmap-native-affine-01",
+  "purpose": "Compare the exact live terrain shader height formula against independent original placement samples without refitting it",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_heightmap_calibration.py",
+    "--native-affine"
+  ]
+}

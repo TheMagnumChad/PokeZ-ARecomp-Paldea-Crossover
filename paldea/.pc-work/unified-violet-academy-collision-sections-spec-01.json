@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-academy-collision-sections-01",
+  "purpose": "Measure the exact legacy Academy collider section layout and bounded palette-index storage candidates",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 17,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_academy_collision.py",
+    "--section-layout"
+  ]
+}

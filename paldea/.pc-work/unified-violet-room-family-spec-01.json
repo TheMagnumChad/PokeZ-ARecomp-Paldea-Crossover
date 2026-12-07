@@ -1,0 +1,11 @@
+{
+  "timeout_seconds": 18,
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "purpose": "Follow up to five verified Violet room-event references and record candidate entry and geometry evidence.",
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_room_family.py"
+  ],
+  "label": "paldea-unified-violet-room-family-01"
+}

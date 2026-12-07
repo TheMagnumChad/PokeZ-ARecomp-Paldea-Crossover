@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-stock-royale-pass-approach-01",
+  "purpose": "Replay the pinned stock Royale trainer approach and observe four verified generic spawn entries through the first challenge frame",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_royale_trainer_pass_qa.py", "--run", "approach"]
+}

@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-ymap-dlc1-destination-shape-01",
+  "purpose": "Validate the exact original Violet DLC1 Y-map destination table and reflection in their one released stock owner",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_ymap_dlc1_destination_shape.py",
+    "--probe"
+  ]
+}

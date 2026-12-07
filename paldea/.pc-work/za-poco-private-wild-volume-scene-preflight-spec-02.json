@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-poco-private-wild-volume-scene-preflight-02",
+  "purpose": "Compose the native Poco volume using the verified mounted scene layer path",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_stock_wild_instance.py",
+    "--private-volume"
+  ]
+}

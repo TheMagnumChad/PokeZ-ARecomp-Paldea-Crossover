@@ -1,0 +1,12 @@
+{
+  "label": "bo-w20-moves-battle-01",
+  "purpose": "Wild Zone 1. Verify the selected companion shows Scratch (X) and Pound (A) under ZL. Require each named move to animate, hit the locked wild target and start its own cooldown. Review the before/after HP bar and move diamond at both input windows.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BO_check.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BO_battle_plan.json"
+  ]
+}

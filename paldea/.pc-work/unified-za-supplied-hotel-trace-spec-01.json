@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-trace-01",
+  "purpose": "Attribute scene packs first requested when entering Hotel Z versus remaining outside the same door",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 15,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_trace_packs.py",
+    "--arrival",
+    "D:\\Games\\Paldea\\pc-agent-20261114\\private\\unified-za-qa\\supplied-hotel-enter-01\\romfs-reads.log",
+    "--control",
+    "D:\\Games\\Paldea\\pc-agent-20261114\\private\\unified-za-qa\\supplied-hotel-travel-01\\romfs-reads.log"
+  ]
+}

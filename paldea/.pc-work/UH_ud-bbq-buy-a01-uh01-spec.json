@@ -1,0 +1,20 @@
+{
+  "label": "paldea-unified-za-ud-bbq-buy-a01-uh01",
+  "purpose": "TT2 buy: from a QA balance of 3,500 buy the Item Printer and the Coastal biome on the listed Support Board; the BP total re-renders after each purchase; readback of main.bpx and the native FSYS_CLUB_ROOM_ENCOUNT_RELEASE_01 (Coastal per SV spawn data). TT2_LIST_PINNED 0: log evidence; frames are for the pinned revision. Requires za-mh-60 with BBQ v2. Mount the sealed OV W7 table and confirm Savanna stays unset.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UH_replay.py",
+    "board",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UH_ud-bbq-buy-a01-uh01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500",
+    "TT_PROFILE": "compass"
+  }
+}

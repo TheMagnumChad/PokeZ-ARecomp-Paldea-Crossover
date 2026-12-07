@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-full-collision-stage-01",
+  "purpose": "Stage all seventeen exact ordered blocks of the original Academy main collider with the proven entrance and support pair",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 55,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_academy_full_collision.py"
+  ]
+}

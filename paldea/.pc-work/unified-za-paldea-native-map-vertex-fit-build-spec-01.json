@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-paldea-map-vertex-fit-build-01",
+  "purpose": "Relink the private 2160 Paldea atlas vertex qualification and fit in one renderer unit",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 295,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_native_map_vertex_fit.py",
+    "--build"
+  ]
+}

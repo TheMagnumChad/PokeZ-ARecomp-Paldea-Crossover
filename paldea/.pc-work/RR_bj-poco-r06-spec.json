@@ -1,0 +1,13 @@
+{
+  "label": "bj-poco-r06",
+  "purpose": "Replay the sealed BJ Poco witness. Wait until f9000 before movement and profile the late spawn window. Review captures for the level 6 Ralts after field control returns.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DC_bj_poco_run.py",
+    "--run",
+    "RR_bj-poco-r06.json"
+  ]
+}

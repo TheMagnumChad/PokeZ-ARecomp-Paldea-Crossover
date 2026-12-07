@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-area-class-compare-02",
+  "purpose": "Compare only the exact stock and accepted Poco area classes with typed stored-empty and absent string controls",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_area_class_compare.py"
+  ]
+}

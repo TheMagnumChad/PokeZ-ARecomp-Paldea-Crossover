@@ -1,0 +1,10 @@
+{
+  "label": "qk-sv-text-a01",
+  "qa_save_seed": "stock-wild-target-01",
+  "qk_sv_text_ingredient": "english-bag-tms-summary",
+  "trace_reads": true,
+  "render_at_1x": true,
+  "stop_frame": 9700,
+  "capture_frames": [3330, 3770, 4230, 4560, 4870, 5180, 5530, 5880, 6230, 6580, 6930, 7280, 7630, 8000, 8670, 8970, 9270, 9570],
+  "input": "900:A:10,2870:X:10,3190:DOWN:10,3450:A:10,3960:R:10,4350:DOWN:10,4660:DOWN:10,4970:R:10,5320:R:10,5670:R:10,6020:R:10,6370:R:10,6720:R:10,7070:R:10,7420:R:10,7800:B:10,8150:UP:10,8450:A:10,8750:A:10,9050:R:10,9350:R:10"
+}

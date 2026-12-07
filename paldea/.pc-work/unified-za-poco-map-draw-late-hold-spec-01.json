@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-poco-map-draw-late-hold-01",
+  "purpose": "Observe the same exact texture bindings on signed Poco Continue with no map input",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_map_draw_qa.py",
+    "--run",
+    "late-hold",
+    "--source-receipt",
+    "fc82833b91966a8dda51946fab52869daa02ee7860dbfbb61a988f2f883d9643",
+    "0d68130cbf93a93222ddf5ba1a08dc950b4e877191f62c9faa1816d4fea637ee"
+  ]
+}

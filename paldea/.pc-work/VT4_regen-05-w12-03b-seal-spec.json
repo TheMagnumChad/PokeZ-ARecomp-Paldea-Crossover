@@ -1,0 +1,16 @@
+{
+ "label": "vt4-regen-05-w12-03b-seal",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1800,
+ "purpose": "VT4 Compass regeneration step 5/11 (W12): seal + receipt. Static data job (no game launch); never beside the queue. Writes only new labels (sealed applied stage); refuses if they exist. ~5 min, ~0.1 GB. Run `VT4_regen.py dry w12-03b-seal` first.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT4_regen.py",
+  "run",
+  "w12-03b-seal"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-sn-fly-lumiose-a01",
+  "purpose": "From the Paldea map switch to Lumiose and fly to the reviewed stock Lumiose spot (cross-region return)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SN_replay.py",
+    "fly-sn-lumiose"
+  ]
+}

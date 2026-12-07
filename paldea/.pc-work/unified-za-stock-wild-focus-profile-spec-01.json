@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-stock-wild-focus-profile-01",
+  "purpose": "Compare the completed aim and rest profiles within the exact native target-lock window",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_focus_profile.py",
+    "--response-frame", "3360",
+    "--rest-before-sha256", "6571cc68a599a716800d5c9ef58939db6b9914a1486080e93af9c9020d55e957",
+    "--rest-response-sha256", "a5e8d9d60093502c40a5796604601f808d14c6600d790535ffaf1687f74166b1",
+    "--aim-before-sha256", "6a2eb7d491700acb4a34c546714ba91f18c15cdd3dd676098e5ff3b7d7d76ceb",
+    "--aim-response-sha256", "7f3b4cb035e75e23ec5e0c289b866e7af78762ede09f6e18aaa44c5e0424f80d"
+  ]
+}

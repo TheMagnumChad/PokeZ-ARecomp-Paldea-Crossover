@@ -1,0 +1,27 @@
+{
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QO_tm_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QO_qo-tm-pickup-a01.json"
+  ],
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "FT_BC": "on",
+    "PYTHONIOENCODING": "utf-8",
+    "W4C_COL_BANDS": "m,l,xl,xxl",
+    "W4TOWN_COL": "sv",
+    "W4T_CLIFF_FADE": "min",
+    "W4T_CLIFF_LOD": "pin",
+    "W4T_CLOD_SHADOW": "off",
+    "W4T_IDX": "keep",
+    "W4V_CLOD_LEVEL": "streamed",
+    "W4V_DETAIL_COL": "none",
+    "W4V_WATER_LOD": "resident",
+    "W4_SRT_VERSION": "2"
+  },
+  "label": "qo-tm-pickup-a01",
+  "purpose": "Current host mh-22 with JO ds-02 cv-sidecar enabled. Use the retained Cabo Poco TM081 Grass Knot point on tm-04 with its production trigger. Capture the ball and A prompt, the acquisition message and the cleared ball, then retry the original point. The runner verifies one TM081 in the authenticated Save, its alias latch and the saved sidecar. Capture timing and immediate ball disappearance need live evidence.",
+  "timeout_seconds": 2400
+}

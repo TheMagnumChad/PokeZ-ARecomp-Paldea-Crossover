@@ -1,0 +1,13 @@
+{
+  "label": "paldea-delibird-animation-rig-60",
+  "purpose": "Validate native skinning and preserve the original rest skeleton with a uniform 1.25 model scale",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 180,
+  "env": {
+    "BLENDER_USER_CONFIG": "D:\\Games\\Paldea\\pc-agent-20261114\\private\\mega-delibird-native-04\\blender-profile"
+  },
+  "command": [
+    "C:\\Games\\Paldea\\KarPur\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\run_delibird_rig_probe.py"
+  ]
+}

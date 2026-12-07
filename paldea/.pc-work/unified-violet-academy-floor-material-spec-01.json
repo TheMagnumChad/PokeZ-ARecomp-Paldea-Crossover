@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-floor-material-01",
+  "purpose": "Compare exact material-palette and primitive tag witnesses for the verified Academy floor slice and one stock Hotel section.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 18,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_academy_floor_material_probe.py"
+  ]
+}

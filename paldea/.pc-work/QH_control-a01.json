@@ -1,0 +1,43 @@
+{
+  "label": "qh-control-a01",
+  "qa_save_seed": "stock-wild-target-01",
+  "w22_ingredient": "qh-control+wz1",
+  "w22_host": {
+    "module": "w22",
+    "env": {
+      "LARECOMP_W22_PASSIVES": "on"
+    },
+    "log_prefix": "[w22]"
+  },
+  "w20h_companion": {
+    "module": "w20h",
+    "env": {
+      "LARECOMP_W20H_MOVES": "on"
+    },
+    "log_prefix": "[w20h]"
+  },
+  "trace_reads": true,
+  "render_at_1x": true,
+  "stop_frame": 8300,
+  "capture_frames": [
+    5620,
+    5960,
+    6000,
+    6050,
+    6120,
+    6300,
+    6600,
+    6900,
+    7100,
+    7200,
+    7300,
+    7500,
+    7700,
+    7900,
+    8000,
+    8100,
+    8200,
+    8280
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:650,3478:ZR:24,5600:STICK_UP:120,5800:RSTICK_LEFT:60,5950:ZL:290,5980:X:10,6100:A:10,6200:A:10,6250:STICK_DOWN:45,6260:B:10,6330:ZL:290,6360:A:10,6460:A:10,6630:STICK_DOWN:45,6640:B:10,6710:ZL:290,6740:A:10,6840:A:10,7010:STICK_DOWN:45,7020:B:10,7090:ZL:290,7120:A:10,7220:A:10,7390:STICK_DOWN:45,7400:B:10,7470:ZL:290,7500:A:10,7600:A:10,7770:STICK_DOWN:45,7780:B:10,7850:ZL:290,7880:A:10,7980:A:10,8150:STICK_DOWN:45,8160:B:10"
+}

@@ -1,0 +1,8 @@
+{
+  "label": "paldea-za-compass-restored-wild-parameter-packs-01",
+  "purpose": "Check only the exact flattened Spewpa parameter pack names for forms 0 and 18, with positive and negative stock controls and zero pack payload reads",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_restored_wild_parameter_packs.py"]
+}

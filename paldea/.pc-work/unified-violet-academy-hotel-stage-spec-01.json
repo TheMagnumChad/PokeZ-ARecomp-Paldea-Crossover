@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-hotel-stage-01",
+  "purpose": "Stage the exact private Academy renderer at the verified Hotel main-model path while keeping stock support.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 70,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_academy_hotel_stage.py"
+  ]
+}

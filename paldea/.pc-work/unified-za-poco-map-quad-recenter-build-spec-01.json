@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-map-quad-recenter-build-01",
+  "purpose": "Relink one private renderer unit to test corrected Poco atlas placement",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 295,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_map_quad_recenter_observer.py",
+    "--build"
+  ]
+}

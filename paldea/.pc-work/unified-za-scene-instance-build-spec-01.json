@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-scene-instance-observer-build-01",
+  "purpose": "Relink the private host-only scene-instance observer on the exact cached object order",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_scene_instance_qa.py",
+    "--build"
+  ]
+}

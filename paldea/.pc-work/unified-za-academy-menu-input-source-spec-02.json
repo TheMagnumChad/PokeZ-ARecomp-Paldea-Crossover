@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-acad-menu-input-source-02",
+  "purpose": "Read the original menu opener input sources shared by the six-row Taxi menu and two-row station menu",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_menu_input_source.py"
+  ]
+}

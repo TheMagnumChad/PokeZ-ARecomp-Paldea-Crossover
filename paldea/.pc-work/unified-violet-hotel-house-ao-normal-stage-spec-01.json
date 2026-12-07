@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-hotel-house-ao-normal-stage-01",
+  "purpose": "Stage exact original House AO and normal maps on the working base-color material and unchanged geometry.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 18,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_house_ao_normal_stage.py"
+  ]
+}

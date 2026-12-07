@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-t1-activation-scene-02",
+  "purpose": "Project only the admitted stock numbered outdoor scene at its exact pack size and complete retained read boundary",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_t1_activation_scene.py"
+  ]
+}

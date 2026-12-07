@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-za-uniform-cuff-only-01",
+  "purpose": "Repeat the exact shared-albedo outfit poses to observe the belt, Violet shorts and both calves after omitting the stock cuff",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 335,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-avatar-za-uniform-cuff-only-01.json"
+  ]
+}

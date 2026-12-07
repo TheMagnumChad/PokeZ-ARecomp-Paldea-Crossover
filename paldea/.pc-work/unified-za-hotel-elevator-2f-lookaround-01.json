@@ -1,0 +1,8 @@
+{
+  "label": "hotel-elevator-2f-lookaround-01",
+  "stop_frame": 3880,
+  "capture_frames": [2180, 3110, 3450, 3780],
+  "input": "900:A:10,2910:RSTICK_RIGHT:40,3240:RSTICK_RIGHT:40,3550:RSTICK_RIGHT:40",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-elevator-2f-save-01"
+}

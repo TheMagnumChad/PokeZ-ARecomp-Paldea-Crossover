@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-eh-academy-st01",
+  "purpose": "Prepare private Violet Academy room checkpoints and reciprocal contacts over DY city-02.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/EH_academy_rooms.py",
+    "stage"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

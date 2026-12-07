@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-ymap-atlas-source-01",
+  "purpose": "Check static original picture-material-texture links in the two authenticated Violet map layout bundles",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_ymap_atlas_source.py",
+    "--probe"
+  ]
+}

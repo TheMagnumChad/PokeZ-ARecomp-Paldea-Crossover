@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-violet-shoulder-clearance-01",
+  "purpose": "Inspect exact authored Violet skin clearance and any new shoulder cloth crossings against the unchanged native skin",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 60,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_violet_shoulder_clearance.py",
+    "--probe"
+  ]
+}

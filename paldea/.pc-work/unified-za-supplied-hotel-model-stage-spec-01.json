@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-model-stage-01",
+  "purpose": "Stage the exact Hotel Z main room model from its sole verified archive owner for an unchanged private delivery control",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_station_asset_identity.py",
+    "stage", "--ingredient", "supplied-hotel-model-identity-01", "--baseline", "supplied-hotel-enter-01", "--model-only"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-provider-local-publication-01",
+  "purpose": "Check exact protected range or pointer writes before the live nonzero helper call from the already admitted Poco owner",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 26,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_provider_local_publication.py"
+  ]
+}

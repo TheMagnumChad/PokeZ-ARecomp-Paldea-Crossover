@@ -1,0 +1,19 @@
+{
+  "label": "paldea-unified-za-hj-p1-poco-fx-a01",
+  "purpose": "HJ P1 fixed: SV picnic tableset (pi_tabel01, cloth, basket, lantern, 4 chairs, cups) as a fixed p1_wrlv sub scene 4.5 m from the Poco arrival on W4T st02. Arrive, page tutorials, walk up, orbit the camera. Pass: every prop drawn with its SV textures and native Z-A shading (no magenta, no missing parts, no floating/sunk legs), no crash to the stop frame. Hidden, muted, private save.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/HJ_p1_scene.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/HJ_poco-fx-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500"
+  }
+}

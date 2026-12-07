@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-house-studio-material-stage-01",
+  "purpose": "Stage the exact House geometry under its existing Hotel composition with a verified Studio material and ten texture aliases.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_house_studio_material_stage.py"
+  ]
+}

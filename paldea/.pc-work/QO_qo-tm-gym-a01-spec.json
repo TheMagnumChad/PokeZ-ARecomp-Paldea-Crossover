@@ -1,0 +1,23 @@
+{
+  "label": "paldea-unified-za-qo-tm-gym-a01",
+  "purpose": "Retained PG stock tf7-ez Katy route, using the stock QA host. Hold until the Fix 7 trainer battle witness passes. Win and save. The authenticated private save must gain one Pounce TM, the Bug Badge, the Katy win flag, gym-clear work and prize money.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/PG_progression.py",
+    "--stock",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QO_qo-tm-gym-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1",
+    "W16_OVERLAY": "D:/Games/Paldea/pc-agent-20261114/private/w16/EZ-v6-01"
+  }
+}

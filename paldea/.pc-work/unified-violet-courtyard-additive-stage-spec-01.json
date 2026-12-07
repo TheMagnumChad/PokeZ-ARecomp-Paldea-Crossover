@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-courtyard-additive-stage-01",
+  "purpose": "Stage seven exact collision-only additions to the stock Hotel QA scene",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_courtyard_additive_qa.py",
+    "stage"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "label": "paldea-violet-wild-manager-scene-delegate-01",
+  "purpose": "Track exact scene arguments and result use within the one previously bound Violet wild manager callback",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 60,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_wild_manager_child_preflight.py", "--scene-delegate"
+  ]
+}

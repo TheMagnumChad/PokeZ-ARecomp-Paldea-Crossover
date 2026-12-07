@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-hotel-entry-read-anchor-02",
+  "purpose": "Check whether the exact stock Hotel pack appears in the supported recent-read window within the same profiled entry",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 155,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-hotel-entry-read-anchor-02.json"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-w24-nemona-v3s-fa01",
+  "purpose": "W24e v3 SV NPCs with springs gated to Z-A stock limits (W24_convert3 REV 02, W24_springcheck). Stage paldea-w24-sv-npcs-v3s-01 = stage-v3-01 cast and route (Nemona 4003, Youngster race02/03 4339/4340, Student race01 4485). Validity: romfs-reads.log must show the mod placement_npc_spawner_transform_array.bin and the four tr4xxx trsot reads; without them the NPCs never spawned and the run says nothing about W24 (as w24-nemona-v3-no-springs). Then: does the field appear after f8900 (a01 stalled after the tr4145 LOD buffers, before tr4485_00.trmtr), hair swing, skin tones, eyes, throw. Pass criteria: W24_sv_npcs.md \"v3 in-game check\" and \"v3 springs fix\".",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FA_w16_run.py",
+    "W24_w24-nemona-v3s-a01",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FA_w24-nemona-v3s-fa01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

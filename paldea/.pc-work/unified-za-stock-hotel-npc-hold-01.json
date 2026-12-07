@@ -1,0 +1,16 @@
+{
+  "label": "hotel-stock-npc-hold-01",
+  "stop_frame": 3150,
+  "capture_frames": [
+    1940,
+    2420,
+    2700,
+    2820,
+    2900,
+    3120
+  ],
+  "input": "900:A:10,2230:STICK_UP:36,2530:RSTICK_RIGHT:78",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-hotel-save-01",
+  "render_at_1x": true
+}

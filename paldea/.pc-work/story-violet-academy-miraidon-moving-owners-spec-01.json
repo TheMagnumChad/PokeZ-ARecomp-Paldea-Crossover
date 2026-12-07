@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-academy-miraidon-moving-owners-01",
+  "purpose": "Name only complete new motion or skeleton owners during the original mounted movement replay",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_miraidon_owners.py",
+    "--moving"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-delibird-user-test-113",
+  "purpose": "Verify the existing independent Mega Delibird production-mod profile with a hidden muted Continue",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 240,
+  "env": {"PYTHONDONTWRITEBYTECODE": "1"},
+  "command": [
+    "C:\\Games\\Paldea\\KarPur\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\delibird_user_test.py",
+    "--smoke-only"
+  ]
+}

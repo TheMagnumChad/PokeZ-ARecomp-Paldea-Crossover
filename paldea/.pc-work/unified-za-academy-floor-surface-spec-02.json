@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-floor-surface-02",
+  "purpose": "Check the exact floor albedo bindings, RGB material-factor scope and bounded ground mesh coverage without creating an asset",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 55,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_floor_surface_retry.py"
+  ]
+}

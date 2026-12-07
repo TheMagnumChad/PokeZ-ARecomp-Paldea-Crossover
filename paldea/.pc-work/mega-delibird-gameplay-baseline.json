@@ -1,0 +1,8 @@
+{
+  "label": "paldea-delibird-gameplay-baseline-115",
+  "purpose": "Observe the currently equipped Delibird and available Mega meter on a hidden disposable copy of the latest test save",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 180,
+  "env": {"PYTHONDONTWRITEBYTECODE": "1"},
+  "command": ["C:\\Games\\Paldea\\KarPur\\python\\python.exe", "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\replay_delibird_gameplay.py", "baseline-01", "900:A:10", "1700,2300"]
+}

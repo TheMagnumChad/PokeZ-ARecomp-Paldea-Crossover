@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-primitive-1002-01",
+  "purpose": "Separate the exact Academy grid failure’s canonical and alternate diagonals without staging geometry",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 19,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_primitive_1002.py"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-za-wardrobe-romper-attribution-01",
+  "purpose": "Name exact full-outfit owners in nine retained All-in-One preview reads without opening any pack payload",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_za_wardrobe_romper_attribution.py"
+  ]
+}

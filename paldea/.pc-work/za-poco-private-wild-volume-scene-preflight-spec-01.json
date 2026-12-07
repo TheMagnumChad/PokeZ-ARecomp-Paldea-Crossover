@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-poco-private-wild-volume-scene-preflight-01",
+  "purpose": "Compose one exact original zone collision template onto the authenticated independent Poco save origin in memory",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_stock_wild_instance.py",
+    "--private-volume"
+  ]
+}

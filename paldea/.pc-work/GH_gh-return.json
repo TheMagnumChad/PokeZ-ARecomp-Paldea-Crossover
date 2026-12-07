@@ -1,0 +1,24 @@
+{
+  "label": "gh-return",
+  "stop_frame": 16180,
+  "capture_frames": [
+    3150,
+    3700,
+    4220,
+    9000,
+    9600,
+    10200,
+    11000,
+    11600,
+    12200,
+    13000,
+    13800,
+    14600,
+    15400,
+    16100
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,3650:A:10,3930:A:10,9200:STICK_UP:45,9260:A:12,9500:A:12,11600:STICK_DOWN:70,11675:A:12,11900:A:12",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "eh_ingredient": "rooms"
+}

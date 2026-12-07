@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-miraidon-owners-01",
+  "purpose": "Identify fully covered model or motion owners in the stationary mount window using only index metadata and matched native traces",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_miraidon_owners.py"
+  ]
+}

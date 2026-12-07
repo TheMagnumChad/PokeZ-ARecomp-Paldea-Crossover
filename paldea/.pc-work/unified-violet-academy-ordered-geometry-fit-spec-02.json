@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-ordered-geometry-fit-02",
+  "purpose": "Check all original Academy faces against verified native stock capacities and part order with the exact primitive 1002 AC split",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_academy_ordered_fit.py"
+  ]
+}

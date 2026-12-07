@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-area-outdoor-owner-01",
+  "purpose": "Verify whether the stock field scheduler and native spawn pass enter during a matched outdoor Poco Continue",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 235,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-poco-area-outdoor-owner-01.json"
+  ]
+}

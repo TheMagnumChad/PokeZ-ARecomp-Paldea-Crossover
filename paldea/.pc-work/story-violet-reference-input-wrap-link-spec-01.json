@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-reference-input-wrap-link-01",
+  "purpose": "Check exact Tera MinGW controller linker wrapping with a synthetic host-only fixture",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 75,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_input_wrap_link_preflight.py"
+  ]
+}

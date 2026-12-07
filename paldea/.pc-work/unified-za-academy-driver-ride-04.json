@@ -1,0 +1,11 @@
+{
+  "label": "academy-driver-ride-04",
+  "stop_frame": 12230,
+  "capture_frames": [8070, 8450, 8800, 9180, 9770, 10750, 10990, 11330, 11670, 11790, 12180],
+  "input": "900:A:10,2530:RSTICK_RIGHT:78,2730:STICK_LEFT:20,2960:STICK_UP:26,3250:A:10,3660:A:10,4280:A:10,4900:A:10,5560:A:10,6600:A:10,8300:A:10,8650:A:10,9000:A:10,9380:A:10,10820:A:10,11150:A:10,11480:A:10,11700:STICK_UP:30,11840:Y:10",
+  "trace_reads": true,
+  "fs_read_ordinal": 821,
+  "qa_save_seed": "academy-registry-entry-01",
+  "render_at_1x": true,
+  "academy_area_registry_ingredient": "academy-registry-own-scene"
+}

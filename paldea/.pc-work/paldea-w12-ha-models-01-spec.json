@@ -1,0 +1,15 @@
+{
+  "label": "paldea-w12-ha-models-01",
+  "purpose": "Convert the HA SV form model folders with texture recovery. Checkpoint every stem. Needs the sealed -03 and -03b. Rerun if repeat is true.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/HA_build.py",
+    "models"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  }
+}

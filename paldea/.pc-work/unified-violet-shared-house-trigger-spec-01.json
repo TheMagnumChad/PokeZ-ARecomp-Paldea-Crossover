@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-shared-house-trigger-01",
+  "purpose": "Read the one exact shared House trigger scene for typed doorway and script dependency witnesses.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_home_trigger_probe.py"
+  ]
+}

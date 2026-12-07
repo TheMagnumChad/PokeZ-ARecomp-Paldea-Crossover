@@ -1,0 +1,21 @@
+{
+  "label": "hotel-academy-floor-01",
+  "stop_frame": 4110,
+  "capture_frames": [
+    1740,
+    1940,
+    2180,
+    2400,
+    2710,
+    3020,
+    3250,
+    3590,
+    4050
+  ],
+  "input": "900:A:10,2230:STICK_UP:55,2520:STICK_LEFT:37,2820:RSTICK_RIGHT:48,3110:X:10,3430:R:10,3750:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-hotel-save-01",
+  "fs_read_ordinal": 834,
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "violet-hotel-academy-floor-01"
+}

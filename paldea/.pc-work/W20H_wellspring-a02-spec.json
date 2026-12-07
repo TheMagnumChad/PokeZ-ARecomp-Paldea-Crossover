@@ -1,0 +1,12 @@
+{
+  "label": "w20h-wellspring-tera-a02",
+  "purpose": "W20H stage 2 on with W9T stage 4 tera (QA type Fire from frame 3400; W22 off, so no Tera lock) on mh-08: Wellspring Mask Ogerpon in slot 1. Ivy Cudgel resolves Water (prelude wrote 10/1, Water hit visual and effectiveness). After '[w9t] tera ... on ... source=qa', Tera Blast resolves Fire and physical (prelude 9/1 why=tera, logged atk > spa: the stage-2 attacker stat fix). The Tera Blast button shows Fire once the fighter was seen. No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20H_run2.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20H_wellspring-a02.json"
+  ]
+}

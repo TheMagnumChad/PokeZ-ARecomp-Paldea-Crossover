@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-bd-restage-st01",
+  "purpose": "BD restage (static staging, no game/compiler): AO_build_spawns.py ao-spawn-03 --edition violet (same Violet fixture-mode build as BD ao-spawn-02) against the CURRENT p1_wrld stage (manifest a106be...), writing private/w5/ao-spawn-03-violet (poco + full world layer; each layer <= 100 MB), then .pc-work/RR_bd-poco-v02.json (BD_poco_control with label bd-poco-v02 and the new sealed poco manifest SHA). The sealed ao-spawn-02 stage (pins old p1_wrld 31406b...) is not touched. Run AFTER unified-za-w4v-restore-st01 (AO re-checks both p1_wrld root scenes against the manifest). Refuses if ao-spawn-03-violet or the control already exist.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RR_bd_restage.py",
+    "stage"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-driver-decline-closure-environment-01",
+  "purpose": "Check the selected Taxi closure's parent capture and local receiver guard against its exact released registration",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 60,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_driver_decline_operand.py",
+    "--prove-closure-environment"
+  ]
+}

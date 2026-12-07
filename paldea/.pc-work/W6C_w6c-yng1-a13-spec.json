@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a13",
+  "purpose": "W6C Fix 10 (a12 review: packed wild_single0167 + pm0167 base.trmdt read at spawn like stock, then 0918/pm1022 trpokecfg = party slot 2; talk -> court -> nothing; empty bubble = unloaded bank t1_i004a, present since a08). No stock talk row fires a bare command 23; all run an event (22) and battle from its kind-10 result. Stage w6c-12 = w6c-11 (Spinarak lead kept) + talk -> 22 [PokemonCenterEvent, W25C_w6c_<npc>] (loose event_ik, W25C-style block: stock main_05_01 \"Are we doing this?\" + \"Let's battle!\"/\"I'd rather not\"; both picks battle) -> kind-10 [PokemonCenterEvent, 261x0/261x1] -> 23; bubble from boot-loaded t1 bank; spawner priority 1.0. Same route/input as a12 (talk f9200, A presses through f15700), stop 15800. Expect: bubble text \"I've got my best buds right here with me!\" at f8900/9100; prompt + two-option menu at f9250-9490; then ee140/ee141, court, pm0167 base.trmdt, ee130 trail, ball effect, btl_app trainer ball, VS/send-out. Readout: no prompt = loose event_ik or the 22 dispatch failed (check event_ik read in the log); prompt but no court = kind-10 result not delivered (W25C self[3] unverified); court but still no party = event wrapper is not the gap (next: partner creation at the imported site).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a13.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

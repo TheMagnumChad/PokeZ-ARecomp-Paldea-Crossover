@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-ride-w83-b",
+  "purpose": "W8 riding test w83 (za_ride_mount_run.py)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_ride_mount_run.py",
+    "w83"
+  ]
+}

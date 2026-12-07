@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-compass-blueberry-mission-group-amounts-01",
+  "purpose": "Compare exact stock and Compass MissionInfo structural key coverage and independently compare reward BP and reload BP",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_blueberry_mission_group_amounts.py", "--probe"]
+}

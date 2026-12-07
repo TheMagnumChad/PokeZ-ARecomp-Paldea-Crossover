@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-poco-spawner-grid-graft-preflight-01",
+  "purpose": "Compose the exact stock Grid and private Poco links in memory while preserving the graft placement and peers",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 55,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_spawner_grid_graft.py"
+  ]
+}

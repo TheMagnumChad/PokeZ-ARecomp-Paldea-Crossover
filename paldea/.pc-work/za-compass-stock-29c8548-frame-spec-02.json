@@ -1,0 +1,13 @@
+{
+  "label": "paldea-za-compass-stock-29c8548-frame-02",
+  "purpose": "Retry the exact original receiver frame-cell audit using only the pinned projection helpers",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_29c8558_target.py",
+    "--frame-cell"
+  ]
+}

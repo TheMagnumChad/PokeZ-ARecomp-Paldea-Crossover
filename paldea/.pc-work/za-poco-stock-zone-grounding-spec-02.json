@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-poco-stock-zone-grounding-02",
+  "purpose": "Identify original unknown primitives and require complete geometry coverage on the exact Poco placement ray",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 65,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_stock_zone_grounding.py",
+    "--localize-ray"
+  ]
+}

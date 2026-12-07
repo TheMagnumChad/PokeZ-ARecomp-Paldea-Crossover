@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-combined-travel-menu-01",
+  "purpose": "Browse the combined native Travel Spots entries without confirming travel",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 270,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_combined_paldea_travel_menu_qa.py",
+    "--stage-child-sha",
+    "cac9723b3149eb10095abb54981eda5f76f581bccade854ecc719220504969cf"
+  ]
+}

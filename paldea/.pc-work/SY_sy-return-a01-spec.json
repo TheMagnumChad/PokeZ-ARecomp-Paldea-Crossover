@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-sy-return-a01",
+  "purpose": "Use the current W21-selected host and signed station seed. Choose Adieu and verify the native Academy save preserves the party and wallet.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 420,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SY_trip.py",
+    "return"
+  ]
+}

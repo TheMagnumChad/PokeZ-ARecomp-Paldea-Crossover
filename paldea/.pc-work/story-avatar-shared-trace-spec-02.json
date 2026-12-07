@@ -1,0 +1,13 @@
+{
+  "label": "paldea-story-avatar-shared-trace-02",
+  "purpose": "Compare shared exact Z-A avatar pack reads after verifying the legacy opening and current station reload captures",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\story_avatar_shared_trace.py",
+    "--report-index",
+    "02"
+  ]
+}

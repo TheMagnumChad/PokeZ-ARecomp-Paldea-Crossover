@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-academy-talk-message-01",
+  "purpose": "Find the exact native dialogue label already exercised inside the independent Academy",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_talk_message.py"
+  ]
+}

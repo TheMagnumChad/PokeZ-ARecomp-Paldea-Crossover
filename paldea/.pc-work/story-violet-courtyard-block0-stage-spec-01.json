@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-courtyard-block0-stage-01",
+  "purpose": "Stage the exact original-coordinate courtyard block 0 in the verified fixed native allocation",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_courtyard_block0_stage.py"
+  ]
+}

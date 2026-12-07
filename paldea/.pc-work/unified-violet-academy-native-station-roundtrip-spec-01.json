@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-academy-native-station-roundtrip-01",
+  "purpose": "Check same-process native map travel from the converted Academy to Gare de Lumiose and back through the exterior door, with party menus at each stop",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 335,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-violet-academy-native-station-roundtrip-01.json"
+  ]
+}

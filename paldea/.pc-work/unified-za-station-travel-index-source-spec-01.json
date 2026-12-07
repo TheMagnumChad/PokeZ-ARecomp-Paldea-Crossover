@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-travel-index-source-01",
+  "purpose": "Identify which exact original map table contains the stock Gare place key",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.65,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_taxi_destination_wiring.py",
+    "--travel-index-candidates"
+  ]
+}

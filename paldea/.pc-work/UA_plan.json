@@ -1,0 +1,10 @@
+{
+  "label": "ua-psych-up-a01",
+  "qa_save_seed": "stock-wild-target-01",
+  "ua_ingredient": "lead2-teal-wellspring",
+  "trace_reads": true,
+  "render_at_1x": true,
+  "stop_frame": 9340,
+  "capture_frames": [5750, 6100, 6540, 6910, 7210, 7660, 8040, 8740, 9200],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:650,3478:ZR:24,5340:UP:10,5600:STICK_UP:120,5800:RSTICK_LEFT:60,5950:ZL:310,6050:X:10,6260:ZL:430,6700:ZL:520,6920:B:10,7230:ZL:490,7280:B:10,7730:ZL:480,7770:B:10,8220:ZL:460,8270:B:10,8690:ZL:480,8750:B:10,9180:ZL:140,9220:B:10"
+}

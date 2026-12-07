@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-poco-fly-sample-accept-01",
+  "purpose": "Sample around the sole original Lighthouse Fly confirmation input and capture the native arrival",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 250,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_fly_sample.py",
+    "--run",
+    "accept"
+  ]
+}

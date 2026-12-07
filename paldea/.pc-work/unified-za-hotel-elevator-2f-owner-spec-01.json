@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-hotel-elevator-2f-owner-01",
+  "purpose": "Check the five proven stock 2F door owners for one explicit elevator identity and then only the verified 1F target literal",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 29,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_elevator_2f_scene.py",
+    "--elevator-owner"
+  ]
+}

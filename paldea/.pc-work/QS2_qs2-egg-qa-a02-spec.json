@@ -1,0 +1,24 @@
+{
+  "label": "paldea-unified-za-qs2-egg-qa-a02",
+  "purpose": "SV picnic on the za-mh-44 host with RB party insertion at Poco (nb-pic-open-a01bc route and input to the open): party with one free slot (qs2-seed-free-a01 seed) but the pinned QA pair 0 (Bulbasaur + Ditto, Normal) and seeded rolls (LARECOMP_HJ_EGG=qa: rolls 27/75/20/44 vs 80, so each of the first three 20 s rolls makes an egg; JP_egg_rules.expected() lists the egg fields). Pass: [rb] installed 1 and a live party noted. Then [hj3] installed 1 mode=qa, [hj3] party qa pair=0, three [hj3] egg lines matching expected()[0], exactly as many eggs taken as there are free party slots (one: party bar 5 -> 6) with the surplus staying in the basket ([rb] take ... left=N) and lost at pack-up; the early A takes nothing; repeated A presses never add a second party egg or duplicate the first.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QS2_run.py",
+    "picnic",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QS2_qs2-egg-qa-a02.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500",
+    "LARECOMP_HJ_PICNIC": "1",
+    "HJ_MH_HOST": "mh-44",
+    "LARECOMP_HJ_EGG": "qa",
+    "LARECOMP_HJ3_QA_PAIR": "0",
+    "LARECOMP_RB_EGG_PARTY": "1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-driver-decline-self-receiver-call-01",
+  "purpose": "Check the exact Taxi SELF receiver against all three child captures and follow the sole sealed disjoint fixed call",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 60,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_driver_decline_operand.py",
+    "--follow-receiver-call"
+  ]
+}

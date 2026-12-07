@@ -1,0 +1,17 @@
+{
+  "label": "mh-smk-play-37",
+  "purpose": "Smoke za-mh-36 on stock RomFS with all modules off, using lumiose-open-01. Check Hotel Z exit, street walk, menu, Boxes, Pokedex, map, Wild Zone 1 catch and manual Save. Expect the mh-36 boot gate to report zero module switches and no enabled module install or OV activity. Requires za-mh-36 built against the pinned w7-ov-eat-01 table (1964 rows).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1050,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_smoke.py",
+    "play",
+    "--build-label",
+    "mh-36"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

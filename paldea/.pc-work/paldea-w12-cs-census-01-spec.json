@@ -1,0 +1,15 @@
+{
+  "label": "paldea-w12-cs-census-01",
+  "purpose": "Read selected local SV and Compass encounter references against sealed W12 -02. Freeze the private CS plan.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W12_build_03.py",
+    "census"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  }
+}

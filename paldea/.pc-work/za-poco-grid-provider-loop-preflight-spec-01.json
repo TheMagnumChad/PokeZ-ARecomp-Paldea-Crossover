@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-grid-provider-loop-preflight-01",
+  "purpose": "Verify the original 24-byte provider traversal and two exact passive materialized range and item observations",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_provider_loop_preflight.py"
+  ]
+}

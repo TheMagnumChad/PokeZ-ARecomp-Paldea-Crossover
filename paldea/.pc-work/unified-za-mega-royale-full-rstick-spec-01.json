@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-mega-royale-full-rstick-01",
+  "purpose": "Test one stock R-stick click under the reviewed full Power Gauge and live Royale lock-on",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_mega_royale_full_gauge.py",
+    "--run"
+  ]
+}

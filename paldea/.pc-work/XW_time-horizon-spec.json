@@ -1,0 +1,16 @@
+{
+ "label": "xw-time-horizon",
+ "purpose": "XW first-play measurement (horizon): W4V world-space LOD pass for all 100 tiles (the horizon), layer written only to scratch. Generator figure ~100 x 5 s. Writes only D:/Games/Paldea/temp/xw/timing/horizon.json plus a scratch folder deleted at the end; never a sealed stage, part, layer or receipt; no game launch. Needs neither XH_root nor XW_region_first.patch. Not queued.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2100,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XW_timing.py",
+  "horizon"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "XW_TIMING_JOBS": "4"
+ }
+}

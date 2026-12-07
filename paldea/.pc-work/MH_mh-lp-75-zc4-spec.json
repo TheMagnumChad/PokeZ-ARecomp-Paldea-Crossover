@@ -1,0 +1,19 @@
+{
+ "label": "mh-lp-75",
+ "purpose": "Stock mh-75 play --lumiose smoke after zc4-build: stock memory, no override, no [zerocbuf]/[shortcbuf] line, mh-75 gate.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1050,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_mh75_checks.py",
+  "--smoke",
+  "play",
+  "--lumiose",
+  "--build-run",
+  "zc4-build"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

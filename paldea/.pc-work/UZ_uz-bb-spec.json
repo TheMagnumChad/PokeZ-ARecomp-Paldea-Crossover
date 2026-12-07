@@ -1,0 +1,12 @@
+{
+  "label": "uz-bb",
+  "purpose": "Town load smoke for Terarium Central Plaza. Spawn at SP S2_PC_01, walk toward the plaza or local landmark, and require field position telemetry plus a target scene read.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UZ_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UZ_uz-bb.json"
+  ]
+}

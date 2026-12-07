@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-lh-fly-mega-nm-08",
+  "purpose": "Capture the Mega Flygon field model against the fixed Lv100 status-only Skarmory. Extend X/A attacks from f6100 through f13110 using the nm-04 ZL re-press cadence. Pulse right-stick click 21 times at f12420 to f13215 while attacks continue. At f13230 release ZL and use the nm-07 turn-back and L camera resets. Capture every 60 frames from f12410 to f13430. Confirm the field model visually and use HP 325 and function profiling as corroboration.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NM_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NM_flygon_mega_08.json"
+  ],
+  "qa_save_seed": "stock-wild-target-01",
+  "hidden": true,
+  "muted": true
+}

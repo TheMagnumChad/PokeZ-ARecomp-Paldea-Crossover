@@ -1,0 +1,21 @@
+{
+ "label": "wj-dex-07",
+ "stop_frame": 7010,
+ "capture_frames": [
+  6050,
+  6600,
+  6950
+ ],
+ "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2480:DOWN:10,2680:A:10,3010:A:10,3500:STICK_UP:120,3660:A:10,4050:STICK_UP:48,4300:STICK_DOWN:112,4450:A:10,4930:STICK_DOWN:115,5250:X:10,5550:A:10,5850:B:10,6100:DOWN:8,6220:DOWN:8,6350:A:10,6700:A:10",
+ "supplied_save_seed": "wj-dex-seen-01",
+ "shared_build": true,
+ "render_at_1x": true,
+ "wj_dex_order_ingredient": "w17-dex-order-01",
+ "w17_host": {
+  "views": "D:/Games/Paldea/pc-agent-20261114/private/w17-dex-order-01/data/w17-dex-views-wj.txt",
+  "unlock": "lumiose,kitakami,blueberry,hyperspace"
+ },
+ "host_job": "mh-80",
+ "build_run": "set-by-MH-editor",
+ "wj_milestones": true
+}

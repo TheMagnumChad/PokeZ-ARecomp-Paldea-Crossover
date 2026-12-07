@@ -1,0 +1,16 @@
+{
+ "label": "fsx-selftest",
+ "purpose": "mh-82 split 4/6: static self-test of mh-82, mh-84 from the memo; writes MH_mh-82-manifest.json.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_split_build.py",
+  "self-test",
+  "mh-82"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

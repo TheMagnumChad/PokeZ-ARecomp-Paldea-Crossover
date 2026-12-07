@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-za-wardrobe-cargo-attribution-01",
+  "purpose": "Attribute the five exact new archive ranges spanning the three stock Bottoms previews, using only the original directory",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_za_wardrobe_bottoms_attribution.py",
+    "--cargo"
+  ]
+}

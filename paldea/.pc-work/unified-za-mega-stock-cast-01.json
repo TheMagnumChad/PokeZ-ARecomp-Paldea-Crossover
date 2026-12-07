@@ -1,0 +1,13 @@
+{
+  "label": "stock-mega-cast-01",
+  "stop_frame": 4100,
+  "capture_frames": [3470, 3520, 3600, 3660, 3770, 4030],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:650,3478:Y:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "function_profile": {
+    "frames": [3460, 3670],
+    "entries": ["7000699308", "70003aa940"]
+  }
+}

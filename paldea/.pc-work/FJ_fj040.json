@@ -1,0 +1,34 @@
+{
+  "label": "fj040",
+  "stop_frame": 15500,
+  "capture_frames": [
+    4220,
+    8950,
+    9180,
+    9250,
+    9460,
+    9900,
+    10500,
+    11400,
+    11940,
+    12030,
+    12200,
+    12800,
+    13500,
+    14150,
+    14800,
+    15400
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9200:STICK_DOWN:16,9210:A:10,9235:A:10,11960:STICK_DOWN:45,11990:A:10,12020:A:10,14300:STICK_LEFT:25",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "ea_ingredient": {
+    "stage": "doors-04",
+    "area": "p1_az0b",
+    "travel_position": [
+      2621.67993,
+      -104.40818,
+      -2615.9
+    ]
+  }
+}

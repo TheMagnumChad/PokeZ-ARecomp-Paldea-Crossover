@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-studio-41-preflight-01",
+  "purpose": "Check whether the sealed last Studio triangle can split on its exact lattice without changing the collider surface",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_studio_41_preflight.py"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-native-skin-readback-01",
+  "purpose": "Verify exact mixed-stage bytes, all four full native read ranges and the two matched poses",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 13,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_native_skin_pilot.py",
+    "--verify"
+  ]
+}

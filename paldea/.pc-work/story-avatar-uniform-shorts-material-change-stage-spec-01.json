@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-lwb-material-base-red-stage-01",
+  "purpose": "Measure whether the existing guarded archive writer fits one exact stock bottoms color-lane change and stage only if the native boundary stays fixed",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 32,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_shorts_material_change.py",
+    "stage"
+  ]
+}

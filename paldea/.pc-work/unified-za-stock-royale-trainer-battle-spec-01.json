@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-royale-trainer-battle-01",
+  "purpose": "Replay the confirmed native trainer challenge and capture the opponent and first real-time battle HUD during an input-free hold",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-stock-royale-trainer-battle-01.json"
+  ]
+}

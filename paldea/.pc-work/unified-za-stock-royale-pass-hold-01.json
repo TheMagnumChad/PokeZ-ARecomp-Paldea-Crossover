@@ -1,0 +1,10 @@
+{
+  "label": "stock-royale-pass-hold-01",
+  "stop_frame": 5340,
+  "capture_frames": [4540, 4750, 5250, 5320],
+  "input": "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2450:X:10,2740:B:10,3000:PLUS:10,3340:STICK_140:27,3450:A:10,3850:A:10,4380:STICK_UP:100,4570:A:10,4810:STICK_UP:42",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "render_at_1x": true,
+  "function_profile": {"frames": [4000, 5339], "entries": ["7000092228", "70002de390", "70005e5a38", "7000656060"]}
+}

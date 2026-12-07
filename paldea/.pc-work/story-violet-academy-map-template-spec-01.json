@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-map-template-01",
+  "purpose": "Resolve the exact anchored Violet map-change template and inspect one bounded typed member",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_academy_map_template.py"
+  ]
+}

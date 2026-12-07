@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w23-scale-a01",
+  "purpose": "W23 player scale on mh-08 (LARECOMP_W23_PLAYER_SCALE=sv, factor 0.9124 = SV player head height / Z-A player head height). Arrive 2 units +x of Nemona (W6C w6c-04 placement, Z-A jogger_f stand-in) on the p1_wrld beach. f8900-f10060 default scale: face Nemona, two 90-degree camera turns. From f10200 scaled: the same views back, a short walk out and back, a 360-degree camera sweep (look for fences, rocks, any SV prop). From f12700 restored to 1.0 at the sweep's last camera. Needed: the [w23] lines (installed, area p1_wrld imported 1, bind, wrote, matrix follows|ignored, restore), and a frame-by-frame look at the player's height against Nemona: default frames 9420/9760/10060 vs scaled 10960/10660/10300; restored 12760 vs scaled 12560. Feet must stay on the ground, the camera must still frame the player, and walking must animate normally while scaled.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W23_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W23_scale-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

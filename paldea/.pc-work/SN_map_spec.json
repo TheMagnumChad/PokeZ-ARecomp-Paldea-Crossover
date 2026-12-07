@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-sn-map-a01",
+  "purpose": "Open the Paldea map on the SN tables (pin, atlas, Lumiose toggle)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SN_replay.py",
+    "sn-map"
+  ]
+}

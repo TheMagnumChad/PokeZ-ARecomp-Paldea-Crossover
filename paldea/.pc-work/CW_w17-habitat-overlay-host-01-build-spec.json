@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w17-habitat-overlay-host-01-build",
+  "purpose": "Lead only after CT Habitat A02 qualifies w17-habitat-host-02. Build private/w17-habitat-overlay-host-01 with the CW habitat overlay and its CT hook and CW manifest receipt pins.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 350,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CW_habitat_render_build.py",
+    "build"
+  ]
+}

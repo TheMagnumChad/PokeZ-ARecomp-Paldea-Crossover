@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-dawn-skip-build-01",
+  "purpose": "Build the guarded Academy dawn presentation change using the verified native cleanup path",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 285,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_dawn_skip_host.py",
+    "--build"
+  ]
+}

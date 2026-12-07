@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-violet-opening-bedroom-centered-preflight-01",
+  "purpose": "Verify the bedroom registry starts on the clear original upstairs floor, while preserving the exact room and collider",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 55,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_violet_opening_bedroom.py",
+    "--centered"
+  ]
+}

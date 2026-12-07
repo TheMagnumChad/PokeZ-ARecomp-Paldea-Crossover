@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-poco-grid-provider-loop-build-02",
+  "purpose": "Build the admitted private provider range observation with stock generator positional dispatch",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_provider_loop_observer.py",
+    "--build"
+  ]
+}

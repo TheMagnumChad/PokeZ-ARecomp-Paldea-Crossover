@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-compass-blueberry-mission-nested-typed-01",
+  "purpose": "Independently inspect the exact BFBS MissionInfo object and admit only supported reward identity fields",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_blueberry_board_typed_retry.py", "--probe", "mission_info"]
+}

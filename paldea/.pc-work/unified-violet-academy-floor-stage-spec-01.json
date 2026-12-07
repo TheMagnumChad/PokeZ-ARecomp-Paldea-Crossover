@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-floor-stage-01",
+  "purpose": "Stage the eight verified Academy floor primitives at the tested Hotel collider alias for the lobby contact diagnostic.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_academy_floor_stage.py"
+  ]
+}

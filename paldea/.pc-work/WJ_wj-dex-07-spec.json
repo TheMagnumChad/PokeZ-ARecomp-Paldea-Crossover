@@ -1,0 +1,18 @@
+{
+  "label": "wj-dex-07",
+  "purpose": "WJ r13 proof of wj-dex-milestones on the host label that carries it (placeholder za-mh-80: set host_job/build_run in the plan). Seed wj-dex-seen-01 (post-game save, many caught). Menu guard 6050, Pokedex title 6600 (the title refresh 0x2caa488 runs the step), Paldea grid 6950. Pass (WJ_run log check): mh-gate 2 switches, \"[wj-dex-milestones] installed 1\", and \"[wj-dex-milestones] set CROSSOVER_DEX_RWD_PAL_010_REACHED caught N readback 1\". Needs the wj-dex-flags-01 sidecar in the cv-sidecar host for the readback. Not queued.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 700,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_wj-dex-07.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "SR_FAST_STAGE": "1",
+    "LARECOMP_QA_WALL_S": "500",
+    "VP_TEST_HOST": "za-mh-69"
+  }
+}

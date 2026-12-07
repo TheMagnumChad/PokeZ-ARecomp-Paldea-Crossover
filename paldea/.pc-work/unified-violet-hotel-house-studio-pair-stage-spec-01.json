@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-violet-hotel-house-studio-pair-stage-01",
+  "purpose": "Keep the translated house collider active while serving the verified Studio model files inside Hotel Z",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 26,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_hotel_house_studio_control.py",
+    "--ingredient",
+    "violet-hotel-house-studio-col-01",
+    "--with-translated-collision"
+  ]
+}

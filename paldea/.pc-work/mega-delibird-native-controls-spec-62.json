@@ -1,0 +1,11 @@
+{
+  "label": "paldea-delibird-native-controls-62",
+  "purpose": "Resolve original shiny material, animation tracks, and native Mega lookup controls offline",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 120,
+  "env": {"PYTHONDONTWRITEBYTECODE": "1"},
+  "command": [
+    "C:\\Games\\Paldea\\KarPur\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\run_delibird_native_controls.py"
+  ]
+}

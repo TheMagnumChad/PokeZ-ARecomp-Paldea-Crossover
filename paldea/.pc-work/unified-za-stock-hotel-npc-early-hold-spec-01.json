@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-hotel-npc-early-hold-01",
+  "purpose": "Count native Hotel entries in the short window while the player holds at Naveen's prompt",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-stock-hotel-npc-early-hold-01.json"
+  ]
+}

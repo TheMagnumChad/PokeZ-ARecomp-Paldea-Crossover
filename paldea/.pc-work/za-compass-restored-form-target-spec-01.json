@@ -1,0 +1,8 @@
+{
+  "label": "paldea-za-compass-restored-form-target-02",
+  "purpose": "Verify the restored species and form against the sealed original Z-A personal table and exact model and wild parameter catalogue paths",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_restored_form_target.py"]
+}

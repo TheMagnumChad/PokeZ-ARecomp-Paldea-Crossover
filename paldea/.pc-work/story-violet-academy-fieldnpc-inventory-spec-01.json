@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-fieldnpc-inventory-01",
+  "purpose": "Inspect the one exact original Academy NPC template for typed render and interaction dependencies",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_academy_fieldnpc_inventory.py"
+  ]
+}

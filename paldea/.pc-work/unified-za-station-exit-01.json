@@ -1,0 +1,8 @@
+{
+  "label": "station-exit-01",
+  "stop_frame": 3340,
+  "capture_frames": [2660, 2930, 3020, 3110, 3260],
+  "input": "900:A:10,1500:A:10,2100:A:10,2400:A:10,2700:STICK_UP:235,2950:STICK_RIGHT:120",
+  "trace_reads": true,
+  "qa_save_seed": "opening-05"
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-transition-dispatch-02",
+  "purpose": "Check who reads the unique native indirect transition factory pointer",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.5,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_transition_owner.py",
+    "--dispatch"
+  ]
+}

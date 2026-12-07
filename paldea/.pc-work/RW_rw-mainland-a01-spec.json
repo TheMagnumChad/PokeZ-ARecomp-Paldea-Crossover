@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-rw-mainland-a01",
+  "purpose": "Hidden muted native weather turnover in mainland. Require a natural pick and its previous/current/transition notification under one committed area epoch.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RW_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RW_rw-mainland-a01.json"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-wild-table-owner-incoming-01",
+  "purpose": "Find exact B or BL sources of the three retained stock table-reference owners and compare sealed entry counts",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_table_owner_incoming.py"
+  ]
+}

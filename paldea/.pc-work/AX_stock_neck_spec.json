@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w10-ax-stock-neck-01",
+  "purpose": "Capture the unmodified Z-A All-in-One neck and collar in the Outfit preview. Use Y to zoom and sample right-stick rotation against the retained same-save Belted Romper preview.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 335,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\run_unified_za_qa.py",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\AX_stock_neck_control.json"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "w9t6-trace-absol-01",
+  "purpose": "W9T trace 6 on mh-11 (observe only, run FIRST): stock Mega Lucario on the Absol route (seed absol-pre-01, paldea-bosses-plain, t2p-08 input to f16200) with W9T trace (stage=6 hooks=23) and w9t6t (hooks=18/18 writes=0). Records where/how Z-A plays the Mega sequence (full/short gate 0x95b578/0x1fafe0, cut-in key mons_megaevo_N, m_shinka demo paths, presentation 0x3ab2f0), the partner actor -> model resource join, the form-change load/swap/finish, the mega_evo_aura name and material/aura writes. Pass: both install lines, Mega execute ~f12370-12450, stock Mega Lucario ~f12750 as in t2p-08, sequence + load + swap lines in f12300-13300. Runner W9T_run6.py.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W9T_run6.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W9T6_trace-absol-01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-academy-reception-reference-01",
+  "purpose": "Identify the exact additional dependency on the authenticated 252-byte Purple Academy model without decoding its target",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 21,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_academy_reception_closure.py",
+    "--diagnose-model-reference"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "label": "mh-17u",
+  "purpose": "Relink the merged za-mh-17 candidate: mh-16 plus two modules (MH_build.py mh-17 block). (1) w12p-packs (W12P_fs_packs.c via W12P_fs_build.py, LARECOMP_W12P_PACKS=1; W12P_trainer_species.md): fs.c only, no guest entry; on, trpfd_unlist serves a W12P revision's merged data.trpfd (packed members stay listed) and data.trpfs is relocated to the overlay end with the revision's tail, so packed SV species load as one folder pack like stock species (needed for SV species in trainer parties). (2) fo-open-trace (FO_open_trace.c, LARECOMP_FO_OPEN_TRACE=1 misses | 2 + every open; FO_refcheck.md): observe-only, claims the unowned loose-file open wrapper 0x1a9b378 exclusive (207 entries, 23 private symbols, no hook chain change). MH_chain_selftest.py MH_build --build-label mh-17 proves mh-17 = mh-16 + exactly that text, those fs.c edits, the install call and the two gate switches; MH17_prove.json proves mh-04..mh-16 are unchanged except builder_sha256. Every module defaults to off. Compiler job only, no game start.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_build.py",
+    "build",
+    "--build-label",
+    "mh-17"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

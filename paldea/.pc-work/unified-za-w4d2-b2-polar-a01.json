@@ -1,0 +1,36 @@
+{
+  "label": "w4d2-b2-polar-a01",
+  "stop_frame": 16050,
+  "capture_frames": [
+    2780,
+    4220,
+    9150,
+    9510,
+    9870,
+    10230,
+    10590,
+    10950,
+    11310,
+    11670,
+    12380,
+    12860,
+    13380,
+    13860,
+    14380,
+    14860,
+    15380,
+    15860
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9000:RSTICK_RIGHT:90,9360:RSTICK_RIGHT:90,9720:RSTICK_RIGHT:90,10080:RSTICK_RIGHT:90,10440:RSTICK_RIGHT:90,10800:RSTICK_RIGHT:90,11160:RSTICK_RIGHT:90,11520:RSTICK_RIGHT:90,11950:STICK_UP:420,12430:STICK_DOWN:420,12950:STICK_RIGHT:420,13430:STICK_LEFT:420,13950:STICK_DOWN:420,14430:STICK_UP:420,14950:STICK_LEFT:420,15430:STICK_RIGHT:420",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "w4_area_ingredient": {
+    "area": "p1_db2v",
+    "travel_position": [
+      379.63,
+      396.51,
+      -1031.11
+    ],
+    "link_readonly_w4_assets": true
+  }
+}

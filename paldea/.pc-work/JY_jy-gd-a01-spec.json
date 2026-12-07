@@ -1,0 +1,21 @@
+{
+  "label": "paldea-jy-gd-a01",
+  "purpose": "JY GD first beat (new gd1-tf21): SV bus-stop arrival in p1_dlc1 (Kitakami), Carmine/Kieran lines from sdc01_0050 (stand-in model, no battle), sets FSYS_YMAP_SCENARIO_SDC01_0050. Pass: visible Kitakami ground, then the five SV lines in order, then the repeat line on a second talk.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/JY_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/JY_jy-gd-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W6_TALK": "tf21",
+    "W4T_IDX": "keep",
+    "W4T_CLIFF_LOD": "pin",
+    "W4T_CLIFF_FADE": "min",
+    "W4T_CLOD_SHADOW": "off",
+    "FT_BC": "on"
+  }
+}

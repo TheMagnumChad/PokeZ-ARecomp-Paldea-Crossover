@@ -1,0 +1,15 @@
+{
+  "label": "paldea-w12-cs-tables-01",
+  "purpose": "Build the five W12 form tables and three private Wild Zone fixture mods. Resume from completed phase and probe directories.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W12_build_03.py",
+    "tables"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  }
+}

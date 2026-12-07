@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-house-native-collision-02",
+  "purpose": "Stage the provisional translated house collider and recheck the historical studio conversion through the isolated Python runtime",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_house_collision_stage.py"
+  ]
+}

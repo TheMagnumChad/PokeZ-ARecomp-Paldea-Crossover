@@ -1,0 +1,10 @@
+{
+  "label": "paldea-delibird-native-reference-07",
+  "purpose": "Extract exact Z-A ik_pokemon pm0225 original render family into private D staging; no game run or remote work",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 120,
+  "command": [
+    "C:\\Games\\Paldea\\KarPur\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\locate_delibird_model.py"
+  ]
+}

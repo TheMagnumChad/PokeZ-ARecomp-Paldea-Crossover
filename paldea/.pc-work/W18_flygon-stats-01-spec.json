@@ -1,0 +1,16 @@
+{
+  "label": "w18-flygon-stats-01",
+  "purpose": "Rebuild W18 Mega Flygon (form 1) after the user's stat block 2026-12-01: HP 100 / Atk 180 / Def 100 / SpA 30 / SpD 100 / Spe 130 (W18-CUSTOM-POKEMON.json). Static data job in the slot so no running test sees the W12/W18 mod change mid-run.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "D:/Games/Paldea/pc-agent-20261114/private/tools/blender-4.5.16-windows-x64/4.5/python/bin/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W18_custom.py",
+    "--only",
+    "mega_flygon"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

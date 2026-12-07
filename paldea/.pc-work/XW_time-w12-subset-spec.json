@@ -1,0 +1,16 @@
+{
+ "label": "xw-time-w12-subset",
+ "purpose": "XW first-play measurement (w12-subset): W12 first-play species (starters + 42 low-level spawns; only Z-A-free ones port) with 1 worker, then 4; wall times and a 1-vs-4 manifest comparison. ~10 min est. Writes only D:/Games/Paldea/temp/xw/timing/w12-subset.json plus a scratch folder deleted at the end; never a sealed stage, part, layer or receipt; no game launch. Needs neither XH_root nor XW_region_first.patch. Not queued.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2100,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XW_timing.py",
+  "w12-subset"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "XW_TIMING_JOBS": "4"
+ }
+}

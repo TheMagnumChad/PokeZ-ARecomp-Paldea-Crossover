@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-grid-suffix-caller-provider-01",
+  "purpose": "Verify the two original x21 provider choices for input to the sealed helper field",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_suffix_caller_provider.py"
+  ]
+}

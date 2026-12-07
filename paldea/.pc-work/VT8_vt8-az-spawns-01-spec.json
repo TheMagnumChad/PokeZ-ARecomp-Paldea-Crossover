@@ -1,0 +1,15 @@
+{
+ "label": "vt8-az-spawns-01",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1800,
+ "purpose": "VT8 Area Zero spawn projection on Compass data (Compass encount_data_atlantis + roster), all versions, location-named rows joined to a_w23_field_area_col (caves d01-d04 trcol, field_1-3 height bands; 28,077/28,077 points joined in the static check) so the 14 paradoxes are kept. Projection only (native_enabled False). Writes only the NEW label uv-az-spawns-02-compass under the SV workspace; refuses if present. Static, no game launch, ~5-10 min.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT8_az_spawns.py",
+  "stage"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

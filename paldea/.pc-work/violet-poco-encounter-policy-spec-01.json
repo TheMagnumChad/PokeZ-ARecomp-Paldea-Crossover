@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-poco-encounter-policy-01",
+  "purpose": "Check eight previously sealed non-point members for species reflection and compare the original Poco nearest point selectors",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 80,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_encounter_policy.py"
+  ]
+}

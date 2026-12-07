@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-floor-surface-01",
+  "purpose": "Resolve the independent Academy arrival floor to a typed original material and determine whether a LightMap or BaseColorMap is safe to isolate",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_floor_surface.py"
+  ]
+}

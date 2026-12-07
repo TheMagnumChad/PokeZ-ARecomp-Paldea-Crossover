@@ -1,0 +1,12 @@
+{
+  "label": "ti-booster-a01",
+  "purpose": "TI (W22) on mh-45: Booster Energy Great Tusk+Iron Bundle: active, used-up at switch-out (R,ZR f6720), spent-this-battle at switch-in (L f7600), item still held at battle-result, no consumed line. Same plan/party/input as W22_booster-a02.json with fresh label; gate: only W22 (+W9T/W20H for tera) switches. Review battle UI frames. No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TI_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TI_booster-a01.json"
+  ]
+}

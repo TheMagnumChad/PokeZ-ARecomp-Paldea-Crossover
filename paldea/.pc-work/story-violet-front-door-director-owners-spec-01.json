@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-front-door-director-owners-01",
+  "purpose": "Resolve only the eight additional original Violet archive ranges between front-door movement and the first Director capture",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_front_door_owner_attribution.py"
+  ]
+}

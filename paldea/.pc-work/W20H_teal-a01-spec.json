@@ -1,0 +1,12 @@
+{
+  "label": "w20h-teal-a01",
+  "purpose": "W20H on without Tera on mh-07: Teal Mask Ogerpon in slot 1. Ivy Cudgel stays Grass (prelude 11/1 same), Tera Blast stays Normal special (why=no-tera), the Ivy Cudgel button shows Grass. Control for the Wellspring run. No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20H_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20H_teal-a01.json"
+  ]
+}

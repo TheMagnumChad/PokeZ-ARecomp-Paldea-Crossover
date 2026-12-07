@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-bottoms-pilot-readback-01",
+  "purpose": "Verify the two exact mounted payloads, native read ranges, and paired stock and trial frame digests",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 12,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_bottoms_pilot.py",
+    "--verify"
+  ]
+}

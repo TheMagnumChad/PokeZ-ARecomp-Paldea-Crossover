@@ -1,0 +1,9 @@
+{
+  "label": "stock-evolve-snorunt-01",
+  "stop_frame": 8070,
+  "capture_frames": [6820, 7370, 7470, 7650, 7850, 8040],
+  "input": "900:A:10,2890:X:10,3190:A:10,3730:MINUS:10,4250:A:10,4820:DOWN:10,4910:DOWN:10,5000:DOWN:10,5210:A:10,5580:DOWN:10,5660:DOWN:10,5740:DOWN:10,5820:RIGHT:10,5960:A:10,6200:Y:10,6420:DOWN:10,6510:LEFT:10,6600:LEFT:10,6890:A:10,7410:Y:10,7560:UP:10,7730:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-throw-01",
+  "render_at_1x": true
+}

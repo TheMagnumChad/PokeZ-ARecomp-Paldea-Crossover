@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-acad-desk-property-06",
+  "purpose": "Check all bounded forward property paths for the verified receptionist bank pointer",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_desk_property.py"
+  ]
+}

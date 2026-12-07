@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-academy-navigation-owners-01",
+  "purpose": "Check the retained original lobby entrance for named navigation resources without opening any packs",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_navigation_owners.py"
+  ]
+}

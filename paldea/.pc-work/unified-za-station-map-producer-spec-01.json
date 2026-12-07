@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-map-producer-01",
+  "purpose": "Find the native map update's incoming receiver and travel job before dispatch, read-only",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_callback_setup.py",
+    "--producer"
+  ]
+}

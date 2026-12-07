@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-jx-cast-01",
+  "purpose": "JX native check of JM cast jm-ch-compass-qa-tf6-w6-01 (stage paldea-w24-sv-npcs-jx-cast-01, same pack bytes): SV Nemona, Youngster race02 and Student race01 stand beside the arrival, facing it. 8900-9000 front idle, 9360-11040 camera orbit in 45-degree steps (3/4, side, back), 11300/11380 close-up. Stop 11500, 16 captures, mount 246 characters. Exit 3 (VOID) unless the spawner transform and the 3 trsot are read. Pass = all three show their SV model (hair, clothes, skin, eyes, no missing / pink / T-pose parts) and an SV idle that changes between samples.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": "2400",
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/JX_jm_cast_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/JX_jx-cast-01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

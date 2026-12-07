@@ -1,0 +1,20 @@
+{
+ "label": "vt12-shop-c01",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "depends_on": "none queued: uses the existing price-05 table and za-mh-75 (vt5-bi-items-compass-01 feeds item names/descriptions, not shop prices)",
+ "purpose": "First on-screen Compass item price. QY Center route (qy-ctr-a01 twin, hidden, muted, private save copy) with the shop-price host module on (price-05 table, za-mh-75). Open the Center menu, choose Shop: PASS = Potion listed at 100 (Z-A 150, SV stock 200) and game.log '[shop-price] installed 1'; return to field after B.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT12_items_shop_run.py",
+  "run",
+  "D:/Games/Paldea/temp/vt/VT12_vt12-shop-c01.json"
+ ],
+ "env": {
+  "BX_SV_FIXTURE": "1",
+  "FT_BC": "on",
+  "PYTHONIOENCODING": "utf-8",
+  "W4T_IDX": "keep"
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "label": "paldea-za-poco-area-stock-zone-link-preflight-01",
+  "purpose": "Validate a private in-memory Poco scene link to the original zone collision loader and preserve the verified terrain identity",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 100,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_zone_dependency.py"]
+}

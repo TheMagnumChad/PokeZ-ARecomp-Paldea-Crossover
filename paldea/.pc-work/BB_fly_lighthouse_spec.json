@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-bb-fly-lighthouse-a01",
+  "purpose": "From p1_wrld select the reviewed Poco Path Lighthouse entry and verify arrival",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BB_replay.py",
+    "fly-lighthouse"
+  ]
+}

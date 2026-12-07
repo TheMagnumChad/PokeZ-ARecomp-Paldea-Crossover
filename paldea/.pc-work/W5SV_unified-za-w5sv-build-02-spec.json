@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w5sv-build-02",
+  "purpose": "W5SV revision 02: relink one private host za-w5sv-host-02 via build_za_hotel_host_clock.relink (runtime/main.c only, all-static module, stock import set) with per-kind log budgets, deduped pass lines and an observe hook on commit 0x5e8644. Reuses the staged point table private/w5/w5sv-01 (restages only if missing). No game start.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 420,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_build.py",
+    "build"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-jump-gare-reload-01",
+  "purpose": "Verify fresh native Continue can independently load the Academy arrival checkpoint from the Gare travel test",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 275,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-academy-jump-gare-reload-01.json"
+  ]
+}

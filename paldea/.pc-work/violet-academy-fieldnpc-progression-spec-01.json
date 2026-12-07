@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-fieldnpc-progression-01",
+  "purpose": "Read the exact Violet Academy FieldNpc registration and check its owned methods for a scenario flag call result branch",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 50,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_fieldnpc_progression.py"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "paldea-iw-seat-999a",
+  "purpose": "IW rider seat on mh-18: SV Miraidon rider set retargeted to the Z-A rig (seat origin 1.037 m = FieldRide ChangeOffset_B), mount with R, capture seated from the back and the side.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\IW_run.py",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\iw-seat-999a.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

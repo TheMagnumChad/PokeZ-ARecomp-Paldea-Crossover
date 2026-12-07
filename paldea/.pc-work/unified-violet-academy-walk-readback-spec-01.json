@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-walk-readback-01",
+  "purpose": "Compare full native ranges for the doorway, starting collider, paired second collider, and matched scene controls",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/verify_violet_academy_walk_runtime.py"
+  ]
+}

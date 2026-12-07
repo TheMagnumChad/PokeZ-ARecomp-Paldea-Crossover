@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4v-gnd-zaalb-b01",
+  "purpose": "W4V ground-colour bisect round 2 at the Poco junction (2545.0, 80.908, -925.0): every layer albedo = Z-A's own stock ground albedo (t1_g_ground01). Compare f9060 with w4v-gnd-ctl-a01 f9060 (same spot and camera): report the lit grass RGB and the shadowed slope RGB (grey: does grey stay grey? za_alb: is Z-A's own ground albedo also teal here?)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w4v-gnd-zaalb-b01.json"
+  ]
+}

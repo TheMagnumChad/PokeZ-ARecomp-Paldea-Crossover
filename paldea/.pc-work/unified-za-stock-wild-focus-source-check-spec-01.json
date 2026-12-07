@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-stock-wild-focus-source-check-01",
+  "purpose": "Verify the exact three-call live reference sequence and the reviewed normal stock lock",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_focus_source_live.py",
+    "--before-sha256", "c42b7dff44e3214ff87acc726060589608103073782cc288fe699694d39e7d95",
+    "--lock-sha256", "3d9f440f6060310d5da137bf94800327278f72a459161bae23631bb784141cdb"
+  ]
+}

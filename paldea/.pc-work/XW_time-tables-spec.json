@@ -1,0 +1,24 @@
+{
+ "label": "xw-time-tables",
+ "purpose": "XW timing (tables): W21 dry-run of the boot and first-play table steps, 1 check at a time, JSON report (.report: BF_spec_lint reads any .json argument as an input plan) with per-step check results to D:/Games/Paldea/temp/xw/timing/tables-dry-run.report. Runs only each step's read-only check commands (no build, no stage, no layer, no receipt; lead-only flatc/texconv checks are skipped). A bound on per-step check/validation cost, not on build time: table BUILD times need XW_install-time-spec.json (XH_root) or file-time bounds. No game launch. Estimate < 10 min. Not queued.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1800,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W21_install.py",
+  "dry-run",
+  "--json",
+  "--only",
+  "ay-validate,w13-compass-apply,w19-items,w10-uniforms,w7-flags,ch-services,w5-ao,w5r-registration,w5sv-tables,w16-behavior,w17-dex,w20-moves,w13-gifts,w13-consumers,w6c-trainers,w6t-trainers,cj-cries,ce-doors,w12-spawn-conditions",
+  "--jobs",
+  "1",
+  "--timeout",
+  "600",
+  "--report",
+  "D:/Games/Paldea/temp/xw/timing/tables-dry-run.report"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

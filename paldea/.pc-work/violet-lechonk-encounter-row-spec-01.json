@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-lechonk-encounter-row-01",
+  "purpose": "Read row 915 only from exactly fingerprinted original encounter members in the single prior full-read owner",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_lechonk_encounter_row.py"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-bw-grey-off-02",
+  "purpose": "On released mh-04, replay the BT Poco camera and sample f9060 on grey ground with BC2 lighting off. Use the shared clock start and stock weather; verify native clock, weather, scene and light evidence.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BW_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BW_grey-off-02.json"
+  ]
+}

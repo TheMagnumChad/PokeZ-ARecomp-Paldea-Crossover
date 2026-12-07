@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-bb-full-list-a02",
+  "purpose": "Browse the full Paldea Travel Spots candidate from p1_wrld and inspect native filtering",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BB_replay.py",
+    "full-list"
+  ]
+}

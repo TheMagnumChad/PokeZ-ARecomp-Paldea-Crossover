@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4v-grass-poco-a01",
+  "purpose": "Paldea composed p1_wrlv (p1_wrld + W4V lod/water/clod/detail/wmat/grass; p1_wrld untouched): densest meadow next to the Poco path, tile 05_02, at (2554.7, 67.511, -1023.4). SV procedural ground grass from the tile detailmaps (W4V_grass, Z-A Standard grass rows): pass = a knee-high green grass carpet (blades, not flat ground) with scattered yellow/pink/white flowers around the player, ending at paths/rock, appearing smoothly within ~40-70 units (no popping wall), blades visible from every yaw (no culled half), no floating or buried tufts on slopes, frame rate holds while walking; compare with the static preview private/claude2/w4v/grass/prev_p1_wrld_2554_1023_0.png and the bare-ground look of w4v-poco-ground-b01",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w4v-grass-poco-a01.json"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "label": "xn-restage-05-rn",
+ "purpose": "XN restage step 5/10: RN_open rebuilt unchanged with packs from chars3g-xnpc-01 as private/rn-open-01-xo1 over the -xo1 stage below it; refuses an existing target or a missing base; sealed rn-open-01 untouched. Static slot job (no game). Run in order after XN_restage-04.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XN_restage.py",
+  "rn",
+  "--write"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "XN_OPEN_SET": "chars3g-xnpc-01",
+  "XN_RESTAGE_TAG": "xo1"
+ }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-map-fixture-pin-01",
+  "purpose": "Check one private Poco checkpoint pin moves with the native map",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_map_fixture_pin_qa.py",
+    "--run"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "label": "hotel-elevator-2f-save-01",
+  "stop_frame": 8050,
+  "capture_frames": [5120, 5400, 6360, 6700, 7060, 7460, 7770, 8000],
+  "input": "900:A:10,2980:STICK_RIGHT:22,3150:STICK_UP:100,3370:STICK_LEFT:18,3630:STICK_UP:34,3900:A:10,4520:A:10,5200:A:10,6520:X:10,6880:R:10,7240:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-z9-arrival-save-01"
+}

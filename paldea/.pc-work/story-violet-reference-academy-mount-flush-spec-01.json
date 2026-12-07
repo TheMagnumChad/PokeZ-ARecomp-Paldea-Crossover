@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-reference-academy-mount-flush-01",
+  "purpose": "Verify the private in-host sampler flush at present 4200 during the original mounted Academy replay",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 215,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_mount_flush_run.py"
+  ]
+}

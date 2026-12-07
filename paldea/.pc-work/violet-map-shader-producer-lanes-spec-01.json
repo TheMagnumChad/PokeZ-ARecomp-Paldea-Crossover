@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-map-shader-producer-lanes-01",
+  "purpose": "Resolve Position and sampled UV producer metadata from the exact cached Lighthouse map shader pair",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_map_shader_producer_lanes.py"
+  ]
+}

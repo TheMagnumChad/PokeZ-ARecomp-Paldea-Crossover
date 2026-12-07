@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-uniform-top-albedo-stage-01",
+  "purpose": "Stage only the original digest-pinned donor albedo at the exact native tops texture path for isolated QA",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_top_albedo_pilot.py"
+  ]
+}

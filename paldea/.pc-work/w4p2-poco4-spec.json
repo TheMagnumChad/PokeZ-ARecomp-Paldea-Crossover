@@ -1,0 +1,16 @@
+{
+  "label": "w4p2-poco4",
+  "purpose": "w4p2-poco3 rerun with LARECOMP_VK_COPY_OPT=0 (IG: soft depth-fade blend may be a host copy-opt bug).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4P2_poco.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/w4p2-poco4.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "LARECOMP_VK_COPY_OPT": "0"
+  }
+}

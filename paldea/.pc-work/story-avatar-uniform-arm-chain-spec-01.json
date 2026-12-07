@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-uniform-arm-chain-01",
+  "purpose": "Compare exact one-axis p0 arm-chain composition hypotheses against stock and donor cloth",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_arm_chain.py"
+  ]
+}

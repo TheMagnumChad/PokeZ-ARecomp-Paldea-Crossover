@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-plus-holder-entry-02",
+  "purpose": "Bind the confirmed Violet controller holder to its exact cached entry before any owner instructions",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_plus_entry_source.py"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-provider-mutex-writer-source-01",
+  "purpose": "Search bounded original lock-paired stock owners for writes to the protected provider pointer and backing range",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 42,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_provider_mutex_writer_source.py"
+  ]
+}

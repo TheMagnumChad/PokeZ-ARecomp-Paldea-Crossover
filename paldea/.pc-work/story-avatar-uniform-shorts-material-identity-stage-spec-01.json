@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-lwb-material-identity-stage-01",
+  "purpose": "Stage a guarded byte-identical override of the exact stock lower material archive member",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 26,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_shorts_material_identity.py",
+    "stage"
+  ]
+}

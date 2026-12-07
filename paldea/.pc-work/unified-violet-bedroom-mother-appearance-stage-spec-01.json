@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-bedroom-mother-appearance-stage-01",
+  "purpose": "Prepare the private 42-file Mother renderer alias and verify the 22 exact same-width texture path edits",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_mother_appearance_trial.py"
+  ]
+}

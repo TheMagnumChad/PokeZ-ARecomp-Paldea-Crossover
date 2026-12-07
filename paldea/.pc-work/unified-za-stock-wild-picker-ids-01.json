@@ -1,0 +1,11 @@
+{
+  "label": "stock-wild-picker-ids-01",
+  "stop_frame": 3480,
+  "capture_frames": [2100, 2460, 2760, 3360],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:120",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "function_profile": {"frames": [2365, 3440]},
+  "wild_stock_picker_ids": true
+}

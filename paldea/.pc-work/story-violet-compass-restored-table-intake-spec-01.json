@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-reference-compass-restored-table-intake-01",
+  "purpose": "Check whether native Violet requests the original wild roster path after a private two-file overlay restores the complete Compass base table",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 210,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_restored_table_intake.py"
+  ]
+}

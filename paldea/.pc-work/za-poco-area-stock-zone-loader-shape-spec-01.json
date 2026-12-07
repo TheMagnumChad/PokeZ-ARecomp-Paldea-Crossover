@@ -1,0 +1,8 @@
+{
+  "label": "paldea-za-poco-area-stock-zone-loader-shape-01",
+  "purpose": "Identify only the stored field layout of the one confirmed original SubScene dependency",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_zone_dependency.py", "--loader-shape"]
+}

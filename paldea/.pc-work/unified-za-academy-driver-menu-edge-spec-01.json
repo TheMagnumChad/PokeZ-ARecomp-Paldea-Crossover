@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-academy-driver-menu-edge-01",
+  "purpose": "Observe only the admitted caller for one entry during the established Academy Driver menu opening",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_menu_presenter_edge_replay.py",
+    "--run-control",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-academy-driver-menu-edge-01.json"
+  ]
+}

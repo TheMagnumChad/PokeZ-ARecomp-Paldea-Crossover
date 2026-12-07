@@ -1,0 +1,19 @@
+{
+ "label": "vt5-w16-compass-01",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1800,
+ "purpose": "W16_extract with Compass: the 45 wild_pokemon_single_data behaviour records Compass adds for its new spawns (+1 changed). New label w16-compass-01 (refuses if it exists). Static, ~10 min. No game launch.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT3_compass_run.py",
+  "W16_extract.py",
+  "--set",
+  "OUT=D:/Games/Paldea/pc-agent-20261114/private/w16-compass-01",
+  "--",
+  "both"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

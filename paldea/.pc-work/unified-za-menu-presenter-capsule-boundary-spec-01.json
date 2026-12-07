@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-menu-presenter-capsule-boundary-01",
+  "purpose": "Explain the exact unresolved compiled write and first boundary exit without extending the prior callee prefix",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_menu_presenter_capsule_boundary.py"
+  ]
+}

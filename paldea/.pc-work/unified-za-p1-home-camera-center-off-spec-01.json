@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-p1-home-camera-center-off-01",
+  "purpose": "Record matched centered bedroom walking and right-stick behavior under the default private room camera policy",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 150,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-p1-home-camera-center-off-01.json"
+  ]
+}

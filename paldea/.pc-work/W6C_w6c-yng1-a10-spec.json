@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a10",
+  "purpose": "W6C Fix 7 (a09b review: sorted TrainerData changed nothing; court bae_pld_w6_a01_tr01 loads, no Pokemon requested). Stage w6c-09 = w6c-08 + placementNpcInfo {trainerId, battleAreaId} on every W6C trainer spawner entry (stock placement-trainer shape; ours were cloned from a PC lady with none, so the NPC had no trainer). Nemona: stock rival branch shape. Same route as a09b. Expect pm1022 (Tarountula) base.trmdt read after cross_fade/court, Poke Ball effect + btl_app_trainer_ball, VS/send-out, win, field return, second talk without battle. Stop 15800 (process freezes seen at ~f16017 / f16657).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a10.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-door-placement-02",
+  "purpose": "Check all eligible members of the one observed Hotel Z packing unit for the exact door placement template",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 22,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_hotel_door_placement.py",
+    "--known-pack-members"
+  ]
+}

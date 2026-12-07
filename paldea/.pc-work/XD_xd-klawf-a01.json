@@ -1,0 +1,39 @@
+{
+ "trace_reads": true,
+ "shared_build": true,
+ "fail_fast_boot_s": 300,
+ "candidate_layers": [
+  "un-titans-06",
+  "un-titans-06-w12",
+  "w9-bosses-cr02",
+  "xd-event-compose-01"
+ ],
+ "label": "xd-klawf-a01",
+ "supplied_save_seed": "lumiose-open-01",
+ "stop_frame": 10800,
+ "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9300:RSTICK_LEFT:40,9420:STICK_UP:150,9600:STICK_LEFT:60,9800:ZL:290,9830:Y:10,9900:X:10,9970:A:10,10040:Y:10,10100:STICK_DOWN:45,10110:B:10,10180:ZL:290,10210:Y:10,10280:X:10,10350:A:10,10420:B:10,10480:STICK_DOWN:45,10490:B:10,10530:RSTICK_LEFT:20,10560:ZL:290,10590:Y:10,10660:X:10,10730:A:10",
+ "capture_frames": [
+  3400,
+  4200,
+  8800,
+  9300,
+  9550,
+  9750,
+  10000,
+  10300,
+  10700
+ ],
+ "xd": {
+  "step": "a",
+  "profile": [
+   9300,
+   10790,
+   "70009d0114"
+  ],
+  "flags": []
+ },
+ "xd_klawf": {
+  "arrival": true,
+  "event": true
+ }
+}

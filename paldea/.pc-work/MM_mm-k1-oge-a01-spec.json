@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-mm-k1-oge-a01",
+  "purpose": "MM story beat view, Ogerpon (sdc01_0460) site, Kitakami hills: Kitakami streamed p1_dk1b (default root, KU k1 stage) beside the encounter actor site; default pitch, 8 x 45 deg yaw after dawn, then a walk. Pass: ground, terrain and place parts render with materials at the site, no void or fall, no loading screen, no pop-in seam. Boss fight/capture is NOT covered here (see ds-k1-oki-a01 for the arena).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MM_mm-k1-oge-a01.json"
+  ],
+  "env": {
+    "W4T_IDX": "keep"
+  }
+}

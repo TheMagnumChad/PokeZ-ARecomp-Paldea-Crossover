@@ -103,6 +103,7 @@ case $ARCH in
 esac
 chmod +x "build/linux/src/appimagetool-$HOST.AppImage"
 mkdir -p build/dist && rm -f "$OUT"
+python3 -B tools/verify_release.py --tree "$APPDIR" --recipe linux-appimage
 APPIMAGE_EXTRACT_AND_RUN=1 ARCH=$ARCH "build/linux/src/appimagetool-$HOST.AppImage" --no-appstream \
     --runtime-file "build/linux/src/runtime-$ARCH" "$APPDIR" "$OUT"
 ls -la "$OUT"

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-paldea-world-registry-preflight-01",
+  "purpose": "Compose the actual three verified Paldea area rows with the original Z-A world registry and verify byte and reference preservation",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_world_registry.py"
+  ]
+}

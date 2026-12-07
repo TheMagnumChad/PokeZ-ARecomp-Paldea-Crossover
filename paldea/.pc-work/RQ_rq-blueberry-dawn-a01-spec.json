@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-rq-blueberry-dawn-a01",
+  "purpose": "Hidden muted BC6 replay on a retimed private save copy. Cross 04:00 naturally after f17160, require suppression in the committed imported root after ordinary map travel, then walk and save in the same area. Check captured frames for the expected presentation, uninterrupted imported field control, terrain-relative movement, and any residual HUD warning.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RQ_presentation.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RQ_rq-blueberry-dawn-a01.json"
+  ]
+}

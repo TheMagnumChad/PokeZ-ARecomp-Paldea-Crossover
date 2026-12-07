@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-hotel-talk-resident-owners-01",
+  "purpose": "Check exact shared native Hotel Talk and Hold owners for rooted actor script or message keys",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_talk_resident_owners.py"
+  ]
+}

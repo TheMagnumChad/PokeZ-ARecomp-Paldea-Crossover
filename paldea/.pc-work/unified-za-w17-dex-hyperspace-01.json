@@ -1,0 +1,10 @@
+{
+  "label": "w17-dex-hyperspace-01",
+  "stop_frame": 5200,
+  "capture_frames": [3150, 3300, 3450, 3600, 3750, 3900, 4050, 4250],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,3000:X:10,3200:RIGHT:8,3350:RIGHT:8,3500:A:10,3700:A:10,3900:A:10,4100:A:10",
+  "trace_reads": true,
+  "w17_pokedex_ingredient": "hyperspace",
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true
+}

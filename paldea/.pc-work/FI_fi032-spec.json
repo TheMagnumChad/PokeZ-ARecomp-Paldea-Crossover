@@ -1,0 +1,22 @@
+{
+  "label": "paldea-fi032",
+  "purpose": "Hold for lead confirmation that trainer battles work and the W4Town stage is sealed. On a fresh private Lumiose copy, talk to the instructor, run the 17-flag Glaseado story course before the 90-second expiry, save and verify both the Glaseado and W25 Grusha unlock flags. Review the timer and alternating flag poles in captures.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25_glaseado.py",
+    "--stock",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FI_fi032.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1"
+  }
+}

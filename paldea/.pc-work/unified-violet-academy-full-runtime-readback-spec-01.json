@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-full-runtime-readback-01",
+  "purpose": "Verify full native ranges for all seventeen Academy colliders and the independent private Save and Continue checkpoint",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/verify_violet_academy_full_runtime.py"
+  ]
+}

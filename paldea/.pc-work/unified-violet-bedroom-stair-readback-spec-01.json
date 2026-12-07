@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-bedroom-stair-readback-01",
+  "purpose": "Verify the original bedroom renderer, admitted stair collider and aligned door read in the native replay",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/verify_violet_bedroom_runtime.py",
+    "hotel-bedroom-stair-route-01"
+  ]
+}

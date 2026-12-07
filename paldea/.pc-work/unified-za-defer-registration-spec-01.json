@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-ad-reg-c1",
+  "purpose": "Test native receptionist registration after Academy arrival",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 220,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_defer_registration.py",
+    "replay"
+  ]
+}

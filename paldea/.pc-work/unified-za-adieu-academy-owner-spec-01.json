@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-adieu-academy-owner-01",
+  "purpose": "Find which native supplier carries the confirmed Academy scene reference",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 230,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+              "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_adieu_travel.py", "--run-request"]
+}

@@ -1,0 +1,17 @@
+{
+  "label": "supplied-station-threshold-02",
+  "stop_frame": 3850,
+  "capture_frames": [
+    2520,
+    2740,
+    2980,
+    3120,
+    3240,
+    3350,
+    3520,
+    3780
+  ],
+  "input": "900:A:10,2800:STICK_LEFT:12,3070:STICK_UP:118,3440:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-station-concourse-03"
+}

@@ -1,0 +1,18 @@
+{
+ "label": "mh-c-74",
+ "purpose": "Stock mh-74 continue smoke after zc2-build: stock memory, no override, no [zerocbuf]/[shortcbuf] line, mh-74 gate.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1050,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_mh74_checks.py",
+  "--smoke",
+  "continue",
+  "--build-run",
+  "zc2-build"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

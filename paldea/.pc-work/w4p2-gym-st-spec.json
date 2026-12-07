@@ -1,0 +1,15 @@
+{
+  "label": "w4p2-gym-st",
+  "purpose": "W4P2 STAGE (static): DU interiors stage doors-w4p2 pinned to the W4P2 p1_wrlv (after w4p2-st).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4P2_gym.py",
+    "stage"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-academy-full-stock-npc-01",
+  "purpose": "Cross the verified original Academy lobby floor and check whether the exact single native Talk actor can initialize there",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 235,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-violet-academy-full-stock-npc-01.json"
+  ]
+}

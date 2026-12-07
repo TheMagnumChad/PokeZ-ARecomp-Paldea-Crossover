@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-p1-home-center-reload-01",
+  "purpose": "Restart the private native bedroom checkpoint and verify the clearer upstairs position and party",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 150,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-p1-home-center-reload-01.json"
+  ]
+}

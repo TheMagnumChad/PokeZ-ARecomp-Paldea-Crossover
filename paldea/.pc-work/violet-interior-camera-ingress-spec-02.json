@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-interior-camera-ingress-02",
+  "purpose": "Classify the specific unsupported flow of the exact 73-instruction original camera method",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 60,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_interior_camera_ingress.py",
+    "--classify-flow"
+  ]
+}

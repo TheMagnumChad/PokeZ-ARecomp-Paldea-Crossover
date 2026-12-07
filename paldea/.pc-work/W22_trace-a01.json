@@ -1,0 +1,36 @@
+{
+  "label": "w22-trace-a01",
+  "qa_save_seed": "stock-wild-target-01",
+  "w22_ingredient": "palafin-tusk",
+  "w22_host": {
+    "module": "w22",
+    "env": {
+      "LARECOMP_W22_PASSIVES": "trace"
+    },
+    "log_prefix": "[w22]"
+  },
+  "trace_reads": true,
+  "render_at_1x": true,
+  "stop_frame": 5220,
+  "capture_frames": [
+    3400,
+    3480,
+    3560,
+    3760,
+    3905,
+    3965,
+    4000,
+    4060,
+    4120,
+    4330,
+    4400,
+    4600,
+    4720,
+    4800,
+    4900,
+    5000,
+    5100,
+    5200
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:720,3478:X:12,3750:A:12,3900:R:10,3960:ZR:24,4100:ZL:1070,4320:Y:12,4710:B:12"
+}

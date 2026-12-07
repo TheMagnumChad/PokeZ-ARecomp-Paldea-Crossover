@@ -1,0 +1,19 @@
+{
+  "label": "paldea-unified-za-sw-poco-clear-01",
+  "purpose": "Check Z-A picker rejection on the same Poco pool at committed sunny. Authored weather conditions. Hidden, muted, private save.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SW_qa.py",
+    "run",
+    "D:/Games/Paldea/temp/sw-poco-clear-01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-violet-mother-script-compatibility-01",
+  "purpose": "Check the named Violet mother bindings against one bounded canonical native Z-A script member",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 70,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_violet_mother_script_compatibility.py"
+  ]
+}

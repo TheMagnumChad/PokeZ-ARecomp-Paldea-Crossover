@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-stock-wild-focus-callers-check-01",
+  "purpose": "Verify the exact native preview caller observations against the counters and rendered target lock",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_focus_callers.py",
+    "--before-sha256", "ccab1f70b2e172f6edaa64053971789c8f02fbb9f66f777c1e797e0c110e07ff",
+    "--lock-sha256", "d4757ce0eb3e947ec3b28b443ec790ea4f45d774387f2889a1e22e31d7bd8b6d"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-player-position-preflight-02",
+  "purpose": "Establish static position and FieldPlayer registration candidates for the exact current Violet build",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 75,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_player_position_preflight.py"
+  ]
+}

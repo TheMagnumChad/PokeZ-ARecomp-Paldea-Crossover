@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-stock-wild-spawner-lookup-01-build",
+  "purpose": "Relink the default-off stock native name lookup observer without starting the game",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_spawner_lookup.py",
+    "--build"
+  ]
+}

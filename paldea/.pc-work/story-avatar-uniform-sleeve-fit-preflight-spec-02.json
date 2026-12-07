@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-sleeve-fit-preflight-02",
+  "purpose": "Recheck the exact sleeve holdout bounds after one mirrored proximal offset fitted under the unchanged original weights",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 18,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_sleeve_fit_preflight.py",
+    "--fit-proximal"
+  ]
+}

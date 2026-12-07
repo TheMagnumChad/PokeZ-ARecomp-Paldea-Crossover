@@ -1,0 +1,18 @@
+{
+ "label": "paldea-vk-w18-881-tank-04",
+ "purpose": "VK 881 close-up render (old path; converted to the shared build by VP_convert): e + bubbles). VP 2026-12-03 (vk-w18-881-tank-04): revision mounted FIRST (mods/0-<rev>; the -01/-03 runs served W12's old 881 because the revision mod sorted after w12-sv-pokemon). Close camera plan: lock-on, two approaches, front/side/rear/side/front strafes, roaming and walking-alongside captures.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1100,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VK_run.py",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/vk-w18-881-tank-04.json"
+ ],
+ "qa_save_seed": "stock-wild-target-01",
+ "hidden": true,
+ "muted": true,
+ "env": {
+  "W16_OVERLAY": "D:/Games/Paldea/pc-agent-20261114/private/w16/overlay-v7-mn"
+ }
+}

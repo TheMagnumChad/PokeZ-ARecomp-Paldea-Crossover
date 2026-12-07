@@ -1,0 +1,21 @@
+{
+ "label": "xd-bomb-b02",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "XD Bombirdier step b02 on za-mh-75 + pc6gc, VX shared build + candidate_layers ['un-titans-06', 'un-titans-06-w12', 'w9-bosses-cr02', 'xd-event-compose-01']. Hidden, muted, private save copy. xd-bomb-b02: 2700-3100 Arven in front of the player; 3700-7300 Herba dialogue, picnic + feeding menu; log: FEVT_NUSHI_HIKOU_FOOD_GET, picnic marker, FSYS_RIDE_SWIM_ENABLE, fed marker, EVENT_END once each in order; 7950-8450 Save. Then: WF_site_save.py --capture-from xd-bomb-b02 --name xd-bomb-swim",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD5_bombirdier_win.py",
+  "run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD5_xd-bomb-b02.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "VP_TEST_HOST": "za-mh-75",
+  "LARECOMP_APP_MEMORY_MB": "6336"
+ }
+}

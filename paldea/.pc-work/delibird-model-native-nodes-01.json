@@ -1,0 +1,10 @@
+{
+  "label": "delibird-model-native-nodes-01",
+  "stop_frame": 4220,
+  "capture_frames": [2090, 2440, 2800, 3090, 3260, 3470, 3650, 4040],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:650",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "delibird_model_fixture": "delibird-model-native-nodes-01"
+}

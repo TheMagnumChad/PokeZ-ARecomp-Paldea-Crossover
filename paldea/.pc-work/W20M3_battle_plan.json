@@ -1,0 +1,10 @@
+{
+  "label": "w20m3-ogerpon-sig-a01",
+  "qa_save_seed": "stock-wild-target-01",
+  "w20m3_ingredient": "ogerpon-signatures",
+  "trace_reads": true,
+  "render_at_1x": true,
+  "stop_frame": 5220,
+  "capture_frames": [3400, 3476, 3500, 3538, 3620, 3748, 3778, 3794, 3811, 3850, 4318, 4350, 4380, 4430, 4708, 4730, 4754, 4820],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:720,3478:X:12,3750:A:12,4100:ZL:1070,4320:Y:12,4710:B:12"
+}

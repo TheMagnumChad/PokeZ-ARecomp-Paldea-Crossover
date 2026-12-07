@@ -1,0 +1,12 @@
+{
+  "label": "paldea-fj150",
+  "purpose": "Terapagos on mh-09 (W22 rev 2 + W20H stage 3 on, W9T stage 4 tera from f6500; fresh label for w22-terapagos-a01): install tera_lock=1 exit=serial rev=2. On entry \"form ... species=796 to=1 why=tera-shift model=ready applied\" and \"hp ... wrote\"; an incoming hit at full HP logs \"shell ... wrote\" (x0.5). Tera: \"[w9t] tera ... on ... type=Stellar source=lock\" (QA type Normal overridden by W22's lock), then \"tera ... species=796 on\" and \"form ... to=2 why=teraform-zero\" (W20H stage 3 clears any field weather/terrain). No crash. Route: Wild Zone 1 fight (W9T_trace-wz1-01 input, W9 paldea-wz1-fight-qa overlay via the \"+wz1\" ingredient), which waits out the f4000 dawn cutscene that ended the a01 runs; the subject is in party slot 2, the seed's active partner slot (a01 edited slot 1, which never took the field). ",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W22_run2.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj150.json"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-bedroom-draw-02",
+  "purpose": "Repeat the sealed bedroom route under its admitted archive QA prefix and verify early and complete draw matches",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 245,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_bedroom_draw_capture_retry.py",
+    "--run"
+  ]
+}

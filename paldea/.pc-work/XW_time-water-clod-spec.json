@@ -1,0 +1,16 @@
+{
+ "label": "xw-time-water-clod",
+ "purpose": "XW first-play measurement (water-clod): W4V water and clod layer compute for the whole map, in process, nothing written. Unknown; split if over 35 min. Writes only D:/Games/Paldea/temp/xw/timing/water-clod.json plus a scratch folder deleted at the end; never a sealed stage, part, layer or receipt; no game launch. Needs neither XH_root nor XW_region_first.patch. Not queued.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2100,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XW_timing.py",
+  "water-clod"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "XW_TIMING_JOBS": "4"
+ }
+}

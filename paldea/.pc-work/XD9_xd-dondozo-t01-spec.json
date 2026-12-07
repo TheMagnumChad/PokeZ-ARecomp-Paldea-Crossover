@@ -1,0 +1,21 @@
+{
+ "label": "xd-dondozo-t01",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "XD Titan proof on za-mh-75 + pc6gc, VX shared build + candidate_layers ['un-titans-06', 'un-titans-06-w12', 'w9-bosses-cr02', 'xd-event-compose-01'] + XD overlay (arrival [1631.96, 50.73, -4004.93], event, pc6gc, Titan spawner on ground, titan-scale-03 last, input-hash checked). Hidden, muted, private save copy. xd-dondozo-t01 (Dondozo then Tatsugiri Titan proof). 3400/4200 player at the arrival (35 m south of phase 1 (lake edge)); 8800-9660 camera pans: PASS = Dondozo then Tatsugiri standing ON the ground at Titan size (~30 m long, ~10 m tall), not floating or sunk; 9850-10700 lock-on + Rogue boss HP bar, moves land, no white-screen wait. Log: overlay ground ['spn_un_titan_don_0001'], titan_files=71. Depends on: t01 pass + XU lake answer (03_07 water vs solid, request file item 3).",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD9_titans.py",
+  "run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD9_xd-dondozo-t01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "VP_TEST_HOST": "za-mh-75",
+  "LARECOMP_APP_MEMORY_MB": "6336"
+ }
+}

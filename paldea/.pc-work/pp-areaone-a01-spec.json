@@ -1,0 +1,19 @@
+{
+  "label": "paldea-unified-za-pp-areaone-a01",
+  "purpose": "Hidden, muted p1_wrlv walk at areaone with the sealed wrlv-02 Violet Compass layer. Sweep the camera and correlate visible wild species and levels with natural bd01 rolls and reads. Use the W12-02 model catalogue and W16 v7-mn behaviour. Exclude BJ fixed placements from natural counts.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/PP_run.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/pp-areaone-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-adieu-stock-driver-01",
+  "purpose": "Compare the direct Academy train handoff with its single approved stock Driver actor",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 175,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_stock_driver_arrival.py"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "label": "field-hold-01",
+  "stop_frame": 880,
+  "capture_frames": [750, 850],
+  "input": "",
+  "trace_reads": true,
+  "qa_save_seed": "opening-05"
+}

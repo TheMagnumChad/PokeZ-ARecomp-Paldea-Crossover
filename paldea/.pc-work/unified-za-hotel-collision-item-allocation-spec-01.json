@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-hotel-collision-item-allocation-01",
+  "purpose": "Validate the exact Hotel Z collider's ITEM-only section allocations and top-level SIMD topology witnesses.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 15,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_academy_hotel_capacity.py"
+  ]
+}

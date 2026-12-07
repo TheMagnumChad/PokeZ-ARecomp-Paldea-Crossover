@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-stock-royale-pass-approach-02",
+  "purpose": "Retry the unchanged stock Royale trainer approach after the exact interrupted attempt exited and released",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_royale_trainer_pass_qa.py", "--run", "approach-retry"]
+}

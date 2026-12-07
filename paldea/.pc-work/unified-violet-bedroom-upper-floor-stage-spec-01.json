@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-bedroom-upper-floor-stage-01",
+  "purpose": "Convert only the verified original upstairs support plane into the private native Z-A collider template",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_upper_floor_stage.py"
+  ]
+}

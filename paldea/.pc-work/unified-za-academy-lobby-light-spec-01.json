@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-academy-lobby-light-01",
+  "purpose": "Compare the same Academy lobby and save with the stock indoor optional point-light policy applied only to p1_acad",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 275,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_lobby_light.py"
+  ]
+}

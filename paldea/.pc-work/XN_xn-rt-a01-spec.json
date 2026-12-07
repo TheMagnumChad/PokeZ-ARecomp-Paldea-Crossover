@@ -1,0 +1,21 @@
+{
+ "label": "paldea-unified-za-xn-rt-a01",
+ "purpose": "XN route variants: tf22 route trainers with sv stage xn-generic-variants-route-01 (SV variant pick per trainer; packs rel-03 + xn-chars-all-03). W6T trio start in South Province Area One (seed lumiose-open-01): Preschooler (area01 sch_infant_m, SV race01, template 4467) at the start, Janitor (cleaning, SV race00, template 4103) 62 m south; camera turns as the trio runs. SEE: SV characters instead of stock stand-ins, Preschooler skin lighter than the Janitor, brows/lashes/irises drawn.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24_sv_run.py",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XN_xn-rt-a01.json",
+  "--stock",
+  "--doubles",
+  "skip",
+  "--w12",
+  "03b",
+  "--tf22"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "label": "xn-slot-pack",
+ "purpose": "XN steps 3-6: TD rel03 rules on xnh-01 (+xnh-rz-01) -> chars3g-xnh-rel-01 + TD verify; all-03 layer xn-chars-hats-01 + audit; assemble chars3g-xnh-final-01 (175); pieces + hats stage chars3g-xna3full-01 -> chars3g-xnpc-01 (1013 packs) + XN_pieces verify. Est. 10-20 min. Static slot job (no game). Fails (exit 1) on its own check; log D:/Games/Paldea/temp/xn/slot/. Safe to re-queue after a kill.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XN_slot.py",
+  "pack"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

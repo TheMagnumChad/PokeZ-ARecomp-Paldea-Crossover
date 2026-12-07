@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-shared-lower-albedo-readback-01",
+  "purpose": "Verify six complete native file reads and exact bytes for the shared lower albedo and the five preserved baseline files",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_shared_lower_albedo.py",
+    "verify"
+  ]
+}

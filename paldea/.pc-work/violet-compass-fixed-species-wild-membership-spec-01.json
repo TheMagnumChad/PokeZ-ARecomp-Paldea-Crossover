@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-compass-fixed-species-wild-membership-01",
+  "purpose": "Check the four released fixed-symbol omissions against the restored base and two supplied eligible wild tables",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_fixed_species_wild_membership.py",
+    "--probe",
+    "--fixed-receipt-sha256",
+    "4f32a56cae09cd4b26589cf012a2fcf3316c4674d34958c820c6ec117fcae548"
+  ]
+}

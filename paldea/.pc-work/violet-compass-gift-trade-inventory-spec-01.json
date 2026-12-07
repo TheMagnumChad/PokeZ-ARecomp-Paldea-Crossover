@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-compass-gift-trade-inventory-01",
+  "purpose": "Inventory named gift Pokémon and in-game trade tables with exact Violet stock directory leads",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_gift_trade_inventory.py",
+    "--probe"
+  ]
+}

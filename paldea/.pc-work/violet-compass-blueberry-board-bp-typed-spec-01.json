@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-compass-blueberry-board-bp-typed-01",
+  "purpose": "Independently compare only the exact Board BP amount at unique reflected names or composites",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_blueberry_board_typed_retry.py", "--probe", "club_room_board_info"]
+}

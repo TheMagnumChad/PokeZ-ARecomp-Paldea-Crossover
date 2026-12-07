@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-poco-grid-field-successor-z-prefix-01",
+  "purpose": "Verify the original Z flag producer in the sealed five-instruction prefix to the first native return-vs-selected-link B.NE",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_field_link_gate.py",
+    "--successor-z-prefix"
+  ]
+}

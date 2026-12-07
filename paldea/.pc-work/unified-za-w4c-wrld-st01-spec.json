@@ -1,0 +1,18 @@
+{
+  "label": "paldea-unified-za-w4c-wrld-st01",
+  "purpose": "W4C static staging (no game, no compiler; HEAVY D: writes, resumable: rerun the same spec if it times out). Stages W4V detail visual-only (W4V_DETAIL_COL=none: its colliders ignore the per-instance SRT) and the new w4c layer (SV hole map cut into W4 terrain colliders + visible ground, tile model collision with per-component SRT, xl/xxl render), then composes p1_wrlv from lod,water,clod,detail,wmat,w4c. p1_wrld is only read and SHA-checked. Add \",grass\" to the layer list if the grass layer is staged and wanted in the same p1_wrlv.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4V_layers.py",
+    "--stage-apply",
+    "p1_wrld",
+    "lod,water,clod,detail,wmat,w4c"
+  ],
+  "env": {
+    "W4V_DETAIL_COL": "none",
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

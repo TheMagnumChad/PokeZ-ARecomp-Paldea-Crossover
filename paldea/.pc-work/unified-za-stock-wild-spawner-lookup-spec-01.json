@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-stock-wild-spawner-lookup-01",
+  "purpose": "Measure exact native lookup and registry agreement during the stock Wild Zone 1 lock replay",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_spawner_lookup.py",
+    "--run"
+  ]
+}

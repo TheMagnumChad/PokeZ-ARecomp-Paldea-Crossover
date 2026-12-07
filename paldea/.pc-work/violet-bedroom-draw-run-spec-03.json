@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-bedroom-draw-03",
+  "purpose": "Count stock live-fence draws in the exact Violet bedroom present interval before any texture or UBO check",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 245,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_bedroom_draw_interval.py",
+    "--run"
+  ]
+}

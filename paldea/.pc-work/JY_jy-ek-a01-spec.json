@@ -1,0 +1,16 @@
+{
+  "label": "paldea-jy-ek-a01",
+  "purpose": "JY EK first beat on ek6-tf21 (reduced house: shell + terrain + NPC container, no props, animations or doors link, stock room lights; jn-ek5-sh shows the shell alone loads). Taxi boot into p1_ekhm upstairs; f9200 Mom (three SV lines, QA warp downstairs). Readout: f8900 bedroom renders (else the hang is in the container, the NPC tables or the registry row); f9260-9620 Mom talk lines; f9900/10100 downstairs after the warp. Stop at the first beat that fails. Next rung: jy-ek-b01 (adds props and animations).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/JY_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/JY_jy-ek-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W6_TALK": "tf21"
+  }
+}

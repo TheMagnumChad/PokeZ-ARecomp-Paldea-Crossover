@@ -1,0 +1,8 @@
+{
+  "label": "station-gate-checkpoint-01",
+  "stop_frame": 4870,
+  "capture_frames": [3020, 3065, 3190, 3270, 3720, 4150, 4760],
+  "input": "900:A:10,1500:A:10,2100:A:10,2400:A:10,2700:STICK_UP:235,2950:STICK_RIGHT:74,3035:STICK_UP:26,3075:STICK_RIGHT:65,3150:ls:32767/-5600:75,3400:X:10,3800:A:10,4030:R:10,4310:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "opening-05"
+}

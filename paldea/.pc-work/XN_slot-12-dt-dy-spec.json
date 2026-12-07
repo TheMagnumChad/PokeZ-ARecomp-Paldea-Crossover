@@ -1,0 +1,23 @@
+{
+ "label": "xn-slot-dt-dy",
+ "purpose": "XN step 7f: DY Mesagoza overlay on dt-mesagoza-city-xp1 -> chatgpt/DY/city-xp1, then the placement table temp/xn/dt-restage-xp1.tsv; fails on any placement without a pack. A partial city-xp1 from a kill is moved aside. Static slot job (no game). Fails (exit 1) on its own check; log D:/Games/Paldea/temp/xn/slot/. Safe to re-queue after a kill.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XN_slot.py",
+  "dytable"
+ ],
+ "env": {
+  "DT_SV_IDLE": "1",
+  "DT_SV_HALFSIT": "1",
+  "DT_W24_SET": "chars3g-xnpc-01",
+  "XN_DT_SFX": "xp1",
+  "W24_C3_REV": "04",
+  "W24_C3_EXTRA": "1",
+  "W24_C3_PIECES": "1",
+  "W24_C3_HATS": "1",
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

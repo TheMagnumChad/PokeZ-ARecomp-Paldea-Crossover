@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-mesagoza-spewpa-approach-01",
+  "purpose": "Verify the first on-foot route segment toward the nearest original Area One Spewpa point",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_mesagoza_move_calib.py",
+    "--approach"
+  ]
+}

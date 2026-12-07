@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w7s-beat1-01-build",
+  "purpose": "W7S B1: relink clerk-unpause-15 + AJ flag list + AK arrival + W7S_beat1.c/_fs.c (default-off modules) into za-w7s-beat1-01; after P1 passes",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W7S_beat1.py",
+    "build"
+  ]
+}

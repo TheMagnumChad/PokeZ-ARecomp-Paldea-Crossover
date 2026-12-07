@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w5sv-0501-03",
+  "purpose": "W5SV v2 place mode in p1_0501 on host-04 (hidden, muted, private save copy of lumiose-open-01, the w5r-0501-zone-02 map route, W4 p1_0501 + W5R carrier layer; 18 captures, stop f7800, ZL lock-on + ZR throw x3). PREREQUISITES: w5r-0501-zone-04 passed (W5R gates spawner_setup_seen and spawn_attempt_seen), obs-04 passed, and the point table matches the mounted W5R manifest (restage after any W5R revision). Pass: W5SV_summary gates installed, passes_seen, need_seen, placed, native_create_seen, native_create_at_violet_point; veto lines show cadence/cap working; AND lead visual review: Violet species near the player, never more than max_alive (12) around, approachable, ZL lock-on, ZR catch. No compiler may run during it. Fresh-label copy of w5sv-0501-02 for host-04 (host-03 build failed on the Windows `far` macro).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 600,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RR_w5sv_host04.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RR_w5sv-0501-03.json"
+  ]
+}

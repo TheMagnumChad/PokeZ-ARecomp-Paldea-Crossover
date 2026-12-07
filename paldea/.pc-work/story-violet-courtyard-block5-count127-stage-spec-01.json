@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-courtyard-block5-count127-stage-01",
+  "purpose": "Write the sealed courtyard block's same-surface 128- and 127-record collision controls to private staging",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_courtyard_block5_count127_stage.py"
+  ]
+}

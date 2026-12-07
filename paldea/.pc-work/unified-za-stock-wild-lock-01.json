@@ -1,0 +1,9 @@
+{
+  "label": "stock-wild-lock-01",
+  "stop_frame": 6650,
+  "capture_frames": [6010, 6200, 6300, 6400, 6500, 6610],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2270:MINUS:10,2420:DOWN:10,2540:DOWN:10,2660:DOWN:10,2780:DOWN:10,3020:A:10,3330:A:10,3630:A:10,4680:STICK_UP:100,5000:A:10,5350:STICK_UP:38,5580:ZL:200,6090:RSTICK_LEFT:28,6250:ZL:280",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "render_at_1x": true
+}

@@ -1,0 +1,11 @@
+# EB DLC interiors
+
+Claimed EB for static work. DU provides the room importer, DR owns the outdoor layers, and W4D2 supplies their field bases. Claude holds the native window.
+
+The su1 and su2 inside-area tables identify two Kitakami rooms and nine Academy rooms. Mossui's `objects_un_dlc1_t10hall_door01` goes to the Community Center. The Hall grounds, other Mossui houses, and the two Terarium caves have no additional interior row or exterior-to-room sheet in the surveyed graphs. The Academy League court shares the entrance geometry in SV. EB uses a second registered copy for battle and layout 01 for the Club Room.
+
+Built and re-read 12 private room checkpoints. The default club uses its common door, layout 01 furniture, background and speaker. Each landing passed the DU floor check. The Kitakami dorm uses an authored threshold offset from its area volume because its event scene has no entrance marker. The entrance and its battle instance each have a distinct W6C Fix 5 container. Regional indoor tables supply the light selectors, including the Center's local point light and the Academy's probe and sky textures.
+
+The regional publisher checks the W4D2 stack layers and DR's exact base-manifest digest. Kitakami keeps the two DR door keys, replaces the stub floor and reconstructs its registry row with SV lights. Blueberry binds the dome arrival marker to the Academy, with direct room choices around its entrance apron. The immutable releases use independent region folders. The queued replay starts at the Academy right door and requires an ordered Academy–Club–Academy position trace plus complete Club scene and model reads.
+
+Both regional fixtures passed interruption, retry and repeat publication (500 Kitakami files and 2,320 Blueberry files). Blueberry fresh mount and replay-spec lint passed against the fixture manifest. Standalone BF lint passed for both stage specs. Standalone replay lint awaits the real Blueberry overlay manifest and its DR prerequisite. After W4D2 and DR, run Kitakami stage, Blueberry stage, then League Club replay. Labels are distinct, timeouts are 3,600 seconds, and the replay requests 16 captures with stop frame 16,000. Live reciprocal travel awaits lead verification.

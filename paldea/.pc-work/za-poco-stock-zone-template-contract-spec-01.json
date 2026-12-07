@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-stock-zone-template-contract-01",
+  "purpose": "Decode one exact bounded stock zone template and compare owner delivery after the two retained linked Poco scene reads",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_stock_zone_template_contract.py"
+  ]
+}

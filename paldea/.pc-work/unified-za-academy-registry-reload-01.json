@@ -1,0 +1,11 @@
+{
+  "label": "academy-registry-reload-01",
+  "stop_frame": 2730,
+  "capture_frames": [1740, 1940, 2180, 2420, 2660],
+  "input": "900:A:10",
+  "trace_reads": true,
+  "fs_read_ordinal": 12,
+  "qa_save_seed": "academy-registry-entry-01",
+  "render_at_1x": true,
+  "academy_area_registry_ingredient": "academy-registry-added-area"
+}

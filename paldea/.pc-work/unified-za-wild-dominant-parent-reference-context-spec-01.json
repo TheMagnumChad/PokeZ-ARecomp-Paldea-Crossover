@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-wild-dominant-parent-reference-context-01",
+  "purpose": "Classify only seven authenticated stock field parent references using sized names and immediate exact relocation neighbors",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_dominant_parent_reference_context.py"
+  ]
+}

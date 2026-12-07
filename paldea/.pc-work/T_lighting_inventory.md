@@ -1,0 +1,15 @@
+# Stretch T — opening-route lighting and running clock
+
+The private inventory is at `D:/Games/Paldea/pc-agent-20261114/private/chatgpt/T/opening_lighting_02.json`. It pins named paths, archive owners and extents for eight terrain lights, five interiors, the local environment selectors and 21 weather offsets.
+
+| Opening route | Original lighting authority |
+| --- | --- |
+| Cabo Poco estate | Task O leaves the exterior tile unresolved. Retained estate and other outdoor profiles read `ter_04_01.trlgt` at the same early ordinal. That common preload does not identify the estate tile. The original room `a_t01_i01` has a named bedroom environment candidate. The separate `a_t01_i02` shield map is another room resource. |
+| Poco Path Lighthouse | `field_graphic/terrain_env/env/ter_05_01.trlgt` at owner 2,095,689,760 / 783,792. Closed `c29fd668…7a31` verifies live owner coverage and the exact 380-byte member with one root field. The lighthouse also has a separately indexed local `fel_objects_un_lighthouse01.trlgt`. |
+| Pokémon Center east of Los Platos and Mesagoza South | `field_graphic/terrain_env/env/ter_04_02.trlgt` at owner 1,209,580,448 / 1,368,480. Exact retained north and arrival traces read the whole owner. The Mesagoza large streaming scene separately names `env_area02_streaming_l` alongside the city's stream children. |
+| Staged nearby field | Exact terrain lights for `04_01`, `04_03`, `04_04`, `05_02`, `05_03` and `05_04`. These are staged or adjacent terrain lookup leads. Reaching them in the opening route requires a driven field check. |
+| Academy interior | Original Violet `field_graphic/indoor_shieldmap/indoor_shieldmap/env_a_sch_entrance01.trlgt` is linked by the original lobby light applier (`74275ffd…ae87`). Room and lamp-only `env/fel` paths have separate owners. |
+
+The original terrain light members are distinct from `env/offset/weather_*` and from the field resident and district selector scenes. The exact 05_01 source check found no same-owner reflection or qualified lighting curve. No field-wide dawn/noon/dusk/night blend or weather-selector join is established. Violet's separate encounter reflection verifies morning, noon, evening and night selection booleans on 955 rows. No direct weather field was present in that checked filter set (`297cc445…465e`).
+
+For W11, keep one coherent running-clock snapshot for a scoped light consumer and for subsequent encounter selection. The verified Z-A Academy clock continues without a discontinuity after its room timer is enabled (`3257633a…0b42`). The same clock path visibly drives all 14 window draws at natural dawn (`290970a1…7146`). Keep the phase presentation, weather choice and underlying time update independent until native readback identifies each owner. First verify clock, weather and lighting across dawn and dusk on the same exterior route. Check that control and position persist, phase-dependent events advance, and existing actors turn over naturally. The Academy result does not establish that exterior handoff.

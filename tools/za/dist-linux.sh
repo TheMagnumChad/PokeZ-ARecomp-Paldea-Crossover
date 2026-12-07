@@ -147,6 +147,7 @@ fetch https://github.com/AppImage/type2-runtime/releases/download/20251108/runti
       2fca8b443c92510f1483a883f60061ad09b46b978b2631c807cd873a47ec260d runtime-x86_64
 chmod +x build/linux/src/appimagetool-x86_64.AppImage
 rm -f "$OUT"
+python3 -B tools/verify_release.py --tree "$APPDIR" --recipe za-appimage
 APPIMAGE_EXTRACT_AND_RUN=1 ARCH=$ARCH build/linux/src/appimagetool-x86_64.AppImage --no-appstream \
     --runtime-file build/linux/src/runtime-x86_64 "$APPDIR" "$OUT"
 ls -la "$OUT"
@@ -158,6 +159,7 @@ if [ "$ZIP" = 1 ]; then
     rm -rf "$L/zip" "$ZOUT" && mkdir -p "$ZD"
     cp -R "$APPDIR/usr" "$APPDIR/zarecomp.desktop" "$APPDIR/zarecomp.png" "$ZD/"
     cp "$APPDIR/AppRun" "$ZD/zarecomp"  # (AppRun finds usr/bin next to itself)
+    python3 -B tools/verify_release.py --tree "$ZD" --recipe za-linux-zip
     (cd "$L/zip" && zip -qry9 "$ZOUT" "ZA Recomp-$VERSION-linux-$ARCH")  # (-y: links as links; modes are kept)
     ls -la "$ZOUT"
 fi
@@ -199,6 +201,7 @@ Description: Pokémon Legends: Z-A, recompiled for PC (bring your own game files
  builds the game code on this machine. Data, saves and settings live in
  ~/.local/share/zarecomp. Needs a Vulkan 1.3 driver and a CPU with AVX2.
 EOF
+    python3 -B tools/verify_release.py --tree "$DR" --recipe za-deb
     dpkg-deb --root-owner-group -Zxz --build "$DR" "$DOUT" >/dev/null  # (xz: older dpkg can't read zstd)
     ls -la "$DOUT"
 fi

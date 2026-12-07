@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w4z-az-deep-a01",
+  "purpose": "W4Z Area Zero p1_az0b: crater floor in front of the Zero Lab door; same pan and walk. Pass: Zero Lab and machine (unwrapped templates, 1.0 scale) and the crystal cavern render, BGJewel crystals show the Standard substitute (not invisible, not black), standing on the floor, waterfall water not opaque",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4Z_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4Z_w4z-az-deep-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

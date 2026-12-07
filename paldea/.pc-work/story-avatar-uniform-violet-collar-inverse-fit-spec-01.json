@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-violet-collar-inverse-fit-01",
+  "purpose": "Test the same measured collar target solved in the verified companion inverse frame",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 100,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_violet_collar_inverse_fit.py"
+  ]
+}

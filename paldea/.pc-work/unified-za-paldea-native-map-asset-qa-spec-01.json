@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-paldea-map-asset-01",
+  "purpose": "Check the prepared Paldea map ARC at the isolated original donor path using the released passive Poco host",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_native_map_asset_qa.py",
+    "--run"
+  ]
+}

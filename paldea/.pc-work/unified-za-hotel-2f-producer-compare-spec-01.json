@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-hotel-2f-producer-compare-01",
+  "purpose": "Compare the eight verified upstream functions across the two matched native floor choices",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_hotel_2f_producer_compare.py"
+  ]
+}

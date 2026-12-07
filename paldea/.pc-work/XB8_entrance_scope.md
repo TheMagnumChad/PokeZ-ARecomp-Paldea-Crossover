@@ -1,0 +1,9 @@
+# XB8 entrance census scope
+
+The local Violet source census supports 38 placed reciprocal exterior-to-room pairs: 31 from Paldea towns/field, six inside Area Zero and one in Kitakami. The main table also includes the decoded League chain, two directed Underdepths cave contacts and Area Zero volume/script/menu records, for 53 directed entrance records. These are pathways, not a count of distinct buildings. Progress bands put the opening and Academy before open-order gyms and towns, followed by League, main-story Area Zero, and DLC. Optional objectives can be reached out of order.
+
+The unresolved companion holds 20 leads: 16 Academy destination markers not independently tied to individual retail menu options, a Kitakami story-trip reference and three Blueberry travel/return references. The placed exterior-door subset has one Kitakami pair and zero Blueberry pairs. Zero placed Blueberry pairs does not mean there is no Blueberry interior travel. Nothing here establishes a complete script-only or Scarlet-specific census.
+
+Fourteen room scenes have a named return and no matched placed entrance; this is the count for the audited return-only subset. Menu-only shops, Centers, seamless cave mouths and outdoor Team Star grounds do not create a room load. No live Team Star tent entrance was found in the audited map-change set. The inventory does not establish that every unmatched room label is unused.
+
+The Cabo Poco second house belongs in the placed-contact census as the neighboring recipe-house room a_t01_i02. Its SingleDoor has XYZ (2463.9834, 38.00999, -731.87079), an exact reciprocal return, and blank stopper ID/flag. That is stronger than an orphan room. The opening's Nemona estate scenes take place on the outdoor grounds and do not use this room. Label the queued proof as the second Cabo Poco house, and treat actual native access as a separate check.

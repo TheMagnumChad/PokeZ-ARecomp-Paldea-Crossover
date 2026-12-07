@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-bgweather-registration-preflight-01",
+  "purpose": "Inspect exact originally rooted BgWeatherListener closure registrations for bounded directly named time or weather getter candidates",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 60,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_bgweather_registration_preflight.py"]
+}

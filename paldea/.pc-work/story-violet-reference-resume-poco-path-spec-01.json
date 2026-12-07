@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-reference-resume-poco-path-01",
+  "purpose": "Verify fresh native Continue at the reviewed Poco Path checkpoint on an independent private save copy",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 170,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--resume-poco-path",
+    "--archive-trace"
+  ]
+}

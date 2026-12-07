@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w12-spawn-zone-01",
+  "purpose": "TR-W12-2: whole-area a0102 probe (130 rows to 915/954/926/832, 20 s spawner cool time), catch the resident, wait for the repop, approach",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 520,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w12_spawn_zone_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w12-spawn-zone-01.json"
+  ]
+}

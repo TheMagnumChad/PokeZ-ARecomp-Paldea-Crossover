@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-native-binding-operands-01",
+  "purpose": "Read the original Station destination Lua wrapper's argument instructions",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.65,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_native_binding.py",
+    "--operands"
+  ]
+}

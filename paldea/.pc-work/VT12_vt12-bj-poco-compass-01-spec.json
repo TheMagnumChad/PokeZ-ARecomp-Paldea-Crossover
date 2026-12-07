@@ -1,0 +1,19 @@
+{
+ "label": "vt12-bj-poco-compass-01",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "purpose": "DATA JOB (static, no game). BJ all-versions + Compass layer with the Poco witness re-pointed to a Compass-changed fixed row (BJ and VT7 copy not edited). New label w13/fixed-gifts-03-allver-cpoco. Independent of vt7-bj-allver-01 (own private copy). Expect the poco line to name a Compass witness (likely area05_17 Hawlucha Lv20; stock Lv22), never area01_10. Next: vt12-bj-poco-c01.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT12_bj_poco_compass.py",
+  "--fixture",
+  "--compass-layer",
+  "--output",
+  "D:/Games/Paldea/pc-agent-20261114/private/w13/fixed-gifts-03-allver-cpoco"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "PALDEA_ALL_VERSIONS": "1"
+ }
+}

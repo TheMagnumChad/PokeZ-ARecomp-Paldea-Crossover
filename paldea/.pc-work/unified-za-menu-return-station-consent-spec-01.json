@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-za-menu-return-station-consent-01",
+  "purpose": "Observe the common menu callee during the verified Station consent branch",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 350,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_menu_presenter_return.py",
+    "--run",
+    "station-consent"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "label": "supplied-station-aligned-gate-01",
+  "stop_frame": 3430,
+  "capture_frames": [
+    1740,
+    2080,
+    2290,
+    2470,
+    2620,
+    2850,
+    3120,
+    3340
+  ],
+  "input": "900:A:10,2350:STICK_UP:170",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-station-aligned-save-01",
+  "render_at_1x": true
+}

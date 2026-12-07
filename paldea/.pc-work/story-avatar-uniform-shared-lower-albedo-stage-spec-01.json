@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-shared-lower-albedo-stage-01",
+  "purpose": "Copy only the already sealed donor lower BNTX to the exact accepted loose stock path in a new private ingredient",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_shared_lower_albedo.py",
+    "stage"
+  ]
+}

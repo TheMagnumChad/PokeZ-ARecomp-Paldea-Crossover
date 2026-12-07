@@ -1,0 +1,16 @@
+{
+ "label": "vt4-regen-08-dex-extract",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1800,
+ "purpose": "VT4 Compass regeneration step 8/11 (W17): Compass dex text banks, sort files, personal. Static data job (no game launch); never beside the queue. Writes only new labels ['D:/Games/Paldea/pc-agent-20261114/private/w17-compass-01']; refuses if they exist. ~10 min, ~0.3 GB. Run `VT4_regen.py dry dex-extract` first.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT4_regen.py",
+  "run",
+  "dex-extract"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

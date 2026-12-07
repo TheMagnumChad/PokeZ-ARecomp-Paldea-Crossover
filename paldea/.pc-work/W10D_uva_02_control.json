@@ -1,0 +1,28 @@
+{
+  "label": "w10d-uva-02",
+  "stop_frame": 8150,
+  "capture_frames": [
+    2580,
+    3500,
+    3710,
+    3820,
+    3920,
+    4230,
+    4500,
+    4680,
+    4800,
+    5000,
+    5220,
+    5420,
+    6000,
+    6180,
+    6640,
+    7300,
+    7660,
+    8030
+  ],
+  "input": "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2450:X:10,2740:MINUS:10,3600:Y:10,3770:RSTICK_RIGHT:28,3860:RSTICK_RIGHT:28,3990:RSTICK_LEFT:56,4140:RSTICK_LEFT:42,4360:UP:10,4560:RSTICK_RIGHT:42,4700:RSTICK_RIGHT:28,4900:UP:10,5100:UP:3,5300:RSTICK_LEFT:28,5500:DOWN:3,5620:DOWN:10,5740:DOWN:10,5860:DOWN:10,6060:RSTICK_RIGHT:28,6240:UP:10,6320:UP:10,6400:UP:10,6480:UP:3,6700:B:10,7050:B:10,7450:STICK_UP:70,7780:RSTICK_RIGHT:45",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "w10d_uniforms_ingredient": "spring-control"
+}

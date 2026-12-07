@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-barefeet-b-draw-host-build-01",
+  "purpose": "Relink one private exact Vulkan renderer unit with a bounded CPU-mapped barefeet B draw observation",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 220,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/build_za_barefeet_b_draw_host.py", "--build"]
+}

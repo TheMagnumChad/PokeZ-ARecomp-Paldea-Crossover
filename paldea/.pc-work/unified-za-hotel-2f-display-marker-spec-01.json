@@ -1,0 +1,9 @@
+{
+  "label": "paldea-unified-za-hotel-2f-display-marker-01",
+  "purpose": "Compare the genuine second-floor elevator choice and first-floor return with only the five local display markers changed",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 335,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-hotel-2f-display-marker-01.json"]
+}

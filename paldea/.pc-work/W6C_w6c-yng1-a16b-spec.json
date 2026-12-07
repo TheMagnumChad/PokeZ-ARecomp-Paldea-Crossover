@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a16b",
+  "purpose": "W6C Fix 14 variant b (a15 review). a14/a15a/b/c all stop after cmn_pokeball_dummy_00 (no lead base.trmdt, no btl_app_trainer_ball), whatever trid/court/s13; the old man + Salamence on the court are stock scenery. This run: our NPC/event/menu/btl row as a15a, but NO placementNpcInfo on our spawner entry. Same boot and taps as a15; captures after the talk tap, after the menu pick, then every 150 frames for 1500 frames. Readout (W6C_trainer_battles.md Fix 14): the lead pm#### base.trmdt then btl_app_trainer_ball after cmn_pokeball_dummy_00 = battle started. c is the stock read order; if c also stalls, the QA route (seed/harness) is the blocker, not our data.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_t1_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a16b.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

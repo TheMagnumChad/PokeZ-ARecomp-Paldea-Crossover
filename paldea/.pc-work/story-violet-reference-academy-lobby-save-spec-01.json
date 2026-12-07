@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-academy-lobby-save-01",
+  "purpose": "Commit a native private save inside the actual Mesagoza Academy lobby for faster entrance and interaction tests",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 320,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-academy-lobby-save-01.json",
+    "--archive-trace"
+  ]
+}

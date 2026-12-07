@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-map-confirm-ordered-01-build",
+  "purpose": "Privately relink the cached host for ordered native map confirmation tracing",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 140,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_map_confirm_ordered.py",
+    "--build"
+  ]
+}

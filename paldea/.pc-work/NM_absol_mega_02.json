@@ -1,0 +1,41 @@
+{
+  "label": "lh-abs-mega-nm-02",
+  "stop_frame": 9800,
+  "capture_frames": [
+    5345,
+    5420,
+    5760,
+    5900,
+    5990,
+    6100,
+    6310,
+    6610,
+    6910,
+    7210,
+    7510,
+    7810,
+    8110,
+    8410,
+    8710,
+    9010,
+    9310,
+    9610
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:650,3478:ZR:24,5340:UP:10,5600:STICK_UP:120,5730:STICK_45:24,5760:ZL:270,5800:STICK_UP:150,5960:RSTICK:6,6060:ZL:270,6080:STICK_UP:60,6260:RSTICK:6,6360:ZL:270,6560:RSTICK:6,6660:ZL:270,6860:RSTICK:6,6960:ZL:270,7160:RSTICK:6,7260:ZL:270,7460:RSTICK:6,7560:ZL:270,7760:RSTICK:6,7860:ZL:270,8060:RSTICK:6,8160:ZL:270,8220:X:10,8360:RSTICK:6,8460:ZL:270,8520:X:10,8660:RSTICK:6,8760:ZL:270,8820:X:10,8960:RSTICK:6,9060:ZL:270,9120:X:10,9260:RSTICK:6,9360:ZL:270,9420:X:10,9560:RSTICK:6",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "lh_variant": "absol",
+  "lh_mega_ingredient": "stock-absol-absolite",
+  "render_at_1x": true,
+  "hidden": true,
+  "muted": true,
+  "function_profile": {
+    "frames": [
+      7100,
+      8500
+    ],
+    "entries": [
+      "70003aa940"
+    ]
+  }
+}

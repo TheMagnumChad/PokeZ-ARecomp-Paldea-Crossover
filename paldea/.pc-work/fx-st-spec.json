@@ -1,0 +1,15 @@
+{
+    "label":  "fx-st",
+    "purpose":  "Build the four missing Paldea W4C tile receipts into the private w4c-fx1 revision.",
+    "cwd":  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+    "timeout_seconds":  3600,
+    "command":  [
+                    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+                    "-B",
+                    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FX_w4c.py"
+                ],
+    "env":  {
+                "W4C_COL_BANDS":  "m,l,xl,xxl",
+                "W4_PLACE_COL":  "za"
+            }
+}

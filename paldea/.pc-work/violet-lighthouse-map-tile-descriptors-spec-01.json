@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-lighthouse-map-tile-descriptors-01",
+  "purpose": "Verify only the original stock tile BNTX descriptor identities and bounded storage fingerprints in the exact Lighthouse owner",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_lighthouse_map_tile_descriptors.py"
+  ]
+}

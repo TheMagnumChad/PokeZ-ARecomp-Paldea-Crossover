@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-za-paldea-launcher-acad-recipe-lobby-05",
+  "purpose": "Isolate model indexing by pointing only the original Violet head slot at an authenticated Z-A face resource",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 285,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_launcher_qa.py",
+    "--academy-recipe-lobby",
+    "--recipe-trial",
+    "05"
+  ]
+}

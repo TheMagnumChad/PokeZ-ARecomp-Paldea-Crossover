@@ -1,0 +1,17 @@
+{
+  "label": "paldea-unified-za-hotel-elevator-2f-saved-token-01",
+  "purpose": "Read only the verified second-floor location block and party prefixes after the normal private Save",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 27,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_elevator_2f_saved_token.py",
+    "--control-sha256", "ebee01f44985a8a83e89e87e34eb077f8e7a9f3c1fa17a394b383e97114e07ff",
+    "--receipt-sha256", "df392d65726c1350decc1ba1fb65c92b325311616a9de0715d932082124a1f04",
+    "--main-sha256", "db83bc2c68ff746fcef93586843dff8208e26bbfd5f74e3544b81acf3f64b21a",
+    "--arrival-frame-sha256", "f7dcd71d74efeb3be91c85401701245ae0b8b2e6f64353e3f897a92fd24b61b8",
+    "--save-frame", "7770",
+    "--save-frame-sha256", "250a538c5988a562cc21e67a8c8ef94a6c3b801948e331a92d220232dd07cc46"
+  ]
+}

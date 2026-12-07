@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-za-stock-glalie-persistence-01",
+  "purpose": "Verify the exact Glalie species, form and level in the committed stock Save and fresh Continue while preserving party identity",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 14,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_glalie_saved_party.py",
+    "--reload-receipt-sha256", "bd02879d12b5acfff9a418bd732af3b706d2e72c7caf7de72108ab750f4c7b9b",
+    "--reload-frame", "3400",
+    "--reload-frame-sha256", "45c6b6afa2076cfebec5693cb2b25dd5af2a30dd1af56572c36245fa6b2eb834"
+  ]
+}

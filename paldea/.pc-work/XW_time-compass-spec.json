@@ -1,0 +1,16 @@
+{
+ "label": "xw-time-compass",
+ "purpose": "XW timing (compass) for the boot-set guess: W13_compass_delta.py --check (re-derives the applied Compass stage in memory and compares; writes nothing): the apply's compute without its writes. Writes only D:/Games/Paldea/temp/xw/timing/compass.json. Fixture image; no game launch. Not queued.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1800,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XW_timing2.py",
+  "compass"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "BX_SV_FIXTURE": "1"
+ }
+}

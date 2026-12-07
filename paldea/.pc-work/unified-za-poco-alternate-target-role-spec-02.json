@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-alternate-target-role-02",
+  "purpose": "Reproduce the sealed Poco alternate-target role then classify its first transfer and bounded fixed receiver uses",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_alternate_target_role.py",
+    "--transfer"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-stock-row58-virtual-shape-01-build",
+  "purpose": "Relink the default-off equal-object inline shape counters in a distinct Row 58 stock host",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_row58_virtual_shape.py",
+    "--build"
+  ]
+}

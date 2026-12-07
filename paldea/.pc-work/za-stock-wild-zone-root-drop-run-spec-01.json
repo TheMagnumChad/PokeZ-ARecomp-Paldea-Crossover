@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-wild-zone-root-drop-01",
+  "purpose": "Replay the exact stock Wild Zone route with one admitted collision root inactive and verify complete delivery and matching signed saves",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 230,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_stock_wild_zone_root_drop.py",
+    "run"
+  ]
+}

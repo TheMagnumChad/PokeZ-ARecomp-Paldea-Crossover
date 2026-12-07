@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-hotel-2f-collision-append-02",
+  "purpose": "Validate a single typed courtyard collider append at the exact live second-floor scene child without staging or opening archives",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 22,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_2f_collision_append.py"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "label": "jy-ek-b01",
+  "stop_frame": 10150,
+  "capture_frames": [
+    4220,
+    8900,
+    9260,
+    9380,
+    9500,
+    9620,
+    9740,
+    9900,
+    10100
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9200:STICK_LEFT:6,9224:A:8,9260:A:8,9320:STICK_UP:6,9344:A:8,9380:A:8,9440:STICK_RIGHT:6,9464:A:8,9500:A:8,9560:STICK_DOWN:6,9584:A:8,9620:A:8,9740:A:8,9840:A:8,9940:A:8,10040:A:8,10140:A:8,10240:A:8,10340:A:8,10440:A:8,10540:A:8,10640:A:8",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "jy_ingredient": {
+    "arc": "ek",
+    "level": "props",
+    "travel_position": [
+      10.625,
+      4.3,
+      -4.5
+    ]
+  }
+}

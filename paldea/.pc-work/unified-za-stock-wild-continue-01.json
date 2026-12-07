@@ -1,0 +1,9 @@
+{
+  "label": "stock-wild-continue-01",
+  "stop_frame": 3240,
+  "capture_frames": [1860, 2090, 2370, 2610, 2890, 3210],
+  "input": "900:A:10,2230:RSTICK_LEFT:28,2490:ZL:550",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true
+}

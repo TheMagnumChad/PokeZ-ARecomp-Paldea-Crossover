@@ -1,0 +1,11 @@
+{
+  "label": "stock-row58-player-product-01",
+  "stop_frame": 2400,
+  "capture_frames": [1270, 1940, 2180, 2340],
+  "input": "900:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-gare-row58-01",
+  "render_at_1x": true,
+  "function_profile": {"frames": [975, 2365]},
+  "wild_stock_row58_player_product": true
+}

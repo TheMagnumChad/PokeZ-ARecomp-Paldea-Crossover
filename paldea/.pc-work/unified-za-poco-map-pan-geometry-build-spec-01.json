@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-map-pan-geometry-build-01",
+  "purpose": "Relink one private Poco map unit to distinguish original position and UV changes after the exact stick input",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 295,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_map_pan_geometry_observer.py",
+    "--build"
+  ]
+}

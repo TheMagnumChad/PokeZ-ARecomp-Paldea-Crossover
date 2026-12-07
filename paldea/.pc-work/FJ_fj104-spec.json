@@ -1,0 +1,23 @@
+{
+  "label": "paldea-fj104",
+  "purpose": "W25C Medali: SV four-step order through the stock list menu (rice balls / medium / Fire Blast / lemon = picks 0,1,2,1), SV pass lines -> PASSED -> Larry battle; save. W25C: the menu is the stock list menu (S6C934555A2CE2AD0) opened by a block prepended to the stock PokemonCenterEvent (event_ik proto 6340); the pick returns through kind-10 [PokemonCenterEvent, base+i]. Read the menu captures first: prompt + SV options visible = the stock path works. Hold until w6c-yng1-a10 (Fix 7) shows a trainer battle with party and field return, and the W4Town/DU stages are sealed. Every tap is followed by a capture; if the wrong NPC answers, rerun W25b_run.py --specs --offset K with fresh labels.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25b_run.py",
+    "--stock",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj104.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1",
+    "W16_OVERLAY": "D:/Games/Paldea/pc-agent-20261114/private/w16/EZ-v6-01"
+  }
+}

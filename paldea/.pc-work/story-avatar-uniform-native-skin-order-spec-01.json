@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-za-uniform-skin-order-01",
+  "purpose": "Complete exact Z-A p0 field-5 destinations for the admitted Violet uniform and cross-check the existing live footwear numeric map",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 22,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_native_skin_order.py"
+  ]
+}

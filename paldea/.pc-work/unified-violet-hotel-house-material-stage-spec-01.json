@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-hotel-house-material-stage-01",
+  "purpose": "Stage one private House composition variant with two exact transparent-material pointer fields changed.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 15,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_house_material_stage.py"
+  ]
+}

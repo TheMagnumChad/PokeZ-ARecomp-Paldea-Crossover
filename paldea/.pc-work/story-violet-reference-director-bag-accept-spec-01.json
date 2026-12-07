@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-director-bag-accept-01",
+  "purpose": "Confirm the verified original Violet bag-and-hat prompt and capture the first equipment transition",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 285,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-director-bag-accept-01.json",
+    "--archive-trace"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-academy-miraidon-model-owners-01",
+  "purpose": "Compare full read coverage of named Pokémon model database owners through the sealed Academy mounted idle",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_miraidon_owners.py",
+    "--model-owners"
+  ]
+}

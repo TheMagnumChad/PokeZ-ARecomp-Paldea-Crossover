@@ -1,0 +1,11 @@
+{
+  "label": "hotel-pre-path-second-02",
+  "stop_frame": 5430,
+  "capture_frames": [5400],
+  "input": "900:A:10,2980:STICK_RIGHT:22,3150:STICK_UP:100,3370:STICK_LEFT:18,3630:STICK_UP:34,3900:A:10,4520:A:10,5200:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-z9-arrival-save-01",
+  "hotel_2f_storage_request": true,
+  "hotel_pre_path_dispatch_probe": true,
+  "violet_courtyard_additive_ingredient": "acad-2f-shell-01"
+}

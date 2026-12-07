@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-nemo-a02",
+  "purpose": "W6: Nemona (Z-A jogger_f stand-in) at her Violet invitation pose on the p1_wrld beach; talk -> EventBattle btl_pld_w6_nemo_<starter> in court bae_pld_w6_nemona -> Lv5 opponent sent out -> win -> talk again (control: no 2nd battle) RERUN (fresh label) after unified-za-w4v-restore-st01 restored the sealed p1_wrld stage; the a01 run failed \"staged file changed\" because w4v-wrld-st01 had written into p1_wrld/overlay.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RR_w6c-nemo-a02.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

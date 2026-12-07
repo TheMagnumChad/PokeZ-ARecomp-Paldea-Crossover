@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-p1-home-camera-owner-getters-01",
+  "purpose": "Classify all exact direct getter calls within the one verified bedroom camera caller",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_home_camera_owner_getters.py"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "timeout_seconds": 20,
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "purpose": "Verify the shared Violet house model and collider owners and inspect bounded dependencies and collision section metadata.",
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_house_dependency_probe.py"
+  ],
+  "label": "paldea-unified-violet-house-dependency-01"
+}

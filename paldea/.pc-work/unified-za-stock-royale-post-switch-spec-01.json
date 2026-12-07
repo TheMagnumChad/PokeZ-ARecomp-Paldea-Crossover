@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-royale-post-switch-01",
+  "purpose": "Replay the accepted trainer route and attempt two native moves after the observed automatic replacement, checking for an explicit terminal result",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-stock-royale-post-switch-01.json"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a20",
+  "purpose": "W6C Fix 18 variant a20 (a19 review). a19b (our long trid, Distan whole row, s14 Distan lose label) battles; a19/a18/a18b/a18c (s14 TRID_TRAINER_0001_LOSE) do not. Raw slot layout equals stock; the a18c Spinarak slot is stock-valid; party and s14 are confounded. This run: FULL Fix 18: a19 (-18, short trid, our header, s14 TRID_TRAINER_0001_LOSE) with stock-shaped party slots: Spinarak + Tarountula L5, Distan slot profile (Hardy, Poke Ball, DEFAULT sex, IV/EV 0), explicit learnset moves. Same boot, taps and captures as a19. Readout (W6C_trainer_battles.md Fix 18): a20b battles + a20c stalls: s14; a20b stalls + a20c battles: party slot; a20 battles: Fix 18 slots suffice.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_t1_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a20.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

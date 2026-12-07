@@ -1,0 +1,12 @@
+{
+  "label": "kd-soak-a01",
+  "purpose": "KD (mh-29 kd-moves) on with W20 moves-07: Teal Ogerpon in slot 2 knows Soak, Ivy Cudgel, Baneful Bunker, Reflect Type (W20H a03 Wild Zone 1 route and input). Log: \"[kd] installed 1 mode=on hooks=6/6\", Soak aliased to case 571, \"pending ... move=487 ... state=5\" and \"redirect move=487 ... change=10 ok=1\" (foe now pure Water; Ivy Cudgel afterwards is the Grass-into-Water weakness check, captured for visual review), \"guard ... move=661 ... as-protect\" (Baneful Bunker). Contact/rider and Reflect Type lines are recorded. No crash. Needs za-mh-29 built and smoked (MH29_merge.md).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/KD_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/KD_soak-a01.json"
+  ]
+}

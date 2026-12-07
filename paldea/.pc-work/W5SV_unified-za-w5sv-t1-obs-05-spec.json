@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w5sv-t1-obs-05",
+  "purpose": "W5SV v3 observe on host-05, the stock Wild Zone 1 route of t1-obs-02/04 (seed stock-wild-target-01, stop f2900, 5 captures). Nothing is written. Pass: W5SV_summary reached_end and gates installed, passes_seen, job_pass_seen, commit_seen, cpos_xyz_seen (finite XYZ from x4+0x30 on the six obs-class commits, LR 0x654c30, job 0x3d7da80), record_joined (constructor 0x4529d8 matched the same commit; records_same_xyz_as_commit tells whether the installed transform equals the request), need_seen, life_seen. Release lines (0x6a119c) show the stock caller, holder match and reason bytes. Visual: stock Fletchling in the f2290 frame; compare the obs cpos XYZ with where it stands. No compiler may run during it.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 360,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_v3_build.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_unified-za-w5sv-t1-obs-05.json"
+  ]
+}

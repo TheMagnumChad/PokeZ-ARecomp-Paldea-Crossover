@@ -1,0 +1,21 @@
+﻿{
+    "label":  "paldea-ku-k1-b01",
+    "purpose":  "Stage the versioned DLC outdoor area at the default W4D root for IE tf21 trainer consumers. Keep mesh indices and suppress regeneration of older QA specs.",
+    "cwd":  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+    "timeout_seconds":  3600,
+    "command":  [
+                    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+                    "-B",
+                    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4D_dlc_world.py",
+                    "--stage",
+                    "p1_dk1b",
+                    "--lod",
+                    "combine",
+                    "--col",
+                    "za"
+                ],
+    "env":  {
+                "FS_STAGE_ROOT":  "D:/Games/Paldea/pc-agent-20261114/private/claude2/w4-staging",
+                "W4T_IDX":  "keep"
+            }
+}

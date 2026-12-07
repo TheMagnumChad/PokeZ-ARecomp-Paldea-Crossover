@@ -1,0 +1,16 @@
+{
+ "label": "fsx-build",
+ "purpose": "mh-82 split 6/6: build za-mh-82 from the prepared memo (compile + relink only).",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_split_build.py",
+  "build",
+  "mh-82"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

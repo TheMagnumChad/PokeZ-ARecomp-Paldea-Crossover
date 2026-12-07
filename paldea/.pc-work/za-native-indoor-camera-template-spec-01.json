@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-native-indoor-camera-template-01",
+  "purpose": "Inspect the one exact native camera template owner and locate a stock interior-camera policy donor",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_indoor_camera_template.py"
+  ]
+}

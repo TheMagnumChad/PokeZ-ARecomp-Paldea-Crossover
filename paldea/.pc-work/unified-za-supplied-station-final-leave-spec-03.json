@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-final-leave-03",
+  "purpose": "Use the measured midpoint between the two reviewed doorway approaches, then capture the original final Leave outcome",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 248,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-supplied-station-final-leave-03.json"
+  ]
+}

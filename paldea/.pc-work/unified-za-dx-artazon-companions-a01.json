@@ -1,0 +1,43 @@
+{
+  "label": "dx-artazon-companions-a01",
+  "stop_frame": 15800,
+  "capture_frames": [
+    2780,
+    5200,
+    8750,
+    9050,
+    9340,
+    9600,
+    10350,
+    10950,
+    11400,
+    11900,
+    12450,
+    12950,
+    13450,
+    13950,
+    14450,
+    14950,
+    15380,
+    15740
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9000:A:10,9300:A:10,9550:B:10,9720:STICK_UP:300,10060:STICK_DOWN:300,10450:STICK_RIGHT:400,10900:STICK_LEFT:400,11360:STICK_DOWN:420,11820:STICK_UP:420,12300:STICK_LEFT:520,12860:STICK_RIGHT:520,13430:RSTICK_RIGHT:180,13700:STICK_UP:300,14050:STICK_DOWN:300,14400:A:10,14880:B:10,15100:STICK_LEFT:260,15400:STICK_RIGHT:260",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "dx_town_ingredient": {
+    "area": "p1_wrlv",
+    "town": "t04",
+    "release": "dx-towns-a01",
+    "link_readonly_w4_assets": true,
+    "travel_position": [
+      3637.0,
+      150.85,
+      -1771.9
+    ],
+    "require_holders": [
+      "t04_npc_poke_base_No002",
+      "t04_ob0100_00_rideb_tr0780_adultm_No107_109"
+    ],
+    "compass_candidates": false
+  }
+}

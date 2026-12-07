@@ -1,0 +1,21 @@
+{
+ "label": "xd-klawf-t06",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "XD15 xd-klawf-t06 on za-mh-75 + pc6gc, VX shared build + candidate_layers [\"un-titans-06\", \"un-titans-06-w12\", \"w9-bosses-cr02\", \"xd-event-compose-01\"] + XD overlay. xd-klawf-t06 = xd-klawf-t05 on titan-scale-05 (05 adds the battle-type rows that make the game read m_bousou_pm0962; t05 can only show the stock Zygarde-style intro). Expect about f9300-9750: Klawf high on the cliff face, walljumpdown, ~4 m drop, wallland onto the ground, then the fight. romfs-reads.log must list ik_demo/ee/m_bousou_cmn/m_bousou_pm0962.trtml (not m_bousou_pm0718_010). Fail: pm0718_010 read (row not served), Klawf floats or sinks after landing (clip rate 30 vs 60), stock roar instead of the chain (once_action_int 10 not selecting search01). ",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD15_titans.py",
+  "run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD15_xd-klawf-t06.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "VP_TEST_HOST": "za-mh-75",
+  "LARECOMP_APP_MEMORY_MB": "6336"
+ }
+}

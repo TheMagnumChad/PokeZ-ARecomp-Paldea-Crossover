@@ -1,0 +1,11 @@
+{
+  "timeout_seconds": 14,
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "purpose": "Check direct SubScene string pointers and their archive ownership in one verified Violet room event.",
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_subscene_fields.py"
+  ],
+  "label": "paldea-unified-violet-room-subscene-fields-01"
+}

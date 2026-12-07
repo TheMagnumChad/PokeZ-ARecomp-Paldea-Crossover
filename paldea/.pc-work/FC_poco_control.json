@@ -1,0 +1,11 @@
+{
+  "label": "fc-poco-shiny-a01",
+  "stop_frame": 15800,
+  "capture_frames": [3600, 7600, 11600, 15790],
+  "species": "Fletchling",
+  "complete_mask": 16777216,
+  "fresh_encounter_target": 32,
+  "private_save_copy": true,
+  "hidden": true,
+  "muted": true
+}

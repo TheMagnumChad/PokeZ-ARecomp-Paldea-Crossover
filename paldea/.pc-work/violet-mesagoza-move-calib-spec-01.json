@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-mesagoza-move-calib-01",
+  "purpose": "Measure two short native stick pulses from the private Mesagoza South checkpoint",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_mesagoza_move_calib.py"
+  ]
+}

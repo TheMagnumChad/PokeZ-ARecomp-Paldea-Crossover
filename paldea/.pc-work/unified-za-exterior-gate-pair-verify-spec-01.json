@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-exterior-gate-pair-verify-01",
+  "purpose": "Verify exact requests and complete same-run runtime byte coverage for both native gate-building files",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_station_asset_identity.py",
+    "verify", "--ingredient", "exterior-gate-pair-identity-01", "--run", "exterior-gate-pair-identity-01"
+  ]
+}

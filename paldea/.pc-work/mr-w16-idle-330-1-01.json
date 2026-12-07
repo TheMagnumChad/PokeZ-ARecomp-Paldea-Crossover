@@ -1,0 +1,28 @@
+{
+  "label": "mr-w16-idle-330-1-01",
+  "stop_frame": 6100,
+  "capture_frames": [
+    3200,
+    3500,
+    3900,
+    4300,
+    4700,
+    5200,
+    5700,
+    6050
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:650,3478:ZR:24,3900:STICK_UP:50,4300:RSTICK_RIGHT:35,4700:STICK_UP:50",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "hidden": true,
+  "muted": true,
+  "overworld_encounter": {
+    "species_form": "330-1",
+    "display_name": "Mega Flygon",
+    "require_visible": true,
+    "require_behavior_frames": 2,
+    "behavior": "idle_or_roam"
+  },
+  "w16_behavior_ingredient": "full"
+}

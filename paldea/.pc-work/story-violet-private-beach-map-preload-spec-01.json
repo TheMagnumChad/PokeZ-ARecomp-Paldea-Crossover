@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-private-beach-map-preload-01",
+  "purpose": "Check only thirteen complete map-opening read candidates shared by three retained Violet captures for a named marker or task data owner",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_private_beach_map_preload.py"
+  ]
+}

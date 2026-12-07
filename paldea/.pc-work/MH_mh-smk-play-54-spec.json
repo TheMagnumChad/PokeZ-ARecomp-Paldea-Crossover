@@ -1,0 +1,17 @@
+{
+  "label": "mh-smk-play-54",
+  "purpose": "Smoke za-mh-53 on stock RomFS from lumiose-open-01 with zero module switches. Check the Hotel Z exit, street walk, menu, Boxes, Pokedex, map, Wild Zone 1 catch and manual Save. The boot gate must report zero switches and the log must be clear of enabled module installs.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1050,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_smoke.py",
+    "play",
+    "--build-label",
+    "mh-53"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

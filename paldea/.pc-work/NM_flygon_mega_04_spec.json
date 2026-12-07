@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-lh-fly-mega-nm-04",
+  "purpose": "W18 Flygon holding Flygonite (2686), layer w18_custom_ingredient_ar (confirm its palette shows the Mega gauge). nm-02 route (D-pad UP send-out f5340, ZL lock + walk in); target Lv100 non-Alpha Skarmory (status moves only). Holds 2-5: X/A attacks to fill the gauge (nm-02: X filled 3/4->full in ~4 hits). Holds 6-13: right-stick press at +60, R at +170, X top-up at +230; capture 40 frames after each press. Check f6100 palette and f7230 gauge (all four segments pink = full). Pass when the partner visibly Mega Evolves; corroborate with 70003aa940 in fnprof f7200-8600.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NM_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NM_flygon_mega_04.json"
+  ],
+  "qa_save_seed": "stock-wild-target-01",
+  "hidden": true,
+  "muted": true
+}

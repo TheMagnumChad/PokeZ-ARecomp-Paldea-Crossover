@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a15c",
+  "purpose": "W6C Fix 12 variant c (a14 review). a14 in stock Lumiose: bubble text shows, menu, court bae_pld_w6_a01_tr01 read, then the same stall as p1_wrld (no ball/VS), so the site is ruled out. Same schoolkid, Fix 10 event/menu/kind-10 rows and btl id, standing on the stock court bae_Ev_sub_004_010 (battle_pos_group centre -289.55/1.6/-671.52; landing 1 u +x, same taps as a14). This variant: OUR trid + the same STOCK court + btl s13 12 (stock talk battles) instead of 15. Readout (W6C_trainer_battles.md Fix 12): a battles, b stalls -> our TrainerData row (moneyRate 0, WAZA_NULL lead); b stalls, c battles -> btl s13 15 (rank-up) under 23; all stall -> our btl row / NPC / event path, not the trainer data or court. Not at the court at f4220/f8900 -> the landing failed (read nothing else).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_t1_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a15c.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

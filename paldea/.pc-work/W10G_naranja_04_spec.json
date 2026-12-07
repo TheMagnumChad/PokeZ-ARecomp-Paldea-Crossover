@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w10d-naranja-04",
+  "purpose": "Re-check the four Naranja Academy uniforms after the w10d-naranja-03 review (W10G): crest (gold badge) on the LEFT BREAST at Violet's spot on Spring and Winter (it had walked to the shoulder), on the left sleeve on Summer, on the vest on Autumn; no gold square patch on the Spring chest; Autumn tie under the blouse collar (no knot wings), blade running cleanly into the vest V (no stepped edge, no orange fragment by the crest); Autumn vest trim near-black like Violet's piping (was dark green); Summer front without the double-breasted buttons. Same route as -03: Spring front/side/back, Summer, stock Suspender comparison, Autumn (+ fallback shot from Winter), Winter, then Spring in field motion",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W10G_uniforms.py",
+    "--replay",
+    "naranja"
+  ]
+}

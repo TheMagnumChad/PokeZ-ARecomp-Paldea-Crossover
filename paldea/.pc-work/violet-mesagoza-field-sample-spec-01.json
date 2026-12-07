@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-mesagoza-field-sample-01",
+  "purpose": "Read two stable native field positions after Continue from the private Mesagoza South Save",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_mesagoza_field_sample.py"
+  ]
+}

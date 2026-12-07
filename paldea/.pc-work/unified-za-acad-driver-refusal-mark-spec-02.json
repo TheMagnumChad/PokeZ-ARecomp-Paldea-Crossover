@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-acad-refusal-mark-02",
+  "purpose": "Check the separate refusal label from the original Academy taxi decline",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 360,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_launcher_qa.py",
+    "--academy-reception-two",
+    "head-refusal-mark"
+  ]
+}

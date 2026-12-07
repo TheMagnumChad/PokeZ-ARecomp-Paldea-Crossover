@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-exterior-gate-pair-stage-01",
+  "purpose": "Stage the verified gate-building model and collision as a byte-identical two-file exterior control",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_station_asset_identity.py",
+    "stage", "--ingredient", "exterior-gate-pair-identity-01", "--baseline", "station-exit-03"
+  ]
+}

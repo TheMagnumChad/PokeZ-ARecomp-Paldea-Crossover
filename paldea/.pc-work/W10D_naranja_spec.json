@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w10d-naranja-01",
+  "purpose": "Check the four Naranja Academy uniforms (stock Z-A garments re-dressed from the player's Violet copy; fixed global tie weights, A-only metal-toned crest, slim Chino legs) in the Outfit preview: Spring front/side/back, Summer, stock Suspender Pants comparison, Autumn, Winter; then Spring in field motion",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 420,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W10D_uniforms.py",
+    "--replay",
+    "naranja"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "label": "gr2-montenevera",
+  "purpose": "After gr-st, capture the streamed town scenery with BC5 using the original gym fixture arrival and timed inputs.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/GR_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/gr2-montenevera.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1",
+    "W4V_DETAIL_COL": "none",
+    "W4V_WATER_LOD": "resident",
+    "W4V_CLOD_LEVEL": "streamed",
+    "W4C_COL_BANDS": "m,l,xl,xxl",
+    "W4TOWN_COL": "sv",
+    "W4_SRT_VERSION": "2",
+    "W4T_IDX": "keep",
+    "W4T_CLIFF_LOD": "pin",
+    "W4T_CLIFF_FADE": "min",
+    "W4T_CLOD_SHADOW": "off",
+    "FT_BC": "on"
+  }
+}

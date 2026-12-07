@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-wild-entry-member-slot-zero-01",
+  "purpose": "Describe only the immediate slot-zero table or table vector of the exact 176-byte Wild Zone entry member",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_wild_entry_member.py",
+    "--slot-zero"
+  ]
+}

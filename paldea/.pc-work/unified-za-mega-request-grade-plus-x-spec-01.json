@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-mega-request-grade-plus-x-01",
+  "purpose": "Test one released Plus-button pulse before the unchanged X cast in the frozen locked-on replay",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_mega_request_grade_plus_x.py",
+    "--run"
+  ]
+}

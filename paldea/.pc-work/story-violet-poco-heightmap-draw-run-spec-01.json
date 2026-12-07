@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-poco-heightmap-draw-run-01",
+  "purpose": "Match the exact Poco elevation texture to one actual native vertex draw during hidden private Continue",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 170,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--resume-poco-path",
+    "--poco-heightmap-draw"
+  ]
+}

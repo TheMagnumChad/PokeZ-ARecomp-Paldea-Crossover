@@ -1,0 +1,16 @@
+{
+  "label": "fk-ct-fo1",
+  "purpose": "FO open-miss trace of the fk-ct Cortondo route (same W4Town stack, save seed, boot, input and captures as fk-ct, cut at stop 12000) on za-mh-17 with only LARECOMP_FO_OPEN_TRACE=1 (MH17_run.py: boot gate reports exactly that switch, [fo-open] installed 1, no other module line). Readout: [fo-open] miss lines (result + path) around the loading-screen stall. No miss lines = the stall is not an absent file (FN: a file that fails to parse or a job that never completes); miss paths = name the missing files for their generator. Summary in <qa run>/mh-module-run.json.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH17_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FO_fk-ct-fo1.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4T_IDX": "keep"
+  }
+}

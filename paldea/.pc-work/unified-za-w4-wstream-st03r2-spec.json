@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-za-w4-wstream-st03-r2",
+  "purpose": "W4 static restage (no game, no compiler; HEAVY D: writes ~2 GiB, resumable): p1_wrld with the textured ground (W4_GROUND=blend, default). Step 1 writes Violet's 60 terrain layers once as Z-A ground textures (field_graphic/p1/p1_tl, ~13 MB). Step 2 rebuilds every tile part staged with the old flat ground: 16 sub-meshes per tile on Z-A's GroundVertexBlend3MT (one mesh part per Violet layer pair, weights in vertex colour, UV = world/5) plus the LOD tile with a 512x512 splat-baked BC7 albedo, emission off, neutral normal/metal/AO. Colliders, plants, blocks and root are unchanged. One watched child per part (4 GB cap). If the 3600 s slot ends first, rerun this same spec: finished parts are skipped. At the end it writes the run specs w4-ws-ground-a01, w4-ws-long-a02, w4-ws-hzn-a02 (+ w4-ws-edge-a01).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4_streamed_world.py",
+    "--stage",
+    "--lod",
+    "combine"
+  ]
+}

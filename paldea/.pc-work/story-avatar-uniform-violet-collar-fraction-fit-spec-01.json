@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-violet-collar-fraction-fit-01",
+  "purpose": "Check one maximum conservative shared fraction of the original collar clearance move in memory",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 100,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_violet_collar_fraction_fit.py"
+  ]
+}

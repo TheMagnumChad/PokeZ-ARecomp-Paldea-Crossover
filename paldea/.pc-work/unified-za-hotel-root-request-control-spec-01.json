@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-hotel-root-request-control-01",
+  "purpose": "Verify a distinct stock floor as the causal control for the native scene request hook",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_hotel_root_request_control.py"
+  ]
+}

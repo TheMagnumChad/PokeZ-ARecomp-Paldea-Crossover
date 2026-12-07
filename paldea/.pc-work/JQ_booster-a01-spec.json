@@ -1,0 +1,12 @@
+{
+  "label": "jq-booster-a01",
+  "purpose": "MH-ABIL (JQ) Booster Energy on mh-26 (W22 rev 3, W22 on only, W19 item table): Great Tusk (slot 2) and Iron Bundle (slot 3) hold Booster Energy. Same plan, party and input as w22-booster-a02, fresh label. Great Tusk is boosted on entry (\"booster ... active held\", \"boost ... stat=atk x13/10 source=booster applied\", Atk stat lines wrote), swapped out (R, ZR at f6720; \"leave\", \"booster ... used-up held\") and back (L, ZR at f7600; \"booster ... spent-this-battle\", no new Booster boost, Atk lines boost=-/none), then fights to the battle result (\"end ... reason=battle-result item=2850\": still held). Iron Bundle Speed x3/2 applied. No \"consumed\" line. Gate: 1 module switch, no other module installs. Visual review: the battle and the switch. No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/JQ_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/JQ_booster-a01.json"
+  ]
+}

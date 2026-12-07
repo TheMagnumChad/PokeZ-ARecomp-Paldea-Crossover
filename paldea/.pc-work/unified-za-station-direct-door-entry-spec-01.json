@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-direct-door-entry-04",
+  "purpose": "Identify the exact native travel caller shared by a real room entry and accepted travel",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_transition_owner.py",
+    "--direct-door-entry"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4-al-tt08-no-col-01",
+  "purpose": "Keep the matched tt08 run and detach only the original Violet place collision components",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 500,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AL_town_stall_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AL_w4-al-tt08-no-col-01.json"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-uniform-native-skin-split-probe-01",
+  "purpose": "Verify exact stock native skin and already mapped donor cloth subsets from only the existing staged upper pair",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 12,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_native_skin_split_probe.py"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-delibird-user-test-112",
+  "purpose": "Prepare an independent persistent save with the production Mega Delibird mod and verify a hidden native Continue",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 240,
+  "env": {"PYTHONDONTWRITEBYTECODE": "1"},
+  "command": [
+    "C:\\Games\\Paldea\\KarPur\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\delibird_user_test.py",
+    "--prepare-and-smoke"
+  ]
+}

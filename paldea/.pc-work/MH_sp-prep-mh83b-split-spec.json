@@ -1,0 +1,16 @@
+{
+ "label": "sp-prep-mh83b",
+ "purpose": "Shared chain: compose mh-83b into the prepare memo (static; keyed on MH_build.py: apply 79b+80+81+84+82 together first).",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_split_build.py",
+  "prepare",
+  "mh-83b"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

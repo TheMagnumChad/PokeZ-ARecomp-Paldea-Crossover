@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-actor-result-01-build",
+  "purpose": "Build the private read-only Academy actor return observer",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 150,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_actor_result.py",
+    "build"
+  ]
+}

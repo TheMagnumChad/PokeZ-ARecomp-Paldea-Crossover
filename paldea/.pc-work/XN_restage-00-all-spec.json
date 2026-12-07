@@ -1,0 +1,17 @@
+{
+ "label": "xn-restage-00-all",
+ "purpose": "XN restage dry run: checks open_repoint.patch is applied and pack set chars3g-xnpc-01 is staged, prints each step target (<old>-xo1) and whether its bases are present. Writes nothing. Static slot job, ~1 min.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 300,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XN_restage.py",
+  "all"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "XN_OPEN_SET": "chars3g-xnpc-01",
+  "XN_RESTAGE_TAG": "xo1"
+ }
+}

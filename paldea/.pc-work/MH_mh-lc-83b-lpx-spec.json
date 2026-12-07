@@ -1,0 +1,19 @@
+{
+ "label": "mh-lc-83b",
+ "purpose": "mh-83b = mh-83 + UR League Points Starfall clears through the CV sidecar (off). Base: mh-83 = mh-82 + WJ form count / XT wild-split / XD lock-on / WJ dex milestones / WJ gift step + XD12 grants + sidecar xg-flags-03 (all off). Base: mh-82 = mh-84 + XW content swap + slow-disk QA (all off). Base: mh-84 = mh-81 + XA nav traces + WJ gift trace + XP 18-24 (all off): no [xa-nav]/[xa-navuid]/[wj-gift-trace]/[lrep]/[dcen]/[gsplit] line. Base: mh-81 = mh-80 + wild-cap / wwise-trace / xg-travel (all off): no [wcap]/[wwise]/[xg-travel-list] line. Base: mh-80 = mh-79 + XW HFR presentation + UI tick gate (LARECOMP_HFR_PRESENT/PACE/MIN/FALLBACK/TICK_GATE, all off): no [hfr] line. Base: mh-79 = mh-77 + XP PC memory stage 1 (default on, a no-op while the import fits one storage buffer; stock memory here) + pc8g marker: no app-memory-cap line. Base: mh-77 = mh-76 + XT BC7 (live only with LARECOMP_QA_BC_WRLD=1; Nemona dawn/dusk + LARECOMP_QA_BC_ROYALE=1): no [qa-bc] line. Base: mh-76 = mh-78 + WJ wj-dex-fix (LARECOMP_WJ_DEX_FIX, default off): no [wj-dex-fix] line. Base: mh-78 = mh-75 + XW HFR stage 0 (LARECOMP_HFR / LARECOMP_INPUT_KEY / LARECOMP_CLOCK_GET_LOG, all default off): no [hfr] or [clockget] summary line. Base: Stock mh-75 continue --lumiose smoke after lpx-build: stock memory, no override, no [zerocbuf]/[shortcbuf]/[cas]/[cas2]/[xfbsess]/[xfbread] line, mirror lines +256 MB, mh-75 gate.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1050,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_mh83b_checks.py",
+  "--smoke",
+  "continue",
+  "--lumiose",
+  "--build-run",
+  "lpx-build"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

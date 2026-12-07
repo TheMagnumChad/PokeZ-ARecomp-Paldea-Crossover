@@ -1,0 +1,17 @@
+{
+ "label": "vt4-regen-06-w12-03c",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "purpose": "VT4 Compass regeneration step 6/11 (W12 (03c owner)): env W12_MOD=scratch name; ~1 GiB staging + 4.74 GiB hard-linked baseline (no extra physical); then the W12_03c_downstream.md steps (W16 forms, W17 dex, XR cfg/look-at/eyes) on the new mod. Static data job (no game launch); never beside the queue. Writes only new labels ['D:/Games/Paldea/pc-agent-20261114/private/w12/mods/w12-sv-pokemon-scratch-compass-03-c']; refuses if they exist. ~30 min, ~1.0 GB. Run `VT4_regen.py dry w12-03c` first.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT4_regen.py",
+  "run",
+  "w12-03c"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "W12_MOD": "w12-sv-pokemon-scratch-compass"
+ }
+}

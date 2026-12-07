@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-mega-wild-early-x-01",
+  "purpose": "Move one ordinary X to the reviewed earlier Wild Zone lock and observe post-cast readiness before dawn",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_mega_wild_early_x.py",
+    "--run"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-mega-request-descriptor-word-01",
+  "purpose": "Trace the admitted RequestState descriptor first word on bounded branches of one exact caller",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_mega_request_descriptor_word.py"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "label": "cl-wcp-c3",
+  "stop_frame": 3100,
+  "capture_frames": [2180, 2850],
+  "input": "900:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "adieu-lobby-actor-hold-01",
+  "academy_area_registry_ingredient": "academy-registry-own-scene"
+}

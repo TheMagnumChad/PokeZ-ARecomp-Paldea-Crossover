@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-stock-binding-alias-probe-01",
+  "purpose": "Verify an exact Wide stock bottoms albedo pointer using the previously staged donor alias and the proven shorts geometry",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_packed_split_probe.py",
+    "--stock-binding-audit"
+  ]
+}

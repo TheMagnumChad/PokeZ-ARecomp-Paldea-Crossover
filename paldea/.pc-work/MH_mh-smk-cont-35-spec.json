@@ -1,0 +1,17 @@
+{
+  "label": "mh-smk-cont-35",
+  "purpose": "Fresh Continue on the mh-smk-play-35 Save with za-mh-34 and all modules off. Check the caught Pokemon in Boxes and cafe travel; same gate and install-line rules as mh-smk-play-35.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1050,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_smoke.py",
+    "continue",
+    "--build-label",
+    "mh-34"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,25 @@
+{
+ "label": "paldea-unified-za-nb-pk-cont-a01",
+ "purpose": "Learned recipes persist (Continue leg of nb-pk-save-a01). Open the picnic, press A at the table. Pass: [if] load ... bound=<n> (not -1) known=6 events=10; [if] list rows=6 with recipe=15 have=short; A on it gives [if] confirm refused recipe=15; no recipe=23 row; no sandwich window. UI: IFP_UI_PINNED 0 (DonutSelect not pinned, TR-NE-1), so the list is judged from the [if] lines; frames only show that no minigame window, sandwich or plate appears.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_run.py",
+  "picnic",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_nb-pk-cont-a01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "LARECOMP_QA_WALL_S": "1500",
+  "LARECOMP_HJ_PICNIC": "1",
+  "HJ_MH_HOST": "mh-34",
+  "LARECOMP_MP_MEAL": "1",
+  "LARECOMP_IF_PICKER": "1",
+  "LARECOMP_IF_PICKER_TABLE": "D:/Games/Paldea/pc-agent-20261114/private/IF/picker-02/host/recipes.bin",
+  "LARECOMP_IF_PICKER_HASH": "e6ec696bbd5f148d"
+ }
+}

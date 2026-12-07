@@ -1,0 +1,18 @@
+{
+  "label": "paldea-w24-rebuild-full-01-c1",
+  "purpose": "W24 full REV 03 rebuild, part 1 of 4 (up to 260 keys, 1,010 in all) into private/w24/chars3h-full-01; chars3 / chars3h / chars3s stay untouched. Run only after w24h-ctl is accepted, parts in order, then verify. Static, no game or compiler; exit 0 even if a key fails (verify catches it).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24_convert3.py",
+    "all",
+    "--limit",
+    "260"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W24_C3_OUT": "chars3h-full-01"
+  }
+}

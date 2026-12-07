@@ -1,0 +1,52 @@
+{
+  "label": "w22-ogerpon-a01",
+  "qa_save_seed": "stock-wild-target-01",
+  "w22_ingredient": "hearthflame",
+  "w22_host": {
+    "module": "w22",
+    "env": {
+      "LARECOMP_W22_PASSIVES": "on"
+    },
+    "log_prefix": "[w22]"
+  },
+  "trace_reads": true,
+  "render_at_1x": true,
+  "stop_frame": 5220,
+  "capture_frames": [
+    3400,
+    3476,
+    3500,
+    3538,
+    3620,
+    3748,
+    3778,
+    3794,
+    3811,
+    3850,
+    4318,
+    4350,
+    4380,
+    4430,
+    4708,
+    4730,
+    4754,
+    4820
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:720,3478:X:12,3750:A:12,4100:ZL:1070,4320:Y:12,4710:B:12",
+  "w9t_companion": {
+    "module": "w9t",
+    "env": {
+      "LARECOMP_W9T_TERA": "tera",
+      "LARECOMP_W9T_TERA_TYPE": "Mizu",
+      "LARECOMP_W9T_TERA_QA_FRAME": "3400"
+    },
+    "log_prefix": "[w9t]"
+  },
+  "w20h_companion": {
+    "module": "w20h",
+    "env": {
+      "LARECOMP_W20H_MOVES": "on"
+    },
+    "log_prefix": "[w20h]"
+  }
+}

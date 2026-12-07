@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w24h-long",
+  "purpose": "W24h fixed-converter stage paldea-w24-sv-npcs-v3-h-01 (composed Student .trmmt names only the pack .trmtr): a01 route to the second Nemona talk (stop 15200): facing taps 9250-9610 turn the camera across the three trainers (hair, race01-03 skin tones, eyes), send-out, fight, second talk close-ups. Mount 245 characters. 18 captures 8500-15180. Exit 3 (VOID) unless romfs-reads shows the spawner-transform read and all 4 placed trsot reads. Pass = field visible, Student draws (tr4485_00.trmtr + textures read).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": "2400",
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24h_stage.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24h_w24h-long.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

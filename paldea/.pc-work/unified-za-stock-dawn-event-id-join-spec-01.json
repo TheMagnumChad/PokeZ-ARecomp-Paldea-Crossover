@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-dawn-event-id-join-01",
+  "purpose": "Determine whether the exact stable event identity has a unique rooted typed use in the two already-admitted Lua members",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 75,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_dawn_event_identity.py",
+    "--join"
+  ]
+}

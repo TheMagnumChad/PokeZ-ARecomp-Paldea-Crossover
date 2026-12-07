@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-placement-link-01",
+  "purpose": "Verify that the private Academy receptionist condition uses its own scene object",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_receptionist_scope.py",
+    "--check-placement-link"
+  ]
+}

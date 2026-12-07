@@ -1,0 +1,10 @@
+{
+  "label": "acad-2f-sv-route-bracket-01",
+  "stop_frame": 5800,
+  "capture_frames": [2180, 3180, 3470, 3720, 4180, 4500, 4870, 5480, 5770],
+  "input": "900:A:10,2910:RSTICK_RIGHT:40,3240:RSTICK_RIGHT:40,3570:STICK_LEFT:14,3880:STICK_UP:30,4250:STICK_UP:10,4680:A:10,5290:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "acad-2f-sv-hold-01",
+  "fs_read_ordinal": 850,
+  "violet_courtyard_additive_ingredient": "acad-2f-col-01"
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-return-anchor-01",
+  "purpose": "Check one sealed original Academy event member for a typed map-change template and mechanically linked point",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_academy_return_anchor.py"
+  ]
+}

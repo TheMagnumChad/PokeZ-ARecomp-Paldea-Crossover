@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-za-stock-lwb-trace-02",
+  "purpose": "Verify the exact retained station and stock evidence, then resolve one named native lower-body range from the staged archive directory",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 15,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_native_lwb_trace.py"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "label": "rq-lumiose-dawn-a01",
+  "stop_frame": 24020,
+  "capture_frames": [
+    17250,
+    17720,
+    17840,
+    17960,
+    18080,
+    18200,
+    18320,
+    18440,
+    18560,
+    18680,
+    18800,
+    18920,
+    19040,
+    19400,
+    20700,
+    22450,
+    22650,
+    23850
+  ],
+  "input": "900:A:10,22500:STICK_UP:95,22900:X:10,23200:R:10,23500:A:10",
+  "trace_reads": false,
+  "supplied_save_seed": "lumiose-open-01",
+  "function_profile": {
+    "frames": [
+      17720,
+      19120
+    ],
+    "entries": [
+      "70004e9e14"
+    ]
+  },
+  "rq_presentation": {
+    "root": "t1",
+    "transition": "dawn",
+    "start_seconds": 84600,
+    "walk_frame": 22500,
+    "save_frame": 22900
+  },
+  "rq_clock_ingredient": {}
+}

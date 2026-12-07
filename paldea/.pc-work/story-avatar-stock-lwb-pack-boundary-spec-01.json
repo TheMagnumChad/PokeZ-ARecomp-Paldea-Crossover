@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-stock-lwb-pack-boundary-01",
+  "purpose": "Identify unknown member fields in the one exact stock archive owner and check the existing material byte-vector capacity without rewriting",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 22,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_stock_lwb_pack_boundary.py"
+  ]
+}

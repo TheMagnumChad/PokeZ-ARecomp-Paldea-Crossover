@@ -1,0 +1,17 @@
+{
+  "label": "paldea-unified-za-oh-jm01",
+  "purpose": "View the REV 04 Los Platos nurse and clerk at their service counters in the JM Compass cast stage. This CH route has service spawners. The separately registered W6 cast has no spawners on this route. First camera turn targets the actor. Compare f9610, f9680 and f9750 for idle, then use the seven 45-degree views if framing varies. No interaction or save input.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24_sv_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OH_oh-jm01.json",
+    "--tf6"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-hotel-lobby-root-resource-03",
+  "purpose": "Verify the bounded placement metadata in the one exact stock lobby root",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_hotel_lobby_root_resource.py"
+  ]
+}

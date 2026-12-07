@@ -1,0 +1,12 @@
+{
+  "label": "qh-sun-a01",
+  "purpose": "MH-26 W22 rev 3 and W20H stage 3 only, private Wild Zone 1 seed copy. Great Tusk without a held item uses Sunny Day near f5980 and Fire Fang next. Require W20H set weather=sun move=241, sky drive queue=9 wrote, W22 source=sun applied and an Attack write before the field expires. Review f5960/f6050/f6120/f6300 for pre-field, sun and the attack. No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QH_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QH_sun-a01.json"
+  ]
+}

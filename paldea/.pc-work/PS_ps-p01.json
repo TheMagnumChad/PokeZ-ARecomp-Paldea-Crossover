@@ -1,0 +1,48 @@
+{
+ "label": "ps-p01",
+ "stop_frame": 17120,
+ "capture_frames": [
+  4220,
+  8900,
+  9400,
+  11600,
+  12800,
+  14000,
+  14600,
+  15000,
+  15200,
+  15400,
+  15600,
+  15800,
+  16000,
+  16300,
+  16600,
+  16900,
+  17050
+ ],
+ "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9200:STICK_UP:65,9250:A:12,9280:A:12,11000:STICK_UP:1200,12202:STICK_UP:1200,13404:STICK_UP:1200,14606:STICK_UP:600,15210:STICK_UP:6,15240:A:10,15300:A:10,15360:A:10,15420:A:10,15480:A:10,15540:A:10,15600:A:10,15660:A:10,15720:A:10,15780:A:10,15900:ZL:1100,15950:Y:10,16035:X:10,16120:A:10,16205:B:10,16290:Y:10,16375:X:10,16460:A:10,16545:B:10,16630:Y:10,16715:X:10,16800:A:10,16885:B:10,16970:Y:10",
+ "trace_reads": true,
+ "supplied_save_seed": "lumiose-open-01",
+ "w24_sv_ingredient": {
+  "base_key": "ps_ingredient",
+  "base_layer": "PS_layer",
+  "base": {
+   "oz": "oz-ap2-tf22",
+   "w6t": {
+    "area": "p1_wrld",
+    "travel_position": [
+     2392.51709,
+     99.262,
+     -1385.94678
+    ],
+    "w6t": "paldea-w6t-trainers-03-t1-f3-tf22",
+    "link_readonly_w4_assets": true,
+    "qa_label": "ps-p01"
+   },
+   "city": {
+    "release": "city-02"
+   }
+  },
+  "sv": "oz-ap2-tf22-ozsv"
+ }
+}

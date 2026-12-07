@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-poco-spawner-scene-source-03",
+  "purpose": "Identify the exact reflected stock createScenePath literal, its native delivery and typed activation condition",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 50,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_spawner_scene_source.py",
+    "--exact-create-scene"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "kr-egg-bench-04",
+  "purpose": "TR-KE-2 on za-mh-24. Aim 20 degrees camera-right of the original forward approach to stand in front of the first Station bench seat, using the A Sit pose visible in bench-02 f3394. f3240/f3260 bracket settling after the approach, and f3394 checks A Sit before input. A at f3400 is held for 18 frames. f3405, f3420 and f3450 check the press and stock greeting. f3710 and f3840 check the three-choice menu and the second-row highlight after DOWN. A at f3900 enters Hang out with your Pokemon. f4040/f4440 check partner relax. B at f4500 and f4950 test the native leave prompt, with No then Yes intended. f4560/f4680/f4750 and f5010/f5150/f5250 check the prompts and closes. Functional pass requires HJ3 hooks=8/8 and trace bench/bind/watch evidence at the native prompt. Hidden, muted, private save copy.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/KR_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/KR_kr-egg-bench-04.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "label": "hotel-bedroom-stair-route-01",
+  "stop_frame": 3170,
+  "capture_frames": [1980, 2200, 2400, 2570, 2780, 2980, 3120],
+  "input": "900:A:10,2230:STICK_LEFT:34,2600:STICK_LEFT:28",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-bedroom-upper-entry-02",
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "violet-bedroom-stair-route-01"
+}

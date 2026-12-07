@@ -1,0 +1,12 @@
+{
+  "label": "w20m3-ogerpon-sig-a01",
+  "purpose": "Wild Zone 1 with W12 -02 mounted and the moves-03 personal composition. A Teal Mask Ogerpon (party slots 1 and 2) uses Ivy Cudgel, Tera Blast, Thunderclap and Supercell Slam on a locked Fletchling. Capture the four move names and cooldowns, the SV club slash and Grass hit on Ivy Cudgel, the SV Tera Blast beam (Normal, special without Tera), Thunderclap's prompt start and Supercell Slam's charge without crash recoil. A crash or missing read fails the stage.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20_moves03_check.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20M3_battle_plan.json"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "label": "paldea-unified-za-w9x-klawf-a01",
+  "purpose": "W9X: Titan Klawf phase 1 (CR02 btl_ect_pld_titan_klawf_01, W12 pm1066, giant, Rogue tags) on a field spawner at Violet nushi_iwa_010 in p1_wrlv (W4T st02, BC5). Arrive ~27 u SE, walk in, 15 ZL lock-on cycles. Check: world loads (no exit 3), Klawf spawns and is visible/giant, reads pm1066 _bousou.trpokecfg -> trmdl/trskl/base.trmdt (model path) or stops after the cfg (trainer-path failure), lock-on HP bar, damage both ways. Hidden, muted, private save.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W9X_titan.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W9X_w9x-klawf-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep"
+  }
+}

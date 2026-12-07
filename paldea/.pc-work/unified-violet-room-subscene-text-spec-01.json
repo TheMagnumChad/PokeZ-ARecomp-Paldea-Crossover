@@ -1,0 +1,12 @@
+{
+  "timeout_seconds": 14,
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "purpose": "Record five verified Violet SubScene pointer strings in private D drive staging and report character counts.",
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_subscene_fields.py",
+    "--describe-pointer-text"
+  ],
+  "label": "paldea-unified-violet-room-subscene-text-01"
+}

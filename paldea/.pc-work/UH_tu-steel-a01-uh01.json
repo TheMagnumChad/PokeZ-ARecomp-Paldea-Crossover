@@ -1,0 +1,17 @@
+{
+  "label": "tu-steel-a01-uh01",
+  "stop_frame": 11100,
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9160:STICK_LEFT:6,9190:A:10,9580:A:10,9880:STICK_UP:68,10080:A:8,10300:X:10,10520:R:10,10750:A:10",
+  "trace_reads": true,
+  "capture_frames": [
+    9060,
+    9480,
+    9850,
+    10200,
+    10940
+  ],
+  "supplied_save_seed": "lumiose-open-01",
+  "tu_ingredient": {
+    "label": "tu-steel-a01-uh01"
+  }
+}

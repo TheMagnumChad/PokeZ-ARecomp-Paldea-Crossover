@@ -1,0 +1,24 @@
+{
+ "label": "vt15-pbc-chain-03",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "depends_on": "vt15-pbc-chain-01",
+ "purpose": "DATA JOB (static, no game, ~8 min). Rebuild on the W6T -pbc1 stage, inside VT15_pbc_world (outputs under new -pbc1 roots; ET r1-tf22 is absent today and is rebuilt at its own path): b2-talk-kusa, b2-talk-denki, b2-talk-mushi, iu-mizu, iu-ghost, iu-normal. Each step refuses if its output exists or an input is not the pbc1 one, then checks: every kind-1 battle has the stock pre-battle call; manifest pins = pbc1 inputs; where the old -tf22 stage is on disk, every other file identical and rows minus the call == old rows. Stops at the first failure.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT15_pbc_chain.py",
+  "step",
+  "b2-talk-kusa",
+  "b2-talk-denki",
+  "b2-talk-mushi",
+  "iu-mizu",
+  "iu-ghost",
+  "iu-normal"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "W6_TALK": "tf22",
+  "BX_SV_FIXTURE": "1"
+ }
+}

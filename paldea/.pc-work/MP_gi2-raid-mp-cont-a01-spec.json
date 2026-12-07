@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MP_den_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MP_gi2-raid-mp-cont-a01.json"
+  ],
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "FT_BC": "on",
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "label": "paldea-unified-za-gi2-raid-mp-cont-a01",
+  "purpose": "TR-ML-2 part 2 on the mh-33 host (DEPENDS ON za-mh-33 BUILT + layer ML/raid-den-trace-01: placement rows for boss cv0014, the stock Noibat site, with its crystal/beam/model removed from the unconditional leaf) and a passed gi2-raid-mp-save-a01. Fresh Continue from the save leg's private save (main.rdx rides along in save_0); run within 3600 s of the seeded clear. Pass: '[raid-den] load kept=1 of 1' and 'read boss=14 kind=gone answer=1 apply=1' at the first area load after Continue; the den absent in capture 4000. Fail: kept=0 = the file did not survive Save/Continue. Continue restores the player where the save was made, so the den may be out of view; then the log lines are the pass criterion.",
+  "timeout_seconds": 3600
+}

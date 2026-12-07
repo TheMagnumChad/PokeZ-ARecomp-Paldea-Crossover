@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-compass-stock-spawn-pass-x2-target-01",
+  "purpose": "Classify the sole already-proved stock SpawnPass x2 direct target by the exact local unwind index or relocated import",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_spawn_pass_x2_target.py"
+  ]
+}

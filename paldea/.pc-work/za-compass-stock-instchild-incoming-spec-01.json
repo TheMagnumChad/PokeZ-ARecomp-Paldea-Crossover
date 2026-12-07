@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-compass-stock-instchild-incoming-01",
+  "purpose": "Find exact stock InstChild B and BL references and join bounded owner entries to closed Row 58 and paired Poco profiles",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_instchild_incoming.py"
+  ]
+}

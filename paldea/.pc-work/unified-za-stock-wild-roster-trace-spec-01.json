@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-stock-wild-roster-trace-01",
+  "purpose": "Attribute the seven Wild Zone roster reads and fully read pre-gate world record candidates from retained native traces",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_wild_roster_trace.py"
+  ]
+}

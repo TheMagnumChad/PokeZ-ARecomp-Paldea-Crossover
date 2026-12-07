@@ -1,0 +1,26 @@
+{
+  "label": "gr2-cortondo-plaza",
+  "purpose": "After gr-st with BC5 lighting. Cortondo plaza walk on W4Town p1_wrlv with the sealed DT layer and its verified W24 templates. Arrive beside No014, wait through dawn, attempt interaction, then walk short out-and-back legs across the plaza. Inspect captures for SV townsfolk anchored at street level and the nearby No007 popup. At No014 check the A-button line t03_14 separately from popup_t03_npc14. Confirm the area stays p1_wrlv and the input returns to walking. A missed prompt or an obscured actor leaves that check unverified.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/GR_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/gr2-cortondo-plaza.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4V_DETAIL_COL": "none",
+    "W4V_WATER_LOD": "resident",
+    "W4V_CLOD_LEVEL": "streamed",
+    "W4C_COL_BANDS": "m,l,xl,xxl",
+    "W4TOWN_COL": "sv",
+    "W4_SRT_VERSION": "2",
+    "W4T_IDX": "keep",
+    "W4T_CLIFF_LOD": "pin",
+    "W4T_CLIFF_FADE": "min",
+    "W4T_CLOD_SHADOW": "off",
+    "FT_BC": "on"
+  }
+}

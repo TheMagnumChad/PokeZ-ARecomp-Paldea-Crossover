@@ -1,0 +1,26 @@
+{
+  "label": "paldea-unified-za-oz-a04",
+  "purpose": "OZ: lf-ek5-a (the tf22 SV opening: house -> Clavell starter -> Nemona battle) with the opening Nemona drawn by her W24 REV 04 SV model (stage ek5-tf22-ozsv, key tr0040_friend-tr0040_00) and her tf22 name key kept. Same input, captures and stop as lf-ek5-a. Readout: f8900 bedroom renders; f10150 downstairs; f10950/11450 outside in t1 with the NPCs; f11580 three-name menu; f11780/12100 received text; f13300+ court, a Pokemon at the opponent spot and a send-out. Stop at the first beat that fails; later frames mean nothing after it. The battle may not finish before 15800. A stall at the court after a good menu may also be the gifted SV-only Sprigatito in the player party (untested).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OZ_run.py",
+    "--stock",
+    "--tf22",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--mode",
+    "ek5",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OZ_oz-a04.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1",
+    "W6_TALK": "tf22"
+  }
+}

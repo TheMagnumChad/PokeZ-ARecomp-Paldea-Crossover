@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-uniform-material-probe-01",
+  "purpose": "Decode one exact Violet uniform material descriptor and localize the retained stock cuffs without mounting any assets",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_material_probe.py"
+  ]
+}

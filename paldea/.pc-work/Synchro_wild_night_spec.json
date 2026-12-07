@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-lh-abs-synchro-hit-02",
+  "purpose": "Observe the stock wild hit and movement routes without a dawn transition. Retime the private copy only, deploy and walk in under lock-on, then compare camera, movement, and damage entries with visible move use and HP changes.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/Synchro_wild_night.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/Synchro_wild_night.json"
+  ],
+  "qa_save_seed": "stock-wild-target-01",
+  "hidden": true,
+  "muted": true
+}

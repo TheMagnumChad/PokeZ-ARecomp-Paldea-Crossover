@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w5sv-0501-c1",
+  "purpose": "W5SV v4 place mode in p1_0501 on host-06 with the runtime table w5sv-04/paldea-0501-compass-rules.bin: the same w5sv-03 points with Pokemon Compass 2.1.1.1 generation rules from the W13 layer (create 20-60 m, despawn 80 m, max alive 40; effective alive cap 18 = the carrier slots). Data-only difference from 0501-05 on the same host. Run after 0501-05 passes. Lead visual review: Violet species up to 60 m out, never more than 18 around. No compiler may run during it.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 600,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_v4_build.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_unified-za-w5sv-0501-c1.json"
+  ]
+}

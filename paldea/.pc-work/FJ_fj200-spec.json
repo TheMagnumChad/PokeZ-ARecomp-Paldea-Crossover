@@ -1,0 +1,15 @@
+{
+  "label": "paldea-fj200",
+  "purpose": "W9T stage 6 on mh-11 (run after w9t6-trace-absol-01): W22 Wild Zone 1 Terapagos route as w9t5-terapagos-a01 plus w9t6t. Install: [w9t] ... stage=6 hooks=15, stage5 refresh=1, stage6 visual=0 model6=1 rows=19, [w9t6] installed 1 hooks=18/18 writes=0. Pass: the stage-5 Terapagos verdict, [w9t] visual ... plan type=Stellar crown=te99_1 after the Tera, model6 lines, w9t6t load/swap after the Stellar refresh write. Visual: Stellar model as in w9t5; no crown/crystal yet (baseline frames for the SV sequence stage). Runner W9T_run6.py.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W9T_run6.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj200.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

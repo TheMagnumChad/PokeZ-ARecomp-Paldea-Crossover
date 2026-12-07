@@ -1,0 +1,8 @@
+{
+  "label": "paldea-story-avatar-uniform-barefeet-ab-01",
+  "purpose": "Audit original barefeet A/B layouts and lossless index relocation within the exact native owner without writing a payload",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 26,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_barefeet_ab.py"]
+}

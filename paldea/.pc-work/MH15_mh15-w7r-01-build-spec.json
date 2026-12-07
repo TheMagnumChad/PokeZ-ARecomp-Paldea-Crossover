@@ -1,0 +1,15 @@
+{
+  "label": "paldea-mh15-w7r-01-build",
+  "purpose": "TR-W7-3 build (compiler job only, no game start): relink a private W7 persistence host (za-mh15-w7r-host-01) on stock main with AJ_W7_flag_list.c/AJ_W7_sv_registration_boot.c/AJ_W7_sv_persistence.c and W7_ROWS from FE_w7_rows.prefix() = 1958, keyed to the staged MH15 final table (manifest 3734cbc7...). Probe slots: TRAVEL_BAG row 2, CROSSOVER_PG_BADGES_4 row 1949, CROSSOVER_DEX_LUMIOSE row 1888, PLD_EK_S1_NEMONA_RESULT row 1957. Needs AJ -03 continue released.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH15_w7_persist.py",
+    "build"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

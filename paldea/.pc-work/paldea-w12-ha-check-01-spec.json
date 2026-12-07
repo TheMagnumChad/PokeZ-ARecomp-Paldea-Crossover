@@ -1,0 +1,15 @@
+{
+  "label": "paldea-w12-ha-check-01",
+  "purpose": "FO_refcheck of the HA model and icon files against W12 -02 and stock Z-A. Exit 1 on a missing reference.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/HA_build.py",
+    "check"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  }
+}

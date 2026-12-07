@@ -1,0 +1,16 @@
+{
+  "label": "so-bag-0-01",
+  "stop_frame": 4750,
+  "capture_frames": [
+    3370,
+    3590,
+    3820,
+    4030,
+    4250,
+    4500
+  ],
+  "input": "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2450:X:10,2750:R:3,2850:R:3,2950:R:3,3050:R:3,3150:R:3,3250:R:3,3450:A:3,3690:RSTICK_RIGHT:28,3900:RSTICK_RIGHT:28,4120:RSTICK_RIGHT:28,4350:PLUS:3",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "so_bag_mirror": 0
+}

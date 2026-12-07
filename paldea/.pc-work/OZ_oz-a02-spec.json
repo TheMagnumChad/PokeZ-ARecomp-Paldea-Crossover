@@ -1,0 +1,26 @@
+{
+  "label": "paldea-unified-za-oz-a02",
+  "purpose": "OZ: Penny (Cassiopeia battle (stand-in site: Mesagoza South gate)) as a tf22 battle NPC with her/his own W24 REV 04 SV model. Route = W6T control (a23h / jl01 Fix 21 pattern): four facing taps at the NPC, pre-battle call, battle, win, talk again, camera pan. Stage oz-ap-tf22 over the W6T tf22 stack, then oz-ap-tf22-ozsv. Check: the intro reads \"Penny\" (trNameLabel TRNAME_BOTAN), the SV model stands at [2421.8201, 99.092, -1380.0], a battle starts. Site is a stand-in at the Mesagoza South landing.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OZ_run.py",
+    "--stock",
+    "--tf22",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--mode",
+    "w6t",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OZ_oz-a02.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1",
+    "W6_TALK": "tf22"
+  }
+}

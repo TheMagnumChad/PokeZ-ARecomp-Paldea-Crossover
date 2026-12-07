@@ -1,0 +1,16 @@
+{
+ "label": "vt4-regen-11-trainers",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1800,
+ "purpose": "VT4 Compass regeneration step 11/11 (W6T/W6L (VT4)): trainer legality (Fix 16/19 shaping, served check) against the Compass W12. Static data job (no game launch); never beside the queue. Writes only new labels ['D:/Games/Paldea/pc-agent-20261114/private/vt4-w6t-compass-03']; refuses if they exist. ~5 min, ~0.01 GB. Run `VT4_regen.py dry trainers` first.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT4_regen.py",
+  "run",
+  "trainers"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

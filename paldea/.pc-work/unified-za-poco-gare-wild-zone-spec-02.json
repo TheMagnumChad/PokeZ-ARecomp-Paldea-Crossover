@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-gare-wild-zone-02",
+  "purpose": "Replay the same private Poco wild-zone volume and exact paired database tables through the dedicated native loose-table mount",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-poco-gare-wild-zone-02.json"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "label": "lh-abs-synchro-preview-03",
+  "stop_frame": 4450,
+  "capture_frames": [3320, 3460, 3540, 3615, 3660, 3740, 3820, 3870, 3950, 4070, 4220],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3270:UP:10,3340:ZL:1000,3370:STICK_UP:90,3500:UP:58,3570:STICK_UP:36,3630:STICK_90:25,3700:B:10,3780:A:10,3860:B:10,4020:DOWN:10,4080:STICK_UP:25,4180:RSTICK:6",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "lh_variant": "absol",
+  "lh_mega_ingredient": "stock-absol-absolite",
+  "render_at_1x": true,
+  "hidden": true,
+  "muted": true,
+  "function_profile": {
+    "frames": [3300, 4300],
+    "entries": ["7000858d94", "7000230dfc", "700004c534", "70001f9610"]
+  }
+}

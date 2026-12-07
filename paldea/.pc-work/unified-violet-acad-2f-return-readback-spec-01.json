@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-violet-acad-2f-return-readback-01",
+  "purpose": "Check native return from the imported Academy into the original lobby and compare the private party and location",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/verify_violet_academy_2f_saved_motion.py", "--return"]
+}

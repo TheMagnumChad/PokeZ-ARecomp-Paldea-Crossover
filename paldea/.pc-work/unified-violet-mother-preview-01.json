@@ -1,0 +1,10 @@
+{
+  "label": "hotel-bedroom-mother-preview-01",
+  "stop_frame": 3410,
+  "capture_frames": [2220, 2380, 2660, 2950, 3270, 3380],
+  "input": "900:A:10,1960:A:10,2480:RSTICK_RIGHT:31,2770:RSTICK_RIGHT:31,3060:RSTICK_RIGHT:31",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-hotel-door-save-01",
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "vb-house-mother-preview-01"
+}

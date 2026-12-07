@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-acad-original-desk-message-02",
+  "purpose": "Locate the original greeting question within the verified Violet reception bank",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_desk_message.py"
+  ]
+}

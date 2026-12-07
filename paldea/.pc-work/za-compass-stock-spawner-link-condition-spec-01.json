@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-compass-stock-spawner-link-condition-01",
+  "purpose": "Read the two exact original stock encounter link activation gates separately from the outer spawner gates",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_spawner_link_condition.py"
+  ]
+}

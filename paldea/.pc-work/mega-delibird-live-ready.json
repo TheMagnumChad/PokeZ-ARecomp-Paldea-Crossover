@@ -1,0 +1,7 @@
+{
+  "label": "paldea-delibird-live-ready-132",
+  "purpose": "Try the live transformation directly from the retained trainer-area save without a travel replay",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 155,
+  "command": ["C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe", "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\replay_delibird_gameplay.py", "live-03", "900:A:10,1550:LEFT:10,1750:UP:10,1950:RSTICK:10,2200:ZL:1800,2290:Y:10,2540:X:10,2800:RSTICK:10,3080:A:10,3300:RSTICK:10", "1490,1710,1920,2020,2140,2410,2770,2910,3420", "--royale-seed", "--royale-aftermath"]
+}

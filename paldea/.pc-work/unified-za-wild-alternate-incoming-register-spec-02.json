@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-wild-alternate-incoming-register-02",
+  "purpose": "Reproduce the retained 64-word alternate call proof and report exact earlier branch-base member sites and their source classes",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_alternate_incoming_register.py",
+    "--base-candidates"
+  ]
+}

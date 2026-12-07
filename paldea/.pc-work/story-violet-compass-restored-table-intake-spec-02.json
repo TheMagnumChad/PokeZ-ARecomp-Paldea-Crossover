@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-reference-compass-restored-table-intake-02",
+  "purpose": "Verify an exact restored roster file request while preserving Violet's original per-pack metadata in the private overlay",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 210,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_restored_table_intake.py",
+    "--retry-setup"
+  ]
+}

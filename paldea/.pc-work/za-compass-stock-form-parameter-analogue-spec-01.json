@@ -1,0 +1,8 @@
+{
+  "label": "paldea-za-compass-stock-form-parameter-analogue-01",
+  "purpose": "Join explicit stock form keys to exact personal rows and check their flattened parameter pack spellings under a one-second archive audit",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_form_parameter_analogue.py"]
+}

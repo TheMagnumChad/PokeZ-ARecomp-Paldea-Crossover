@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-hotel-root-redirect-2f-build-01",
+  "purpose": "Build the isolated alternate-stock scene handoff and two exact archive read checks",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 220,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_hotel_root_redirect.py",
+    "--build"
+  ]
+}

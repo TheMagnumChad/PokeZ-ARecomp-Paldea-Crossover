@@ -1,0 +1,10 @@
+{
+  "label": "hotel-acad-native-map-01",
+  "stop_frame": 3540,
+  "capture_frames": [2180, 2400, 2530, 2790, 3060, 3400],
+  "input": "900:A:10,2310:PLUS:10,2600:Y:10,2840:DOWN:10",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-acad-full-save-01",
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "violet-acad-full-npc-01"
+}

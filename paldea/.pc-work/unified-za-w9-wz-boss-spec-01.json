@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w9-wz-boss-01",
+  "purpose": "TR-W9-WZ: converted Garchomp boss from Wild Zone 1 spawners after a repop",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 520,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w9-wz-boss-01.json"
+  ]
+}

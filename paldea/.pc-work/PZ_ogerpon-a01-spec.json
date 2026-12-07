@@ -1,0 +1,12 @@
+{
+  "label": "pz-ogerpon-a01",
+  "purpose": "Hearthflame Ogerpon on mh-26 with W22 rev 3, W9T stage 5 and W20H stage 3. In slot 2 at Wild Zone 1, trigger Tera at f6500 with Water requested. Require the Fire type lock, logical form 6, Embody Aspect Attack x1.5 and an Attack write. The existing asset layer lacks the Tera form model, so require no unmounted model refresh. Review captures and check for crashes.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/PZ_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/PZ_ogerpon-a01.json"
+  ]
+}

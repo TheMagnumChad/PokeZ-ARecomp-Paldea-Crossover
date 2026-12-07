@@ -1,0 +1,19 @@
+{
+  "label": "paldea-violet-academy-courtyard-arrival-owner-01",
+  "purpose": "Join exact fully read scene and field owner intervals across two reviewed Uva Academy courtyard arrivals using only archive index metadata",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_courtyard_arrival_owners.py",
+    "--direct",
+    "96f6846236e06d97e204400f493a95f33464399b8f88cfbffc569b81c23b3087",
+    "db74ffabb1b4db42fb1f590a4e40aebc1dabac7aab659da27668c25870f4834a",
+    "0b0b166c3275d161d109d53b982ee8f5002bb4b00b9317b8c511876dd4ed94a2",
+    "--repeat",
+    "5b9c1f4faa1b104ef93ca9b9e6a2f6e8da56d3f8cb70d38ef43940997a23abbb",
+    "8300e2f6035b9c85d18f04e884b41c7e89fe150437f3703885ee0b2b67d35eb1",
+    "ea796e842f432659695343a9511895fd01ef5a2fe165098284b9e265ab1962b8"
+  ]
+}

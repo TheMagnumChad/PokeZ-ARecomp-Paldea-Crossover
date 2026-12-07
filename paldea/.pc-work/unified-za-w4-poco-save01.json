@@ -1,0 +1,20 @@
+{
+  "label": "w4-poco-save01",
+  "stop_frame": 4610,
+  "capture_frames": [
+    1800,
+    2330,
+    2620,
+    3190,
+    3540,
+    3770,
+    4180,
+    4480
+  ],
+  "input": "900:A:10,1850:RSTICK_RIGHT:65,2280:STICK_UP:120,2980:X:10,3340:R:10,3850:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "w4-poco-con02",
+  "w4_area_ingredient": {
+    "area": "p1_0501"
+  }
+}

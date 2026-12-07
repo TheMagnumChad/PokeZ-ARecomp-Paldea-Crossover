@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-poco-terrain-root-01",
+  "purpose": "Inspect one exact repeatedly read terrain owner, verifying the canonical member with an adjacent grammar control",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_terrain_root.py"
+  ]
+}

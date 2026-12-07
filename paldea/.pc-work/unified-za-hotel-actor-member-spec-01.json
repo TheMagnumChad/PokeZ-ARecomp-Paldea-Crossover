@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-hotel-actor-member-01",
+  "purpose": "Verify a single stock character family's exact model, locator and motion member paths against the occupied-room reads",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_actor_member.py"
+  ]
+}

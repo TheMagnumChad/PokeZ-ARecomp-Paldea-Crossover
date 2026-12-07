@@ -1,0 +1,32 @@
+{
+  "label": "fj009",
+  "stop_frame": 15300,
+  "capture_frames": [
+    4220,
+    8900,
+    9180,
+    9240,
+    9390,
+    9900,
+    10400,
+    11200,
+    12000,
+    12330,
+    12470,
+    12900,
+    13600,
+    14500,
+    15150
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9200:STICK_UP:65,9250:A:12,9280:A:12,12200:STICK_DOWN:58,12238:A:12,12275:A:12",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "ce_ingredient": {
+    "travel_position": [
+      2392.51709,
+      99.262,
+      -1385.94678
+    ],
+    "terrain_proof": false
+  }
+}

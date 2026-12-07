@@ -1,0 +1,8 @@
+{
+  "label": "w10-ax-stock-neck-01",
+  "stop_frame": 4290,
+  "capture_frames": [1770, 1960, 2140, 2300, 2580, 2840, 3200, 3500, 3710, 3810, 3900, 4080, 4220],
+  "input": "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2450:X:10,2740:MINUS:10,3600:Y:10,3770:RSTICK_RIGHT:28,3860:RSTICK_RIGHT:28,3990:RSTICK_LEFT:56,4140:RSTICK_LEFT:42",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01"
+}

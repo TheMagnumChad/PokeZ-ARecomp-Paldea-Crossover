@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-mother-message-table-01",
+  "purpose": "Check the sole new English kitchen table member against the two reviewed dialogue predicates",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 22,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_mother_message_table.py"
+  ]
+}

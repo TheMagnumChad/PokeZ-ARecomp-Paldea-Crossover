@@ -1,0 +1,22 @@
+{
+  "label": "stock-wild-focus-rest-01",
+  "stop_frame": 3540,
+  "capture_frames": [
+    3260,
+    3330,
+    3360,
+    3400,
+    3440,
+    3470
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "function_profile": {
+    "frames": [
+      3320,
+      3450
+    ]
+  }
+}

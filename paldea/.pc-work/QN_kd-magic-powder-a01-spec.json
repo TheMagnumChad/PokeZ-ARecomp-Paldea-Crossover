@@ -1,0 +1,12 @@
+{
+  "label": "kd-magic-powder-a01",
+  "purpose": "za-mh-29 built and smoked, KD on with W20 moves-07. Private Wild Zone 1 Garchomp fight, Teal Ogerpon in active slot 2 (test move on Y). Require KD on hooks=6/6 and alias move=750 case=571, pending state=5, and redirect to the same foe with change=13 ok=1. Garchomp turns pure Psychic. Review the Psychic conversion message or the super-effective Shadow Claw on that same Garchomp (neutral against unmodified Ground/Dragon).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QN_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QN_kd-magic-powder-a01.json"
+  ]
+}

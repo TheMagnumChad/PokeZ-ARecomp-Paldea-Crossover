@@ -1,0 +1,23 @@
+{
+ "label": "paldea-unified-za-w25-esp-b01-tf7-ez",
+ "purpose": "W25 Alfornada ESP part 2 from w25-esp-a01-tf7's save: second-half calls (Joy, Surprise, Excitement), second workout battle, report to the receptionist -> PASSED, save.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25_run.py",
+  "--stock",
+  "--doubles",
+  "skip",
+  "--w12",
+  "03b",
+  "--run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W25_w25-esp-b01-tf7-ez-continue.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "BX_SV_FIXTURE": "1",
+  "W16_OVERLAY": "D:/Games/Paldea/pc-agent-20261114/private/w16/EZ-v6-01"
+ }
+}

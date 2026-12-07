@@ -1,0 +1,26 @@
+{
+  "label": "paldea-unified-za-ri-hatch-nodemo-a01",
+  "purpose": "Isolate the same-slot record write from the demo player. Pass when RB inserts one egg into slot 5 and RI logs QA ready, start mode=nodemo and commit ok visual=none for that EC and slot. Inspect the party for a normal level-1 summary.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RI_run.py",
+    "picnic",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RI_ri-hatch-nodemo-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500",
+    "LARECOMP_HJ_PICNIC": "1",
+    "HJ_MH_HOST": "mh-45",
+    "LARECOMP_HJ_EGG": "qa",
+    "LARECOMP_HJ3_QA_PAIR": "0",
+    "LARECOMP_RB_EGG_PARTY": "1",
+    "LARECOMP_QZ_EGG_STEPS": "1",
+    "LARECOMP_RI_HATCH": "nodemo"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "label": "supplied-lumiose-smoke-01",
+  "stop_frame": 3330,
+  "capture_frames": [1770, 1960, 2140, 2300, 2580, 2840, 3200],
+  "input": "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2450:X:10,2740:B:10,3000:PLUS:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01"
+}

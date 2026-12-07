@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-academy-plus-holder-stacks-02",
+  "purpose": "Check retained mounted and on-foot samples for the verified controller holder's immediate host caller",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_mount_profile_diff.py",
+    "--holder-edge"
+  ]
+}

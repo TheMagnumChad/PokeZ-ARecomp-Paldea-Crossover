@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-driver-train-talk-t8",
+  "purpose": "Academy Driver talk on the train route (two-actor unpause-03), ride text + Gare table + patched taxi script (choice 1)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 330,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_driver_train_talk.py",
+    "t8"
+  ]
+}

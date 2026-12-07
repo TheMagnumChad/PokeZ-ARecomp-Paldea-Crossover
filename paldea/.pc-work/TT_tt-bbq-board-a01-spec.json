@@ -1,0 +1,19 @@
+{
+  "label": "paldea-unified-za-tt-bbq-board-a01",
+  "purpose": "Spend BP at the League Club board (host-model menu): hold L + Minus, X to the board, buy the Item Printer (sort 5) and the Coastal biome (sort 23, sets FSYS_CLUB_ROOM_ENCOUNT_RELEASE_00) from a QA balance of 3500; readback of main.bpx and the native flag. Needs the lead-assigned tt-bbq host label; static author, unverified.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TT_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TT_tt-bbq-board-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500",
+    "TT_PROFILE": "compass"
+  }
+}

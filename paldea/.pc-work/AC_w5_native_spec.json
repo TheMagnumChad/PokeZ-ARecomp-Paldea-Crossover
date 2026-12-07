@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w5-ac-poco-table-read-01",
+  "purpose": "Observe delivery of the original W5 encounter, spawner and transform fixture at the existing hidden W4 p1_0501 arrival. Compare full table and numbered scene reads. Keep provider publication and gameplay unverified until the native registration test has independent evidence.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 420,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AC_w5_native.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/AC_w5_native_control.json"
+  ]
+}

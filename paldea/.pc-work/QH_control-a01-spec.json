@@ -1,0 +1,12 @@
+{
+  "label": "qh-control-a01",
+  "purpose": "MH-26 W22 rev 3 and W20H stage 3 only, private Wild Zone 1 seed copy. Charizard holds Booster Energy and uses Sunny Day and Fire Fang on the same route. Require Fire Fang in sun at rate 1.5 as a live fight witness and zero species 6 bind, booster or boost events. Review f5960/f6050/f6120/f6300 for Charizard on field, sun and the attack. No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QH_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QH_control-a01.json"
+  ]
+}

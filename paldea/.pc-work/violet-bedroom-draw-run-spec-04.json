@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-bedroom-draw-04",
+  "purpose": "Compare current original bedroom vertex and fragment texture handles with the exact registered original carpet generations",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 245,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_bedroom_draw_handles.py",
+    "--run"
+  ]
+}

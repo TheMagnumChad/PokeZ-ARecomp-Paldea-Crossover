@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-uniform-shorts-bind-01",
+  "purpose": "Test absolute and direct relative bind identities for the five exact active shorts joints in the two sealed p0 skeletons",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 26,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_shorts_bind.py"
+  ]
+}

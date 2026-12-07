@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-supplied-wardrobe-cargo-01",
+  "purpose": "Observe verified Bottoms list navigation from Skinny Jeans to the Cargo Pants preview without selecting or confirming an outfit",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 335,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\run_unified_za_qa.py",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\unified-za-supplied-wardrobe-cargo-01.json"
+  ]
+}

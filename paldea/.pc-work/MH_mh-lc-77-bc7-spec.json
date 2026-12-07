@@ -1,0 +1,19 @@
+{
+ "label": "mh-lc-77",
+ "purpose": "mh-77 = mh-76 + XT BC7 (live only with LARECOMP_QA_BC_WRLD=1; Nemona dawn/dusk + LARECOMP_QA_BC_ROYALE=1): no [qa-bc] line. Base: mh-76 = mh-78 + WJ wj-dex-fix (LARECOMP_WJ_DEX_FIX, default off): no [wj-dex-fix] line. Base: mh-78 = mh-75 + XW HFR stage 0 (LARECOMP_HFR / LARECOMP_INPUT_KEY / LARECOMP_CLOCK_GET_LOG, all default off): no [hfr] or [clockget] summary line. Base: Stock mh-75 continue --lumiose smoke after bc7-build: stock memory, no override, no [zerocbuf]/[shortcbuf]/[cas]/[cas2]/[xfbsess]/[xfbread] line, mirror lines +256 MB, mh-75 gate.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1050,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_mh77_checks.py",
+  "--smoke",
+  "continue",
+  "--lumiose",
+  "--build-run",
+  "bc7-build"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

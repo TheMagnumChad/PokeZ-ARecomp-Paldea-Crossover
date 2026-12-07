@@ -1,0 +1,9 @@
+{
+  "label": "stock-royale-missions-01",
+  "stop_frame": 4030,
+  "capture_frames": [3200, 3410, 3520, 3730, 3970, 4010],
+  "input": "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2450:X:10,2740:B:10,3000:PLUS:10,3300:X:10,3460:DOWN:10,3570:DOWN:10,3650:DOWN:10,3790:DOWN:10,3870:DOWN:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "render_at_1x": true
+}

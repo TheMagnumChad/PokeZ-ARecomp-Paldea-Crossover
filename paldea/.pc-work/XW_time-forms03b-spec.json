@@ -1,0 +1,15 @@
+{
+ "label": "xw-time-forms03b",
+ "purpose": "XW timing (Cortondo/Set 4 guesses): W12_build_03b tables + seal redirected onto the sealed -03-pw (same 30 forms) into XW scratch D:/Games/Paldea/temp/xw/time-03b (deleted at the end; real -03b, receipts and work-03b untouched). Blender Python worker for the five tables. Estimate < 45 min (seal resumes in-process past its 3150 s deadline; if the slot kills it, delete D:/Games/Paldea/temp/xw/time-03b). No game launch. Report D:/Games/Paldea/temp/xw/timing/forms03b.json. Not queued.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XW_timing3.py",
+  "forms03b"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

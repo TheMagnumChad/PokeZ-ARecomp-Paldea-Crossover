@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-poco-native-wild-zone-activation-01",
+  "purpose": "Verify the exact joined stock WildZone scene selector and project only its original typed activation conditions",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_native_wild_zone_join.py",
+    "--activation"
+  ]
+}

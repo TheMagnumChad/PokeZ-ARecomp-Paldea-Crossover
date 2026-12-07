@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-violet-hotel-house-stmat-pair-stage-01",
+  "purpose": "Pair Hotel Z's accepted House render payloads with the unchanged translated House collider",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_hotel_house_material_pair.py",
+    "--ingredient",
+    "violet-hotel-house-stmat-col-01"
+  ]
+}

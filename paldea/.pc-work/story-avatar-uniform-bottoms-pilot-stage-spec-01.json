@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-uniform-bottoms-pilot-stage-01",
+  "purpose": "Stage a reversible exact two-file pants-row graft for private QA with original peers and five verified joint changes",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 42,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_bottoms_pilot.py"
+  ]
+}

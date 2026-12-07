@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-so-bag-1-01",
+  "purpose": "Equip New School Backpack through the disposable owned-row alias and check the wardrobe mirror at f03590 front, f03820 side, f04030 back, f04250 opposite side. Confirm at f04350 and check field attachment at f04500.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SO_bag_replay.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SO_so-bag-1-01.json"
+  ]
+}

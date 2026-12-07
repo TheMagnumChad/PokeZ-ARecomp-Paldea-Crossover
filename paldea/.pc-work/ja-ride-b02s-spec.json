@@ -1,0 +1,15 @@
+{
+  "label": "paldea-ja-ride-b02s",
+  "purpose": "JA ride on mh-25 with the JG ride graph: ja-ride (mode b) + w8-ride; Miraidon carrier under the player, SV rider clips played by the category-2 branches on all 7 graph layers, back to the stock on-foot set on dismount.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\JA_run.py",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\ja-ride-b02s.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-fj210",
+  "purpose": "Capture the Poco path edge as a landmark, then a continuous ground-level approach to the grass. Require route telemetry and visible blades before judging pop-in.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/EN_grass_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj210.json"
+  ]
+}

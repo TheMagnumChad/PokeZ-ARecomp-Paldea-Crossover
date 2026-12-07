@@ -1,0 +1,35 @@
+{
+  "label": "dn-plaza-a01",
+  "stop_frame": 15800,
+  "capture_frames": [
+    4220,
+    9560,
+    9910,
+    10260,
+    10610,
+    10960,
+    11310,
+    11660,
+    12010,
+    12860,
+    13210,
+    13560,
+    13910,
+    14260,
+    14610,
+    14960,
+    15310
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9000:RSTICK_UP:170,9400:RSTICK_RIGHT:90,9750:RSTICK_RIGHT:90,10100:RSTICK_RIGHT:90,10450:RSTICK_RIGHT:90,10800:RSTICK_RIGHT:90,11150:RSTICK_RIGHT:90,11500:RSTICK_RIGHT:90,11850:RSTICK_RIGHT:90,12300:RSTICK_DOWN:340,12700:RSTICK_RIGHT:90,13050:RSTICK_RIGHT:90,13400:RSTICK_RIGHT:90,13750:RSTICK_RIGHT:90,14100:RSTICK_RIGHT:90,14450:RSTICK_RIGHT:90,14800:RSTICK_RIGHT:90,15150:RSTICK_RIGHT:90",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "dn_dlc_ingredient": {
+    "area": "p1_db2v",
+    "travel_position": [
+      1136.61,
+      177.269,
+      -909.77
+    ],
+    "link_readonly_w4_assets": true
+  }
+}

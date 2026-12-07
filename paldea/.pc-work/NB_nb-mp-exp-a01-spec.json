@@ -1,0 +1,17 @@
+{
+ "label": "paldea-unified-za-nb-mp-exp-a01",
+ "purpose": "Meal Power expiry in qa mode with a 60 s meal (one meal active play counts frames, 3600). Pass: HUD visible and counting down at f4440 and f5600 (0:5x then 0:0x or similar), [mp] expire/visible=0 logged, and by f8100 the HUD icon and time are gone with no leftover pane; later frames stay clean.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_run.py",
+  "mp",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_nb-mp-exp-a01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "NB_HOST": "mh-21"
+ }
+}

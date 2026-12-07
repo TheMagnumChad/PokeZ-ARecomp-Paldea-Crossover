@@ -1,0 +1,17 @@
+{
+  "label": "mh-27",
+  "purpose": "Relink the merged za-mh-27 candidate: mh-26 plus one module (MH_build.py LINEAR mh-27 block), raid-rules (KB_raid_rules.c via KB_raid_build.py, LARECOMP_RAID_RULES=1|observe, data env LARECOMP_RAID_HUD=write; JW_raid_rules.md, JT_raids.md KB): SV raid timer, cheers, shield/extra-action marks and the SV raid HUD. main.c + runtime/hle/input.c (one qa_rr_input_observe cheer filter at fill_state); raid-rules is added outermost on 0x3784a4 (after w25t3), 0x9a0ff4 (after meal-power), 0x393b8 and 0x9d0114 (after cv-sidecar); +1 private symbol qa_rr_input_observe. Data: private KB/raid-rules-01 rr_defines.h (62 bosses, 188 extra actions). MH_chain_selftest.py MH_build --build-label mh-27 proves mh-27 = mh-26 + exactly that text, the install call, the input call and the gate switch; the qa_ link rename and the W9T float-literal / w9t6 newline / W8T near compile fixes apply at build time. Every module defaults to off. Compiler job only, no game start.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_build.py",
+    "build",
+    "--build-label",
+    "mh-27"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "w22-terapagos-a01",
+  "purpose": "Terapagos on mh-08 (W22 + W20H stage 2 on, W9T stage 4 tera from frame 4300): install line tera_lock=1. On entry \"form ... species=796 to=1 why=tera-shift model=ready applied\" and \"hp ... wrote\" (max HP 90 -> 95 base); an incoming hit at full HP logs \"shell ... wrote\" (x0.5). Tera: \"[w9t] tera ... on ... type=Stellar source=lock crown=99\" (the QA type Normal is overridden by W22's lock), then \"tera ... species=796 on\" and \"form ... to=2 why=teraform-zero\" (W20H's field clear runs; nothing to clear yet). Stellar keeps the stock defensive types (no \"[w9t] defense\" line) and \"[w9t] stab ... tera=Stellar\" lines show x2.0 on Normal moves, x1.2 on other typed moves, every time (Terapagos). W20H Tera Starstorm reads the logical form 2 (why=stellar-class) and Tera Blast keeps Normal (why=stellar). The live model swap needs a model reload (W9T_tera.md stage 4). No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W22_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W22_terapagos-a01.json"
+  ]
+}

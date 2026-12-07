@@ -1,0 +1,26 @@
+{
+  "label": "paldea-unified-za-oz-a03",
+  "purpose": "OZ: the W6C Los Platos Nemona (npc_pld_w6_nemona) now with the tf22 name key TRNAME_NEMO and the W24 REV 04 Nemona model (tr0040_friend-tr0040_00). Same W6T control as oz-a01. Check: intro \"Nemona\", SV model, battle starts (her party follows the starter work, mizu fallback).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OZ_run.py",
+    "--stock",
+    "--tf22",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--mode",
+    "w6t",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OZ_oz-a03.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1",
+    "W6_TALK": "tf22"
+  }
+}

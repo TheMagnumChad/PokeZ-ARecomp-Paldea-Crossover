@@ -1,0 +1,14 @@
+{
+  "label": "paldea-fj219",
+  "purpose": "TR-W17-5 D on W12 -02 + shared W7 table: set real dex flags once, switch cycle, Save",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 480,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w17_flags_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj219.json",
+    "set",
+    "--w12-02"
+  ]
+}

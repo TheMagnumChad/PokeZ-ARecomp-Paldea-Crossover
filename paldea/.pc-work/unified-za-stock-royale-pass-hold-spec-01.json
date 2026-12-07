@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-stock-royale-pass-hold-01",
+  "purpose": "Keep the pinned stock Royale gate hold and observe four verified generic spawn entries through the matched challenge window",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_royale_trainer_pass_qa.py", "--run", "hold"]
+}

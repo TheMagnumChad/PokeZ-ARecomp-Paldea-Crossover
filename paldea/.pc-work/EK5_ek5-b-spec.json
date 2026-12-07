@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-ek5-b",
+  "purpose": "SV opening (EK5): taxi boot into the SV player house (new area p1_ekhm), upstairs by the bed. f9200 Mom upstairs (three SV lines, QA warp downstairs) -> f10200 house door (MapChangeDoor) -> t1 court -> f11500 Clavell starter menu, pick Sprigatito (command 10 gift) -> f12700 Nemona menu -> battle -> result flags. Variant b: SV gate on (PLD_EK_SV_TRAINERS) + W12P; Nemona has Fuecoco against Sprigatito. HOLD until the W12P revision packs 906/909/912 and the host has the W12P merge; the runner refuses before. Readout: f8900 bedroom renders; f10150 downstairs; f10950/11450 outside in t1 with the NPCs; f11580 three-name menu; f11780/12100 received text; f13300+ court, a Pokemon at the opponent spot and a send-out. Stop at the first beat that fails; later frames mean nothing after it. The battle may not finish before 15800. A stall at the court after a good menu may also be the gifted SV-only Sprigatito in the player party (untested).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/EK5_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/EK5_ek5-b.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

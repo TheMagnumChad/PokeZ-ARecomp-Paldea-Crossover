@@ -1,0 +1,8 @@
+{
+  "label": "station-train-interact-01",
+  "stop_frame": 3660,
+  "capture_frames": [2660, 2750, 2870, 3030, 3120, 3310, 3610],
+  "input": "900:A:10,1500:A:10,2100:A:10,2400:A:10,2700:STICK_LEFT:75,3070:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "opening-05"
+}

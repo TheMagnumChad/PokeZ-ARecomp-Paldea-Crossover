@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-encounter-policy-04",
+  "purpose": "Compare the exact enum labels on Violet species and point biome code 1 and the retained original level bounds",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_encounter_policy.py",
+    "--biome-labels"
+  ]
+}

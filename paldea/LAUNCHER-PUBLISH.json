@@ -1,0 +1,29 @@
+{
+  "completed": true,
+  "updated_utc": "2026-11-22T01:32:21.310851+00:00",
+  "repository": "https://github.com/TheMagnumChad/PokeZ-ARecomp-Paldea-Crossover",
+  "branch": "pokemon-za",
+  "commit": "76d620c8e927e5b98ef5d34ef16648093f679490",
+  "commit_url": "https://github.com/TheMagnumChad/PokeZ-ARecomp-Paldea-Crossover/commit/76d620c8e927e5b98ef5d34ef16648093f679490",
+  "tree": "70305f5febc1544bad503f9b407a61498a2f7021",
+  "authored_files": [
+    ".gitignore",
+    "README.md",
+    "runtime/main.c",
+    "runtime/ui/launcher.mm",
+    "Open Crossover.cmd",
+    "crossover.example.json",
+    "docs/crossover.md",
+    "tools/crossover.py",
+    "tools/test_crossover.py"
+  ],
+  "validation": "Windows host build, eight synthetic tests, hidden muted launcher smoke; staged whitespace check passed",
+  "remote_tree_matches_reviewed_local_tree": true,
+  "local_branch_aligned": true,
+  "working_tree_clean_with_normalized_line_endings": true,
+  "ci_skipped": true,
+  "workflow_runs_observed": 0,
+  "private_game_data_and_configuration_excluded": true,
+  "authorization": "User: We can push these changes to the new Git for now",
+  "scope": "This launcher publication and verification only; broader remote source work and new cloud jobs remain disabled"
+}

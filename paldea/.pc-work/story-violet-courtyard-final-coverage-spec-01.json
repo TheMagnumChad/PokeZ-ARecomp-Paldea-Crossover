@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-courtyard-final-coverage-01",
+  "purpose": "Independently verify all seven staged courtyard colliders against the exact original partition and shared perimeter endpoints",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_courtyard_final_coverage.py",
+    "--four-face-receipt-sha256",
+    "5367eb322798c79d33da0b99618eeadfcfef2f20194e1decb114cf9331ed438a"
+  ]
+}

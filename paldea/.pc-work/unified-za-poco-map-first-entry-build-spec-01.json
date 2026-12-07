@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-map-first-entry-build-01",
+  "purpose": "Relink the cached Z-A host with the bounded map entry and final Npad button observations",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 295,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_map_first_entry.py",
+    "--build"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-karpur-present-trace-data-01",
+  "purpose": "Authenticate the exact private KarPur host and check the exact present format and option in bounded read-only PE data",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_karpur_present_trace_data.py"]
+}

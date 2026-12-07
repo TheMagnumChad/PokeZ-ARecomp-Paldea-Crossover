@@ -1,0 +1,16 @@
+{
+  "label": "paldea-jy-gg-a01",
+  "purpose": "JY GG first beat (new gg1-tf21): p1_acad hall (CE doors-02 hall only, no p1_wrld), tournament desk NPC with authored English text, Enter/Not yet menu; Enter sets PLD_GG_ENROLLED. Pass: hall renders, prompt and menu visible, enrollment line.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/JY_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/JY_jy-gg-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W6_TALK": "tf21"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "label": "paldea-unified-za-sj-picker-a01",
+  "purpose": "Requires the lead-assigned SJ host revision with the native DonutSelect binding for a visual pass. Use private QA seed sj-pk-bag-02 and sj-picker-01 (151 localized titles/icons and final RR item table). Hold R then tap Minus to open the picnic; at the table A alone is silent and the second R+Minus opens the recipe list. Frames f10610?f10695 show SV names and artwork, f10770/f10830 show cursor movement and ready/missing states, f10900?f10932 show confirmation, f11020/f11100 show closed list and new Meal Power, and f11700/f11970 show timer advancement. Expected ready selection is Peanut Butter (recipe 15, meal 35); require one exact ingredient debit, [if] pick result=ok, [mp] activate meal=35 ok=1, no minigame, and unchanged counts for all 35 unrelated RR goods. A model-only log counts as input and transaction evidence only. If the planned cursor lands elsewhere, calibrate from the visible row order. QA HUD writes use a one-second meal 0 preload that must expire before opening the picker. After the timer captures, step away from the table, pack with R+Minus, and save only the copy. Use f12240, f13200 and f13750 to calibrate the pack/save sequence if needed. The runner authenticates and compares the copied bag after the save.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SJ_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SJ_picker-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500"
+  }
+}

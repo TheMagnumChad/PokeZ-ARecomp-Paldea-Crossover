@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-p1-home-camera-lens-01",
+  "purpose": "Witness a narrow original Z-A cache lens candidate in the calibrated bedroom controls",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 220,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_home_camera_lens_cache.py",
+    "--run"
+  ]
+}

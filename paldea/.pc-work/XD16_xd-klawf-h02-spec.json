@@ -1,0 +1,21 @@
+{
+ "label": "xd-klawf-h02",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "XD15 xd-klawf-h02 on za-mh-83 + pc6gc, VX shared build + candidate_layers [\"un-titans-06\", \"un-titans-06-w12\", \"w9-bosses-cr02\", \"xd-event-compose-01\"] + XD overlay. xd-klawf-h02 = xd-klawf-b06 (Klawf reward talk after the win, seed site-xd-klawf-won) with the herba-grant-01 rows mounted, on the host carrying XD12_tf_grant_anycaller.patch (placeholder za-mh-83: re-point to the real label). Expect: Arven herb talk, then game.log \"[tf-open] resolved gift 2709\" and the Sweet Herba Mystica in the Bag (capture after the talk). Fail: no tf-open line (host lacks the patch or cmd 25 never reached the resolver), line present but no Bag row (grant path). ",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD16_herba.py",
+  "run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD16_xd-klawf-h02.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "VP_TEST_HOST": "za-mh-83",
+  "LARECOMP_APP_MEMORY_MB": "6336"
+ }
+}

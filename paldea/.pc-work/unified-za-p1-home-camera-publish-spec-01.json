@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-p1-home-camera-publish-01",
+  "purpose": "Classify command and mapped flush range coverage of the authenticated bedroom camera frame",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 220,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_home_camera_publication.py",
+    "--run"
+  ]
+}

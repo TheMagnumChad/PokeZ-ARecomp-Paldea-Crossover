@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-stock-wild-capture-create-join-01",
+  "purpose": "Join one historical original WildCreate registration to the same earlier 703 target and later native capture borrow without opening raw traces or launching the game",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_capture_historical_create_join.py"
+  ]
+}

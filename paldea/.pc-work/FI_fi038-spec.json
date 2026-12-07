@@ -1,0 +1,22 @@
+{
+  "label": "paldea-fi038",
+  "purpose": "W6H -tf7 (Fix 7: placed trainers carry placementNpcInfo {trainerId, battleAreaId}; W6T base on W6C -09). Hold until w6c-yng1-a10 shows a trainer battle with party. Check ec-champion talk, singles battle, victory and release in the staged DLC area.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\EC_dlc_trainers.py",
+    "--dlc",
+    "--compass",
+    "--doubles",
+    "singles",
+    "--tf7",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FI_fi038.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W16_OVERLAY": "D:/Games/Paldea/pc-agent-20261114/private/w16/EZ-v6-01"
+  }
+}

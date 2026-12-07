@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-native-acad-05",
+  "purpose": "Check whether the original native constructor receives the Academy name",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 210,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_direct_academy.py",
+    "run-argument"
+  ]
+}

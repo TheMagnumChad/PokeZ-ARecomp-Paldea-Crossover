@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-south-road-pose-01",
+  "purpose": "Replay the signed Violet South Province road-out and bracket stable field poses around a fresh visual candidate",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 210,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_south_road_pose.py", "--run"]
+}

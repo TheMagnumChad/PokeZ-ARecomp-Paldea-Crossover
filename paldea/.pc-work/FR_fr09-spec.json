@@ -1,0 +1,24 @@
+{
+  "label": "paldea-fr09",
+  "purpose": "Fix 20 trainer replay. W6H -tf7 (Fix 7: placed trainers carry placementNpcInfo {trainerId, battleAreaId}; W6T base on W6C -09). Hold until w6c-yng1-a10 shows a trainer battle with party. Was held on a09 (W6F -tf6: Fix 4-6 stack). Challenge Katy at the Cortondo gym entrance, win, talk again, then save. Inspect battle and repeat-talk captures. Require the authenticated save to gain the trainer win, Bug Badge, one Pounce TM and prize money. Use the sealed W12 -03b and W16 v6 stack after its lead qualification.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DK_run.py",
+    "--stock",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FR_fr09.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1",
+    "W16_OVERLAY": "D:/Games/Paldea/pc-agent-20261114/private/w16/EZ-v6-01",
+    "W6_TALK": "tf20"
+  }
+}

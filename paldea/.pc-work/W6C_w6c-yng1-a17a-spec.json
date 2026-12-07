@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a17a",
+  "purpose": "W6C Fix 15 variant a (a16 review). a16c (stock control) and a16a (our NPC/event running the whole stock row) battle; a16b (our btl row) stops after cmn_pokeball_dummy_00 before ee120_1/m_short_npc. All 135 stock btl s2 npc ids sit in placement_npc_spawner_data values[1] (objectName == id, createScenePath ./); ours did not. This run: FULL Fix 15: OUR trid + OUR npc id in the btl row (stock talk-row shape, s13 12), our NPC registered in the placement battle-NPC group (values[1], as every stock btl s2). Same boot, taps and captures as a16. Readout (W6C_trainer_battles.md Fix 15): ee120_1 + m_short_npc after cmn_pokeball_dummy_00, then the lead base.trmdt / a send-out line = battle started. a+b battle: fixed. b only: our trid row is next. Neither: the group entry is not the lookup.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_t1_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a17a.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

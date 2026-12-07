@@ -1,0 +1,12 @@
+{
+  "label": "ti-ogerpon-a01",
+  "purpose": "TI (W22) on mh-45: Ogerpon Hearthflame Embody Aspect: tera form 6, atk x3/2 source=embody, Tera type lock. Same plan/party/input as QA_ogerpon-a01.json with fresh label; gate: only W22 (+W9T/W20H for tera) switches. Review battle UI frames. No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TI_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TI_ogerpon-a01.json"
+  ]
+}

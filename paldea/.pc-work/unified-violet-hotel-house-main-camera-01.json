@@ -1,0 +1,18 @@
+{
+  "label": "hotel-house-main-camera-01",
+  "stop_frame": 5380,
+  "capture_frames": [
+    3350,
+    3650,
+    3920,
+    4170,
+    4510,
+    4860,
+    5230
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2480:DOWN:10,2680:A:10,3010:A:10,3500:STICK_UP:120,3660:A:10,4050:STICK_UP:48,4320:RSTICK_RIGHT:85,4670:RSTICK_RIGHT:85,5020:RSTICK_RIGHT:85",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "fs_read_ordinal": 2095,
+  "violet_station_asset_ingredient": "violet-hotel-house-main-01"
+}

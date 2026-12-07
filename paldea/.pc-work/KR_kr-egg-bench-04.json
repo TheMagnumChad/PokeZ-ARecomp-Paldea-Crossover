@@ -1,0 +1,36 @@
+{
+  "label": "kr-egg-bench-04",
+  "stop_frame": 5300,
+  "capture_frames": [
+    2900,
+    3120,
+    3240,
+    3260,
+    3394,
+    3405,
+    3420,
+    3450,
+    3710,
+    3840,
+    4040,
+    4440,
+    4560,
+    4680,
+    4750,
+    5010,
+    5150,
+    5250
+  ],
+  "input": "900:A:10,3000:RSTICK_LEFT:80,3200:STICK_70:26,3400:A:18,3600:DOWN:10,3690:A:10,3780:DOWN:10,3900:A:10,4500:B:10,4640:DOWN:10,4700:A:10,4950:B:10,5100:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "za-station-bench-save-01",
+  "render_at_1x": true,
+  "hj3_host": {
+    "module": "hj3-egg",
+    "env": {
+      "LARECOMP_HJ_EGG": "trace",
+      "LARECOMP_HJ_PICNIC": "1"
+    },
+    "log_prefix": "[hj3]"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-npc-proof-01",
+  "purpose": "Fresh rerun on the fixed stage (stock spawner GluePlugin glue type c9a177e9...; the a01/a02/a03 stage gave each clone a new GUID, so no spawner bound and no NPC appeared). W6 placement proof (no battle): 4 new placement NPCs 5 units E/N/W/S of the 05_01 arrival plus a control spawner with the stock Gare Driver placement name (known to render in the private Academy). 8 x 45 deg camera yaw after dawn. Pass: NPC models visible and the read log has the tr0041/tr0040/tr0048 models; Driver only = the new rows fail; nothing = the p1_wrld placement path. Run this first.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-npc-proof-01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-supplied-main-01",
+  "purpose": "Check where the supplied save continues in hidden native Violet 4.0.0",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 190,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--resume-supplied-main",
+    "6afc8111c773d6e9bd747436867074e8c3f11fa42db6de89ab5bec826956e010",
+    "--archive-trace"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-map-registry-callee-01",
+  "purpose": "Project the exact 660-byte map candidate and one immediately witnessed predecessor return",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_map_registry_callee.py",
+    "--probe"
+  ]
+}

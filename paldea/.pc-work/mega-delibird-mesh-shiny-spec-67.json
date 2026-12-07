@@ -1,0 +1,12 @@
+{
+  "label": "paldea-delibird-mesh-shiny-67",
+  "purpose": "Correct body and wing shiny materials, then export four measured native LODs",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 600,
+  "env": {"BLENDER_USER_CONFIG": "D:\\Games\\Paldea\\pc-agent-20261114\\private\\mega-delibird-native-04\\blender-profile"},
+  "command": [
+    "D:\\Games\\Paldea\\pc-agent-20261114\\private\\tools\\blender-4.5.16-windows-x64\\blender.exe",
+    "--background", "--factory-startup", "--disable-autoexec", "--threads", "2", "--python-exit-code", "1",
+    "--python", "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\run_delibird_export_and_shiny.py"
+  ]
+}

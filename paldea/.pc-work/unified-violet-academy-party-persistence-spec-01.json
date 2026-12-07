@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-party-persistence-01",
+  "purpose": "Compare ordered native party record prefixes across the exact Academy origin, round-trip Save, and independent Continue",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 18,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/verify_violet_academy_party_persistence.py"
+  ]
+}

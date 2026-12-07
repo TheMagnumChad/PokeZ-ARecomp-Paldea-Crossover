@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-za-stock-lwb-trace-01",
+  "purpose": "Bind one exact named native lower-body pack to the two retained stock-city candidate reads using only the staged archive directory",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 15,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_native_lwb_trace.py"
+  ]
+}

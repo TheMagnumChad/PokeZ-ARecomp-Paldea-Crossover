@@ -1,0 +1,16 @@
+{
+  "label": "paldea-fj232",
+  "purpose": "W4D2 native check of p1_dk1v (composed by unified-za-w4d2-k1-stack-st01; hidden, muted, private save copy, hard-linked sealed assets). Start [982.93, 450.008, -1026.37]. Crystal Pool on Oni Mountain (SV anchor su1_s2_sub_042_terasuike): the multi-axis cliff_outside* cliffs and pool rocks under W4_SRT_VERSION=2 + the w4c hole cuts. Pan then four walk legs toward the cliff edges. Pass = the player is blocked by the cliffs/rocks exactly at their visible faces (no walking into a cliff, no invisible wall in front of one), pool and crystals as in Violet, the whole of Kitakami to the horizon on LOD + clods with no holes.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4D2_dlc_parity.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj232.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

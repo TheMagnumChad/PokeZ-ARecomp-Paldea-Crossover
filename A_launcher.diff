@@ -1,0 +1,29 @@
+--- a/tools/crossover.py
++++ b/tools/crossover.py
+@@ -135,8 +135,15 @@
+     station_return = config.get('za_station_return', False)
+     if type(station_return) is not bool:
+         raise ValueError('Set za_station_return to true or false.')
++    from A_paldea_private_route import player_route
++
++    private = player_route(config, data, library, safe_output=safe_output,
++                           require_files=require_files, file_hash=file_hash)
+     host = HOST
+-    if station_return:
++    if private is not None:
++        host, flags = private
++        env.update(flags)
++    elif station_return:
+         host = station_return_host(data, library)
+         env['LARECOMP_STATION_RETURN'] = '1'
+     return run([host, '--play', game], REPO, env)
+--- a/crossover.example.json
++++ b/crossover.example.json
+@@ -5,5 +5,6 @@
+   "karpur_root": null,
+   "karpur_ucrt": "D:/Tools/msys64/ucrt64",
+   "violet_runtime": null,
+-  "violet_integration_lua": null
++  "violet_integration_lua": null,
++  "za_paldea_private": false
+ }

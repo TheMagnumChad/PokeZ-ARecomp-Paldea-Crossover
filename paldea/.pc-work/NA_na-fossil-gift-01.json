@@ -1,0 +1,17 @@
+{
+  "label": "na-fossil-gift-01",
+  "stop_frame": 6100,
+  "capture_frames": [1900, 2300, 2700, 3180, 3850, 4600, 5450, 6050],
+  "input": "900:A:10,2160:A:10,2560:A:10,3050:A:10,3720:A:10,4460:A:10,5300:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "na-fossil-counter-01",
+  "render_at_1x": true,
+  "hj3_host": {
+    "module": "hj3-egg",
+    "env": {
+      "LARECOMP_HJ_EGG": "trace",
+      "LARECOMP_HJ_PICNIC": "1"
+    },
+    "log_prefix": "[hj3]"
+  }
+}

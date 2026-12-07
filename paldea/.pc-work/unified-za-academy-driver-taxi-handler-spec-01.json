@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-academy-driver-taxi-handler-01",
+  "purpose": "Project the exact taxi label child, its root binding and the two direct literal roles",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 42,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_driver_taxi_handler.py"
+  ]
+}

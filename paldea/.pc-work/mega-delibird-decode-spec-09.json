@@ -1,0 +1,10 @@
+{
+  "label": "paldea-delibird-native-decode-09",
+  "purpose": "Decode only the already-private exact Z-A Delibird render buffers and texture images for real-geometry Blender authoring; no game run",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 120,
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\decode_delibird_native.py"
+  ]
+}

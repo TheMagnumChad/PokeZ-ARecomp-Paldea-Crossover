@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-acad-driver-departure-reply-01",
+  "purpose": "Verify the exact departure dialogue row and prepare the authored Academy acceptance reply",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_driver_departure_reply.py"
+  ]
+}

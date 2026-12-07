@@ -1,0 +1,12 @@
+{
+  "label": "paldea-fj135",
+  "purpose": "W16 spawn coverage check: Lokix (Warlike, incl. alpha rows), Nymble (Cowardice), Lechonk (Gentle4), Slakoth (Torpor1) repop in Wild Zone 1 with W12 -02 + W16 v3 spawn overlay; capture each reacting to the player",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W16_spawn_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj135.json"
+  ]
+}

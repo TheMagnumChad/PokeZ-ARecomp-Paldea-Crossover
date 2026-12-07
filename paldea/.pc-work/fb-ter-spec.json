@@ -1,0 +1,16 @@
+{
+  "label": "fb-ter",
+  "purpose": "W4P: three hidden, muted terrain legs (fb-poco, fb-hill, fb-sand) on p1_wrld; shell-clear starts, tutorial dismiss taps, 18 captures. See .pc-work/W4P_polish.md.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4T_terrain.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/fb-ter.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

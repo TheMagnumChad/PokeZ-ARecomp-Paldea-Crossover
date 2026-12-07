@@ -1,0 +1,9 @@
+{
+  "label": "w10-ae-spring-fit-01",
+  "stop_frame": 5520,
+  "capture_frames": [1770, 1960, 2140, 2300, 2580, 2840, 3200, 3500, 4620, 4990, 5400],
+  "input": "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2450:X:10,2740:MINUS:10,3800:B:10,4140:B:10,4750:STICK_UP:70,5100:RSTICK_RIGHT:45",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "ae_player_fit_ingredient": "spring-control"
+}

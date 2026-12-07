@@ -1,0 +1,15 @@
+{
+  "label": "paldea-violet-academy-ride-draw-foot-02",
+  "purpose": "Count the full exact on-foot draw scope and emit bounded qualified class rows at both retained frames",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 245,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_ride_draw_class.py",
+    "foot",
+    "--revision",
+    "02"
+  ]
+}

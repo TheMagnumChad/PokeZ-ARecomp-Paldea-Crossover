@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-studio-count41-stage-01",
+  "purpose": "Stage the guarded same-surface 41-record Studio collider in the private test fixture",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_studio_count41_stage.py"
+  ]
+}

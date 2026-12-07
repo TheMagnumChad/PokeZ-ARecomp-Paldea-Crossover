@@ -1,0 +1,31 @@
+{
+  "label": "paldea-unified-za-hotel-elevator-2f-causal-owner-02",
+  "purpose": "Project only the exact door controls of the independently reviewed live singleton elevator marker",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 29,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_elevator_causal_owner.py",
+    "--door-index",
+    "4",
+    "--reviewed-effect",
+    "raised_glyph_no_prompt_no_dialogue_at_same_pose",
+    "--stage-report-sha256",
+    "7d53bf71165e033ddf87e3bdd72fee857277a5f1093b2ae023ca3efdda316917",
+    "--readback-report-sha256",
+    "4d05ba67bf3e792985b5ca9e21109a154ef0560a3bb988cba154095f540330ee",
+    "--marked-control-sha256",
+    "8f99c0e8de0d0029393df51de741052d2c4dc7a977dc3edf8dbf96125d5a66db",
+    "--marked-receipt-sha256",
+    "61e42d65da8008e26a204a8bb1d7a44da48117de00830d15c4944ec3831a1245",
+    "--stock-prompt-sha256",
+    "f85e7d5ee826b9d542d8bcfe6ea86bc21e0ad4de37a64fe8e0697709e6b9295d",
+    "--stock-dialogue-sha256",
+    "6d5c5a3ccdd8741f752403fa73e7b9136738b1175f6174ad433167b0bb14e48e",
+    "--marked-prompt-sha256",
+    "e3e17d79c80aa3f4ed0f6a1e1ab584179bde88acddcd622f5df96e2892e33340",
+    "--marked-dialogue-sha256",
+    "dfb502fd5339a3fb8cf371587513b2c71303eceb3b6eb4f0faf1759a6c9e0802"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "mh-smk-play-02",
+  "purpose": "MH regression gate, play leg: za-mh-02 with every module OFF, stock RomFS, lumiose-open-01: Hotel Z exit, street walk, menu/Boxes/Pokedex, map, Wild Zone 1 catch, manual Save (AV route); log must show 0 module switches and no hook chain",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1050,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_smoke.py",
+    "play"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-compass-fixed-symbol-join-02",
+  "purpose": "Read the two exact released stock Oodle extents and one Compass member for reflected fixed-symbol key coverage",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_fixed_symbol_join_retry.py",
+    "--probe"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-delibird-integration-probe-59",
+  "purpose": "Read cached native Mega/form/item schemas and Delibird asset controls into private staging",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 120,
+  "env": {"PYTHONDONTWRITEBYTECODE": "1"},
+  "command": [
+    "C:\\Games\\Paldea\\KarPur\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\probe_delibird_integration.py"
+  ]
+}

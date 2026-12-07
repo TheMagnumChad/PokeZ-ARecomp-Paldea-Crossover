@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-reference-crossover-build-01",
+  "purpose": "Build a private Violet 4.0.0 native story reference through the existing crossover launcher using cached Tera tools",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3500,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_reference_crossover.py"
+  ]
+}

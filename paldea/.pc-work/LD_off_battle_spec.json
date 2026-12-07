@@ -1,0 +1,16 @@
+{
+  "label": "ld-off-b1",
+  "purpose": "W15 mh-21 switches off: battle regression.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "LD_regression.py",
+    "battle",
+    "LD_off_cases.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

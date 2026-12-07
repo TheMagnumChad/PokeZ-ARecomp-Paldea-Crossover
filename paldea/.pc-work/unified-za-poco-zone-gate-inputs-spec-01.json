@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-zone-gate-inputs-01",
+  "purpose": "Observe only original flag and scenario getter returns during the unchanged private visible Poco Path holder Continue",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-poco-zone-gate-inputs-01.json"
+  ]
+}

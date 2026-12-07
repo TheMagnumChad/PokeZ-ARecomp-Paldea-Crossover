@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-uniform-bottoms-color-binding-01",
+  "purpose": "Locate original and native stock shorts base-color paths with exact retained belt and cuff material dependencies",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 23,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_bottoms_color_binding.py"
+  ]
+}

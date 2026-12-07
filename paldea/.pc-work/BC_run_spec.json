@@ -1,0 +1,12 @@
+{
+  "label": "bc2-poco-a01",
+  "purpose": "Replay p1_wrld at Poco on the private hidden, muted route. Require a bracketed 04:00 or 20:00 crossing with its dispatch rejected, a matching committed Violet weather sample and changing sky time. Inspect the nearest captures for banner and fade.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BC_run.py",
+    "run"
+  ]
+}

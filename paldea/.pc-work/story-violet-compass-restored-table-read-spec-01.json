@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-reference-compass-restored-table-read-01",
+  "purpose": "Observe all bytes delivered to Violet by the restored Compass roster overlay in the same hidden A-only replay",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 210,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_restored_table_read_qa.py"
+  ]
+}

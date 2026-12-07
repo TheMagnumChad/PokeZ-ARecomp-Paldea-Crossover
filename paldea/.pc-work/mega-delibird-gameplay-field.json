@@ -1,0 +1,7 @@
+{
+  "label": "paldea-delibird-gameplay-field-123",
+  "purpose": "Read the clean stone on the partner HUD and attempt the live Delibird Mega presentation in Wild Zone 2",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 190,
+  "command": ["C:\\Games\\Paldea\\KarPur\\python\\python.exe", "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\replay_delibird_gameplay.py", "revision-04", "900:A:10,1750:UP:10,2130:A:10,2460:STICK_UP:56,2600:STICK_LEFT:44,2800:RSTICK_LEFT:52,4190:UP:10,4350:ZL:2200,4430:Y:10,4700:A:10,4970:X:10,5250:Y:10,5550:RSTICK:10,5780:Y:10,6040:RSTICK:10", "1950,3070,4300,4550,5460,5580,5680,6050,6180"]
+}

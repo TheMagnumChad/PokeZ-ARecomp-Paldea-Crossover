@@ -1,0 +1,25 @@
+{
+ "label": "paldea-unified-za-nb-pk-start-a01",
+ "purpose": "Recipe picker, first picnic, no ingredients (user rule: SV start grants only). Open the picnic, walk to the table, press A, scroll the list. Seed mh-smk-play-09 (no ingredients). Pass: [if] picnic open events=10, [if] list rows=5 known=5 new=5, the 5 rows are the start recipes (Ham & Butter, Jam, Pickle, Ham, Cheese = IF indices with unlock bit 0x10) all have=short; no Mom recipes; [if] cursor lines follow DOWN; B gives [if] back view=closed and the same input then packs up; no minigame window anywhere. UI: IFP_UI_PINNED 0 (DonutSelect not pinned, TR-NE-1), so the list is judged from the [if] lines; frames only show that no minigame window, sandwich or plate appears.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_run.py",
+  "picnic",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_nb-pk-start-a01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "LARECOMP_QA_WALL_S": "1500",
+  "LARECOMP_HJ_PICNIC": "1",
+  "HJ_MH_HOST": "mh-34",
+  "LARECOMP_MP_MEAL": "1",
+  "LARECOMP_IF_PICKER": "1",
+  "LARECOMP_IF_PICKER_TABLE": "D:/Games/Paldea/pc-agent-20261114/private/IF/picker-02/host/recipes.bin",
+  "LARECOMP_IF_PICKER_HASH": "e6ec696bbd5f148d"
+ }
+}

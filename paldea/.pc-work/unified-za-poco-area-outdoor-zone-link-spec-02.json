@@ -1,0 +1,9 @@
+{
+  "label": "paldea-unified-za-poco-area-outdoor-zone-link-02",
+  "purpose": "Replay the verified private zone dependency with the digest sample moved after both scene and terrain reads",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 235,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-poco-area-outdoor-zone-link-02.json"]
+}

@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-ymap-lighthouse-destination-join-01",
+  "purpose": "Compare exact reflected stock destination strings against the sealed Lighthouse title label",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_ymap_lighthouse_destination_join.py",
+    "--probe"
+  ]
+}

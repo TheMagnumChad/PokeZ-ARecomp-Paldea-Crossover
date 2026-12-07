@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-courtyard-fountain-local-bounds-01",
+  "purpose": "Read one exact original fountain LOD and its typed same-owner buffer to check local XYZ bounds",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_fountain_local_bounds.py"
+  ]
+}

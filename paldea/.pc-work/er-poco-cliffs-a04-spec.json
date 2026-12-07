@@ -1,0 +1,15 @@
+{
+  "label": "er-poco-cliffs-a04",
+  "purpose": "Inspect the Poco cliffs from the landing and open ground.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\FM_poco.py",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\er-poco-cliffs-a04.json"
+  ],
+  "env": {
+    "W4T_IDX": "keep"
+  }
+}

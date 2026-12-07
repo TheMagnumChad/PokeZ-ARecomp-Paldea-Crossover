@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MP_den_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MP_gi2-raid-mp-t-02.json"
+  ],
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "FT_BC": "on",
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "label": "paldea-unified-za-gi2-raid-mp-t-02",
+  "purpose": "After MH_mh-33-build-spec.json and the mh-33 smokes (play/continue 34). TR-ML-1c on the mh-33 host (DEPENDS ON za-mh-33 BUILT + layer ML/raid-den-trace-01: placement rows for boss cv0014, the stock Noibat site, with its crystal/beam/model removed from the unconditional leaf). Same as gi2-raid-mp-s-02 but the seeded clear leaves only 180 s of gone-time at launch (respawn 600 s, age 420 s); the player then stands at the den without any area reload for the rest of the run. Pass: den absent in the early captures, '[raid-den] respawn boss=14' appears later with NO further area load (romfs-reads.log shows no second raid_spn read after the first) and the crystal/beam/model are visible again in the later captures = conditions are re-read live. Fail: respawn line logged but objects stay absent = rows evaluated once per area load only (then the den returns at the next reload, acceptable per MH27_den_merge.md). Inconclusive: no respawn line before stop_frame (game ran slower than real time); rerun with age_s 560. mp-den-run.json holds launch/end UTC seconds.",
+  "timeout_seconds": 3600
+}

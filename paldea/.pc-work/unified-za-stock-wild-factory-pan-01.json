@@ -1,0 +1,11 @@
+{
+  "label": "stock-wild-factory-pan-01",
+  "stop_frame": 4150,
+  "capture_frames": [3470, 3540, 3650, 3780, 4110],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3300:RSTICK_RIGHT:15,3340:ZL:650,3478:ZR:24",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "wild_stock_factory_identity": true,
+  "function_profile": {"frames": [0, 1271]}
+}

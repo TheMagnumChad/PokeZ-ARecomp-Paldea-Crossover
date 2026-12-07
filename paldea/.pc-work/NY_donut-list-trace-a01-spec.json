@@ -1,0 +1,22 @@
+{
+  "label": "paldea-unified-za-ny-donut-list-trace-a02",
+  "purpose": "TR-NE-1 on released host mh-34. Boot a private copy of post-game lumiose-open-01, reuse the verified Hotel Z entry, then walk to the front desk and choose the stock donut-making option. The desk approach and dialogue timings are first-pass estimates. Verify the talk prompt, shop dialogue, list open, DOWN, UP, confirm and B in the hidden, muted captures and correlate with the four DonutSelect trace leads. See MH34_merge.md §NY.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OC_hotel_run.py",
+    "--host",
+    "mh-34",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NY_donut-list-trace-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500",
+    "LARECOMP_IF_PICKER_TABLE": "D:/Games/Paldea/pc-agent-20261114/private/IF/picker-02/host/recipes.bin",
+    "LARECOMP_IF_PICKER_HASH": "e6ec696bbd5f148d"
+  }
+}

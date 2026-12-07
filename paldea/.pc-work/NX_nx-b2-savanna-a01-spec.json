@@ -1,0 +1,17 @@
+{
+  "label": "paldea-unified-za-nx-b2-savanna-a01",
+  "purpose": "Savanna Biome, Crispin\u2019s trial court in p1_db2b. Placement source sdc02_4kings_a_03_always_0.trsog. Capture the ground, surroundings and materials during a panorama and walk. Check for field control, visible geometry, stable footing and continuous loading. This view covers the location; interactions and battles require their own replay.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NX_nx-b2-savanna-a01.json"
+  ],
+  "env": {
+    "W4T_IDX": "keep",
+    "PYTHONIOENCODING": "utf-8",
+    "FS_STAGE_ROOT": "D:/Games/Paldea/pc-agent-20261114/private/claude2/w4-staging"
+  }
+}

@@ -1,0 +1,16 @@
+{
+ "label": "vt4-regen-01-writers",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1800,
+ "purpose": "VT4 Compass regeneration step 1/11 (W13 (VT3 writer)): personal_array + 507 text banks + 18 raw; sealed dest (refuses re-apply); --verify passed 526/526. Static data job (no game launch); never beside the queue. Writes only new labels (sealed applied stage); refuses if they exist. ~10 min, ~0.05 GB. Run `VT4_regen.py dry writers` first.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT4_regen.py",
+  "run",
+  "writers"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

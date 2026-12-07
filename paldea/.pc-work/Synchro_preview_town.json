@@ -1,0 +1,13 @@
+{
+  "label": "synchro-town-party-05",
+  "stop_frame": 4460,
+  "capture_frames": [2180, 2530, 2635, 2810, 2910, 2985, 3250, 3430, 3670, 3820, 3930, 4000],
+  "input": "900:A:10,2050:STICK_UP:42,2180:RSTICK_RIGHT:54,2290:RIGHT:10,2360:UP:10,2550:UP:65,2640:STICK_DOWN:175,2640:R:75,2820:L:50,2980:DOWN:10,3090:RIGHT:10,3140:UP:10,3270:UP:65,3450:STICK_DOWN:175,3450:R:75,3910:DOWN:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "render_at_1x": true,
+  "function_profile": {
+    "frames": [2510, 2570],
+    "entries": ["70000c7da0", "70009d3dc0", "70001ff1d0", "70001f9610"]
+  }
+}

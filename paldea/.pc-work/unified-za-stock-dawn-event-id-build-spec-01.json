@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-dawn-event-id-01-build-01",
+  "purpose": "Add two private name fingerprints to the existing exact dawn event state sampler",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_dawn_event_identity.py",
+    "--build"
+  ]
+}

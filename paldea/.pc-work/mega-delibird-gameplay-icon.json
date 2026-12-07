@@ -1,0 +1,7 @@
+{
+  "label": "paldea-delibird-gameplay-icon-122",
+  "purpose": "Check the new Delibitite sprite in the real held-item menu on the user's disposable test save",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 180,
+  "command": ["C:\\Games\\Paldea\\KarPur\\python\\python.exe", "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\replay_delibird_gameplay.py", "revision-03", "900:A:10,1730:X:10,2070:A:10,2410:UP:10,2610:A:10,2820:DOWN:10,3030:A:10,3440:B:10,3710:B:10,3960:DOWN:10,4240:A:10,4480:R:10,4600:R:10,4720:R:10,4840:R:10", "2530,2760,2940,3320,3880,4410,5070"]
+}

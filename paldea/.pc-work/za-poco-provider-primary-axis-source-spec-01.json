@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-provider-primary-axis-source-01",
+  "purpose": "Project the original protected pointer and backing writers from the corrected primary and slot coordinates",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_provider_primary_axis_source.py"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-uniform-shorts-color-stage-01",
+  "purpose": "Stage the single revised shorts mesh label, cloned native material and exact donor albedo in a private isolated ingredient",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_shorts_color_pilot.py"
+  ]
+}

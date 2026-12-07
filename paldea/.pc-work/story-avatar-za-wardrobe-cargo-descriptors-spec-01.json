@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-za-wardrobe-cargo-descriptors-01",
+  "purpose": "Read only the exact Cargo model and its trace-covered typed first mesh to identify named material parts",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 32,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_za_wardrobe_skinny_descriptors.py",
+    "--cargo"
+  ]
+}

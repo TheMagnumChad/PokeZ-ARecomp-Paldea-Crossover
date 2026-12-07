@@ -1,0 +1,12 @@
+{
+  "label": "qk-sv-text-a01",
+  "purpose": "Capture English SV text on the hidden, muted Z-A runner. Reuse the W19 Bag route with a disposable stock save and slot-one Terapagos. Check both W19 ball names and their descriptions against QG and the stock ball control, then capture the TM pocket with TM012 and TM081 and Terapagos's summary with Tera Shift. Use the read trace to identify QG's English item and ability banks. Treat a cursor or page miss as inconclusive. Use no items or save commands.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QK_qk-sv-text-a01.json"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-poco-encounter-point-projection-02",
+  "purpose": "Project only sealed original Violet encounter-point candidates with the schema's fixed inline row stride and field offsets",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 120,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_encounter_point_projection.py"
+  ]
+}

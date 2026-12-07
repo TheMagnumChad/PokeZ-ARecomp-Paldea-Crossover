@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-reference-mesagoza-south-stationary-map-pan-01",
+  "purpose": "Repeat the Lighthouse map zoom and short pan from the exact private Mesagoza South checkpoint",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 185,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_mesagoza_stationary_map_pan.py"
+  ]
+}

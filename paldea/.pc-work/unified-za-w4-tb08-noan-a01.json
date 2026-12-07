@@ -1,0 +1,25 @@
+{
+  "label": "w4-tb08-noan-a01",
+  "stop_frame": 8020,
+  "capture_frames": [
+    2780,
+    4210,
+    4770,
+    5250,
+    5730,
+    6210,
+    7490,
+    7900
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,4550:RSTICK_RIGHT:90,5030:RSTICK_RIGHT:90,5510:RSTICK_RIGHT:90,5990:RSTICK_RIGHT:90,6250:STICK_UP:1200",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "w4_area_ingredient": {
+    "area": "p1_ba08",
+    "travel_position": [
+      2750.0,
+      428.115,
+      -4250.0
+    ]
+  }
+}

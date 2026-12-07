@@ -1,0 +1,19 @@
+{
+  "label": "paldea-w24-rebuild-ko-full-01-verify",
+  "purpose": "W24 rebuild check of private/w24/chars3h-full-01: all keys present, no .trmmt names a missing .trmtr, packs shared with chars3h identical. Exit 1 on any miss.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/KO_w24_verify.py",
+    "verify"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W24_C3_OUT": "chars3h-full-01",
+    "W24_C3_EXTRA": "1",
+    "W24_C3_REV": "03",
+    "W24_JY_BODYSET": "1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-ymap-source-01",
+  "purpose": "Classify only the three released original Violet Poco Y-map owners and check for the exact paired English point-name key",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_ymap_source.py",
+    "--probe"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "paldea-w12-cu-convert-01",
+  "purpose": "Build the five Starmobile model and table changes as a separate delta after CS seals W12 -03",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "D:/Games/Paldea/pc-agent-20261114/private/tools/blender-4.5.16-windows-x64/4.5/python/bin/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CU_w12_worker.py",
+    "w12-sv-pokemon-03-b"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  }
+}

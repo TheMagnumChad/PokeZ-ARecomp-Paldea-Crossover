@@ -1,0 +1,17 @@
+{
+ "label": "gbf-selftest",
+ "purpose": "mh-79b = mh-79 + XW game-library build step (per-level giant objects, largest first, compile-times.tsv, job rule): host unchanged in play. Base: Static MH self-test of mh-79 (no compiler): exact strip to its base, compile inputs, writes MH_mh-79-manifest.json. Run after applying MH_mh79_build.patch, before pcm-build.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_build.py",
+  "self-test",
+  "--build-label",
+  "mh-79b"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

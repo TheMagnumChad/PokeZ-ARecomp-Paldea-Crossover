@@ -1,0 +1,10 @@
+{
+  "label": "city-pair-continue-01",
+  "stop_frame": 4060,
+  "capture_frames": [1720, 1970, 2215, 2430, 2860, 3180, 3500, 3970],
+  "input": "900:A:10,2090:STICK_UP:75,2250:STICK_RIGHT:66,2700:X:10,3100:R:10,3400:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "station-gate-exterior-04",
+  "fs_read_ordinal": 1108,
+  "violet_station_asset_ingredient": "violet-exterior-pair-01"
+}

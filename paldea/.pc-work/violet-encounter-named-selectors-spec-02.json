@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-encounter-named-selectors-02",
+  "purpose": "Inspect two previously fingerprinted encounter reflections for named species row roles and direct SettingData links",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_encounter_named_selectors.py",
+    "--retained-roots"
+  ]
+}

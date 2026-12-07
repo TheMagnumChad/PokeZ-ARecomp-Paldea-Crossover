@@ -1,0 +1,15 @@
+{
+  "label": "kr-egg-bench-03",
+  "purpose": "TR-KE-2 on za-mh-24 (OQ2 route fix). Same Station bench route as kr-egg-bench-02 up to the three-choice menu (Kill some time here / Hang out with your Pokemon / Cancel), but DOWN picks the SECOND choice (partner hang-out; stock Lua event_ik child 78 -> [78,2,0] SYS_BENCHI_RELAX_IN -> native EventPartnerBench). B (UI_CANCEL) at f4500 should open the native leave yes/no that hook 0x2ab7274 covers (msg_bench_01), No at f4700; B again f4950 and Yes f5100 for the other close. Pass: [hj3] installed 1 mode=trace hooks=8/8 and [hj3] trace bench/bind/watch lines. Fallback read: if still 0 bench lines, frames show whether the relax state was reached (f4040-f4440) and whether B opened a prompt. Hidden, muted, private save copy.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/KR_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/KR_kr-egg-bench-03.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

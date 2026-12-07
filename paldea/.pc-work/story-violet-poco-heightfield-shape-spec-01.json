@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-poco-heightfield-shape-01",
+  "purpose": "Identify typed heightfield data roles and rooted height resources in the exact 05_01 terrain pair",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_heightfield_shape.py"
+  ]
+}

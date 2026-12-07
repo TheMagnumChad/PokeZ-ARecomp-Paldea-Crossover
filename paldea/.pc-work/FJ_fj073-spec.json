@@ -1,0 +1,23 @@
+{
+  "label": "paldea-fj073",
+  "purpose": "Hold until W12 -03b is sealed and its Wild Zone replay passes. Mount W12 -03b and W16 v6. Replay the Compass Paldea trio after the stock trio passes. Verify placement and battle on the expanded roster.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6T_trainers.py",
+    "--compass",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj073.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W6T_PROFILE": "compass",
+    "BX_SV_FIXTURE": "1"
+  }
+}

@@ -1,0 +1,24 @@
+{
+ "label": "paldea-unified-za-vt3-cleaner-compass-01",
+ "purpose": "VT3 Compass check, compass: Area One Janitor (paldea_w6t_983611a89651cf5c) battle on the tf22 W6T stage paldea-w6t-trainers-compass-ds01-t1-tf22. Expect Gokurin Lv8; SEE the send-out level. NOT queued; provisional talk/attack inputs; pc6gc profile must be mounted by the slot runner (W6T --run has no VH_EXTRA hook).",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6T_trainers.py",
+  "--compass",
+  "--doubles",
+  "singles",
+  "--run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT3_vt3-cleaner-compass-01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "W6T_PROFILE": "compass",
+  "W6_TALK": "tf22",
+  "VP_TEST_HOST": "za-mh-75",
+  "LARECOMP_APP_MEMORY_MB": "6336",
+  "VT3_PC_PROFILE": "D:/Games/Paldea/pc-agent-20261114/private/vq-wh-pc/vq-wh-pc.json|pc6gc"
+ }
+}

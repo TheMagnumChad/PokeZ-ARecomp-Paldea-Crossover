@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-stock-ordinary-dawn-owners-01",
+  "purpose": "Name only three exact storage ranges retained in two independent ordinary dawn presentations",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 23,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_ordinary_dawn_owners.py"
+  ]
+}

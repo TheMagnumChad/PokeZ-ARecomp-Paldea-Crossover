@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-bedroom-native-floor-talk-02",
+  "purpose": "Start on the verified donor entry point, step back from the visible overlapping actor, turn to face him, and try the native Talk action",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 230,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-violet-bedroom-native-floor-talk-02.json"
+  ]
+}

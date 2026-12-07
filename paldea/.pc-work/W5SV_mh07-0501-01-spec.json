@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w5sv-m7-0501",
+  "purpose": "W5SV v4 place mode in p1_0501 on za-mh-07 with LARECOMP_W5SV_TABLE = w5sv-04/paldea-0501-stock.bin (w5sv-03 points, stock Violet 25-40 m / 45 m / 15). Same route, captures and gates as 0501-05 (host-06, superseded): table_loaded, table_matches_receipt, placed, native create and record at a Violet point. PREREQUISITES: mh-07 build + smoke, a W5R run showing slot 53 on a p1_0501 carrier (zone-05) and w5sv-m7-obs-01 passed. No compiler may run during it.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_mh07_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_mh07-0501-01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

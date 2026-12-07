@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-native-plus-help-catalogue-01",
+  "purpose": "Identify bounded local English battle and help archive members that could verify the stock Plus Move input",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_mega_plus_help.py"
+  ]
+}

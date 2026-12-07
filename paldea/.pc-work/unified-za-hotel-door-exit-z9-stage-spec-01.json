@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-hotel-door-exit-z9-stage-01",
+  "purpose": "Stage a same-width ExitPoint local Z diagnostic for the stock Hotel Z scene",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_hotel_door_exit_stage.py",
+    "--ingredient",
+    "hotel-door-exit-z9-01"
+  ]
+}

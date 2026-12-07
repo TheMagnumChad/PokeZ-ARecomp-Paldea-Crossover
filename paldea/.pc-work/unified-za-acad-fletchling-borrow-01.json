@@ -1,0 +1,12 @@
+{
+  "label": "acad-fletchling-borrow-01",
+  "stop_frame": 8150,
+  "capture_frames": [2180, 4030, 5480, 6490, 7000, 7210, 7240, 7290, 7385, 7510, 7720, 7940, 8090],
+  "input": "900:A:10,2310:PLUS:10,2600:Y:10,2790:MINUS:10,2940:DOWN:10,3060:DOWN:10,3180:DOWN:10,3300:DOWN:10,3540:A:10,3850:A:10,4150:A:10,5200:STICK_UP:100,5520:A:10,6650:STICK_UP:38,6950:RSTICK_LEFT:15,7130:ZL:720,7218:ZR:24",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-acad-full-save-01",
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "violet-acad-full-npc-01",
+  "wild_capture_target_borrow": true,
+  "function_profile": {"frames": [7210, 7511]}
+}

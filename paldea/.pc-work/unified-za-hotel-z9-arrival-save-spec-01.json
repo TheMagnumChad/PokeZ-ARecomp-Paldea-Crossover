@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-hotel-z9-arrival-save-01",
+  "purpose": "Verify a private native Save at the exact Hotel Z doorway arrival with its one local Z edit and no movement inside",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 335,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-hotel-z9-arrival-save-01.json"
+  ]
+}

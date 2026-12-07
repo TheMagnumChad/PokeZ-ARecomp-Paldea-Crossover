@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-za-uniform-shorts-albedo-01",
+  "purpose": "Repeat the working top and shorts replay with the donor albedo on the shared lower stock path to observe shorts and retained accessories",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 335,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-avatar-za-uniform-shorts-albedo-01.json"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+ "label": "xw-time-handoff",
+ "purpose": "XW timing (handoff) for the boot-set guess: W21 verify_output(deep=True) over the boot set's outputs, then over every active step's (manifest, sizes, SHA-256; read-only). The BH hard-link compose is not timed (production handoff refuses the fixture; bounded at 161k links by the p1_wrlv overlay manifest). Writes only D:/Games/Paldea/temp/xw/timing/handoff.json. Fixture image; no game launch. Not queued.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XW_timing2.py",
+  "handoff"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "BX_SV_FIXTURE": "1"
+ }
+}

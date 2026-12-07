@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-lh-fly-mega-nj-01",
+  "purpose": "W18 Flygon with Flygonite and NG real portraits. Run after the Absol control passes. Clear the stock resident and fight a fixed level-12 non-Alpha Fletchling in Wild Zone 1. Review early R deployment, ZL move palette, and captures around the three right-stick clicks. Pass when the named active partner visibly Mega Evolves. Corroborate with the native success profile and Mega model reads.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NJ_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NJ_flygon_mega_01.json"
+  ],
+  "qa_save_seed": "stock-wild-target-01",
+  "hidden": true,
+  "muted": true
+}

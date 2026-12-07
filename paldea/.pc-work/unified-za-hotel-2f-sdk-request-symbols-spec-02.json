@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-hotel-2f-sdk-request-symbols-02",
+  "purpose": "Seal the exact sized SDK function entry for the verified synchronous return address",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_hotel_2f_sdk_request_symbols.py"
+  ]
+}

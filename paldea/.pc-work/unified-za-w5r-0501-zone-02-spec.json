@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w5r-0501-zone-02",
+  "purpose": "W5R step 3 (reg-02): same route and inputs as zone-01, plus the area zone container: W4 p1_0501 area scene with one SubScene link ../p1_0501/sub_scene/p1_0501_zone_/p1_0501_zone.trscn (cloned from stock t1->t1_zone) and an empty p1_0501_zone scene. Pass gates in order: area_zone_polls small (stock 8, zone-01 120), zone_names_built, w5r_zone_reads lists the _pokemon_spawner leaf, spawner_setup_seen, spawn_attempt_seen, a wild Pokemon in frames.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 420,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5R_native.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w5r-0501-zone-02.json"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-sb-tera-continue-01",
+  "purpose": "After the za-mh-47 build and smoke. Fresh native Continue from the authenticated paid run. A read-only probe requires one Stellar Shard and effective Stellar on the same slot. No live Medali menu or refusal dialogue is driven. Event/party-picker wiring remains pending.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SB_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SB_sb-tera-continue-01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

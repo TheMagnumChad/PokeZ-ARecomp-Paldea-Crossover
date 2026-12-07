@@ -1,0 +1,12 @@
+{
+  "label": "bd-poco-v01",
+  "purpose": "After W5R zone-04 confirms a spawn and the lead reviews its captures, mount the sealed Violet Poco layer on streamed p1_wrld with W5R lottery host-02. Check the p1_wrld draw, record, zone name, container and spawner leaf reads, slot 21, slot 53 and the picker. Review the captures for a wild Pokemon from the Violet pool.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 480,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BD_poco_run.py",
+    "--run"
+  ]
+}

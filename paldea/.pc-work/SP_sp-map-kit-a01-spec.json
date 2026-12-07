@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-sp-map-kit-a01",
+  "purpose": "Hidden muted SV map in kitakami on mh-52 (sp-map): own atlas + one Player pin, L cycles Paldea/Kitakami/Blueberry/Lumiose pages, no pin off the own page. Review captures.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SP_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SP_sp-map-kit-a01.json"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-map-area-live-01-build",
+  "purpose": "Observation-only live read of the map area selection (owner 0xa7df80 / selector 0xa7e5dc at 0xa7e420): build",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_map_area_live_read.py",
+    "build"
+  ]
+}

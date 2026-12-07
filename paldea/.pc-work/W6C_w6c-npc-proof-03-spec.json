@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-npc-proof-03",
+  "purpose": "W6C Fix 2 proof: same route as proof-01/02 (arrive, stand through the dawn reload, eight 45-degree camera turns). New in proof-03: East/North/West spawner names are registered in placement_npc_spawner_transform (9 Driver groups). South is the negative control with no transform row. The stock Driver at (+5,+5) is the positive control. Expect East boy_m, North jogger_f, West schoolkids_f (new appearance alias) and the Driver, and NO South actor; confirm with the outfit archive reads in W6C_trainer_battles.md (Fix 2).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-npc-proof-03.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

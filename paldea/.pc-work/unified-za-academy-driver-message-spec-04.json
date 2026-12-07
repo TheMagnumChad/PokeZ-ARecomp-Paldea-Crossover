@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-academy-driver-message-04",
+  "purpose": "Identify the exact taxi greeting with both reviewed clauses and report label metadata only",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_driver_message.py"
+  ]
+}

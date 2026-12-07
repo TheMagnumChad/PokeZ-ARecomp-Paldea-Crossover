@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-taxi-destination-event-02",
+  "purpose": "Resolve the exact Gare taxi selector to its native event",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 13,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_taxi_destination_wiring.py",
+    "--event"
+  ]
+}

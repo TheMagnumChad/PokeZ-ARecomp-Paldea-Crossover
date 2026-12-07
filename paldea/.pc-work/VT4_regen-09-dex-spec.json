@@ -1,0 +1,16 @@
+{
+ "label": "vt4-regen-09-dex",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1800,
+ "purpose": "VT4 Compass regeneration step 9/11 (W17): species-remap-01 has no slots for the 9 Compass forms (W12 remap owner); then W17_mount --dry-mount; PN_dex REFUSES Compass personal/dex text by design (PN_dex.py:178-182) and R_pokedex_order pins a Violet dump (re-pin): both owner decisions, no spec. Static data job (no game launch); never beside the queue. Writes only new labels ['D:/Games/Paldea/pc-agent-20261114/private/w17/overlay-compass-01', 'D:/Games/Paldea/pc-agent-20261114/private/w17/dex-plan-01-compass.json']; refuses if they exist. ~10 min, ~0.2 GB. Run `VT4_regen.py dry dex` first.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT4_regen.py",
+  "run",
+  "dex"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

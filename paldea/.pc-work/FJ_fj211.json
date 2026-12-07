@@ -1,0 +1,35 @@
+{
+  "label": "fj211",
+  "stop_frame": 15600,
+  "capture_frames": [
+    9800,
+    10200,
+    10400,
+    10600,
+    11000,
+    11400,
+    11800,
+    12200,
+    12600,
+    13000,
+    13400,
+    13800,
+    14200,
+    14600,
+    15000,
+    15400
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9000:RSTICK_RIGHT:90,9400:RSTICK_RIGHT:90,9800:STICK_UP:5400",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "w4_area_ingredient": {
+    "area": "p1_vga1",
+    "w4t2_fixture": "p1_vga1-w4t2c",
+    "travel_position": [
+      2545.0,
+      80.908,
+      -925.0
+    ],
+    "bw_light": true
+  }
+}

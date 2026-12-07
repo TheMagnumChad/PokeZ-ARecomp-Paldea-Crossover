@@ -1,0 +1,17 @@
+{
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MP_den_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MP_gi2-raid-mp-o-02.json"
+  ],
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "FT_BC": "on",
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "label": "paldea-unified-za-gi2-raid-mp-o-02",
+  "purpose": "After MH_mh-33-build-spec.json and the mh-33 smokes (play/continue 34). TR-ML-1a/1b CONTROL on the mh-33 host (DEPENDS ON za-mh-33 BUILT + layer ML/raid-den-trace-01: placement rows for boss cv0014, the stock Noibat site, with its crystal/beam/model removed from the unconditional leaf). Observe mode, no clear: fast-travel to the den. Pass: '[raid-den] installed 1 mode=observe hooks=2/2', one '[raid-den] read boss=14 kind=gone answer=0 apply=0' (and kind=burst) AND crystal+beam+den model visible in captures 3600..5400 (spawned only by the rows). Fail A: no read line = the area never reads placement conditions through 0x393b8. Fail B: read line but objects absent = row spawn of non-NPC templates does not work (TR-ML-1b; fallback host spawn). Hidden, muted, private save copy.",
+  "timeout_seconds": 3600
+}

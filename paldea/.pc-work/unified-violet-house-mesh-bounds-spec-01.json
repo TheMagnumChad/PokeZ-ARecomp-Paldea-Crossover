@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-house-mesh-bounds-01",
+  "purpose": "Compare the exact main-only House mesh and buffer candidate bounds with its translated collider.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 14,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_house_mesh_bounds_probe.py"
+  ]
+}

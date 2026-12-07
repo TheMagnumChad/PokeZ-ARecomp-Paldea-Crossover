@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-violet-hotel-house-model-stage-01",
+  "purpose": "Compose the verified Violet house model inside the native Hotel Z scene wrapper using private QA inputs",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_hotel_house_stage.py",
+    "--ingredient",
+    "violet-hotel-house-a02-model-01"
+  ]
+}

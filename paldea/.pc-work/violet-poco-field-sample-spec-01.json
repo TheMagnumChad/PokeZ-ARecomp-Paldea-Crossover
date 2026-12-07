@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-poco-field-sample-01",
+  "purpose": "Read exact player position and nearby live actor identities from the private Poco Path trail save",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_poco_field_sample.py"]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-stock-wild-table-store-return-verify-01",
+  "purpose": "Attribute every matched stock table-store owner entry to its exact supported return form",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 26,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_table_store_return.py"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-mother-lua-method-dependencies-01",
+  "purpose": "Collect bounded dependency metadata from the three registered Violet MotherBehavior methods",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 65,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_mother_method_dependencies.py"
+  ]
+}

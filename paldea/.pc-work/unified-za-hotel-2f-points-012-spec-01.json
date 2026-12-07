@@ -1,0 +1,9 @@
+{
+  "label": "paldea-unified-za-hotel-2f-points-012-01",
+  "purpose": "Replay the original elevator approach and first confirmation with only display points 0, 1 and 2 marked",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 335,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-hotel-2f-points-012-01.json"]
+}

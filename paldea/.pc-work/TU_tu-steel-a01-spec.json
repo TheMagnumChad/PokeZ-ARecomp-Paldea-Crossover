@@ -1,0 +1,20 @@
+{
+  "label": "paldea-unified-za-tu-steel-a01",
+  "purpose": "Amarys trial start, contact and timer control, and authenticated gate",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TU_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TU_tu-steel-a01.json"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "W6T_PROFILE": "stock",
+    "LARECOMP_TU_FLIGHT": "1",
+    "LARECOMP_QA_BC_WRLD": "1",
+    "LARECOMP_QA_BC_ROYALE": "1"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-academy-fieldnpc-progression-03",
+  "purpose": "Check the exact 39 uniquely owned Violet Academy desk-class prototype bodies for a persistent scenario-key branch",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 50,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_fieldnpc_progression.py",
+    "--admitted-scope"
+  ]
+}

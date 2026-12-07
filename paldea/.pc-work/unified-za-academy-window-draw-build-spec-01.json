@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-window-draw-build-01",
+  "purpose": "Relink the graded private host with a bounded read-only Academy window draw observer",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 210,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/build_za_academy_window_draw_host.py"
+  ]
+}

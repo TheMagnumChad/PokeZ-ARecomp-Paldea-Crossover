@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-estate-stair-entry-candidates-01",
+  "purpose": "Name the one exact archive and one exact table from the existing 25 starter-entry reads",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_estate_stair_entry_owners.py",
+    "--story-candidates"
+  ]
+}

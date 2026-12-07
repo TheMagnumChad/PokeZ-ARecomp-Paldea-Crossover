@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-plus-store-followup-01",
+  "purpose": "Identify the exact Plus-state store destination and check its next local reader in the sealed caller window",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/verify_violet_academy_plus_store.py"
+  ]
+}

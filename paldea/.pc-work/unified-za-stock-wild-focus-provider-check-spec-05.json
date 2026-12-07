@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-stock-wild-focus-provider-check-05",
+  "purpose": "Verify the completed native provider sequence and follow the exact holder through its caller",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_wild_preview_provider.py",
+    "--before-sha256", "cb2e70461604a0c64781a102052a3c5aa414f221159ef6a4119658b45046c3f4",
+    "--lock-sha256", "8c1f3de23fd97157d5752591836ac56627a2bc6bd705de7f11c744f78323dc65"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-menu-confirm-input-sources-01",
+  "purpose": "Locate the original base of the forwarded result arithmetic and the earlier Academy caller inputs",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_menu_confirm_callers.py",
+    "--input-sources"
+  ]
+}

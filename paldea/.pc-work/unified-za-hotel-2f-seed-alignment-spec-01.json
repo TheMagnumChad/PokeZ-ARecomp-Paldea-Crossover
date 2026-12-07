@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-hotel-2f-seed-alignment-01",
+  "purpose": "Check the existing 2F seed against a 1F door calibration and the exact triangulated stock 2F ground without a native run",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 36,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_2f_seed_alignment.py"]
+}

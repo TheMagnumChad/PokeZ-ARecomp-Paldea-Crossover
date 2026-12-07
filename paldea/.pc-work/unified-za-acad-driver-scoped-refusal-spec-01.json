@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-acad-driver-scoped-refusal-01",
+  "purpose": "Verify the exact private diagnostic needed to distinguish the Academy refusal from the paid farewell",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 60,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_driver_scoped_refusal.py"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+ "label": "vt5-bi-items-compass-01",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1800,
+ "purpose": "BI_items on Compass itemdata (69 rows: 64 prices) + Compass item names/descriptions (writers text banks). AFTER VT4_regen step 01 (writers apply). New label w19/items-compass-01 (wrapper refuses if it exists). Static, ~5 min. No game launch.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT3_compass_run.py",
+  "BI_items.py",
+  "--writers",
+  "--set",
+  "STAGE=D:/Games/Paldea/pc-agent-20261114/private/w19/items-compass-01",
+  "--",
+  "stage"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

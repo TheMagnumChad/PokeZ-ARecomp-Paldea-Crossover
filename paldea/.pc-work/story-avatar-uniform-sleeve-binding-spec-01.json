@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-uniform-sleeve-binding-01",
+  "purpose": "Check the exact stock and grafted cloth palette accounting and compare shared arm records in the two pinned p0 skeletons",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_sleeve_binding.py"
+  ]
+}

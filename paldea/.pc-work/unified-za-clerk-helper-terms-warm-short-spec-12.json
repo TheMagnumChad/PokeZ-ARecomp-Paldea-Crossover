@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-clerk-helper-terms-12-warm-short",
+  "purpose": "Short probe-only train replay (stops at f5300) for the clerk ctx slot watch and factory ctx probe",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_clerk_helper_terms.py",
+    "warm-short"
+  ]
+}

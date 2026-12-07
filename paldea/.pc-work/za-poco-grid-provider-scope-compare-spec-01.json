@@ -1,0 +1,15 @@
+{
+  "label": "paldea-za-poco-grid-provider-scope-compare-01",
+  "purpose": "Compare the two released original per-invocation provider and dispatch controls",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_provider_scope_compare.py",
+    "--poco-sha",
+    "b3dd6c85841faab889260f95fe0b2c8b0aabfa645cd2d6fa20d88bcd7fb0fbae",
+    "--stock-sha",
+    "4ebf4b31be575fd4e75c60f14bcbff9ffcaf1a8b3d58131c2383a9f9506cadcc"
+  ]
+}

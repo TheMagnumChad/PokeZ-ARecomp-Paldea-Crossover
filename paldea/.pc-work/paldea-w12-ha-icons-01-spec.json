@@ -1,0 +1,15 @@
+{
+  "label": "paldea-w12-ha-icons-01",
+  "purpose": "Build the HA form icons, the 9 missing icons included. Checkpoint every portrait. Rerun if repeat is true.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/HA_build.py",
+    "icons"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  }
+}

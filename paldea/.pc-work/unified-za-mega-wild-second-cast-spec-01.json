@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-mega-wild-second-cast-01",
+  "purpose": "Re-lock on the retained stock Wild Zone 1 route and test one ordinary Y before dawn",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_mega_wild_second_cast.py",
+    "--run"
+  ]
+}

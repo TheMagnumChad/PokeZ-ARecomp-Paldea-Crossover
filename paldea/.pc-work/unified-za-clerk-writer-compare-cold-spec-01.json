@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-cl-wcp-c3",
+  "purpose": "Verify the same actor-bound completion check on the signed Academy Continue",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 120,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_station_clerk_writer_compare.py",
+    "cold"
+  ]
+}

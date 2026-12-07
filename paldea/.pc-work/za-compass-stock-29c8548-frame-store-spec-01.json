@@ -1,0 +1,13 @@
+{
+  "label": "paldea-za-compass-stock-29c8548-frame-store-01",
+  "purpose": "Project the stored source lane and supported-path dominance of the exact original frame store",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_29c8558_target.py",
+    "--frame-store"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-hotel-elevator-menu-01",
+  "purpose": "Open and observe the original elevator floor list after the proven stock dialogue without selecting a floor",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 210,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-hotel-elevator-menu-01.json"
+  ]
+}

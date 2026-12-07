@@ -1,0 +1,11 @@
+{
+  "label": "academy-stock-actor-name-peer-01",
+  "stop_frame": 3050,
+  "capture_frames": [2420, 2568, 2625, 2960],
+  "input": "900:A:10,2530:RSTICK_RIGHT:78",
+  "trace_reads": true,
+  "fs_read_ordinal": 821,
+  "qa_save_seed": "academy-registry-entry-01",
+  "render_at_1x": true,
+  "academy_area_registry_ingredient": "academy-registry-own-scene"
+}

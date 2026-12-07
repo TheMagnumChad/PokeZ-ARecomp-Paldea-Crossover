@@ -1,0 +1,9 @@
+{
+  "label": "hotel-2f-points-012-01",
+  "stop_frame": 5180,
+  "capture_frames": [4510, 5030],
+  "input": "900:A:10,2910:RSTICK_RIGHT:40,3240:RSTICK_RIGHT:40,3570:STICK_LEFT:14,3880:STICK_UP:30,4250:STICK_UP:10,4680:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-elevator-2f-save-01",
+  "scene_identity_ingredient": "hotel-2f-points-012-01"
+}

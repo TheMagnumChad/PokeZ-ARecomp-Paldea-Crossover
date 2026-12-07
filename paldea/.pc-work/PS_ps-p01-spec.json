@@ -1,0 +1,18 @@
+{
+  "label": "paldea-unified-za-ps-p01",
+  "purpose": "PS: Penny's real finale battle at Mesagoza (SV team_0190_pre_start botan, p1_msc1 (2392.52,142.59,-1753.48) yaw 0) on the city + W6T composite mount (PS_layer: DY city-02 / CE doors-01, tf22 W6T, OZ oz-ap2-tf22, W24 REV 04 oz-ap2-tf22-ozsv). Run DY gates first (ci-mesa-a01, ce-mesa-south-a01 receipts). Route: Mesagoza south gate seed -> door into p1_msc1 -> hold forward up the main street along x 2392.5 until Penny blocks the road at the foot of the Academy stairs -> A taps (Fix 21 stock pre-battle call, name \"Penny\") -> ZL + move cycle. Check: the city loads (CE/DY reads), her SV model stands in the courtyard, the call and tf22 name show, the battle starts. Contact timing (~f14600-15200) is an estimate from DY's walk; unmeasured.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/PS_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/PS_ps-p01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1",
+    "W6_TALK": "tf22"
+  }
+}

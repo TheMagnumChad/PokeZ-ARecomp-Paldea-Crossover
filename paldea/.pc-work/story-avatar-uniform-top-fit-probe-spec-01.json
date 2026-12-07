@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-violet-uniform-top-fit-probe-01",
+  "purpose": "Verify the exact held stock upper-body primary binding and measure the original donor top's waist hem and skin parts",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 42,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_top_fit_probe.py"
+  ]
+}

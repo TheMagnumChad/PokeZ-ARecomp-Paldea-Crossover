@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-za-wardrobe-wide-companion-owners-01",
+  "purpose": "Name two exact retained Wide and Kiss-Pattern preview reads without opening their packs",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_za_wardrobe_bottoms_attribution.py",
+    "--paired-owners"
+  ]
+}

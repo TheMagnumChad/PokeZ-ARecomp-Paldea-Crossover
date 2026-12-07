@@ -1,0 +1,16 @@
+{
+ "label": "vt4-regen-03-w12-03b-plan",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 1800,
+ "purpose": "VT4 Compass regeneration step 3/11 (W12): plan only; the same globals for tables/seal (run_step reuses them). Static data job (no game launch); never beside the queue. Writes only new labels ['D:/Games/Paldea/pc-agent-20261114/private/w12/mods/w12-sv-pokemon-scratch-compass']; refuses if they exist. ~5 min, ~0.01 GB. Run `VT4_regen.py dry w12-03b-plan` first.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/VT4_regen.py",
+  "run",
+  "w12-03b-plan"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

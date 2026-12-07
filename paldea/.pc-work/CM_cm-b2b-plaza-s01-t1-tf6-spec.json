@@ -1,0 +1,20 @@
+{
+  "label": "paldea-unified-za-cm-b2b-plaza-s01-t1-tf6",
+  "purpose": "Hold until w6c-yng1-a09 shows a battle and unified-za-w4d-b2b-st01 passes. stock W6T with sealed W4D assets hard-linked into private hidden QA. Arrive at the Central Plaza view and check field control and scenery. All 60 placed League Club trainers are skipped doubles in this profile. Check the empty trainer container and absence of W6T battles.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6T_trainers.py",
+    "--dlc",
+    "--stock",
+    "--doubles",
+    "skip",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CM_cm-b2b-plaza-s01-t1-tf6.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

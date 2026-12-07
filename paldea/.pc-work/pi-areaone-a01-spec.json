@@ -1,0 +1,19 @@
+{
+  "label": "paldea-unified-za-pi-areaone-a01",
+  "purpose": "Hidden, muted p1_wrlv walk through South Province Area One grassland near Los Platos. Sweep the camera and record each field leg. Use the mounted bd01 encounter pools with the W12-02 model catalog and W16 v7-mn. Review frames for visible wild actors and correlate species, level and location with bd01 reads and lottery output. Do not count w501 controls or fixed gift actors as natural encounters.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/PI_run.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/pi-areaone-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500"
+  }
+}

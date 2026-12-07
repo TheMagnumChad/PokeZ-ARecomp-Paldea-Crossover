@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-compass-encounter-roster-restore-01",
+  "purpose": "Identify the only missing base-Paldea species and form, and stage its complete original eligible rows with the exact Compass table on private D:",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_encounter_compat.py", "--stage-roster"]
+}

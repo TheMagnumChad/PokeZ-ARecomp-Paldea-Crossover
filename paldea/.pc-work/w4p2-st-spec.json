@@ -1,0 +1,27 @@
+{
+  "label": "w4p2-st",
+  "purpose": "W4P2 STAGE (static, no game; lead slot). Recomposes p1_wrlv from lod,water,clod,detail,wmat,w4t,w4c,town,grass with fk-all-st's env plus W4T_CLIFF_LOD=pin (SV detail models draw lod0 at every LOD level), W4T_CLIFF_FADE=min (DepthFadeDistance 1e-4) and W4T_CLOD_SHADOW=off (241 clod rows CastShadow 0). Only the w4t _cliff part is rebuilt (pure-Python in-place patches, ~1,580 files); tile parts and other layers are kept. Restore the default world afterwards with fk-all-st-spec.json.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4V_layers.py",
+    "--stage-apply",
+    "p1_wrld",
+    "lod,water,clod,detail,wmat,w4t,w4c,town,grass"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4V_DETAIL_COL": "none",
+    "W4V_WATER_LOD": "resident",
+    "W4V_CLOD_LEVEL": "streamed",
+    "W4C_COL_BANDS": "m,l,xl,xxl",
+    "W4TOWN_COL": "sv",
+    "W4_SRT_VERSION": "2",
+    "W4T_IDX": "keep",
+    "W4T_CLIFF_LOD": "pin",
+    "W4T_CLIFF_FADE": "min",
+    "W4T_CLOD_SHADOW": "off"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-compass-trainer-compat-01",
+  "purpose": "Read only the exact stock TrainerData and reflection keys and compare the supplied Compass roster by unique reflected trainer identity",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 55,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_trainer_compat.py"]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w17-habitat-overlay-a01",
+  "purpose": "Lead only after CT Habitat A02 qualifies w17-habitat-host-02 and the CW build closes. Replay private/w17-habitat-overlay-host-01 and check the rendered masks and CT location labels for Fletchling, Fletchinder and Houndour.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 480,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CW_habitat_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CW_habitat_a01.json"
+  ]
+}

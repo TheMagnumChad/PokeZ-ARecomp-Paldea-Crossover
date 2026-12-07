@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-bedroom-three-parts-stage-01",
+  "purpose": "Stage exact bedroom Sections 0 and 2 at distinct aliases for the verified direct Section 1 private fixture",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_three_parts.py"
+  ]
+}

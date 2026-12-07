@@ -1,0 +1,47 @@
+# UF · Violet doorway audit and release staging
+
+The local Violet census confirms **38 exterior-to-interior reciprocal pairs** and **14 return-only room records**. The earlier estimate of 65 pairs could not be reproduced. The per-door table records the exterior scene and position, the interior scene and spawn point, both offsets and fade types, and disposition. It lives on private D: alongside the new stage. [Doorway table](D:/Games/Paldea/pc-agent-20261114/private/oy-doors-02/audit.md)
+
+| Reciprocal pairs | Count | Release disposition |
+|---|---:|---|
+| Gym receptions and the Medali Eatery | 8 | Seven gyms and the Eatery join W21 through `oy-doors-02`. The existing DU room imports supply the geometry. |
+| Academy lobby | 1 | Retained CE pair with its existing story gates. |
+| Mesagoza salon and sandwich shops | 6 | Retained DY pairs with real interiors. |
+| Player house | 1 | Retained OY/PU opening pair. W21 still needs the opening state and trigger producer. |
+| Zero Gate | 1 | CE placeholder. The actual room is unavailable. |
+| Other reciprocal pairs with blockers | 21 | Fourteen rooms have no verified import. Six require their Area Zero or DLC exterior stage. Artazon needs its original stopper wired into the release. |
+
+The 14 unmatched returns point to three town scene families. Targeted inspection found no reciprocal map-change records there, and the W4Town inventory supplied no matching placed roots. BZ covers 4,083 resolved scene members and two unresolved source paths. The 38 confirmed pairs have 30 black/black and eight gym/black transition records. The new links use OY's native fade in both directions, with Violet's offsets and fade labels in the audit. Gym-specific presentation remains unverified. The 113 menu-only records have no scene destination. Pokémon Centers use outdoor counter services. Team Star's current work covers outdoor gates and barrage areas. [Source census](BZ_transitions.md) · [Outdoor gate work](EG_star_barrage.md)
+
+| Historical CE stage | Count |
+|---|---:|
+| Mesagoza exterior-to-city gates | 4 |
+| Academy lobby | 1 |
+| Pokémon Center QA placeholders | 4 |
+| Zero Gate and Area Zero descent QA placeholders | 2 |
+
+`LARECOMP_PU_DOOR=1` enables the new Violet W21 ingredient and seals the PU switch with a host that carries the module. ST checks both aliases of each required room root and door leaf before the mount. The stage holds 610 verified members. Static fixtures tested fresh leaf insertion, composition over an existing CE leaf, and eight matching registry additions. The stage introduces no NPC transform rows. W21 passed 35 tests, the 103-step install check, the runtime check and the layer check. [Generator](UF_doors.py) · [Stage manifest](D:/Games/Paldea/pc-agent-20261114/private/oy-doors-02/manifest.json)
+
+The three private specs cover the Academy, Cortondo gym and a sandwich shop, with frames immediately before and after the attempted crossings. Academy and shop use the DY city geometry without its outdoor resident layer, which has ten unresolved material references. Academy temporarily enables its two existing contacts in the QA copy. `BF_spec_lint.py --deep` passed all three. Live thresholds and movement await the lead's slot. W21 found no eligible sealed BC6 host, leaving production handoff unverified. [Replay list](D:/Games/Paldea/temp/uf-new-specs.txt)
+
+## UM
+
+`kn-04-um` stages 14 more interiors from the local Violet copy using the KN SubScene importer. All 14 passed landing, collision and reference readback. The resident stage has 114 mapped rows with `createScenePath='./'` and no pending appearances. The separate DY material layer supplies 78 members for the ten unresolved resident selectors. The room material companion supplies 44 members for nine additional selectors. The combined resident and room fixture found zero strict reference errors.
+
+`oy-doors-03` stages 21 release pairs across the same 38 reciprocal source records. Twelve of the newly imported rooms can link to the release exterior. Artazon adds the thirteenth new pair with an entry guard based on its original stopper flags. The six prior Area Zero and DLC exterior blockers remain. The newly imported unlocked Zero Lab also needs its Area Zero exterior, and the lighthouse needs the original `legend_0100` stopper implementation. These two discoveries leave eight blocked reciprocal pairs. SV endpoint transforms, offsets, camera-back metadata and fade labels are recorded. The Z-A door donor supplies the fade, and the SV gym-specific presentation still needs native work. [Artazon host handoff](UM_merge.md)
+
+W21 and ST consume the new revision and its table and material companions. The graph rose from 103 to 105 steps for the room imports and DY material staging. The existing doorway step now produces the revised door stage and its material companion. All 35 install tests, both W21 checks and the layer check passed. A private static mount composed all 21 room registry entries and four NPC tables. The full check found no eligible sealed BC6 host, and Artazon needs a fresh host label carrying the new guard. [Full check log](D:/Games/Paldea/temp/um-w21-install.txt)
+
+The private replays cover Cascarrafa's salon and sandwich shops in Levincia and Zapapico. Each collects frames before and after both thresholds and checks for ordered exterior, interior and exterior reads. All three passed deep lint with longest mount paths of 257–258 characters. The lead's native slot is still needed to confirm traversal, residents and the Artazon guard. [Replay list](D:/Games/Paldea/temp/um-new-specs.txt)
+
+## UV
+
+`oy-doors-04` has 22 staged release pairs across the same 38 reciprocal source records. The added lighthouse pair links the opening’s Poco Path exterior to `p1_um13` with Violet’s two poses and arrival offsets. SI sets `PLD_EK_S1_LH_0185` after Arven’s scene and TZ consumes it for the lookout. The new guard uses that flag. Violet’s own `legend_0100` stopper calls demo `d110`. A fresh PU host and the opening flag producer are needed for release use, and the original demo remains open. [Host handoff](UV_merge.md)
+
+`p1_az0b-uv01` stages the distinct Violet crater root with 16 streamed or resident blocks and 6,301 colliders across 8,133 members. The static slot used the source materials, so the W4Z shader conversions still need the lead’s material pass. The private mount reuses the effective W4 Paldea revisions of 19 shared observatory and cliff render members. The English place-name companion supplies nine source-backed labels. The W5 projection reads the separate `encount_data_atlantis` bank and admits 36,276 points in 10 pools across 23 W16 species/forms. It is private staging data awaiting a W5 native area binding. [Geometry receipt](D:/Games/Paldea/pc-agent-20261114/private/claude2/w4-staging/p1_az0b-uv01/overlay/overlay-manifest.json) · [Encounter receipt](D:/Games/Paldea/pc-agent-20261114/private/uv-az-spawns-01/manifest.json)
+
+`uv-area-doors-01` stages nine routes and eight room roots. The actual upper and lower Zero Gate rooms replace the placeholder in the private mount. Violet’s elevator and descent anchors link the gate rooms to the first plateau. Four research station pairs join the shared crater leaf. Each Zero Lab leaf adds one contact. The progression plan binds the group switch to `sdc02_0250` and retains the `sdc02_0254` stopper state and the unlocked return’s vertical offset. The switch and stopper callbacks, original rim and return volumes, and gate elevator animation still need native integration. The stock Z-A door supplies the private threshold interaction. [Area doorway receipt](D:/Games/Paldea/pc-agent-20261114/private/uv-area-doors-01/manifest.json) · [Progression plan](D:/Games/Paldea/pc-agent-20261114/private/uv-area-progression-01/zero-lab.json)
+
+The remaining DLC reciprocal blocker is Mossui Community Center, `objects_un_dlc1_t10hall_door01` in `town_t10_field_streaming_m` ↔ `a_t10_i01_event/map_change` in `p1_drm1`. The room import and black/black reciprocal records already exist. Add the contact to the effective Kitakami root and register the room and its local tables in the same mount. W4D’s versioned outdoor roots are `p1_dk1b` and `p1_db2b`; W21's parity output composes them as `p1_dk1v` and `p1_db2v`. Resolve the selected root at composition time, patch both root aliases and merge its door leaf, preserving the Violet arrival offsets. Mossui still needs a native threshold pass. The audited reciprocal set has no Blueberry exterior pair. Blueberry Academy’s separate exterior still needs its own staged root and anchor validation before connecting it to the Terarium and EB room routes. [Door audit](D:/Games/Paldea/pc-agent-20261114/private/oy-doors-04/audit.md) · [DLC root map](W4D2_dlc_parity.py)
+
+W21’s existing UF step now produces revision 04. UV adds one opt-in QA step for Area Zero. The full check validated 109 steps, up from UM’s 105 with UV and the concurrent league, Titan and Team Star QA steps. The 35 install tests, runtime check and layer check passed. W21 verified all seven doorway and crater outputs against their receipts. Both fresh replay specs passed deep lint, and targeted private mounts passed against the relevant W4 inputs. Native traversal, story behavior and the release host remain unverified. [Full check log](D:/Games/Paldea/temp/uv-w21-install-final.txt) · [Replay list](D:/Games/Paldea/temp/uv-new-specs.txt)

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-sn-list-a01",
+  "purpose": "Browse the SN Travel Spots list without confirming (review gate input)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SN_replay.py",
+    "sn-list"
+  ]
+}

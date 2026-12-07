@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-lh-fly-mega-01",
+  "purpose": "TASK LH: Mega Flygon by save seed on the W18 stack (needs AS_run_w18_mega.py --repin done and w18-flygon-stats). Same route and captures as lh-abs-mega-01 with party slot 2 = base Flygon Lv100 holding Flygonite (2686). Run only after the Absol spec shows how a stock Mega looks.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/LH_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/LH_flygon_mega_01.json"
+  ]
+}

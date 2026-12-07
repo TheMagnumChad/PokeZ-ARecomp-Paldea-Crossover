@@ -1,0 +1,22 @@
+{
+  "label": "paldea-unified-za-station-bench-saved-pose-02",
+  "purpose": "Join the matched final Stay and Adieu choice to the existing stock bench Save and fresh Continue, verifying each private main and the six ordered party prefixes",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_station_bench_saved_pose.py",
+    "--matched-consent",
+    "--save-receipt-sha256", "0a581252e608a79a586960370ba8b757daca9c34b589ae5a74958c76f44c80af",
+    "--reload-receipt-sha256", "e4e4abfb8a666a5dbfbdfb77c7ff479b1c48d7c49ef18b0164ffa56df3c6c4f6",
+    "--main-sha256", "59a39fc0c7b084adc24a6a62779b91eae18e2cd3f402e36ad4286e0a3615e159",
+    "--bench-frame-sha256", "28eda5a99510c6f2dec3e0cde3794724cdb21dc01d40b6f93cc0723b8afd6dd0",
+    "--menu-frame", "14320",
+    "--menu-frame-sha256", "300facf8029b809dc034b1372e7f7ec7b341724722543dc2eb322d3cd1d89764",
+    "--save-frame", "14770",
+    "--save-frame-sha256", "a4a7c98e105ab6bb5fb1df0e83715ac0880baac425ae72e84b26c92af3e66a2f",
+    "--reload-frame", "2900",
+    "--reload-frame-sha256", "05ccab406b998e99171b8db4186098425388eb6d9ff6460806f7c29c838cb5c2"
+  ]
+}

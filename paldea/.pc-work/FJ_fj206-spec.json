@@ -1,0 +1,17 @@
+{
+  "label": "paldea-fj206",
+  "purpose": "After the W4D2 Kitakami stack verify succeeds, approach the Okidogi attendant, interact and check for the native Rogue arena, the matching model and bousou cfg, boss HP and damage. After victory check field return, attendant removal, fixed Okidogi appearance, the ball attempt, capture or failure, and repeat interaction. Review trace and frames separately for each outcome.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DS_dlc_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj206.json"
+  ],
+  "required_manifest_path": "D:/Games/Paldea/pc-agent-20261114/private/claude2/w4-staging/p1_dk1v/overlay/overlay-manifest.json",
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

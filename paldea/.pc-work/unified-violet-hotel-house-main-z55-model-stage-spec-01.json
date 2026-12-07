@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-violet-hotel-house-main-z55-model-stage-01",
+  "purpose": "Reuse the exact shifted House render files with the original Hotel collision for a matched arrival diagnostic",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 15,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_hotel_house_swap.py",
+    "--ingredient",
+    "violet-hotel-house-main-z55-model-01",
+    "--reuse-shifted-render"
+  ]
+}

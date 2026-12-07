@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-after-mother-late-owners-01",
+  "purpose": "Name only the three exact original archive ranges that appeared while the first family dialogue advanced",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_after_mother_owner_attribution.py"
+  ]
+}

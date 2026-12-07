@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-lh-fly-mega-route-03",
+  "purpose": "Mega Flygon (W18, stats 100/180/100/30/100/130) on MO fixed Absol route_03 timeline (post-dawn move, partner redeploy, spaced Mega clicks).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/LH_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/LH_flygon_mega_route_03.json"
+  ]
+}

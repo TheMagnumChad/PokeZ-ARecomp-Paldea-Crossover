@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-violet-courtyard-b5-contact-verify-01",
+  "purpose": "Verify the exact calibrated native contact inputs and full collider reads for both private runs",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 17,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_courtyard_block5_native.py",
+    "courtyard-b5-sweep",
+    "courtyard-b5-origin"
+  ]
+}

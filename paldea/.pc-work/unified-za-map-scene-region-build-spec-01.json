@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-map-scene-region-build-01",
+  "purpose": "Relink private atlas views with the live scene region and the controller L in-map switch",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_map_scene_region.py",
+    "--build"
+  ]
+}

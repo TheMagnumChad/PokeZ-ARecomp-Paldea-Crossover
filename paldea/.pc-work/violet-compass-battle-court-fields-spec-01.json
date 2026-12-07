@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-compass-battle-court-fields-01",
+  "purpose": "Verify exact court template families and the established inline ScenePoint position fields without exporting coordinates",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_battle_court_fields.py"]
+}

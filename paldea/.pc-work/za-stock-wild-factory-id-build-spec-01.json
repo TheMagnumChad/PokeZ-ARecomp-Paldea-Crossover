@@ -1,0 +1,13 @@
+{
+  "label": "paldea-za-stock-wild-factory-id-build-01",
+  "purpose": "Build a private stock library with the two released return-zero actor markers and their bounded read-only identity join",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1660,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_stock_wild_factory_identity.py",
+    "build-private"
+  ]
+}

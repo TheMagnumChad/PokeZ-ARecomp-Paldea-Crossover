@@ -1,0 +1,60 @@
+{
+  "label": "th-b0",
+  "stop_frame": 12850,
+  "capture_frames": [
+    11480,
+    11512,
+    11600,
+    11790,
+    11812,
+    11875,
+    11912,
+    11965,
+    12012,
+    12075,
+    12112,
+    12185,
+    12642,
+    12662,
+    12740
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9200:STICK_LEFT:6,9224:A:8,9260:A:8,9320:STICK_UP:6,9344:A:8,9380:A:8,9440:STICK_RIGHT:6,9464:A:8,9500:A:8,9560:STICK_DOWN:6,9584:A:8,9620:A:8,9720:A:10,9780:A:10,9840:A:10,9900:A:10,9960:A:10,11500:R:10,11800:STICK_UP:300,11900:ZR:90,12650:R:10",
+  "trace_reads": true,
+  "qa_save_seed": "mh-smk-play-09",
+  "render_at_1x": true,
+  "ja_ride": {
+    "revision": 2,
+    "travel_position": [
+      2662.0,
+      11.27,
+      -753.0
+    ]
+  },
+  "w8_ride_env": {
+    "LARECOMP_QA_RIDE": "1",
+    "LARECOMP_QA_RIDE_DASH_BUTTON": "zr"
+  },
+  "ja_ride_host": {
+    "module": "ja-ride",
+    "env": {
+      "LARECOMP_JA_RIDE": "b"
+    },
+    "log_prefix": "[ja]",
+    "expect": "Travel to p1_wrlv and finish tutorials before f11480. R at f11500 mounts Miraidon (pm1103_12_00); verify the named carrier and category 0 to 2. Frame pairs show seated idle, move, the ZR edge, ZR release while moving, return to seated idle, and R dismount at f12650. Inspect hands, hips and feet against the carrier in each state, and verify on-foot restoration. Same continuous stick input spans ZR press and release. Require dash to stay gated while ZR is held."
+  },
+  "lv_expect": {
+    "gate": "locked",
+    "ability": "dash",
+    "flag": "FSYS_RIDE_DASH_ENABLE"
+  },
+  "function_profile": {
+    "frames": [
+      11475,
+      12775
+    ],
+    "entries": [
+      "70029a1644",
+      "700021f450"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a21",
+  "purpose": "W6C Fix 19 variant a21 (a20 review). a20c (Distan row, our s14) battles; a20b (Distan row, poke1 Spinarak with Binacle moves Water Gun/Bubble Beam, not learnable) stalls. Spinarak is stock trainer-usable (Ev_m03_1300). This run: FULL Fix 19: our setup (short trid, our header, our s14, Fix 18 slots) with a legal stock-pack party: W12 Tarountula dropped, Spinarak L5 [Poison Sting, String Shot, Absorb]. Same boot, taps and captures as a20. Readout (W6C_trainer_battles.md Fix 19): a21b battles: move legality, not species; a21 battles: ship W6L; a21 stalls + a21c battles: header.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_t1_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a21.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

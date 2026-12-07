@@ -1,0 +1,20 @@
+{
+  "label": "supplied-station-final-prompt-02",
+  "stop_frame": 5590,
+  "capture_frames": [
+    2720,
+    3100,
+    3490,
+    3800,
+    4160,
+    4420,
+    4750,
+    5000,
+    5240,
+    5530
+  ],
+  "input": "900:A:10,2800:STICK_DOWN:36,3200:STICK_LEFT:24,3550:STICK_UP:200,4040:A:10,4310:DOWN:10,4550:A:10,5110:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-station-concourse-03",
+  "render_at_1x": true
+}

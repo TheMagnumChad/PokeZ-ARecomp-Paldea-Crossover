@@ -1,0 +1,42 @@
+{
+  "label": "fj217",
+  "stop_frame": 15800,
+  "capture_frames": [
+    2780,
+    5200,
+    8750,
+    9050,
+    9340,
+    9600,
+    10350,
+    10950,
+    11400,
+    11900,
+    12450,
+    12950,
+    13450,
+    13950,
+    14450,
+    14950,
+    15380,
+    15740
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9000:A:10,9300:A:10,9550:B:10,9720:STICK_UP:300,10060:STICK_DOWN:300,10450:STICK_RIGHT:400,10900:STICK_LEFT:400,11360:STICK_DOWN:420,11820:STICK_UP:420,12300:STICK_LEFT:520,12860:STICK_RIGHT:520,13430:RSTICK_RIGHT:180,13700:STICK_UP:300,14050:STICK_DOWN:300,14400:A:10,14880:B:10,15100:STICK_LEFT:260,15400:STICK_RIGHT:260",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "dt_town_ingredient": {
+    "area": "p1_wrlv",
+    "travel_position": [
+      4018.033,
+      42.849,
+      -2450.892
+    ],
+    "link_readonly_w4_assets": true,
+    "release": "dt-levincia-a01",
+    "require_holders": [
+      "c03_south_tr0760_youthm_No001",
+      "c03_south_tr0730_infantf_No007"
+    ],
+    "town": "c03"
+  }
+}

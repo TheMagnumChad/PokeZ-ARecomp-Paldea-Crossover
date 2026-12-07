@@ -1,0 +1,23 @@
+{
+  "label": "paldea-unified-za-un-klawf-a01",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "purpose": "Hidden muted Klawf field QA on the private Violet-site stage.",
+  "qa_checks": [
+    "Walk from the private arrival to the real Klawf site. Capture the field approach and phase-one HP.",
+    "After the field KO, verify Z-A runs the boss-result branch and writes the first-win flag. Require the matching trigger or flag evidence and the phase-two spawn. A KO alone does not pass.",
+    "Approach the source phase-two point and check for the first-win Herba interlude. If phase two clears, talk with the W24 Arven and check whether Z-A dispatches the imported discovery and ordinal picnic.",
+    "Record each scene dispatch independently. If the picnic plays, confirm the ride flag changes only after Miraidon is fed and the recovery flag changes after the scene completes."
+  ],
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UN_titans.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UN_un-klawf-a01.json"
+  ],
+  "env": {
+    "FT_BC": "on",
+    "W4T_IDX": "keep"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "label": "vt12-bj-poco-c01",
+  "stop_frame": 11800,
+  "capture_frames": [
+    2780,
+    3260,
+    3440,
+    4200,
+    4700,
+    5480,
+    6590,
+    7200,
+    8050,
+    8950,
+    9160,
+    9440,
+    9710,
+    10020,
+    10350,
+    10950,
+    11650
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9020:RSTICK_LEFT:85,9250:ZL:140,9500:STICK_LEFT:42,9680:RSTICK_RIGHT:90,9910:ZL:140,10220:RSTICK_LEFT:90",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "bj_poco_ingredient": {
+    "manifest_sha256": "@stage"
+  },
+  "function_profile": {
+    "frames": [
+      9000,
+      10400
+    ],
+    "entries": [
+      "70008ab490",
+      "70008a197c",
+      "700036b3d8",
+      "70006ad118",
+      "70002de390",
+      "70007313a0",
+      "700048da28",
+      "7000731f38"
+    ]
+  }
+}

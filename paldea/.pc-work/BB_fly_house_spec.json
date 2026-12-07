@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-bb-fly-house-a01",
+  "purpose": "From p1_wrld select the reviewed Your House entry and verify arrival",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1500,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BB_replay.py",
+    "fly-house"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+ "label": "xd-dondozo-t02",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "XD Titan proof on za-mh-75 + pc6gc, VX shared build + candidate_layers ['un-titans-06', 'un-titans-06-w12', 'w9-bosses-cr02', 'xd-event-compose-01'] + XD overlay (arrival [1629.68, 53.78, -3996.0], event, pc6gc, Titan spawner on ground, titan-scale-03 last, input-hash checked). Hidden, muted, private save copy. xd-dondozo-t02: the Dondozo Titan (~30 m) spawns ON the lake water (surface 49.23) at (1629.68, 49.23, -3978) with titan-scale-03d (swim depth -4.1 m: about half the body under the surface). The player arrives on the land spit south of it at (1629.68, 53.78, -3996), 18 m away, and never enters the water. Expect at 9300-10790: Dondozo swimming half-submerged (not standing on the bed 17 m down, not lying on top of the water), lock-on reaches it from the spit, Rogue HP bar, moves land.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD11_dondozo.py",
+  "run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD11_xd-dondozo-t02.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "VP_TEST_HOST": "za-mh-75",
+  "LARECOMP_APP_MEMORY_MB": "6336"
+ }
+}

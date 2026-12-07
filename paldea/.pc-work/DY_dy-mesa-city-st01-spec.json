@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-dy-mesa-city-st01",
+  "purpose": "Build or verify a fresh private Mesagoza stage using both SV field trees, W4T terrain, BC5 light, W24 city actors, shops and CE doors.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DY_mesagoza.py",
+    "stage"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

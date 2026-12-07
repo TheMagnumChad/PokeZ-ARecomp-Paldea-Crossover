@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-ride-mount-07-build",
+  "purpose": "W8 T-W8-5 host: partial mount + layout scan",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 350,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_ride_mount_07_build.py",
+    "build"
+  ]
+}

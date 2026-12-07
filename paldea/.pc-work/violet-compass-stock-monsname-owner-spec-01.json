@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-compass-stock-monsname-owner-01",
+  "purpose": "Check only two candidate Violet 4.0.0 English monsname keys for one shared original directory owner",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_stock_monsname_owner.py", "--probe"]
+}

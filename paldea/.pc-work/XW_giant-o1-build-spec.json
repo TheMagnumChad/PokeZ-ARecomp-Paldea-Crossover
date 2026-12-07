@@ -1,0 +1,14 @@
+{
+ "label": "giant-o1-build",
+ "purpose": "XW: the Z-A 2.0.2 game library with every giant function at -O1 (LARECOMP_GAMEBUILD_GIANT=0) into private/unified-za-host-02g, fresh, with the stock host exe; the library id must equal the stock one. No game launch. ~25-45 min once (inf). Then runs select it with LARECOMP_QA_GAMELIB=giant-o1.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 3600,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XW_build_giant_o1.py"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

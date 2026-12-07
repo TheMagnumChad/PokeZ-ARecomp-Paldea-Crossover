@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-beech-instance-01",
+  "purpose": "Check the exact original 05_01 beech instance for a typed model link and placement shape",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_beech_instance.py"
+  ]
+}

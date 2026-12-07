@@ -1,0 +1,15 @@
+{
+  "label": "paldea-fj132",
+  "purpose": "W9T stage 1 (BK-meter-observe-01) ctrl leg on the merged host za-mh-03 with only LARECOMP_W9T_TERA=observe (+ sidecar/seed digest): absol-pre-01, paldea-bosses-plain, RSTICK edges f12230/f12370 dropped; expect no Mega in the window; log must show [mh-gate] 1 switch, [w9t] installed 1 and [w9t] elig lines, no other module",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_module_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj132.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

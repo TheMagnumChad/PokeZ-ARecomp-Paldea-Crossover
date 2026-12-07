@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-poco-map-arc-intake-01",
+  "purpose": "Verify delivery of one exact unchanged stock map resource from an isolated loose layer while the signed Poco field opens the map",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_map_arc_intake.py"
+  ]
+}

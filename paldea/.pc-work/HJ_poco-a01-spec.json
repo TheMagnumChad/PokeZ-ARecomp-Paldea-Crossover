@@ -1,0 +1,21 @@
+{
+  "label": "paldea-unified-za-hj-p1-poco-a01",
+  "purpose": "HJ P1 host (TR-HJ-P1-2): MH-HJ1 opens the picnic in place at Poco with the hold R + press Minus input. Pass: the tableset spawns ground-snapped at the player, the whole party spawns and roams inside the picnic radius using Z-A companion AI and SV picnic motions, the camera orbit shows table and party; the same input packs up and restores the field; no crash. Needs za-mh-23 (MH-HJ1 hj1-picnic on mh-22, MH23_merge.md) built and smoked. Mounts the 22-carrier layer (HJ1_carriers_stage.py, private/HJ/carriers-r2). Hidden, muted, private save.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/HJ_p1_scene.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/HJ_poco-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500",
+    "LARECOMP_HJ_PICNIC": "1",
+    "HJ_MH_HOST": "mh-23"
+  }
+}

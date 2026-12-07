@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-poco-placed-collider-01",
+  "purpose": "Resolve exactly three retained Poco collider owners and classify one jointly observed terrain-model collider if admitted",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_poco_placed_collider.py"
+  ]
+}

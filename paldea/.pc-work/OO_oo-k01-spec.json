@@ -1,0 +1,24 @@
+{
+  "label": "paldea-unified-za-oo-k01",
+  "purpose": "OO: lf2-10 (tf22 Katy battle, League release 02, qa-open) with Katy drawn by her own SV model (W24 REV 04, stage w6t-league-02-tf22-stock-oosvg, template 4023) and her tf22 name key. Same input/captures/stop as lf2-10. Check the intro name \"Katy\" and the SV model in the field and battle frames.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DK_run.py",
+    "--stock",
+    "--doubles",
+    "skip",
+    "--w12",
+    "03b",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/OO_oo-k01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "BX_SV_FIXTURE": "1",
+    "W16_OVERLAY": "D:/Games/Paldea/pc-agent-20261114/private/w16/EZ-v6-01",
+    "W6_TALK": "tf22"
+  }
+}

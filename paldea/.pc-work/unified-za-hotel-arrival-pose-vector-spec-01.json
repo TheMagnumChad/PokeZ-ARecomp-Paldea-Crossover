@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-hotel-arrival-pose-vector-01",
+  "purpose": "Measure only the selected magnitudes from the two previously verified Hotel save spans",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_saved_pose_compare.py",
+    "--vector-delta"
+  ]
+}

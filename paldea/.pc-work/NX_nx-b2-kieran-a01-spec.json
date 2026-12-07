@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-nx-b2-kieran-a01",
+  "purpose": "Blueberry League champion court, Kieran in p1_ebbt. Placement source sdc02_0180_main_0.trsog. Capture the ground, surroundings and materials during a panorama and walk. Check for field control, visible geometry, stable footing and continuous loading. This view covers the location; interactions and battles require their own replay.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NX_story_views.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NX_nx-b2-kieran-a01.json"
+  ],
+  "env": {
+    "W4T_IDX": "keep",
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

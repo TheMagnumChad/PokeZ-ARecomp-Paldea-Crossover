@@ -1,0 +1,18 @@
+{
+  "label": "hotel-acad-wild-box-before-01",
+  "stop_frame": 8380,
+  "capture_frames": [
+    2160,
+    3070,
+    6820,
+    7370,
+    7720,
+    8010,
+    8330
+  ],
+  "input": "900:A:10,2890:X:10,3190:A:10,3730:MINUS:10,4250:A:10,4820:DOWN:10,4910:DOWN:10,5000:DOWN:10,5210:A:10,5580:DOWN:10,5660:DOWN:10,5740:DOWN:10,5820:RIGHT:10,5960:A:10,6200:Y:10,6420:DOWN:10,6510:LEFT:10,6600:LEFT:10,6890:A:10,7490:DOWN:10,7580:RIGHT:10,7670:RIGHT:10,7760:RIGHT:10,7850:RIGHT:10,7940:RIGHT:10",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-acad-native-zone1-02",
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "violet-acad-full-npc-01"
+}

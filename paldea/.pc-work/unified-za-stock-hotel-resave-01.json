@@ -1,0 +1,16 @@
+{
+  "label": "za-stock-hotel-resave-01",
+  "stop_frame": 4020,
+  "capture_frames": [
+    2180,
+    2480,
+    2900,
+    3260,
+    3620,
+    3900
+  ],
+  "input": "900:A:10,2250:STICK_LEFT:36,2710:X:10,3060:R:10,3450:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "supplied-hotel-save-01",
+  "render_at_1x": true
+}

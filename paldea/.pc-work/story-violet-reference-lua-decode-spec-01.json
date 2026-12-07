@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-reference-lua-decode-01",
+  "purpose": "Observe the exact original packed main Lua decode in the private stock post-Rotom replay",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 230,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--resume-after-rotom",
+    "--lua-decode-witness"
+  ]
+}

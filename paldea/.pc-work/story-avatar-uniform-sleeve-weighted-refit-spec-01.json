@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-sleeve-weighted-refit-01",
+  "purpose": "Check one exact Violet uniform top under verified paired binds while holding native skin, indices and nonposition bytes fixed",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 60,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_sleeve_weighted_refit.py",
+    "--probe"
+  ]
+}

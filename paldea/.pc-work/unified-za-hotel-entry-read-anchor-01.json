@@ -1,0 +1,10 @@
+{
+  "label": "za-hotel-entry-read-anchor-01",
+  "stop_frame": 4020,
+  "capture_frames": [3650, 3700, 3730, 3760, 3790, 3820, 3850, 3880, 3920, 3970],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2480:DOWN:10,2680:A:10,3010:A:10,3500:STICK_UP:120,3660:A:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "fs_read_ordinal": 2080,
+  "function_profile": {"frames": [3650, 3910]}
+}

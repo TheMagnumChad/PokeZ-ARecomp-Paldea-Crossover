@@ -1,0 +1,26 @@
+{
+  "label": "paldea-unified-za-ri-hatch-qa-sa-a01",
+  "purpose": "Use the SA stage 03 outdoor timeline and its loose RomFS DEMO.bnk overlay. Compare with the stage 02 QA run using the same inputs. Expect a nonzero demo player, visual=sd9120 commit, field control recovery and no lingering post-effect. Check trace evidence for audio/wwise/bin/Switch/DEMO.bnk and any Wwise dispatch evidence. The hidden run stays muted.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RI_run.py",
+    "picnic",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RI_ri-hatch-qa-sa-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500",
+    "LARECOMP_HJ_PICNIC": "1",
+    "HJ_MH_HOST": "mh-45",
+    "LARECOMP_HJ_EGG": "qa",
+    "LARECOMP_HJ3_QA_PAIR": "0",
+    "LARECOMP_RB_EGG_PARTY": "1",
+    "LARECOMP_QZ_EGG_STEPS": "1",
+    "LARECOMP_RI_HATCH": "qa"
+  }
+}

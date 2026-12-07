@@ -1,0 +1,18 @@
+{
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/GI2_raid_run.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/GI2_gi2-raid-a01.json"
+  ],
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "FT_BC": "on",
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "label": "paldea-unified-za-gi2-raid-a01",
+  "purpose": "GI2 (GI_raids.md): 3-star DEV_ONBATTO raid at paldea:RaidPoint_5_1_21 (rotation row 14 of the FG sidecar stage), p1_wrlv st02 + BC5, mh-16 with LARECOMP_CV_SIDECAR. Run after the mh-16 build and both smokes (mh-smk-cont-17) pass. Pass: crystal and attendant visible, talk admits the boss arena (intro, boss model, attacks), [cv-sidecar] \"get alias=\" at the talk. The replay does not win, so it checks no result write, latch, Save or Continue.",
+  "timeout_seconds": 3600
+}

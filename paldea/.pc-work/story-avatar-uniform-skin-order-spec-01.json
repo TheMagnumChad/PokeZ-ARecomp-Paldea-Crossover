@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-violet-uniform-skin-order-01",
+  "purpose": "Corroborate the exact traced p2 uniform active IDs with explicit joint records from one admitted Violet player skeleton",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 22,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_skin_order.py"
+  ]
+}

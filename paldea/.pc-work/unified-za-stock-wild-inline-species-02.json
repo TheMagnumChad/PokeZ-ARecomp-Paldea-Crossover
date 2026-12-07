@@ -1,0 +1,11 @@
+{
+  "label": "stock-wild-inline-species-02",
+  "stop_frame": 1300,
+  "capture_frames": [1270],
+  "input": "900:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "function_profile": {"frames": [0, 1271]},
+  "wild_startup_inline_species_core": true
+}

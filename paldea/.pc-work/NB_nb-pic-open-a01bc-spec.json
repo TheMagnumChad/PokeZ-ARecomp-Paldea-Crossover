@@ -1,0 +1,21 @@
+{
+  "label": "paldea-unified-za-nb-pic-open-a01bc",
+  "purpose": "SV picnic on the mh-23 host at Poco: hold R + press Minus opens it in place, Minus is swallowed (no Pokedex), R send-out is cancelled, there is no sandwich minigame or sandwich/plate model, pack-up uses the same input. Tighter captures than HJ_poco-a01. Pass (frames): f10125-f10145 hold R+Minus shows no Pokedex page and no Pokemon sent out by R; by f10500 table, basket, lantern, chairs and party stand around the player, log has [hj1] open/snap ok/party n spawned; f11000-f12740 the table shows cloth/basket/lantern/cups only with no sandwich, plate or food model and no cooking or minigame window after the A presses at f10900/f10960; f13330-f13700 the same input removes the table, the field is restored, no Pokedex, [hj1] pack ok.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_run.py",
+    "picnic",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_nb-pic-open-a01bc.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500",
+    "LARECOMP_HJ_PICNIC": "1",
+    "HJ_MH_HOST": "mh-23"
+  }
+}

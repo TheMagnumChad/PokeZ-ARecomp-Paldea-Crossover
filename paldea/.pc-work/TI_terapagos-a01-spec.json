@@ -1,0 +1,12 @@
+{
+  "label": "ti-terapagos-a01",
+  "purpose": "TI (W22) on mh-45: Terapagos Tera Shift, Tera Shell x1/2, Tera Stellar + Teraform Zero form 2 (W9T lock). Same plan/party/input as QA_terapagos-a01.json with fresh label; gate: only W22 (+W9T/W20H for tera) switches. Review battle UI frames. No crash.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TI_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TI_terapagos-a01.json"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "label": "w4p2-ter",
+  "purpose": "W4P2 terrain legs w4p2-tpoco, w4p2-thill, w4p2-tsand (fp-ter poco, hill, sand) on p1_wrlv after w4p2-st. Pass: no green lines on the Poco rock, no square dark shadow on the grass, and at the hill the avatar is visible with no giant flat polygons around the camera.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4P2_ter.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/w4p2-ter.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "label": "paldea-unified-za-cc-seams-st01",
+  "purpose": "Stage the private Paldea terrain, ocean and silhouette layers. Compose p1_wrlv from the sealed p1_wrld fixture and verify the world-space models and block links.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4L_horizon.py",
+    "stage"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "W4V_WATER_LOD": "resident",
+    "W4V_CLOD_LEVEL": "streamed"
+  }
+}

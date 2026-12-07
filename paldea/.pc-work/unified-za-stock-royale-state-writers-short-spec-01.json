@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-royale-state-writers-short-01",
+  "purpose": "Check bounded stock StateMgr direct stores and exact address uses under the one-second static child limit",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_royale_state_writers.py",
+    "--probe-short"
+  ]
+}

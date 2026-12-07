@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-intro-dialogue-pack-attribution-01",
+  "purpose": "Resolve exact pack owners by phase for the finished private Violet introduction trace",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 20,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_enrollment_attribution.py",
+    "--phase",
+    "intro-dialogue"
+  ]
+}

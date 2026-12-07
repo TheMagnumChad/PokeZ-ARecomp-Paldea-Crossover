@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-plus-holder-01",
+  "purpose": "Verify only the exact linked controller store holder and first outgoing handoff in its owning function",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/verify_violet_academy_plus_holder.py"
+  ]
+}

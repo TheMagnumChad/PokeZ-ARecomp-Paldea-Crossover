@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-bedroom-draw-build-06-retry",
+  "purpose": "Relink the bedroom recorder with a passive stock texture generation check",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 180,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_bedroom_draw_generation.py",
+    "--build"
+  ]
+}

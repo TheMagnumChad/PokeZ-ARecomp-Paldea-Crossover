@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-ta-mp-a01",
+  "purpose": "Hidden muted Paldea map in Paldea on mh-25 via the W21 release launch env: atlas bound while the map is open and a Player pin. Review captures for registration.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TA_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TA_ta-mp-a01.json"
+  ]
+}

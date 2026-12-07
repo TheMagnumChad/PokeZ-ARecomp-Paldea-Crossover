@@ -1,0 +1,13 @@
+{
+  "label": "paldea-violet-reference-resume-after-gear-01",
+  "purpose": "Verify a fresh Continue from the original Violet autosave with the hat and bag equipped",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 230,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--resume-after-gear",
+    "--archive-trace"
+  ]
+}

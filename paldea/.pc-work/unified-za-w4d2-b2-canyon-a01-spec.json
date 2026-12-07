@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-w4d2-b2-canyon-a01",
+  "purpose": "W4D2 native check of p1_db2v (composed by unified-za-w4d2-b2-stack-st01; hidden, muted, private save copy, hard-linked sealed assets). Start [np.float64(1188.27), 168.541, np.float64(-1023.24)]. Terarium Canyon Biome rim by the largest cut SV hole (22_02, 18,341 texels, red-rock e_cliff models under a 147..224 heightfield lid): pan then four walk legs. Pass = the canyon is open (no heightfield sheet across it), the player can walk or drop onto SV's canyon models and is never lifted onto the old lid, red-rock walls block, river rocks as in Violet, horizon to the dome with no seams.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4D2_dlc_parity.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w4d2-b2-canyon-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-supplied-main-mesagoza-save-01",
+  "purpose": "Replay the verified Mesagoza South flight, then save at the outdoor landmark without moving",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 340,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-supplied-main-mesagoza-save-01.json",
+    "--archive-trace"
+  ]
+}

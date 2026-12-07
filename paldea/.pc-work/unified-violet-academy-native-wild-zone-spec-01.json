@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-academy-native-wild-zone-01",
+  "purpose": "Continue inside the imported Academy lobby, use native map travel to Wild Zone 1, and observe gate entry and wild targeting in the same child",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 290,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-violet-academy-native-wild-zone-01.json"
+  ]
+}

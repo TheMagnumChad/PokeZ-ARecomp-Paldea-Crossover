@@ -1,0 +1,20 @@
+{
+  "label": "mh-lc-68r4",
+  "purpose": "TB Lumiose regression gate (continue leg) for host za-mh-68: fresh Continue on the play Save, Boxes show the catch, cafe travel, then provisional bag. Modules OFF like the MH smoke; boot gate must report 0 switches. Captures <= 1400 frames apart; success writes runs/mh-lc-68r4/TB_result.json, which W21 promotion requires. Hidden, muted, private save copy. Leave LARECOMP_APP_MEMORY_MB unset. Print RomFS dedup time, time to first frame, and reported application memory. Use the passing release record from wi2-build.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1050,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/TB_lumiose_regress.py",
+    "mh-68",
+    "--mode",
+    "continue",
+    "--build-run",
+    "wi2-build"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "MH_TB_SUFFIX": "r4"
+  }
+}

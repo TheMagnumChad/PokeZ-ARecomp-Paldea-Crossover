@@ -1,0 +1,8 @@
+{
+  "label": "paldea-delibird-gameplay-battle-116",
+  "purpose": "Reproduce the shop icon and battle pose on an independent copy of the user's test save",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 180,
+  "env": {"PYTHONDONTWRITEBYTECODE": "1"},
+  "command": ["C:\\Games\\Paldea\\KarPur\\python\\python.exe", "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\replay_delibird_gameplay.py", "baseline-02", "900:A:10,1750:UP:10,2140:A:10,2450:STICK_UP:70,2750:ZL:2200,2795:Y:10,3100:A:10,3400:B:10,3650:X:10,3940:Y:10,4210:RSTICK:10,4500:PLUS:10", "1900,2390,2740,2940,3360,3850,4200,4375,4670"]
+}

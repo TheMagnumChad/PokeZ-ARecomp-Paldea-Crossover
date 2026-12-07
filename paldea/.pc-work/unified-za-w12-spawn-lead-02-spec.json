@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w12-spawn-lead-02",
+  "purpose": "TR-W12-1 rerun with a repop (catch the resident, wait, approach)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 520,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w12_spawn_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w12-spawn-lead-02.json"
+  ]
+}

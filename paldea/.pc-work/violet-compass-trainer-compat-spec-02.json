@@ -1,0 +1,8 @@
+{
+  "label": "paldea-violet-compass-trainer-compat-02",
+  "purpose": "Compare the exact sealed Compass and stock TrainerData members as reflected ID groups while preserving duplicate variants and counting unkeyed rows",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 55,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_compass_trainer_compat.py", "--grouped"]
+}

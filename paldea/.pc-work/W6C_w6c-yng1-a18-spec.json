@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a18",
+  "purpose": "W6C Fix 16 variant a18 (a17 review). a17b (stock trid, our NPC) battles; a17a (our trid row) walks the NPC to the spot but no Pokemon and no send-out; its reads match a17b up to the log end except slot 2 (W12 Tarountula: loose trpokecfg only, never its trmdt/model). Ours differs from all 259 stock btl-started trids: moneyRate 0 and WAZA_NULL x4. This run: FULL Fix 16: a17a with every W6C TrainerData row in the stock talk shape (template Ev_sub_004_010: moneyRate 12, learnset lead moves, IV/EV 0, aiHigh/aiExpert); party Spinarak + W12 Tarountula L5. Same boot, taps and captures as a17. Readout (W6C_trainer_battles.md Fix 16): a Pokemon at the opponent spot + a send-out line = battle. a18 battles: fixed. a18 stalls, a18c battles: W12 species blocks. a18b battles, a18 stalls: party fields.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_t1_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a18.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

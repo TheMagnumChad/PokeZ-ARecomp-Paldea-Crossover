@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-exterior-asset-verify-01",
+  "purpose": "Check the exact model read and complete runtime bytes in the private exterior replay",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_station_asset_identity.py",
+    "verify", "--ingredient", "exterior-asset-identity-01", "--run", "exterior-asset-identity-01"
+  ]
+}

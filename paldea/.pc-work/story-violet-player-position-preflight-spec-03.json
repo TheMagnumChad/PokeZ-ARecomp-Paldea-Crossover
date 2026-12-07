@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-player-position-preflight-03",
+  "purpose": "Check current Violet native position registration and the exact Lua FieldPlayer method assignment",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 75,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_player_position_preflight.py"
+  ]
+}

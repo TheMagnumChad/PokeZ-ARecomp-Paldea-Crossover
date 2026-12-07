@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-spawner-capsule-pose-01",
+  "purpose": "Compare the exact signed Poco arrival with the mounted original spawn capsule in the same serialized world frame",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_spawner_capsule_pose.py"
+  ]
+}

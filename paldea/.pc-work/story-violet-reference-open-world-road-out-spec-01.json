@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-open-world-road-out-01",
+  "purpose": "Recenter after clearing the supplied-save Center counter and check the paved exit for native encounters",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 220,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-open-world-road-out-01.json",
+    "--archive-trace"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-uniform-shorts-refit-stage-01",
+  "purpose": "Replay the exact refit preflight and stage only the admitted 302 changed LOD0 XYZ records in a private shorts buffer",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 52,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_shorts_refit_pilot.py",
+    "stage"
+  ]
+}

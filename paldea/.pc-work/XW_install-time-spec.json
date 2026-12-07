@@ -1,0 +1,14 @@
+{
+ "label": "xw-install-time",
+ "purpose": "XW measured install baseline: the existing serial W21 install (single core per step) end to end into a fresh sibling private root D:/Games/Paldea/pc-agent-20261114/private-xw-time-<stamp> (needs ~40 GB free on D:; deleted after), all active steps except bh-handoff (nothing published, real private root/saves/settings untouched); per-step wall time to D:/Games/Paldea/temp/xw/install-timing-<stamp>.json. Refuses (exit 2) until XH_root.patch is regenerated and applied. Estimate 4-7 h (measured: world ~93 min, Pokemon port ~54+14 min, terrain ~21, Titans ~27, rooms ~8, DLC ~10; table steps measured 5-30x under plan); timeout 12 h. Not queued.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 43200,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XW_install_timing.py"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8"
+ }
+}

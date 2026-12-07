@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-poco-grid-provider-nonzero-algorithm-01",
+  "purpose": "Trace the bounded original protected-field list and item tests to the helper's exact returned addition",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_grid_provider_nonzero_algorithm.py"
+  ]
+}

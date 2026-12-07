@@ -1,0 +1,15 @@
+{
+  "label": "mh-smk-cont-05",
+  "purpose": "MH regression gate, continue leg: fresh Continue on the mh-smk-play-04 Save with za-mh-04 all modules OFF; Boxes show the catch; cafe travel (AV route)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1050,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_smoke.py",
+    "continue"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

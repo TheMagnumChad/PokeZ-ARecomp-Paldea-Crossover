@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-za-stock-barefeet-exposure-probe-01",
+  "purpose": "Check one known stock barefeet model and trace-covered primary pair for actual triangle height coverage under donor shorts",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_native_leg_visibility_probe.py"
+  ]
+}

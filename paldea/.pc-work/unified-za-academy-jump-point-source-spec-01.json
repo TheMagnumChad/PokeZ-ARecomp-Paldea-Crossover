@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-academy-jump-point-source-01",
+  "purpose": "Verify the exact original jump-point table and the private Gare-to-Academy replacement in memory",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_jump_point.py",
+    "check-source"
+  ]
+}

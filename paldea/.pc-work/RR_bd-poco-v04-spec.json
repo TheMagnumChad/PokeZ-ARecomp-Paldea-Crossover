@@ -1,0 +1,12 @@
+{
+  "label": "bd-poco-v04",
+  "purpose": "After W5R zone-04 confirms a spawn and the lead reviews its captures, mount the sealed Violet Poco layer on streamed p1_wrld with W5R lottery host-02. Check the p1_wrld draw, record, zone name, container and spawner leaf reads, slot 21, slot 53 and the picker. Review the captures for a wild Pokemon from the Violet pool. RERUN of bd-poco-v01 on the restaged layer private/w5/ao-spawn-03-violet (control RR_bd-poco-v04.json, written by bd-restage-st01). Run after unified-za-w4v-restore-st01 and bd-restage-st01; lints only once that control exists.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RR_bd_restage4.py",
+    "run"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-za-academy-place-label-01",
+  "purpose": "Find the exact native English place-name pair and prove an independent Academy label without writing original data",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 40,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_place_label.py"
+  ]
+}

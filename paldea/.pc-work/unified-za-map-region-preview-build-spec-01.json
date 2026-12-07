@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-map-region-preview-build-01",
+  "purpose": "Relink private atlas views and the host map switch input",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 300,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_map_region_preview.py",
+    "--build"
+  ]
+}

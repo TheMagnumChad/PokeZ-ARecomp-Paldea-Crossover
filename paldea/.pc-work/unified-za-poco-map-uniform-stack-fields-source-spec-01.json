@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-map-uniform-stack-fields-source-01",
+  "purpose": "Trace the two exact original atlas descriptor input stores and any immediate direct callee reads. Emit structural metadata only.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_poco_map_uniform_stack_fields_source.py"
+  ]
+}

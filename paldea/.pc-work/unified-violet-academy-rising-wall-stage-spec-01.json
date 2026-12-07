@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-rising-wall-stage-01",
+  "purpose": "Choose and stage one exact upward wall pair from the sealed Academy partition with a matched support-only control",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 45,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_academy_rising_wall.py"
+  ]
+}

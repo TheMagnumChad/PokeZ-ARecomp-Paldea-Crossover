@@ -1,0 +1,31 @@
+{
+  "label": "vi-w18-881-tex-01",
+  "stop_frame": 7700,
+  "capture_frames": [
+    5820,
+    6120,
+    6420,
+    6720,
+    6900,
+    7080,
+    7260,
+    7440,
+    7620
+  ],
+  "input": "900:A:10,2200:STICK_UP:100,2500:A:10,2840:STICK_UP:38,3160:RSTICK_LEFT:15,3340:ZL:650,3478:ZR:24,5350:STICK_UP:45,5420:RSTICK_RIGHT:4,5440:ZL:1080,6550:ZL:890,6600:STICK_UP:30",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true,
+  "hidden": true,
+  "muted": true,
+  "overworld_encounter": {
+    "species_form": "881-0",
+    "display_name": "Great Tusk",
+    "require_visible": true,
+    "require_behavior_frames": 4,
+    "behavior": "idle_or_roam"
+  },
+  "w16_behavior_ingredient": "full",
+  "nc_spawn_ingredient": "881-0",
+  "purpose": "VI: observe 881 Rushing Currents with the sharpened 2048 albedo overlay w18-vi-textures-01; closer framing (extra approach at f6600) for texture/line comparison against ni-w16-881-0-02."
+}

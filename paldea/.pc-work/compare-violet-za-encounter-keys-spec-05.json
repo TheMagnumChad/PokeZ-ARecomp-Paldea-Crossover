@@ -1,0 +1,11 @@
+{
+  "label": "paldea-compare-violet-za-encounter-keys-05",
+  "purpose": "Compare exact species and form support against the original Violet personal data and verified Poco Path actors without starting either game",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/compare_violet_za_encounter_keys.py"
+  ]
+}

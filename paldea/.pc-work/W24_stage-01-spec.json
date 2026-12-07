@@ -1,0 +1,15 @@
+{
+  "label": "paldea-w24-sv-npcs-stage-01-verify",
+  "purpose": "W24 static staging check (no game): rebuild the converted SV Nemona / Youngster / Student packs (W24_convert) and the W24 stage (W6C -05 + packs + 3 uq template rows) in memory and compare with D: private/w24. Uses flatc (toolkit schema tool) only; no compiler, no lock needed beyond the usual slot etiquette.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24_stage.py",
+    "--verify"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

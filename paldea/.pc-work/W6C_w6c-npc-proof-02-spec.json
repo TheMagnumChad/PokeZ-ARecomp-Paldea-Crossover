@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-npc-proof-02",
+  "purpose": "Repeat the proof-01 route and eight post-dawn camera turns. The stock Gare Driver is the control. East and south use stock Boy appearances, north uses stock Jogger, and west tests a new Schoolkids appearance alias. All four new placements are in the Driver group and use its holder. Qualify each actor by capture and the character outfit archive reads in CQ_npc_proof.md.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-npc-proof-02.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

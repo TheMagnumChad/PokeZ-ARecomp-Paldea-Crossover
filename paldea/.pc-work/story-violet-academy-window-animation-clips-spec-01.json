@@ -1,0 +1,12 @@
+{
+  "label": "paldea-violet-academy-window-animation-clips-01",
+  "purpose": "Read the four original Academy window animation dependencies and check exact witnessed clips for named day and glow alpha links",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 27,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_window_animation_clips.py"
+  ]
+}

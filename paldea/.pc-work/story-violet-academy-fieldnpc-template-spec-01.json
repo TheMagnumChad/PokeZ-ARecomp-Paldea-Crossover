@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-fieldnpc-template-01",
+  "purpose": "Check the one original Academy NPC template path against retained lobby Continue and desk interaction reads",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 24,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_academy_fieldnpc_template.py"
+  ]
+}

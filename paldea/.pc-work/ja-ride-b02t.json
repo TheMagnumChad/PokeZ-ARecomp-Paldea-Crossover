@@ -1,0 +1,39 @@
+{
+  "label": "ja-ride-b02t",
+  "stop_frame": 13600,
+  "capture_frames": [
+    11400,
+    12050,
+    12150,
+    12290,
+    12390,
+    12490,
+    12590,
+    13000,
+    13150,
+    13450
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2680:A:10,3010:A:10,9200:STICK_LEFT:6,9224:A:8,9260:A:8,9320:STICK_UP:6,9344:A:8,9380:A:8,9440:STICK_RIGHT:6,9464:A:8,9500:A:8,9560:STICK_DOWN:6,9584:A:8,9620:A:8,9720:A:10,9780:A:10,9840:A:10,9900:A:10,9960:A:10,11500:R:10,12200:RSTICK_LEFT:20,12300:RSTICK_LEFT:20,12400:RSTICK_LEFT:20,12500:RSTICK_LEFT:20,12700:STICK_UP:150,13300:R:10",
+  "trace_reads": true,
+  "qa_save_seed": "mh-smk-play-09",
+  "render_at_1x": true,
+  "ja_ride": {
+    "revision": 2,
+    "travel_position": [
+      2662.0,
+      11.27,
+      -753.0
+    ]
+  },
+  "w8_ride_env": {
+    "LARECOMP_QA_RIDE": "1"
+  },
+  "ja_ride_host": {
+    "module": "ja-ride",
+    "env": {
+      "LARECOMP_JA_RIDE": "b"
+    },
+    "log_prefix": "[ja]",
+    "expect": "[ja] installed 1 mode=b hooks=3/3; named ja_ride_b + bound (parked home); owner player + setter player before 11500; R at 11500: mount category=2, set category_int 0 -> 2, owner/setter ride; 12050-13150 ride form pm1103_12_00 (not _11_00) under the player at its root with its yaw, own walk/run blend while moving (13000/13150); R at 13300: dismount, set category_int 2 -> 0, park ride=1; 11400 and 13450 on foot with the stock set and the save's own look. Layer 2 mounts the JG graph (mods/jg): 12050-13150 the rider plays the p0_02_* set (wait seated, run/dash while moving at 13000/13150) with hands on the handlebars and no on-foot upper-body overlay (lean, bag, nod); 13450 back on the stock on-foot set including its overlays. A T-pose or on-foot pose while mounted means the graph or category_int did not take; dash/run follows the stock `move` threshold, fed by the unchanged player locomotion."
+  }
+}

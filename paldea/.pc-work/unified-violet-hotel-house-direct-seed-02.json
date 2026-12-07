@@ -1,0 +1,17 @@
+{
+  "label": "hotel-house-direct-seed-02",
+  "stop_frame": 3050,
+  "capture_frames": [
+    1740,
+    1940,
+    2110,
+    2350,
+    2680,
+    2940
+  ],
+  "input": "900:A:10,2150:STICK_UP:35,2440:RSTICK_RIGHT:52,2750:X:10",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-house-inner-save-01",
+  "fs_read_ordinal": 834,
+  "violet_station_asset_ingredient": "violet-hotel-house-main-col-01"
+}

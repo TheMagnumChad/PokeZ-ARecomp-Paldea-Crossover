@@ -1,0 +1,8 @@
+{
+  "label": "paldea-delibird-gameplay-revision-121",
+  "purpose": "Stage the Delibitite item texture, stock-bind Mega rig and 1.25 form scale candidate for hidden QA",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 70,
+  "env": {"PYTHONDONTWRITEBYTECODE": "1"},
+  "command": ["C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1119-907-0_26.1119.907.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe", "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\build_delibird_gameplay_revision.py"]
+}

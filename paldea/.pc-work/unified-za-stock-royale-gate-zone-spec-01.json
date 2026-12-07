@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-za-stock-royale-gate-zone-01",
+  "purpose": "Replay the exact signed stock Royale entry route and record only two natural zone identity categories",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 240,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_stock_royale_gate_zone.py", "--run"]
+}

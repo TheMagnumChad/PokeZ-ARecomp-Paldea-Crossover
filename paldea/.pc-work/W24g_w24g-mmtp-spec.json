@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w24g-mmtp",
+  "purpose": "W24g stage-level bisect, stage paldea-w24-sv-npcs-v3-g-mmtp: Student .trmmt: missing .trmtr names patched to the pack .trmtr (in place). Mount 245 characters. Stop 9800, 7 captures 8500-9790. Exit 3 (VOID) unless romfs-reads shows the spawner-transform read and all 4 placed trsot reads. Field visible = the Student .trmmt is the hang.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24g_bisect.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W24g_w24g-mmtp.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

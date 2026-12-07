@@ -1,0 +1,10 @@
+{
+  "label": "paldea-violet-bedroom-camera-c5-run-01",
+  "purpose": "Read two exact matrices from the submitted original Violet bedroom camera at one closed present interval",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 245,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-P", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_bedroom_camera_c5.py", "--run"
+  ]
+}

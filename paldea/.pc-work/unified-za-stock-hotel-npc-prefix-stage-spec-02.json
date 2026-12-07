@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-stock-hotel-npc-prefix-stage-02",
+  "purpose": "Stage the first 27 original roots with the same single count edit as the positive 54-root control",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 25,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_npc_prefix.py",
+    "--keep",
+    "27"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w10d-uva-02",
+  "purpose": "Re-check the four Uva Academy uniforms after the layer-weight fix (uniform masks use R/G/B with LayerMaskScale 1,1,1,0, so the Chino trousers, the Winter blazer/tie/trousers and the G-layer cuffs take their Violet colours instead of white; neutral Blazer buttons): Spring front/side/back, Summer, stock Suspender comparison, Autumn (short presses onto the row, plus a fallback Autumn shot from Winter), Winter; then Spring in field motion",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W10D_uniforms.py",
+    "--replay",
+    "uva"
+  ]
+}

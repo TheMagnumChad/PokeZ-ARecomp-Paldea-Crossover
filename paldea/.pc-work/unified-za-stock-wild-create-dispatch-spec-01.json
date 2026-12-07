@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-stock-wild-create-dispatch-01",
+  "purpose": "Capture only the verified wild creation indirect return during the exact signed A900 stock startup through f1270",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 110,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-stock-wild-create-dispatch-01.json"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "label": "kl-syn-28",
+  "purpose": "Syntax-only check (IK_syntax.py, clang -fsyntax-only on the compile-time bodies; no object, no link) of the mh-28 merged units (mh-27 + sv-camera: KL_sv_camera.c with the private svc_defines.h, input.c qa_svc_input_filter). A failure blocks MH_mh-28-build-spec.json.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/IK_syntax.py",
+    "--build-label",
+    "mh-28",
+    "--label",
+    "kl-syn-28"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

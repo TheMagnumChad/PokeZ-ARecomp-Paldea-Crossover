@@ -1,0 +1,15 @@
+{
+  "label": "paldea-delibird-sack-walk-candidate-160",
+  "purpose": "Compare the candidate during matching pavement movement and a later path through the wild zone",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 120,
+  "command": [
+    "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1123-915-0_26.1123.915.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\replay_delibird_gameplay.py",
+    "baseline-07",
+    "900:A:10,1750:UP:10,1850:STICK_DOWN:100,1990:STICK_LEFT:80,2100:STICK_UP:110,2240:STICK_RIGHT:100,3410:A:10,3710:STICK_UP:44,3820:RSTICK_RIGHT:19,4020:STICK_RIGHT:44,4150:STICK_UP:40",
+    "1820,1870,1910,1950,2000,2040,2080,2120,2160,2200,2260,2300,2340,2390,3510,3710,3750,3890,4000,4055,4190,4260",
+    "--form-fixture",
+    "--sack-candidate"
+  ]
+}

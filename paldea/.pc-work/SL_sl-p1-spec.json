@@ -1,0 +1,17 @@
+{
+  "label": "paldea-unified-za-sl-p1",
+  "purpose": "Win the Penny singles battle at its SV placement, save, and prove the victory flag and exactly one first-clear TM in the authenticated Bag. The private replay copy seeds the gate and a battle partner.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SL_run.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/SL_sl-p1.json"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1",
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

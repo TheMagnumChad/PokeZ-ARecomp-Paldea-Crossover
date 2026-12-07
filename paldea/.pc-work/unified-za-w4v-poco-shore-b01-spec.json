@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4v-poco-shore-b01",
+  "purpose": "Paldea composed p1_wrlv (p1_wrld + W4V lod/water/clod/detail/wmat; p1_wrld itself untouched): Poco beach (2750.0, 30.065, -886.72) (1.5-5 above the sea at y 27, 8-25 from the waterline) in daylight: SV sea surface (turquoise, depth-faded shallows, white surf, waves), no dry seabed, no tile seams on the water; then walk out and back (wade / swim / stop / walk on it?)",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w4v-poco-shore-b01.json"
+  ]
+}

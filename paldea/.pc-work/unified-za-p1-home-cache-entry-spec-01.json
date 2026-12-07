@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-p1-home-cache-entry-01",
+  "purpose": "Count original cache calls around exact native bedroom delivery",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 220,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_home_camera_cache_entry.py",
+    "--run"
+  ]
+}

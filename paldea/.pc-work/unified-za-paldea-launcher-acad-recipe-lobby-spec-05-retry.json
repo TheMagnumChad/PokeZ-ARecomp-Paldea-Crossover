@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-za-paldea-launcher-acad-recipe-lobby-05-retry",
+  "purpose": "Retry the same Academy model lookup after the game stopped before reaching the title screen",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 285,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_paldea_launcher_qa.py",
+    "--academy-recipe-lobby-resume",
+    "--recipe-trial",
+    "05"
+  ]
+}

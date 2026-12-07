@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-parent-01",
+  "purpose": "Verify outgoing Academy room parent pointers in one exact archive owner",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_academy_parent_probe.py"
+  ]
+}

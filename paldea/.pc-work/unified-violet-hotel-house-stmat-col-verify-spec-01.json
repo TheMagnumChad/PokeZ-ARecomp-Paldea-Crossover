@@ -1,0 +1,14 @@
+{
+  "label": "paldea-unified-violet-hotel-house-stmat-col-verify-01",
+  "purpose": "Check the translated House collider’s runtime bytes when the actual House geometry is visible",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\verify_violet_runtime_layer.py",
+    "violet-hotel-house-stmat-col-01",
+    "hotel-house-stmat-col-run-01",
+    "collision"
+  ]
+}

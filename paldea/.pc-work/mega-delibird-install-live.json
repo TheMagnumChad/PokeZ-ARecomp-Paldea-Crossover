@@ -1,0 +1,11 @@
+{
+  "label": "paldea-delibird-install-live-revision-142",
+  "purpose": "Update the existing private Mega Delibird test profile while preserving its save",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea",
+  "timeout_seconds": 90,
+  "command": [
+    "C:\\Games\\Paldea\\KarPur\\python\\python.exe",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\install_delibird_live_revision.py",
+    "live-05"
+  ]
+}

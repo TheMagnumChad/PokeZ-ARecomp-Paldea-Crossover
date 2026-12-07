@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-academy-live-window-clock-build-02",
+  "purpose": "Relink the released Academy window Clock observer with later captures and exact first-read telemetry",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 265,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_live_window_clock_late.py",
+    "--build"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "label": "hotel-house-enter-z9-01",
+  "stop_frame": 5590,
+  "capture_frames": [
+    3650,
+    3920,
+    4030,
+    4210,
+    4700,
+    5060,
+    5520
+  ],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2380:DOWN:10,2480:DOWN:10,2680:A:10,3010:A:10,3500:STICK_UP:120,3660:A:10,4080:STICK_UP:28,4470:X:10,4860:R:10,5230:A:10",
+  "trace_reads": true,
+  "supplied_save_seed": "lumiose-open-01",
+  "fs_read_ordinal": 2095,
+  "scene_identity_ingredient": "hotel-door-exit-z9-01",
+  "violet_station_asset_ingredient": "violet-hotel-house-main-col-01"
+}

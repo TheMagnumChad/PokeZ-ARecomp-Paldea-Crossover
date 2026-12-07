@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-bedroom-hotel-stage-01",
+  "purpose": "Stream the exact completed bedroom renderer into a private model-only overlay at the tested Hotel model alias",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 72,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_hotel_stage.py"
+  ]
+}

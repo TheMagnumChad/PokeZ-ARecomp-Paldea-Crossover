@@ -1,0 +1,17 @@
+{
+  "label": "mh-47",
+  "purpose": "Relink za-mh-47 from mh-46 with the default-off Medali chef revision that verifies the exact shard debit.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/MH_build.py",
+    "build",
+    "--build-label",
+    "mh-47"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

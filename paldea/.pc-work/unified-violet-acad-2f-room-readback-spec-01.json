@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-violet-acad-2f-room-readback-01",
+  "purpose": "Verify the complete original Academy renderer under the native 2F room model route",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_academy_2f.py", "verify-shell"]
+}

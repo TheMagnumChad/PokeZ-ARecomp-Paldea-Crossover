@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-poco-grid-field-dispatch-01",
+  "purpose": "Measure one exact upstream field callback in the same signed Poco grid replay with the same save and scene deliveries",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-poco-grid-field-dispatch-01.json"
+  ]
+}

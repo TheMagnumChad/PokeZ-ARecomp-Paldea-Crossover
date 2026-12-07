@@ -1,0 +1,26 @@
+{
+  "label": "gr-dt",
+  "purpose": "After gr-st, with BC5 lighting. Walk the southern streets of Levincia on W4Town p1_wrlv. Arrive beside No001 and use A to attempt c03_south_01. Look for the separate popup_c03_south_npc001, then walk toward the nearby No007 and inspect popup_c03_south_npc007. Check street-level grounding, return to player control, and the area identifier. Record an obscured actor or missed interaction as unverified.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/GR_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/gr-dt.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "W4V_DETAIL_COL": "none",
+    "W4V_WATER_LOD": "resident",
+    "W4V_CLOD_LEVEL": "streamed",
+    "W4C_COL_BANDS": "m,l,xl,xxl",
+    "W4TOWN_COL": "sv",
+    "W4_SRT_VERSION": "2",
+    "W4T_IDX": "keep",
+    "W4T_CLIFF_LOD": "pin",
+    "W4T_CLIFF_FADE": "min",
+    "W4T_CLOD_SHADOW": "off",
+    "FT_BC": "on"
+  }
+}

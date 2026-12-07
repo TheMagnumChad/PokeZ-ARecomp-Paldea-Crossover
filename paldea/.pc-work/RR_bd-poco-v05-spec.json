@@ -1,0 +1,13 @@
+{
+  "label": "bd-poco-v05",
+  "purpose": "Replay BD Poco on the restored p1_wrld with host-02 and the v04 payload. Wait until f9000 before movement and profile the late spawn window. Check when field control begins and review captures for a Violet encounter.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RR_bd_restage5.py",
+    "run",
+    "RR_bd-poco-v05.json"
+  ]
+}

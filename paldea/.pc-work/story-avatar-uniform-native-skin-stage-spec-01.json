@@ -1,0 +1,11 @@
+{
+  "label": "paldea-story-avatar-uniform-native-skin-stage-01",
+  "purpose": "Stage the exact four-file prior shorts, native skin and donor cloth comparison with no game archive reads",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 22,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_native_skin_pilot.py"
+  ]
+}

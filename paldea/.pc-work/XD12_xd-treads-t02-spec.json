@@ -1,0 +1,21 @@
+{
+ "label": "xd-treads-t02",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "XD Titan proof on za-mh-75 + pc6gc, VX shared build + candidate_layers ['un-titans-06', 'un-titans-06-w12', 'w9-bosses-cr02', 'xd-event-compose-01'] + XD overlay (arrival [653.97, 160.48, -2842.59], event, pc6gc, Titan spawner at SV height, titan-scale-03 last, input-hash checked). Hidden, muted, private save copy. xd-treads-t02 = xd-treads-t01 with the phase-1 Titan left at SV's own height {'spn_un_titan_iro_0001': [654.14599609375, 209.3974151611328, -2822.593994140625]} (the scripted-entrance start, off the ground). Expect: whatever Z-A does with an off-ground spawn (fall to the ground, hang in the air or inside the terrain); compare with xd-treads-t01 (grounded). Depends on t01 passing.",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD9_titans.py",
+  "run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD12_xd-treads-t02.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "VP_TEST_HOST": "za-mh-75",
+  "LARECOMP_APP_MEMORY_MB": "6336"
+ }
+}

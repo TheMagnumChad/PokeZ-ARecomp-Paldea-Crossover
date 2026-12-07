@@ -1,0 +1,11 @@
+{
+    "label":  "hn-lv1",
+    "timeout_seconds":  60,
+    "command":  [
+                    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+                    "-B",
+                    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work/W25L_levincia.py"
+                ],
+    "purpose":  "Static SV actor identity and cursor rectangle fixture for view 1",
+    "cwd":  "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work"
+}

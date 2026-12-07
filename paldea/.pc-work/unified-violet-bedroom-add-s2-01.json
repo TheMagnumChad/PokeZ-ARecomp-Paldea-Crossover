@@ -1,0 +1,10 @@
+{
+  "label": "hotel-bedroom-add-s2-01",
+  "stop_frame": 3000,
+  "capture_frames": [1570, 1910, 2170, 2420, 2670, 2950],
+  "input": "900:A:10,2240:RSTICK_RIGHT:22,2540:X:10",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-bedroom-stair-ground-01",
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "violet-bedroom-add-s2-01"
+}

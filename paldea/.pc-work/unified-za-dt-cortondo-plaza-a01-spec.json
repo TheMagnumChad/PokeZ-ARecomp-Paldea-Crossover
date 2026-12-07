@@ -1,0 +1,16 @@
+{
+  "label": "paldea-unified-za-dt-cortondo-plaza-a01",
+  "purpose": "Cortondo plaza walk on W4Town p1_wrlv with the sealed DT layer and its verified W24 templates. Arrive beside No014, wait through dawn, attempt interaction, then walk short out-and-back legs across the plaza. Inspect captures for SV townsfolk anchored at street level and the nearby No007 popup. At No014 check the A-button line t03_14 separately from popup_t03_npc14. Confirm the area stays p1_wrlv and the input returns to walking. A missed prompt or an obscured actor leaves that check unverified.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/DT_town_npcs.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-dt-cortondo-plaza-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

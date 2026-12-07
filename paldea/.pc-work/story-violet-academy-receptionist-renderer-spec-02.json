@@ -1,0 +1,11 @@
+{
+  "label": "paldea-violet-academy-receptionist-renderer-02",
+  "purpose": "Assemble the exact original receptionist files using validated original material-relative texture and mesh paths",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 53,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_academy_receptionist_renderer.py"
+  ]
+}

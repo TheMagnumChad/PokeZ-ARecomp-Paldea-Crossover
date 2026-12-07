@@ -1,0 +1,12 @@
+{
+  "label": "paldea-za-compass-wild-behavior-catalogue-01",
+  "purpose": "Check only the stock wild behavior catalogue for exact Spewpa 0, Spewpa 18 and the closed Scatterbug 6 control. Emit membership metadata only.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_compass_wild_behavior_catalogue.py"
+  ]
+}

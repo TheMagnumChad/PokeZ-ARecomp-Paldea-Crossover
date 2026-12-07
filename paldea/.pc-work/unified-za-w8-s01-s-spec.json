@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w8-s01-s",
+  "purpose": "W8 S-01 swim trace on ride-mount-09, user save absol-pre-01 (Saison Canal NE corner): R mount, four 5 s legs, tap jump, R off; pos lines on foot and riding",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 330,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_w8_t85_run_09.py",
+    "s"
+  ]
+}

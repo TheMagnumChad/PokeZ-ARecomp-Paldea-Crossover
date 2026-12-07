@@ -1,0 +1,15 @@
+{
+  "label": "paldea-fj199",
+  "purpose": "Observe the stock Wild Zone 1 spawn path on the smoked za-mh-13 host with only LARECOMP_W8T_SPAWN_TRACE=1: slot-53 and picker arguments, create request (species/form candidate decode, v0 position) and returned actor, commit transform, the candidate actor's transform over six frames, attachment candidates tagged against the player, and the player actor and position. Requires [w8t] installed 1 ... hooks=7/7 writes=0 and no other module line. Replaces the unqueued W8S draft spec w8s-spawn-trace-a01.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 900,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W8T_trace_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj199.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

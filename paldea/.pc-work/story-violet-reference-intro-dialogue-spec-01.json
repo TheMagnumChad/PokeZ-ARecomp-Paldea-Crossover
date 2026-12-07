@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-intro-dialogue-01",
+  "purpose": "Advance the verified opening academy narration with bounded internal confirms on a fresh Violet profile",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 250,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--progression",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-intro-dialogue-01.json",
+    "--archive-trace"
+  ]
+}

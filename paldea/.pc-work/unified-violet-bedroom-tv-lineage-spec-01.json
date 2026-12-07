@@ -1,0 +1,8 @@
+{
+  "label": "paldea-unified-violet-bedroom-tv-lineage-01",
+  "purpose": "Check the original upstairs TV ancestry in its one exact scene member",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_tv.py", "lineage"]
+}

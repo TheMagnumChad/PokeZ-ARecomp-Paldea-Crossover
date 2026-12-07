@@ -1,0 +1,22 @@
+{
+  "label": "paldea-unified-za-uw-klawf-a01",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "purpose": "Hidden muted Klawf field KO, Arven Herba dialogue, and Dash unlock replay.",
+  "qa_checks": [
+    "Capture both Klawf field knockouts. Require exactly one native command-8 true write to each distinct phase-win flag, in order and after the corresponding KO.",
+    "Show Arven and Herba dialogue, then accept the first picnic menu choice. Require food and picnic marker writes after the second boss result.",
+    "Require Dash true after the picnic marker and EVENT_END after Dash. A RomFS table read or a visual KO alone does not pass."
+  ],
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UW_titans.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/UW_uw-klawf-a01.json"
+  ],
+  "env": {
+    "FT_BC": "on",
+    "W4T_IDX": "keep"
+  }
+}

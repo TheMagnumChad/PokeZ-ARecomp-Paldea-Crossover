@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-violet-exterior-model-verify-02",
+  "purpose": "Verify the model override byte digest and dependency closure from the saved corridor route",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\verify_violet_runtime_layer.py",
+    "violet-exterior-model-01", "station-gate-exterior-02"
+  ]
+}

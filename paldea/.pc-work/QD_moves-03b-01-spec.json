@@ -1,0 +1,12 @@
+{
+  "label": "qd-moves-03b-01",
+  "purpose": "Recompose moves-03b from the sealed W12 -03b personal table and record the private stage pin for positive Ogerpon QA.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QD_w22_layer.py",
+    "stage"
+  ]
+}

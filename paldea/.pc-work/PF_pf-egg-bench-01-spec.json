@@ -1,0 +1,15 @@
+{
+  "label": "pf-egg-bench-01",
+  "purpose": "Replay TR-KE-2 from the private station bench save on za-mh-37 after the two default-off smokes. Use the KR bench-03 input and captures with HJ3 egg/picnic tracing and PF enabled. Require four installed PF hooks. Compare lua-open count 3 and a valid lua-result, then use the captures and HJ3 trace to confirm partner relaxation and B. Look for native-choices lr=2ab73b8 count 2 and native-push lr=2ab742c. Pair PF lines by frame and matching Lua state or native list. Hidden and muted.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/PF_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/PF_pf-egg-bench-01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

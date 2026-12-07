@@ -1,0 +1,13 @@
+{
+  "label": "paldea-chatgpt-o-world-places-01",
+  "purpose": "Read exact Violet place, area and map marker candidates for the private tile catalogue",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.8,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/O_tile_places.py",
+    "--world-places"
+  ]
+}

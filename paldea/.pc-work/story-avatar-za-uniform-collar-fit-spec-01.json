@@ -1,0 +1,12 @@
+{
+  "label": "paldea-story-avatar-za-uniform-collar-fit-01",
+  "purpose": "Replay the exact admitted collar XYZ edit against the original weighted-cuff poses and signed save",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 335,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-P",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story_avatar_uniform_violet_collar_fit_qa.py"
+  ]
+}

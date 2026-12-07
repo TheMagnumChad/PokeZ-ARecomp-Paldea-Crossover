@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-ea-rooms-st01",
+  "purpose": "Resume hash-checked Area Zero room checkpoints. After W4Z st01, append the nine rooms and contacts to DA as doors-04, retaining the Zero Gate return.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/EA_area_zero_rooms.py",
+    "stage"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

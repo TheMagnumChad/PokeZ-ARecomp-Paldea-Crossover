@@ -1,0 +1,15 @@
+{
+  "label": "paldea-unified-za-w6c-yng1-a08",
+  "purpose": "W6C Fix 5 (a07 review: talk ran command 23, HUD hid, EventBattle timelines ee140/ee141 read, then stall with no court read). Stage w6c-07 = w6c-06 + empty p1_wrld_event_battle_area container linked from the p1_wrld root (stock t1 shape) so bae_pld_w6_a01_tr01 has a host. Same route as a07. Expect the court read, VS/intro, Lv5 Tarountula, win, field return, then a second talk without a battle. Stop 16200.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W6C_w6c-yng1-a08.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

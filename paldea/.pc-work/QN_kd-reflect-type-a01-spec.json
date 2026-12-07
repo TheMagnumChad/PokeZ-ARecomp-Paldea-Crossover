@@ -1,0 +1,12 @@
+{
+  "label": "kd-reflect-type-a01",
+  "purpose": "za-mh-29 built and smoked, KD on with W20 moves-07. Private Wild Zone 1 Garchomp fight, Teal Ogerpon in active slot 2 (test move on Y). Require KD on hooks=6/6 and alias move=513 case=160, armed Ground/Dragon triple (4 and 15), and matching pending state=5 with the same triple. Teal Ogerpon copies Garchomp's Ground/Dragon typing. Review the copied-type battle message or a Dragon hit on that same Ogerpon reading super effective (neutral while pure Grass).",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QN_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QN_kd-reflect-type-a01.json"
+  ]
+}

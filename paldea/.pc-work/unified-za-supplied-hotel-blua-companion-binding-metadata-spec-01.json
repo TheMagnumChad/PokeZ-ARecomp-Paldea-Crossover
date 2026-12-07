@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-supplied-hotel-blua-companion-binding-metadata-01",
+  "purpose": "Report only structural metadata for the uniquely co-occurring prototype in the exact Z-A Lua companion",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 30,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_blua_companion_binding.py",
+    "--metadata-only"
+  ]
+}

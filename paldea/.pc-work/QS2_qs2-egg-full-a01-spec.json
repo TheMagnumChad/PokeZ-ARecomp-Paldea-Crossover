@@ -1,0 +1,22 @@
+{
+ "label": "paldea-unified-za-qs2-egg-full-a01",
+ "purpose": "SV picnic on the mh-24 host at Poco (nb-pic-open-a01bc route and input to the open): FULL party (six members, Ditto first; qs2-seed-full-a01 seed), real party breeding (LARECOMP_HJ_EGG=1). Pass: [hj3] party source=save slots=6, [hj3] roll lines make an egg in the basket, A at the basket takes nothing (take ... party+0, left>0) and the party bar stays at six unchanged with no Pokemon lost, replaced or duplicated, the prompt (if any) says the party is full, and pack-up logs [hj3] lost basket=<count>.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QS2_run.py",
+  "picnic",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/QS2_qs2-egg-full-a01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "FT_BC": "on",
+  "W4T_IDX": "keep",
+  "LARECOMP_QA_WALL_S": "1500",
+  "LARECOMP_HJ_PICNIC": "1",
+  "HJ_MH_HOST": "mh-24",
+  "LARECOMP_HJ_EGG": "1"
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-supplied-station-threshold-trace-01",
+  "purpose": "Resolve the exact historical archive range differences between the observed station prompt and no-prompt controls",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 15,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_station_threshold_trace.py"
+  ]
+}

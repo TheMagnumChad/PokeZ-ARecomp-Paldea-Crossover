@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-w5sv-t1-obs-02",
+  "purpose": "W5SV observe mode on host-02, stock Wild Zone 1 route of w5r-stock-trace-01 (seed stock-wild-target-01, input as t1-obs-01, stop f2900, 5 captures, no mods; obs-01 was stopped at ~f2264 by the lock runner for a foreign clang++, not a fault). Pass: W5SV_summary reached_end and gates installed, passes_seen, job_pass_seen (vtable 3d7f780), commit_seen (commit lines name the real create caller and transform); create lines are reported but not required (0x5e5a38 was not entered in the stock trace). Visual: stock Fletchling still in the f2290 frame. Nothing is written in observe mode. Needs no compiler running for the whole run.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 360,
+  "command": [
+    "D:/Games/Paldea/Tera/Tera-Setup/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_build.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W5SV_unified-za-w5sv-t1-obs-02.json"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "label": "paldea-fj231",
+  "purpose": "W4D2 native check of p1_dk1v (composed by unified-za-w4d2-k1-stack-st01; hidden, muted, private save copy, hard-linked sealed assets). Start [1052.58, 114.905, -426.87]. Mossui Town from W4D's clear start: horizon pan then four walk legs. Pass = world-space LOD ground and SV clods on every side with no tile-edge step, crack, stacked LOD sheet at the region corner or sky through a seam; the town, fields and Mossui water (Z-A canal form) look like Violet; Kitakami grass verges; rocks/cliffs block and the player stands on them, never inside; no stall while walking.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W4D2_dlc_parity.py",
+    "--run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj231.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}

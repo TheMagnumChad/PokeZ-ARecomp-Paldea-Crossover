@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-bedroom-collision-partition-01",
+  "purpose": "Plan three exact 128-primitive allocations from bounded bedroom collision metadata with full source and seam accounting",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 10,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_bedroom_collision_partition.py"
+  ]
+}

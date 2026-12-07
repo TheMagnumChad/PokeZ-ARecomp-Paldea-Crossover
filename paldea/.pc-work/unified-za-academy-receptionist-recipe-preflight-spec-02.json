@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-academy-receptionist-recipe-preflight-02",
+  "purpose": "Verify the exact private catalogue redirect to the original Violet receptionist",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_academy_receptionist_recipe_redirect.py"
+  ]
+}

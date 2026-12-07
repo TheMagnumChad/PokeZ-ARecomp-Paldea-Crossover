@@ -1,0 +1,17 @@
+{
+ "label": "paldea-unified-za-wj-trace-trade-01",
+ "purpose": "WJ r16 TR-TRADE-1 (trace only, not queued; placeholder host za-mh-82-trace). Stock Lumiose, seed lumiose-open-01 (QUEST_1 = 255: the stock Heracross trade is done there; no seed reaches it by play). Layer wj-ctl-trade-01: one trigger_sub_0004 row [QUEST_4 == 255] on stock npc_sub004_001 -> 22 Ev_sub_001_010 (the stock Pikachu -> Heracross trade event, run from the a16c talk route; its award row needs QUEST_1 == 10, so nothing is given). A taps through the offer and the Box exchange. Pass: xctx / xaward lines with lr, x0..x3 and backtrace (the event command caller). Risks: the event may need its own NPC npc_sub03_0003 (no t1 transform row found) and a Pikachu in party/boxes (stock gate have_pokemon_whole_condition [25, 1]); a capture of the Box exchange screen without an xctx line means the context is created on confirm.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_trace_run.py",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/WJ_wj-trace-trade-01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "LARECOMP_WJ_GIFT_TRACE": "trace",
+  "VP_TEST_HOST": "za-mh-82-trace"
+ }
+}

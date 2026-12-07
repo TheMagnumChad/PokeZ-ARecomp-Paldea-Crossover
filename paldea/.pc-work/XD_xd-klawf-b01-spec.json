@@ -1,0 +1,19 @@
+{
+ "label": "xd-klawf-b01",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 900,
+ "purpose": "XD Klawf chain step b01 on za-mh-69 (wi4-build), VX shared build + candidate_layers ['un-titans-06', 'un-titans-06-w12', 'w9-bosses-cr02', 'xd-event-compose-01'] + XD overlay {'arrival': False, 'event': True}. Hidden, muted, private save copy. b01: 2400-3000 Continue lands at the arrival spot in daylight (ready frame check); 4100-8800 boss HP drops, phase-1 KO, phase-2 Klawf, KO; log: one true write each FSYS_YMAP_SCENARIO_NUSI_IWA then _02; 9950-10450 menu Save confirmation. Then: WF_site_save.py --capture-from xd-klawf-b01 --name xd-klawf-won",
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD_klawf.py",
+  "run",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/XD_xd-klawf-b01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "SR_FAST_STAGE": "1",
+  "FT_BC": "on",
+  "W4T_IDX": "keep"
+ }
+}

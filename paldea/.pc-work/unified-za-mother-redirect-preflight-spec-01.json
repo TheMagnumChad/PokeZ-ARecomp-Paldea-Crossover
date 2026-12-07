@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-za-mother-redirect-preflight-01",
+  "purpose": "Compare exact native actor and staged Mother descriptor dependencies and check proposed private texture aliases without staging",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 35,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_mother_redirect_preflight.py"
+  ]
+}

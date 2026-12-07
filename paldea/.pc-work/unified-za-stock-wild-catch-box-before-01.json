@@ -1,0 +1,9 @@
+{
+  "label": "stock-wild-catch-box-before-01",
+  "stop_frame": 5740,
+  "capture_frames": [3640, 4390, 4770, 5600, 5700],
+  "input": "900:A:10,2890:X:10,3190:A:10,3730:PLUS:10,4030:DOWN:10,4120:LEFT:10,4210:LEFT:10,4500:A:10,5000:DOWN:10,5090:RIGHT:10,5180:RIGHT:10,5270:RIGHT:10,5360:RIGHT:10,5450:RIGHT:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-wild-target-01",
+  "render_at_1x": true
+}

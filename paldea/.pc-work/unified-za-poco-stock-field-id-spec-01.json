@@ -1,0 +1,9 @@
+{
+  "label": "paldea-unified-za-poco-stock-field-id-01",
+  "purpose": "Test whether the stock field identity reaches Z-A's scheduler with the exact linked Poco scene and pose held constant",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 235,
+  "command": ["C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe", "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_unified_za_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-poco-stock-field-id-01.json"]
+}

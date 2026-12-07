@@ -1,0 +1,9 @@
+{
+  "label": "stock-evolve-snorunt-continue-01",
+  "stop_frame": 3950,
+  "capture_frames": [2810, 3100, 3340, 3620, 3900],
+  "input": "900:A:10,2890:X:10,3190:DOWN:10,3450:A:10",
+  "trace_reads": true,
+  "qa_save_seed": "stock-evolve-snorunt-save-01",
+  "render_at_1x": true
+}

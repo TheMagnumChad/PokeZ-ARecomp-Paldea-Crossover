@@ -1,0 +1,17 @@
+{
+ "label": "paldea-unified-za-nb-mp-hud-a01",
+ "purpose": "Meal Powers HUD on mh-21 in qa mode (meal 0 = Paella, 900 s). Pass: [mp] hud visible=1 found=1 and text lines each minute; f4440 shows the SV meal icon and mm:ss centred under the minimap disc in the area-name font (about 14:5x), f4900/5500/6100 count down about 10 s per 600 frames; f6480 after D-pad Right nothing opens and the HUD is unchanged (no D-pad Right); f7000 with the X menu open the HUD is hidden or at least does not glitch, f7500 after B it is back. Native look is judged against the area-name text; \"appears\" is not a pass.",
+ "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+ "timeout_seconds": 2400,
+ "command": [
+  "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+  "-B",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_run.py",
+  "mp",
+  "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/NB_nb-mp-hud-a01.json"
+ ],
+ "env": {
+  "PYTHONIOENCODING": "utf-8",
+  "NB_HOST": "mh-21"
+ }
+}

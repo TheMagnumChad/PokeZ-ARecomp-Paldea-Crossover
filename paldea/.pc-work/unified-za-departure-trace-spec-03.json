@@ -1,0 +1,13 @@
+{
+  "label": "paldea-unified-za-departure-trace-03",
+  "purpose": "List the complete bounded set of world packs first observed at station departure",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 15,
+  "command": [
+    "C:\\Users\\sjbel\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\za_native_trace_packs.py",
+    "--arrival", "D:\\Games\\Paldea\\pc-agent-20261114\\private\\unified-za-qa\\station-exit-03\\romfs-reads.log",
+    "--control", "D:\\Games\\Paldea\\pc-agent-20261114\\private\\unified-za-qa\\station-exit-02\\romfs-reads.log"
+  ]
+}

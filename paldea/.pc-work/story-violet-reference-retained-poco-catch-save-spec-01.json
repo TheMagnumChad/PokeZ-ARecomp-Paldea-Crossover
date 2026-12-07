@@ -1,0 +1,14 @@
+{
+  "label": "paldea-violet-reference-retained-poco-catch-save-01",
+  "purpose": "Accept the original catch without a nickname, confirm its party slot, and save to the private Violet profile",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 280,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_violet_reference_qa.py",
+    "--from-bedroom",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/story-violet-reference-retained-poco-catch-save-01.json",
+    "--archive-trace"
+  ]
+}

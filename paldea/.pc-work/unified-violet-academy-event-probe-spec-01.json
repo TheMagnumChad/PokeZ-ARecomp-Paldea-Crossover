@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-academy-event-probe-01",
+  "purpose": "Inspect one verified main Academy event scene for typed and static progression name witnesses.",
+  "cwd": "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "D:\\Games\\Paldea\\Tera\\Tera-Setup\\python\\python.exe",
+    "-B",
+    "C:\\Users\\sjbel\\OneDrive\\Documents\\ChatGPT\\Pokemon Legends Paldea\\.pc-work\\violet_scene_academy_event_probe.py"
+  ]
+}

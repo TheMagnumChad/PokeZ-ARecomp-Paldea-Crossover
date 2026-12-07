@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-hotel-selected-job-indexed-pair-01",
+  "purpose": "Project the exact returned address and first paired or wide memory use without widening the admitted two instruction windows",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 28,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_hotel_selected_job_indexed_pair.py",
+    "--inspect"
+  ]
+}

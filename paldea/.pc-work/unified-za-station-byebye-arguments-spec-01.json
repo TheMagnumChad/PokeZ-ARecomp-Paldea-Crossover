@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-byebye-arguments-01",
+  "purpose": "Check only arguments one and two at four sealed station message calls for a direct continuation closure",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 34,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_native_hotel_elevator_2f_marker.py",
+    "--byebye-arguments"
+  ]
+}

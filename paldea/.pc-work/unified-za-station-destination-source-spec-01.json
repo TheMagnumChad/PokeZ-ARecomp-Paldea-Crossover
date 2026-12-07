@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-station-destination-source-01",
+  "purpose": "Check two named native tables for the exact working Station destination",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1.65,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_taxi_destination_wiring.py",
+    "--registry-candidates"
+  ]
+}

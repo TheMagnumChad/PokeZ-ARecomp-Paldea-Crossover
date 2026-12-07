@@ -1,0 +1,9 @@
+{
+  "label": "w4a1",
+  "w4_area_ingredient": "p1_0501",
+  "supplied_save_seed": "lumiose-open-01",
+  "trace_reads": true,
+  "stop_frame": 7560,
+  "capture_frames": [2770, 3090, 4220, 4800, 5170, 5570, 5970, 6370, 6740, 7060, 7450],
+  "input": "900:A:10,1850:PLUS:10,2080:Y:10,2280:DOWN:10,2680:A:10,3010:A:10,4900:STICK_UP:240,5300:STICK_RIGHT:240,5700:STICK_DOWN:240,6100:STICK_LEFT:240,6500:X:10,6830:R:10,7180:A:10"
+}

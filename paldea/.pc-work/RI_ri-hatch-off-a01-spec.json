@@ -1,0 +1,25 @@
+{
+  "label": "paldea-unified-za-ri-hatch-off-a01",
+  "purpose": "Run the same picnic and walk with the RI switch absent. Pass when RB inserts the sixth party member, there is no RI install or hatch log, and slot six remains an Egg in the party view.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2400,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RI_run.py",
+    "picnic",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/RI_ri-hatch-off-a01.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8",
+    "FT_BC": "on",
+    "W4T_IDX": "keep",
+    "LARECOMP_QA_WALL_S": "1500",
+    "LARECOMP_HJ_PICNIC": "1",
+    "HJ_MH_HOST": "mh-45",
+    "LARECOMP_HJ_EGG": "qa",
+    "LARECOMP_HJ3_QA_PAIR": "0",
+    "LARECOMP_RB_EGG_PARTY": "1",
+    "LARECOMP_QZ_EGG_STEPS": "1"
+  }
+}

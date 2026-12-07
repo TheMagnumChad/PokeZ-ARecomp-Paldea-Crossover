@@ -1,0 +1,12 @@
+{
+  "label": "w20h-sun-a01",
+  "purpose": "W20H stage 3 battle weather on mh-09 (W20H on + W22 rev 2 on, moves-03c): Great Tusk (party slot 2, no held item) uses Sunny Day (X at f5980), then Fire Fang (A) inside the 20 s sun and again after it ends (~f7180). Required lines: \"field ... set weather=sun move=241\", Fire Fang \"damage ... type=9 ... weather=sun ... rules=0x1 rate=1.5 ... wrote\", W22 \"boost ... species=978 ... source=sun applied\", \"sky ... drive ... queue=9 ... wrote\" and \"field ... end weather=sun\". Visual review: the sky turns ClearSunny (the only Z-A weather that counts as harsh sun, user decision) after Sunny Day and returns after the end. No crash. Route: Wild Zone 1 fight (W9T_trace-wz1-01 input, W9 paldea-wz1-fight-qa overlay via the \"+wz1\" ingredient), which waits out the f4000 dawn cutscene that ended the a01 runs; the subject is in party slot 2, the seed's active partner slot (a01 edited slot 1, which never took the field). ",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20H_run3.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W20H_sun-a01.json"
+  ]
+}

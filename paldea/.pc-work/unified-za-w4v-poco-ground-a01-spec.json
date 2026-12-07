@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w4v-poco-ground-a01",
+  "purpose": "Paldea + W4V layers: Poco path junction (2545.0, 80.908, -925.0) (same spot as w4-ws-ground-a01): SV grass sets/flowers/rocks on the ground, SV cliff meshes instead of the faceted heightfield step, distant hills present; compare colour with ws-ground-a01 f9600/f10700",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1800,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/run_w4_lead_qa.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/unified-za-w4v-poco-ground-a01.json"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "label": "paldea-unified-violet-studio-39-preflight-01",
+  "purpose": "Check the sealed Studio collider tail pair, exact grid geometry, leaf occupancy, and flag and shape-tag bounds",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 16,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/violet_scene_studio_39_preflight.py"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "label": "paldea-fj003",
+  "purpose": "On merged host mh-06 (BC3), replay the BT Poco camera and sample f9060: W4V neutral grey ground, BC3 SV-like profile env_bc_wrld3 on. Shared clock start, stock weather, BC observer only (no BC light/sky hook); verify scene, profile delivery and the BC3 area/clock bracket.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 1200,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/BW3_run.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj003.json"
+  ]
+}

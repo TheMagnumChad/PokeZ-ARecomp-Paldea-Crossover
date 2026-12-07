@@ -1,0 +1,17 @@
+{
+  "label": "paldea-w12-03b-wild-zone-01",
+  "purpose": "Run three sequential hidden, muted Wild Zone 1 copies on -03b: Palafin Hero Form (934-1), Walking Wake (980) and Iron Leaves (987) with the stock resident catch and 20-second repop pattern. Review post-repop captures, loose model reads and the encounter species/form for each leg.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 2700,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/W12_03b_check.py",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/w12b-wz-0934-1.json",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/w12b-wz-0980-0.json",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/w12b-wz-0987-0.json"
+  ],
+  "env": {
+    "BX_SV_FIXTURE": "1"
+  }
+}

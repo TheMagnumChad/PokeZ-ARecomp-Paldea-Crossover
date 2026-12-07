@@ -1,0 +1,12 @@
+{
+  "label": "paldea-unified-za-w8-b07-k",
+  "purpose": "W8 B-07k (Vert Street), player T-pose diagnosis, host or layer: the B-07g sibling-25 layer on ride-mount-08b",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 360,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/za_w8_t85_run_10.py",
+    "k"
+  ]
+}

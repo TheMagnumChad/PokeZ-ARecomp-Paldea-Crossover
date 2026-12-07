@@ -1,0 +1,19 @@
+{
+  "label": "hotel-bedroom-upper-reload-01",
+  "stop_frame": 3670,
+  "capture_frames": [
+    1540,
+    1760,
+    1980,
+    2280,
+    2580,
+    2820,
+    3250,
+    3590
+  ],
+  "input": "900:A:10,2170:STICK_UP:13,2490:RSTICK_RIGHT:22,2890:X:10",
+  "trace_reads": true,
+  "qa_save_seed": "hotel-bedroom-upper-entry-02",
+  "render_at_1x": true,
+  "violet_station_asset_ingredient": "hotel-bedroom-door-align-01"
+}

@@ -1,0 +1,16 @@
+{
+  "label": "paldea-fj022",
+  "purpose": "After W4Z_w4z-az-st01 stages p1_az0b, walk from p1_wrld through the Zero Gate stub to w4z_az_land01 at the Area Zero landing. Use the paired door and observatory exit to return to p1_wrld. Require ordered root reads and resumed control in both directions. The exterior contact uses a private collision floor. World assets are hard-linked read-only.",
+  "cwd": "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work",
+  "timeout_seconds": 3600,
+  "command": [
+    "C:/Users/sjbel/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/python.exe",
+    "-B",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/CE_transitions.py",
+    "run",
+    "C:/Users/sjbel/OneDrive/Documents/ChatGPT/Pokemon Legends Paldea/.pc-work/FJ_fj022.json"
+  ],
+  "env": {
+    "PYTHONIOENCODING": "utf-8"
+  }
+}
