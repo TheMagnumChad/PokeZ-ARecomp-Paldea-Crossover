@@ -23,7 +23,7 @@ Usage (read-only; no game, no lock, no compiler):
   FO_refcheck.py --root <dir> [...]        explicit romfs roots (first wins), e.g. a stage's overlay/mods/x/romfs
   options: --dlc <romfs.bin|folder>  --json <out>  --limit N (rows printed, default 40)  --baseline <label|json>
   FO_refcheck.py --self-test
-Exit 1 on any model-chain (strict) miss, or with --baseline <run that loaded> on any scene miss that run lacked.
+Exit 1 on any unreadable input, on any model-chain (strict) miss, or with --baseline <run that loaded> on any scene miss that run lacked.
 Scene-string misses alone are advisory: passing W4 worlds read Violet scenes with thousands of dangling strings.
 Report: D:/.../private/FO/<name>.json unless --json given.
 """
@@ -308,7 +308,7 @@ def apply_baseline(result, benign):
 
 
 def failing(result, baseline):
-    return result["strict_missing"] > 0 or bool(baseline and result["baseline_new_scene_refs"] > 0)
+    return bool(result["unreadable"] or result["strict_missing"] or (baseline and result["baseline_new_scene_refs"]))
 
 
 def run(files, sources, name, dlc=None, out=None, limit=40, baseline=None, *, stock=None):
@@ -360,6 +360,16 @@ def self_test():
         p = Path(tmp) / 'tr4145_00.trmmt'
         p.write_bytes(raw)
         res = check({'m/x/tr4145_00.trmmt': p}, stock)
+        assert failing(res, None)
+        missing_file = check({'m/x/example.trmdl': Path(tmp) / 'missing.trmdl'}, stock)
+        assert missing_file['strict_missing'] == 0 and len(missing_file['unreadable']) == 1
+        assert failing(missing_file, None) and failing(apply_baseline(missing_file, set()), 'baseline')
+        p.write_bytes(flat('scene-child.trscn'))
+        advisory = check({'scene.trscn': p}, stock)
+        assert advisory['missing_refs'] == 1 and not failing(advisory, None)
+        stock.loose.add('scene-child.trscn')
+        resolved = check({'scene.trscn': p}, stock)
+        assert resolved['missing_refs'] == 0 and not failing(resolved, None)
     assert res['rows'] == [{'referrer': 'm/x/tr4145_00.trmmt', 'override': 0, 'strict': 1, 'missing': ['tr0680_00_drs02.trmtr']}], res
     assert fnv('a') == 0xaf66bc4c8606cf2c   # the game's offset basis ...2645 (not ...2325), as content_mod
     return 'ok'
