@@ -1,3 +1,5 @@
+**Working on the Paldea crossover?** Start with the [engineering handoff](paldea/TEAMMATE-HANDOFF.md) for checkout instructions, verified tests, and the next implementation task.
+
 <div align="center">
 
 <img src="docs/icon/icon_1024.png" alt="ZA Recomp" width="128">
