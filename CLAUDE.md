@@ -1,5 +1,7 @@
 # ZA Recomp: notes for Claude
 
+**Paldea crossover contributors** use the [shared GitHub work board](paldea/WORKBOARD.md) and [repository instructions](AGENTS.md).
+
 A static-recompilation PC port of Pokémon Legends: Z-A, forked from LAS Recomp (Zelda: Link's Awakening, by
 Peiikai). The game's ARM64 code is turned into C ahead of time; the runtime re-implements the Switch's OS and its GPU
 (NVN -> Vulkan). Supported game versions: 1.0.0, 2.0.0, 2.0.2. Development branch: `pokemon-za`.

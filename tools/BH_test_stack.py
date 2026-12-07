@@ -21,6 +21,14 @@ PERSONAL = 'romfs/avalon/data/personal_array.bin'
 
 
 class StackTest(unittest.TestCase):
+    def historical_sources(self):
+        source_dir = os.environ.get('BH_MH_SOURCES')
+        if not source_dir:
+            self.skipTest('Set BH_MH_SOURCES to check the historical source hashes')
+        root = Path(source_dir)
+        self.assertTrue(root.is_dir(), f'Missing historical source directory: {root}')
+        return root
+
     def setUp(self):
         folder = tempfile.TemporaryDirectory(prefix='bh-fixture-', dir=os.environ.get('BH_FIXTURE_ROOT'))
         self.addCleanup(folder.cleanup)
@@ -945,10 +953,7 @@ class StackTest(unittest.TestCase):
         self.assertEqual(len(every), len(set(every)))   # W9T, W20H and W22 entries are exclusive
         self.assertEqual(stack.MH08_SWITCHES['w22'], ('LARECOMP_W22_PASSIVES',))
         # When the authored sources are present (the private workspace), every per-file pin and joined hash matches.
-        root = Path(os.environ.get('BH_MH_SOURCES', r'C:\Users\sjbel\OneDrive\Documents\ChatGPT\Pokemon Legends Paldea'
-                                                    r'\.pc-work'))
-        if not root.is_dir():
-            self.skipTest('MH authored sources are not on this machine')
+        root = self.historical_sources()
         for key, pairs in stack.MH08_MODULE_SOURCES.items():
             joined = hashlib.sha256()
             for name, pin in pairs:
@@ -1057,10 +1062,7 @@ class StackTest(unittest.TestCase):
         every = [entry for values in stack.MH09_HOOK_ENTRIES.values() for entry in values]
         self.assertEqual(len(every), len(set(every)))   # W9T 22, W20H 6 and W22 6 entries are exclusive
         self.assertEqual(stack.HOST_ROUTES['mh-09']['switches'], stack.MH08_SWITCHES)
-        root = Path(os.environ.get('BH_MH_SOURCES', r'C:\Users\sjbel\OneDrive\Documents\ChatGPT\Pokemon Legends Paldea'
-                                                    r'\.pc-work'))
-        if not root.is_dir():
-            self.skipTest('MH authored sources are not on this machine')
+        root = self.historical_sources()
         # The modules mh-09 changes (w20h, w22); w9t/w5sv/w11-bc are the mh-08 pins, re-hashed by the mh-08 test.
         for key in ('w20h', 'w22'):
             joined = hashlib.sha256()
@@ -1169,10 +1171,7 @@ class StackTest(unittest.TestCase):
         every = [entry for values in stack.MH10_HOOK_ENTRIES.values() for entry in values]
         self.assertEqual(len(every), len(set(every)))   # W9T 24, W20H 6 and W22 6 entries are exclusive
         self.assertEqual(stack.HOST_ROUTES['mh-10']['switches'], stack.MH08_SWITCHES)
-        root = Path(os.environ.get('BH_MH_SOURCES', r'C:\Users\sjbel\OneDrive\Documents\ChatGPT\Pokemon Legends Paldea'
-                                                    r'\.pc-work'))
-        if not root.is_dir():
-            self.skipTest('MH authored sources are not on this machine')
+        root = self.historical_sources()
         # The modules mh-10 changes (w9t, w22); w20h is mh-09's, w5sv/w11-bc mh-08's, re-hashed by their tests.
         for key in ('w9t', 'w22'):
             joined = hashlib.sha256()
@@ -1272,10 +1271,7 @@ class StackTest(unittest.TestCase):
         self.assertEqual(len(every), len(set(every)))   # W9T 24, w9t6t 18, W20H 6 and W22 6 entries are exclusive
         self.assertEqual(stack.HOST_ROUTES['mh-11']['switches'],
                          {**stack.MH08_SWITCHES, 'w9t6t': ('LARECOMP_W9T6_TRACE',)})
-        root = Path(os.environ.get('BH_MH_SOURCES', r'C:\Users\sjbel\OneDrive\Documents\ChatGPT\Pokemon Legends Paldea'
-                                                    r'\.pc-work'))
-        if not root.is_dir():
-            self.skipTest('MH authored sources are not on this machine')
+        root = self.historical_sources()
         # The modules mh-11 changes (w9t) or adds (w9t6t); the rest are mh-10's, re-hashed by their tests.
         for key, total in (('w9t', stack.MH11_SOURCE_HASHES['w9t']), ('w9t6t', stack.MH11_W9T6T_SOURCE_HASH)):
             joined = hashlib.sha256()

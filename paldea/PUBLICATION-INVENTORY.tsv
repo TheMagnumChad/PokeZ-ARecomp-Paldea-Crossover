@@ -394,7 +394,6 @@ workspace_path	publication_status	local_size_bytes
 .pc-work/FO_open_build.py	local only	10949
 .pc-work/FO_open_trace.c	local only	6679
 .pc-work/FO_refcheck.md	local only	9860
-.pc-work/FO_refcheck.py	local only	18296
 .pc-work/FP_fixes.md	local only	3326
 .pc-work/FP_town.py	local only	1962
 .pc-work/FP_w12.py	local only	2865
@@ -1606,7 +1605,6 @@ workspace_path	publication_status	local_size_bytes
 .pc-work/W9_arena_fix.py	local only	10915
 .pc-work/W9_boss_build.py	local only	55059
 .pc-work/W9_boss_map.md	local only	12636
-.pc-work/W9_flat.py	local only	13637
 .pc-work/W9_nso_rodata.py	local only	2008
 .pc-work/W9_paldea_set.py	local only	41681
 .pc-work/W9_tera_assets.py	local only	5449

@@ -1,4 +1,4 @@
-**Working on the Paldea crossover?** Start with the [engineering handoff](paldea/TEAMMATE-HANDOFF.md) for checkout instructions, verified tests, and the next implementation task.
+**Developing the Paldea crossover?** Pick a task from the [GitHub work board](paldea/WORKBOARD.md), run the [shared checks](tools/check_paldea.py), and use the [engineering handoff](paldea/TEAMMATE-HANDOFF.md) to find the implementation.
 
 <div align="center">
 

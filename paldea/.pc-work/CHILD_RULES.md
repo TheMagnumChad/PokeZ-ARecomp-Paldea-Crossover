@@ -1,3 +1,7 @@
+# GitHub contributors
+
+For a task claimed through GitHub, follow the [root instructions](../../AGENTS.md) and keep progress in the task PR. The following procedures apply only to children working on the original shared Windows installation and its pinned native builds.
+
 ﻿# Child task rules (lead, 2026-12-01)
 
 ## Context (say this first)
