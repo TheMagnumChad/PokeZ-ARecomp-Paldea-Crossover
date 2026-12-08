@@ -19,10 +19,10 @@ import json
 import os
 from pathlib import Path
 import shutil
-from sv_source import fixture_or_selected
+from sv_source import PRIVATE, fixture_or_selected
 
 SV_SOURCE = fixture_or_selected()
-W12 = SV_SOURCE.workspace(Path(r'D:\Games\Paldea\pc-agent-20261114\private\w12'))
+W12 = SV_SOURCE.workspace(PRIVATE / 'w12')
 SOURCE = W12 / 'mods' / 'w12-sv-pokemon-02'
 MOUNT_AS = 'w12-sv-pokemon'
 FROM_SHA = '90fd765b72f1f8592b75f01d5f7b385feb32339d9d4441b54286bcc6d9cbc6dd'

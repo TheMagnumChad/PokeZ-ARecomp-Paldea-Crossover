@@ -10,8 +10,8 @@ from pathlib import Path
 from AY_game_paths import load_game_paths
 
 
-PRIVATE = Path('D:/Games/Paldea/pc-agent-20261114/private')
-LAUNCHER = Path('D:/Games/Paldea/PokeZ-ARecomp-Paldea-Crossover')
+PRIVATE = Path(os.environ.get('W21_PRIVATE_ROOT', 'D:/Games/Paldea/pc-agent-20261114/private'))
+LAUNCHER = Path(__file__).resolve().parents[2]
 FIXTURE_ROMFS = PRIVATE / 'world-integration-inputs-01/violet/extracted/v400/romfs/romfs.bin'
 VERSION_KEY = {'scarlet': 'A', 'violet': 'B'}
 
