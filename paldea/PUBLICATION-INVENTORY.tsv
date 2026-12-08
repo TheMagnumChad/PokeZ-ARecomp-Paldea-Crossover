@@ -105,7 +105,6 @@ workspace_path	publication_status	local_size_bytes
 .pc-work/CH_services.py	local only	19514
 .pc-work/CI_mesagoza_stage.py	local only	9243
 .pc-work/CJ_cries.md	local only	5363
-.pc-work/CJ_cries.py	local only	27423
 .pc-work/CL_cl-poco-raid-01.json	local only	727
 .pc-work/CL_raids.py	local only	20974
 .pc-work/CM_cm-b2b-plaza-c01-t1-tf8.json	local only	820
@@ -396,7 +395,6 @@ workspace_path	publication_status	local_size_bytes
 .pc-work/FO_refcheck.md	local only	9860
 .pc-work/FP_fixes.md	local only	3326
 .pc-work/FP_town.py	local only	1962
-.pc-work/FP_w12.py	local only	2865
 .pc-work/FR_fr01.json	local only	1774
 .pc-work/FR_fr02.json	local only	1782
 .pc-work/FR_fr03.json	local only	1784
@@ -1011,7 +1009,6 @@ workspace_path	publication_status	local_size_bytes
 .pc-work/TF_wild_result_build.py	local only	3855
 .pc-work/TG_chef_build.py	local only	6670
 .pc-work/TG_merge_plan.md	local only	6793
-.pc-work/TH_riding_status.md	excerpt	5507
 .pc-work/TJ_build.py	local only	3589
 .pc-work/TJ_dragon_trial.c	local only	6053
 .pc-work/TJ_merge.md	local only	3490
@@ -1019,7 +1016,6 @@ workspace_path	publication_status	local_size_bytes
 .pc-work/TL_build.py	local only	3065
 .pc-work/TL_merge.md	local only	3300
 .pc-work/TL_mouth_trace.c	local only	9368
-.pc-work/TM_compass_status.md	excerpt	12710
 .pc-work/TN_camera_build.py	local only	6781
 .pc-work/TN_merge.md	local only	3928
 .pc-work/TN_ride_camera.c	local only	6387
@@ -1054,7 +1050,6 @@ workspace_path	publication_status	local_size_bytes
 .pc-work/UA_moves08.py	local only	4116
 .pc-work/UA_psych_up.c	local only	10930
 .pc-work/UA_run.py	local only	5885
-.pc-work/UC_og_textures.py	local only	3585
 .pc-work/UD_ud-bbq-buy-a01.json	local only	1117
 .pc-work/UD_ud-bbq-lists-a01.json	local only	985
 .pc-work/UF_replay.py	local only	7946
@@ -1259,23 +1254,15 @@ workspace_path	publication_status	local_size_bytes
 .pc-work/W12_03c_downstream.py	local only	8849
 .pc-work/W12_03c_handoff.md	local only	2287
 .pc-work/W12_build_03.py	local only	13601
-.pc-work/W12_closure.py	local only	2200
-.pc-work/W12_materialize.py	local only	8911
-.pc-work/W12_qb_texture_layer.py	local only	5001
 .pc-work/W12_rebuild_all.ps1	local only	2039
 .pc-work/W12_rebuild_v2.ps1	local only	825
 .pc-work/W12_remap.py	local only	12226
 .pc-work/W12_species_keys.py	local only	2942
 .pc-work/W13_bd-poco-compass-01.json	local only	945
-.pc-work/W13_compass_delta.py	local only	29426
-.pc-work/W13_compass_delta_test.py	local only	5263
 .pc-work/W13_compass_integration.md	local only	19097
 .pc-work/W13_compass_writers.py	local only	9356
-.pc-work/W16_behavior.py	local only	32799
 .pc-work/W16_compass_learn.py	local only	22753
-.pc-work/W16_flatbuild.py	local only	4788
 .pc-work/W16_overworld_behavior.md	local only	12679
-.pc-work/W16_spawn_cover.py	local only	28612
 .pc-work/W16_spawn_coverage.md	local only	6380
 .pc-work/W16_spawn_coverage_compass.md	local only	7943
 .pc-work/W17_chatgpt_entry_numbers.md	local only	2136
@@ -1283,10 +1270,7 @@ workspace_path	publication_status	local_size_bytes
 .pc-work/W17_dex_views.c	local only	23513
 .pc-work/W17_dex_views.py	local only	4941
 .pc-work/W17_flag_registration.py	local only	8187
-.pc-work/W17_habitat.py	local only	8456
 .pc-work/W17_habitat_qa_01-spec.md	local only	1858
-.pc-work/W17_mount.py	local only	10455
-.pc-work/W17_msg.py	local only	4417
 .pc-work/W17_pokedex.md	local only	11162
 .pc-work/W17_probe.py	local only	2215
 .pc-work/W18_icons.py	local only	3503
@@ -1463,7 +1447,6 @@ workspace_path	publication_status	local_size_bytes
 .pc-work/W4Z_area_zero.py	local only	63200
 .pc-work/W4Z_warp_records.json	local only	3738
 .pc-work/W4_anim_bisect.py	local only	5486
-.pc-work/W4_area_import.py	local only	26712
 .pc-work/W4_area_scene.py	local only	15654
 .pc-work/W4_area_visible.py	local only	10561
 .pc-work/W4_asset_strings.py	local only	791
@@ -1560,7 +1543,6 @@ workspace_path	publication_status	local_size_bytes
 .pc-work/W8_bfbs.py	local only	8662
 .pc-work/W8_disasm.py	local only	2985
 .pc-work/W8_fieldplayer_layout.py	local only	4099
-.pc-work/W8_luac.py	local only	5107
 .pc-work/W8_nso_strings.py	local only	2938
 .pc-work/W8_player_ride_template.py	local only	11373
 .pc-work/W8_ptr_tables.py	local only	1483
@@ -1569,7 +1551,6 @@ workspace_path	publication_status	local_size_bytes
 .pc-work/W8_ride_model.py	local only	10583
 .pc-work/W8_ride_plan.md	local only	13739
 .pc-work/W8_xref.py	local only	3614
-.pc-work/W9T6_assets.py	local only	13340
 .pc-work/W9T6_visual.md	local only	18184
 .pc-work/W9T_build.py	local only	5314
 .pc-work/W9T_build2.py	local only	10378
@@ -1601,7 +1582,6 @@ workspace_path	publication_status	local_size_bytes
 .pc-work/W9X_w9x-klawf-a01.json	local only	2139
 .pc-work/W9_absol_save.py	local only	8396
 .pc-work/W9_absol_specs.py	local only	32520
-.pc-work/W9_archive.py	local only	6088
 .pc-work/W9_arena_fix.py	local only	10915
 .pc-work/W9_boss_build.py	local only	55059
 .pc-work/W9_boss_map.md	local only	12636
@@ -2279,7 +2259,6 @@ workspace_path	publication_status	local_size_bytes
 .pc-work/probe_delibird_integration.py	local only	7171
 .pc-work/probe_delibird_native_controls.py	local only	5154
 .pc-work/probe_delibird_registration.py	local only	4310
-.pc-work/probe_world_resources.py	local only	13082
 .pc-work/public-rare-symbol-117.json	local only	630
 .pc-work/read_violet_personal_native_81.py	local only	5153
 .pc-work/record_parameter_provider_review_113.py	local only	8748
@@ -2754,7 +2733,6 @@ workspace_path	publication_status	local_size_bytes
 .pc-work/violet_scene_collision_tna.py	local only	13728
 .pc-work/violet_scene_collision_type_audit.py	local only	6899
 .pc-work/violet_scene_compose.py	local only	8693
-.pc-work/violet_scene_dependencies.py	local only	12238
 .pc-work/violet_scene_enrollment_attribution.py	local only	12414
 .pc-work/violet_scene_hotel_house_material_pair.py	local only	11558
 .pc-work/violet_scene_hotel_house_stage.py	local only	13986
@@ -2775,7 +2753,6 @@ workspace_path	publication_status	local_size_bytes
 .pc-work/violet_scene_registration.py	local only	9104
 .pc-work/violet_scene_render_compare.py	local only	13969
 .pc-work/violet_scene_room_family.py	local only	11249
-.pc-work/violet_scene_selector.py	local only	10306
 .pc-work/violet_scene_stage.py	local only	21740
 .pc-work/violet_scene_studio_count41_stage.py	local only	12178
 .pc-work/violet_scene_studio_primitive_relocation.py	local only	9570
@@ -3534,6 +3511,5 @@ NUL	reserved local filename
 PC-COORDINATION.json	local only	53160
 PC-CURRENT.json	local only	854993
 W18-CUSTOM-POKEMON.json	local only	5656
-W9-HANDOFF.md	excerpt	132841
 WORLD-INTEGRATION.md	local only	268063
 mega-delibird-form.json	local only	1083

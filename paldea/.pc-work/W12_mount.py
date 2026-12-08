@@ -18,10 +18,10 @@ import shutil
 import sys
 import tempfile
 
-from sv_source import fixture_or_selected
+from sv_source import PRIVATE, fixture_or_selected
 
 SOURCE = fixture_or_selected()
-MODS = SOURCE.workspace(Path(r'D:\Games\Paldea\pc-agent-20261114\private\w12')) / 'mods'
+MODS = SOURCE.workspace(PRIVATE / 'w12') / 'mods'
 import os  # noqa: E402
 DEFAULT = (os.environ.get('W12_MOD', 'w12-sv-pokemon'), 'w12-spawn-probe')
 

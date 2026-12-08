@@ -35,7 +35,7 @@ def main():
         (WORK, ["W9_flat.py", "--self-test"]),
         (WORK, ["W9_flat_write.py", "--self-test"]),
         (WORK, ["FO_refcheck.py", "--self-test"]),
-        (WORK, ["-m", "unittest", "test_synchro_attack_evidence"]),
+        (WORK, ["-m", "unittest", "test_synchro_attack_evidence", "test_installer_sources", "W13_compass_delta_test"]),
         (ROOT / "tools", ["-m", "unittest", "test_crossover", "BH_test_stack"]),
     ):
         result = subprocess.run([sys.executable, "-E", "-s", "-B", *command], cwd=directory)

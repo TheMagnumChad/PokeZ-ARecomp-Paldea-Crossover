@@ -39,7 +39,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
-PRIVATE = Path('D:/Games/Paldea/pc-agent-20261114/private')
+from sv_source import PRIVATE
 OUT = PRIVATE / 'FO'
 QA = PRIVATE / 'unified-za-qa'
 
@@ -134,7 +134,7 @@ class Stock:
 
 
 def default_stock(dlc=None):
-    from BI_items import IMAGES
+    from W9_archive import IMAGES
     return Stock([IMAGES['za'], *([dlc] if dlc else [])])
 
 

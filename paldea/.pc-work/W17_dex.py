@@ -38,12 +38,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from W17_flat import root  # noqa: E402
 from W17_msg import Msg, text, write_dat, write_tbl  # noqa: E402
 import W17_edition  # noqa: E402
-from sv_source import fixture_or_selected
+from sv_source import PRIVATE, fixture_or_selected
 
 # When run as a script the command line picks the edition (and exports W17_EDITION); importers use the env.
 EDITION = W17_edition.resolve(sys.argv[1:]) if __name__ == '__main__' else W17_edition.from_env()
 
-PRIVATE = Path(r'D:\Games\Paldea\pc-agent-20261114\private')
 SV_SOURCE = fixture_or_selected()
 W17_BASE = PRIVATE / 'w17'
 W17 = SV_SOURCE.workspace(W17_BASE)
